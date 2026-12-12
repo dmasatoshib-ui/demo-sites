@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--cream:#FFFBF6;--cream2:#FFF3E6;--cocoa:#3A261D;--cocoa2:#6B5246;--berry:#C84B59;--berry-d:#A83646;--gold:#C59B5F;--line:#EBDCCB;--card:#fff;--r:22px;--shadow:0 10px 30px rgba(94,56,36,.10)}
 *{box-sizing:border-box}
@@ -70,7 +70,8 @@ nav.pc{display:none}
 .xgrid{display:grid;gap:16px;margin-top:26px}
 .xcard{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:grid;grid-template-columns:128px 1fr}
 .xph{position:relative;background:#E8452E}
-.xph img{width:100%;height:100%;object-fit:cover}
+.xph{display:flex;align-items:center;justify-content:center}
+.xph img{width:100%;height:auto;object-fit:contain}
 .badge{position:absolute;left:6px;top:6px;background:var(--gold);color:#fff;border-radius:999px;font-size:10.5px;padding:2px 8px;font-weight:700}
 .xbody{padding:14px 16px}
 .xbody h4{font-size:18px;color:var(--berry-d)}
@@ -118,14 +119,16 @@ nav.pc{display:none}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .mgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .mcard{margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
-.mcard img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mcard img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--cream2)}
+/* square (1:1) cake & cookie photos: keep the whole cake visible */
+.mcard img[src*="deco-"],.mcard img[src*="shortcake"],.mcard img[src*="chococake"],.mcard img[src*="montblanc"],.mcard img[src*="rarecheese"],.mcard img[src*="cookie-"]{aspect-ratio:1/1;object-fit:contain;background:var(--cream2)}
 .mcard figcaption{padding:10px 12px 14px}
 .mcard h4{font-size:15.5px}
 .mcard p{font-size:12px;color:var(--cocoa2);margin:4px 0 0;line-height:1.6}
 .callout{background:var(--cream2);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:16px;font-size:13.5px}
 .callout b{color:var(--berry-d)}
 .mcard.wide{grid-column:1 / -1}
-.mcard.wide img{aspect-ratio:16/9}
+.mcard.wide img{aspect-ratio:4/3}
 .noprice{font-size:12.5px;color:var(--cocoa2);margin-top:16px}
 /* craft */
 .craft{background:var(--cocoa);color:#FFF3E6;text-align:center}
@@ -198,11 +201,79 @@ footer small{display:block;margin-top:14px;opacity:.7;line-height:1.7}
  footer{padding-bottom:36px}
  .tabs{margin:0;padding-left:0;padding-right:0}
 }
+
+/* ===== cute patisserie restyle (strawberry-milk & vanilla) ===== */
+:root{--cream:#FFFDF9;--cream2:#FFF5F7;--pink:#FDE8EE;--pink2:#F9D3DD;--cocoa:#4A3228;--cocoa2:#7A5E52;--berry:#E26D83;--berry-d:#C8506A;--gold:#D9A066;--line:#F6DDE3;--shadow:0 10px 26px rgba(226,109,131,.14);--r:24px}
+body{background:var(--cream);color:var(--cocoa);font-family:"Noto Sans JP","Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif}
+h1,h2,h3,h4,.btn,.tab,.chip,.logo b,.eyebrow,.alert .dl,.prices strong{font-family:"Zen Maru Gothic","Noto Sans JP","Hiragino Maru Gothic ProN",sans-serif}
+h1,h2,h3,h4{font-weight:700;letter-spacing:.02em}
+.eyebrow{color:var(--berry);letter-spacing:.22em}
+.eyebrow::before{content:"✿ ";color:var(--berry)}
+.sec-title{position:relative;padding-bottom:14px}
+.sec-title::after{content:"";display:block;width:120px;height:8px;margin-top:8px;background-image:radial-gradient(circle,var(--pink2) 3px,transparent 3.5px);background-size:14px 8px;background-repeat:repeat-x}
+header{background:rgba(255,253,249,.92);border-bottom:2px dotted var(--pink2)}
+.logo .mark{background:linear-gradient(135deg,#F29AAB,#E26D83);box-shadow:0 4px 10px rgba(226,109,131,.3)}
+.btn.primary{background:linear-gradient(135deg,#EE8A9C,#E26D83);box-shadow:0 8px 18px rgba(226,109,131,.32)}
+.btn.ghost{border-color:var(--pink2);color:var(--cocoa)}
+.btn.gold{background:var(--gold)}
+.hero{background:radial-gradient(900px 420px at 85% -10%,#FDE3EA 0,transparent 60%),radial-gradient(700px 400px at -10% 40%,#FFF4E3 0,transparent 60%)}
+.hero .chip{background:#fff;border:1.5px solid var(--pink2);color:var(--berry-d);box-shadow:0 4px 12px rgba(226,109,131,.12)}
+.hero h1 em{color:var(--berry)}
+.collage figure{border:4px solid #fff;box-shadow:0 10px 24px rgba(226,109,131,.18)}
+.facts div{border-color:var(--line);border-radius:18px;background:#fff}
+.facts b{color:var(--berry)}
+#news{background:linear-gradient(180deg,var(--cream) 0,#FFF0F4 100%)}
+.alert{background:linear-gradient(135deg,#F29AAB 0%,#E26D83 100%);box-shadow:0 14px 30px rgba(226,109,131,.28);border-radius:26px}
+.alert .dl{color:var(--berry-d);border-radius:999px;padding:3px 16px}
+.xcard{border-color:var(--line);border-radius:24px;box-shadow:var(--shadow)}
+.xph{background:#FDE8EE;padding:8px 7px}
+.xph img{border-radius:12px}
+.badge{background:#fff;color:var(--berry-d);border:1.5px solid var(--pink2);box-shadow:0 2px 6px rgba(226,109,131,.18)}
+.xbody h4{color:var(--berry-d)}
+.prices li{border-top:1px dashed var(--pink2)}
+.sub-h::before{content:""}
+.rules,.panel{border-color:var(--line);border-radius:24px;box-shadow:var(--shadow)}
+.rules li::marker{color:var(--berry)}
+.cal-d{background:#FFF7F8;border-radius:12px}
+.cal-d.closed{background:#FBDDE4;box-shadow:inset 0 0 0 2px var(--berry)}
+.cal-d.closed small{color:var(--berry-d)}
+.cal-d.xmas{background:#FFF3D9;box-shadow:inset 0 0 0 2px var(--gold)}
+.cal-h.sun,.cal-d.sun b{color:var(--berry-d)}
+.legend i[style]{}
+.poster{border-color:var(--line);border-radius:24px}
+.tab{border-color:var(--pink2);background:#fff}
+.tab[aria-selected=true]{background:var(--berry);border-color:var(--berry);color:#fff;box-shadow:0 6px 14px rgba(226,109,131,.28)}
+.mcard{border-color:var(--line);border-radius:24px;box-shadow:var(--shadow)}
+.mcard img{background:#FFF5F7}
+.mcard h4{color:var(--cocoa)}
+.mcard h4::before{content:"♡ ";color:var(--berry);font-size:.9em}
+.callout{background:#FFF5F7;border:1.5px dashed var(--pink2);border-radius:20px}
+.callout b{color:var(--berry-d)}
+.craft{background:linear-gradient(135deg,#FDE8EE,#FFF3E6);color:var(--cocoa);position:relative}
+.craft h2{color:var(--berry-d)}
+.craft h2::before{content:"🍓 "}
+.craft p{color:var(--cocoa2)}
+.craft .eyebrow{color:var(--berry)}
+#contact{background:var(--cream2)}
+form,#thanks{border-color:var(--line);border-radius:24px;box-shadow:var(--shadow)}
+input,select,textarea{background:#FFF8F9;border-color:var(--pink2);border-radius:16px}
+input:focus,select:focus,textarea:focus{border-color:var(--berry);box-shadow:0 0 0 4px rgba(226,109,131,.16)}
+label .req{color:var(--berry-d)}
+.warn{background:#FFF3D9;border-color:#F1D6A0;border-radius:16px}
+.demo-tag{background:var(--berry);border-radius:999px}
+#thanks{border-color:var(--pink2)}
+#thanks .ok{background:var(--berry)}
+.info dt{color:var(--berry)}
+.map,.maps2 figure{border-color:var(--line);border-radius:24px}
+footer{background:#FDE8EE;color:var(--cocoa2);border-top:3px dotted #F4BFCC}
+footer b{color:var(--berry-d);font-family:"Zen Maru Gothic",sans-serif}
+footer b::before{content:"🍰 "}
+.fixbar{background:rgba(255,253,249,.96);border-top:2px dotted var(--pink2)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <meta property="og:title" content="Cake House CC" />
-<meta property="og:description" content="埼玉県新座市野火止にある手づくり洋菓子店 ケーキハウス C C のウェブサイトです" />
-<meta property="og:url" content="https://summit-ember-q85x.here.now/" />
+<meta property="og:description" content="埼玉県新座市野火止にある手づくり洋菓子店「ケーキハウス C・C」のウェブサイトです。" />
+<meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/cakehousecc/" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" /></head>
 <body>
@@ -288,7 +359,7 @@ footer small{display:block;margin-top:14px;opacity:.7;line-height:1.7}
    <div class="panel">
     <h4>12月の営業カレンダー</h4>
     <div class="cal"><div class="cal-h sun">日</div><div class="cal-h">月</div><div class="cal-h">火</div><div class="cal-h">水</div><div class="cal-h">木</div><div class="cal-h">金</div><div class="cal-h sat">土</div><div class="cal-d empty"></div><div class="cal-d empty"></div><div class="cal-d closed"><b>1</b><small>休</small></div><div class="cal-d closed"><b>2</b><small>休</small></div><div class="cal-d thu"><b>3</b><small>17時</small></div><div class="cal-d"><b>4</b></div><div class="cal-d sat"><b>5</b></div><div class="cal-d sun"><b>6</b></div><div class="cal-d"><b>7</b></div><div class="cal-d closed"><b>8</b><small>休</small></div><div class="cal-d closed"><b>9</b><small>休</small></div><div class="cal-d thu"><b>10</b><small>17時</small></div><div class="cal-d"><b>11</b></div><div class="cal-d sat"><b>12</b></div><div class="cal-d sun"><b>13</b></div><div class="cal-d"><b>14</b></div><div class="cal-d closed"><b>15</b><small>休</small></div><div class="cal-d closed"><b>16</b><small>休</small></div><div class="cal-d thu"><b>17</b><small>17時</small></div><div class="cal-d"><b>18</b></div><div class="cal-d sat"><b>19</b></div><div class="cal-d sun"><b>20</b></div><div class="cal-d"><b>21</b></div><div class="cal-d closed"><b>22</b><small>休</small></div><div class="cal-d"><b>23</b></div><div class="cal-d xmas"><b>24</b><small>限定</small></div><div class="cal-d xmas"><b>25</b><small>限定</small></div><div class="cal-d closed sat"><b>26</b><small>休</small></div><div class="cal-d closed sun"><b>27</b><small>休</small></div><div class="cal-d"><b>28</b></div><div class="cal-d"><b>29</b></div><div class="cal-d"><b>30</b></div><div class="cal-d thu"><b>31</b><small>17時</small></div></div>
-    <div class="legend"><span><i style="background:#F7D9DC;box-shadow:inset 0 0 0 2px #C84B59"></i>お休み</span><span><i style="background:#FFF0CF;box-shadow:inset 0 0 0 2px #C59B5F"></i>限定ケーキお渡し日</span><span>17時＝木曜は17時閉店</span></div>
+    <div class="legend"><span><i style="background:#FBDDE4;box-shadow:inset 0 0 0 2px #E26D83"></i>お休み</span><span><i style="background:#FFF3D9;box-shadow:inset 0 0 0 2px #D9A066"></i>限定ケーキお渡し日</span><span>17時＝木曜は17時閉店</span></div>
    </div>
    <div class="panel">
     <h4>営業時間のお知らせ</h4>
