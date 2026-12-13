@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>のぼり刃物店｜大阪・茨木の刃物と大工道具・研ぎ</title>
+<meta name="description" content="大阪府茨木市大手町のぼり刃物店。昭和46年創業。大工道具・木工用の手道具・砥石を中心に、家庭用刃物まで取り扱い。研ぎは一本一本手作業で承ります。">
+<meta name="theme-color" content="#1d2d3a">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#f6f7f8;--bg2:#ebeff2;--steel:#1d2d3a;--stone:#4a6b7c;--wood:#c9a97c;--silver:#8ea3b0;--ink:#1a232b;--line:rgba(29,45,58,.18);--cut:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Meiryo",system-ui,sans-serif;line-height:1.85;font-size:15px;overflow-x:hidden;letter-spacing:.02em}
+body.lock{overflow:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.min{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","MS PMincho",serif}
+.wrap{width:min(1120px,100%);margin:0 auto;padding:0 20px}
+.cut{clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;background:linear-gradient(180deg,#e9eef1 0%,#f6f7f8 60%,#ebeff2 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3.2vh,30px);padding:20px 20px 86px;transition:opacity .6s ease,visibility .6s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#intro::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,rgba(74,107,124,.25),transparent)}
+.stage{position:relative;width:min(86vw,560px,calc((100vh - 290px) * 2));aspect-ratio:2/1;flex:none}
+.stage svg{width:100%;height:100%;display:block;overflow:visible}
+.stage .knife{opacity:0;transform:translateX(-18px);animation:kin .9s .15s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes kin{to{opacity:1;transform:none}}
+.stage .flash{transform:translateX(-360px);animation:flash 1.05s .85s cubic-bezier(.6,0,.25,1) forwards}
+@keyframes flash{to{transform:translateX(420px)}}
+.stage .glint{opacity:0;animation:glint .5s 1.75s ease-out forwards}
+@keyframes glint{0%{opacity:0;transform:scale(.3)}50%{opacity:1}100%{opacity:.85;transform:scale(1)}}
+.stage .rule{stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1s .1s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.intro-txt{text-align:center;opacity:0;transform:translateY(10px);animation:tin .7s 1.35s ease forwards;flex:none}
+@keyframes tin{to{opacity:1;transform:none}}
+.intro-txt .tag{display:inline-block;font-size:12px;letter-spacing:.32em;color:var(--stone);padding:0 0 6px;border-bottom:1px solid var(--silver);margin-bottom:12px}
+.intro-txt h1{font-size:clamp(30px,8.6vw,46px);letter-spacing:.24em;color:var(--steel);line-height:1.25;font-weight:600;padding-left:.24em}
+.intro-txt .sub{margin-top:10px;font-size:clamp(12.5px,3.5vw,15px);letter-spacing:.18em;color:#3a4b57}
+#skip{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.6);border:1px solid var(--steel);color:var(--steel);padding:7px 26px;font-size:12.5px;letter-spacing:.2em;cursor:pointer}
+#skip:hover{background:var(--steel);color:#fff}
+@media (prefers-reduced-motion:reduce){.stage *,.intro-txt{animation-duration:.01s!important;animation-delay:0s!important}}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(246,247,248,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand .mark{width:30px;height:30px;background:var(--steel);clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px);display:grid;place-items:center;color:#fff;font-size:15px}
+.brand b{font-size:19px;letter-spacing:.18em;color:var(--steel);font-weight:600}
+.brand small{display:block;font-size:9.5px;letter-spacing:.2em;color:var(--stone);line-height:1.1}
+#gnav{display:flex;gap:22px}
+#gnav a{text-decoration:none;font-size:13.5px;letter-spacing:.1em;position:relative;padding:4px 0}
+#gnav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--stone);transition:width .3s}
+#gnav a:hover::after{width:100%}
+#menuBtn{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;cursor:pointer;position:relative}
+#menuBtn i{position:absolute;left:12px;right:12px;height:1px;background:var(--steel);transition:.3s}
+#menuBtn i:nth-child(1){top:16px}#menuBtn i:nth-child(2){top:22px}#menuBtn i:nth-child(3){top:28px}
+#menuBtn.x i:nth-child(1){top:22px;transform:rotate(45deg)}#menuBtn.x i:nth-child(2){opacity:0}#menuBtn.x i:nth-child(3){top:22px;transform:rotate(-45deg)}
+/* hero */
+.hero{position:relative;padding:34px 0 40px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.kicker{font-size:12px;letter-spacing:.3em;color:var(--stone);display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:1px;background:var(--stone)}
+.hero h2{font-size:clamp(28px,6.6vw,48px);line-height:1.4;color:var(--steel);letter-spacing:.12em;margin:14px 0 16px;font-weight:600}
+.hero p.lead{color:#34444f;max-width:34em}
+.hero-img{position:relative}
+.hero-img img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:60% 50%;--cut:26px}
+.hero-img .cap{position:absolute;right:0;bottom:-1px;background:var(--steel);color:#fff;font-size:11.5px;letter-spacing:.2em;padding:6px 14px}
+.status{margin-top:22px;border:1px solid var(--line);background:#fff;padding:14px 16px 14px 18px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;position:relative}
+.status::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--stone)}
+.status .dot{width:10px;height:10px;transform:rotate(45deg);background:var(--silver)}
+.status.open .dot{background:#2f7d6a}.status.closed .dot{background:#9a4a3a}
+.status #statusTxt{font-weight:700;color:var(--steel);letter-spacing:.06em}
+.status #statusSub{grid-column:2;font-size:13px;color:#4b5a65}
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;text-decoration:none;font-size:14px;letter-spacing:.12em;border:1px solid var(--steel);background:var(--steel);color:#fff;cursor:pointer;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn.ghost{background:transparent;color:var(--steel);clip-path:none}
+.btn:hover{background:var(--stone);border-color:var(--stone);color:#fff}
+/* section */
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--bg2)}
+.sh{display:grid;grid-template-columns:auto 1fr;align-items:end;gap:6px 18px;margin-bottom:30px}
+.sh .no{font-size:12px;letter-spacing:.2em;color:var(--stone);grid-row:span 2;border-right:1px solid var(--silver);padding-right:16px;line-height:1.2}
+.sh .no b{display:block;font-size:30px;color:var(--steel);letter-spacing:.04em;font-weight:500}
+.sh h3{font-size:clamp(21px,5vw,28px);color:var(--steel);letter-spacing:.16em;line-height:1.35;font-weight:600}
+.sh p{font-size:12px;color:var(--stone);letter-spacing:.28em}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+/* notice */
+.news{display:grid;gap:0;border-top:1px solid var(--steel)}
+.news li{list-style:none;display:grid;grid-template-columns:118px 1fr;gap:6px 18px;padding:18px 4px;border-bottom:1px solid var(--line)}
+.news time{font-size:13px;color:var(--stone);letter-spacing:.08em}
+.news .lb{display:inline-block;font-size:11px;padding:1px 8px;margin-right:8px;background:var(--steel);color:#fff;letter-spacing:.1em;vertical-align:2px}
+.news .lb.w{background:var(--wood);color:var(--steel)}
+.news strong{color:#7f2f24;font-weight:700}
+.news h4{font-size:15.5px;color:var(--steel);letter-spacing:.06em}
+.news p{font-size:13.5px;color:#3c4a54;margin-top:4px}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.about-txt p+p{margin-top:12px}
+.quote{border-left:1px solid var(--stone);padding:4px 0 4px 18px;margin:18px 0;font-size:16.5px;color:var(--steel);letter-spacing:.08em;line-height:2}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin-top:22px;background:#fff}
+.facts div{padding:14px 10px;text-align:center;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:22px;color:var(--steel);letter-spacing:.06em;line-height:1.3}
+.facts span{font-size:11.5px;color:var(--stone);letter-spacing:.06em}
+.photos{display:grid;grid-template-columns:1.6fr 1fr;gap:10px}
+.photos .gitem:first-child{grid-row:span 2}
+.gitem{position:relative;display:block;width:100%;border:0;background:#dfe5e9;cursor:zoom-in;overflow:hidden;padding:0}
+.gitem img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gitem:hover img{transform:scale(1.04)}
+.photos .gitem{aspect-ratio:auto;min-height:150px}
+.photos .gitem:first-child img{aspect-ratio:3/4.1}
+.photos .gitem:not(:first-child) img{aspect-ratio:4/3}
+.gitem figcaption{position:absolute;left:0;bottom:0;background:rgba(29,45,58,.86);color:#fff;font-size:11px;letter-spacing:.12em;padding:3px 10px}
+/* menu tabs */
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--steel);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1 0 auto;background:transparent;border:0;border-bottom:3px solid transparent;padding:12px 16px 10px;cursor:pointer;letter-spacing:.1em;font-size:14px;color:#4b5a65;white-space:nowrap}
+.tabs button.on{border-bottom-color:var(--steel);color:var(--steel);font-weight:700}
+.panel{display:none;padding:26px 0 0}
+.panel.on{display:block;animation:fade .4s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.panel-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.spec{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+.spec th,.spec td{border-bottom:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
+.spec th{width:34%;color:var(--stone);font-weight:600;letter-spacing:.06em;background:#fbfcfc;font-size:13px}
+.panel img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.note{font-size:12.5px;color:#55636d;margin-top:10px}
+ul.ng{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ul.ng li{background:#fff;border:1px solid var(--line);padding:12px 14px 12px 34px;position:relative;font-size:14px}
+ul.ng li::before{content:"";position:absolute;left:14px;top:50%;width:10px;height:1px;background:#9a4a3a;transform:rotate(45deg)}
+ul.ng li::after{content:"";position:absolute;left:14px;top:50%;width:10px;height:1px;background:#9a4a3a;transform:rotate(-45deg)}
+/* sim */
+.sim{margin-top:40px;background:var(--steel);color:#e8eef2;padding:28px 24px;--cut:22px}
+.sim h4{font-size:18px;letter-spacing:.14em;color:#fff;font-weight:600}
+.sim .simlead{font-size:13px;color:#b9c8d2;margin:6px 0 18px}
+.sim-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.sim label{display:block;font-size:12.5px;letter-spacing:.1em;color:#b9c8d2;margin:12px 0 5px}
+.sim select,.sim input{width:100%;max-width:100%;min-width:0;height:46px;background:#24394a;border:1px solid #4a6b7c;color:#fff;padding:0 12px;border-radius:0;-webkit-appearance:none;appearance:none;display:block}
+.sim select{background-image:linear-gradient(45deg,transparent 50%,#c9d6de 50%),linear-gradient(135deg,#c9d6de 50%,transparent 50%);background-position:calc(100% - 18px) 20px,calc(100% - 13px) 20px;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.sim input[type=date]::-webkit-date-and-time-value{text-align:left}
+.sim input[type=date]::-webkit-calendar-picker-indicator{filter:invert(1)}
+#simSum{border:1px solid #4a6b7c;background:#172531;padding:18px}
+#simSum .res{font-size:17px;font-weight:700;color:#fff;letter-spacing:.06em;display:flex;align-items:center;gap:10px}
+#simSum .res i{width:10px;height:10px;transform:rotate(45deg);background:#8ea3b0;flex:none}
+#simSum .res.ok i{background:#6fbfa6}#simSum .res.ng i{background:#d98a77}#simSum .res.wait i{background:var(--wood)}
+#simSum dl{display:grid;grid-template-columns:7.5em 1fr;gap:8px 10px;margin-top:14px;font-size:13.5px}
+#simSum dt{color:#9fb2bf}#simSum dd{color:#fff}
+#simSum .fee{margin-top:14px;border-top:1px solid #34505f;padding-top:12px;font-size:12.5px;color:#b9c8d2}
+/* lineup */
+#gal{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+#gal .gitem{background:#0d1114;aspect-ratio:1/1}
+#gal .gitem img{object-fit:contain}
+#gal .gitem figcaption{right:0;text-align:center;font-size:11.5px;padding:4px 4px;background:rgba(246,247,248,.94);color:var(--steel);letter-spacing:.06em}
+.makers{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.makers span{font-size:12.5px;padding:5px 12px;border:1px solid var(--silver);background:#fff;letter-spacing:.06em}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--steel)}
+.flow li{list-style:none;padding:20px 18px 20px 0;border-bottom:1px solid var(--line);position:relative}
+.flow li+li{padding-left:18px;border-left:1px solid var(--line)}
+.flow b{font-size:28px;color:var(--silver);font-weight:500;letter-spacing:.04em;display:block;line-height:1.1}
+.flow h4{font-size:15.5px;color:var(--steel);margin:6px 0 4px;letter-spacing:.08em}
+.flow p{font-size:13px;color:#46545e}
+.qas{margin-top:40px;border-top:1px solid var(--steel)}
+.qa{border-bottom:1px solid var(--line)}
+.qa button{width:100%;text-align:left;background:transparent;border:0;padding:17px 44px 17px 38px;cursor:pointer;position:relative;font-size:14.5px;color:var(--steel);letter-spacing:.04em;line-height:1.6}
+.qa button::before{content:"Q";position:absolute;left:6px;top:15px;font-size:17px;color:var(--stone)}
+.qa button::after{content:"";position:absolute;right:16px;top:50%;width:10px;height:10px;border-right:1px solid var(--steel);border-bottom:1px solid var(--steel);transform:translateY(-70%) rotate(45deg);transition:transform .3s}
+.qa.open button::after{transform:translateY(-20%) rotate(-135deg)}
+.qa .a{display:none;padding:0 16px 18px 38px;font-size:13.5px;color:#3c4a54;position:relative}
+.qa.open .a{display:block}
+/* access */
+.acc-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.hours{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+.hours th,.hours td{border-bottom:1px solid var(--line);padding:12px 14px;text-align:left}
+.hours th{color:var(--stone);width:30%;font-size:13px;letter-spacing:.06em;background:#fbfcfc}
+.cal-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.cal{background:#fff;border:1px solid var(--line);padding:12px}
+.cal h5{font-size:14px;color:var(--steel);letter-spacing:.1em;margin-bottom:6px;font-weight:600}
+.cal table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;text-align:center}
+.cal th{font-weight:500;color:#6a7882;padding:3px 0}
+.cal td{padding:4px 0;height:30px;border-top:1px solid #eef1f3}
+.cal td.c{background:#e3e8ec;color:#8a97a0;text-decoration:line-through}
+.cal td.d{outline:1px solid #7f2f24;outline-offset:-2px;color:#7f2f24;font-weight:700}
+.cal td.s{background:#f3ead9;color:#6b4e22}
+.cal td.t{box-shadow:inset 0 -3px 0 var(--stone);font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:11.5px;color:#55636d;margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;vertical-align:-2px;margin-right:5px;background:#e3e8ec}
+.legend i.d{background:#fff;outline:1px solid #7f2f24;outline-offset:-1px}.legend i.s{background:#f3ead9}
+.route{display:grid;gap:10px;margin-top:16px}
+.route div{background:#fff;border:1px solid var(--line);padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:center}
+.route b{grid-row:span 2;width:44px;height:44px;display:grid;place-items:center;background:var(--steel);color:#fff;font-size:12px;letter-spacing:.06em;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.route span{font-size:12.5px;color:#55636d}
+.park{display:grid;gap:10px;margin-top:14px}
+.park div{background:#fff;border:1px solid var(--line);padding:12px 14px;font-size:13px}
+.park h5{font-size:14px;color:var(--steel);letter-spacing:.04em;margin-bottom:2px}
+.addr{font-size:17px;color:var(--steel);letter-spacing:.08em;margin:6px 0 4px}
+/* form */
+.form-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:start}
+#rForm,#fDone{background:#fff;border:1px solid var(--line);padding:24px 20px;--cut:18px}
+.field{margin-bottom:16px;min-width:0}
+.field label{display:block;font-size:13px;color:var(--steel);letter-spacing:.06em;margin-bottom:6px;font-weight:600}
+.field label em{font-style:normal;font-size:10.5px;background:var(--steel);color:#fff;padding:1px 6px;margin-left:6px;font-weight:400}
+.field input,.field select,.field textarea{width:100%;max-width:100%;min-width:0;display:block;border:1px solid #c3ccd3;background:var(--bg);padding:11px 12px;border-radius:0;-webkit-appearance:none;appearance:none;font-size:16px;min-height:48px}
+.field input[type=date]{line-height:1.2;text-align:left}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left}
+.field input[type=date]::-webkit-calendar-picker-indicator{margin-left:auto}
+.field select{background-image:linear-gradient(45deg,transparent 50%,#1d2d3a 50%),linear-gradient(135deg,#1d2d3a 50%,transparent 50%);background-position:calc(100% - 18px) 21px,calc(100% - 13px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--stone);outline-offset:-1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.err{display:block;color:#9a3a2a;font-size:12px;min-height:0;margin-top:4px}
+.hint{font-size:12px;color:#55636d;margin-top:4px}
+#fDone{display:none;text-align:center}
+#fDone.show{display:block}
+#fDone h4{font-size:19px;color:var(--steel);letter-spacing:.12em;margin:10px 0}
+#fDone .chk{width:54px;height:54px;margin:0 auto;border:1px solid var(--steel);display:grid;place-items:center;transform:rotate(45deg)}
+#fDone .chk span{transform:rotate(-45deg);font-size:22px;color:var(--steel)}
+#fDoneTxt{font-size:13.5px;color:#3c4a54;text-align:left;background:var(--bg2);padding:14px;margin:14px 0;white-space:pre-line}
+.contact-info{display:grid;gap:12px}
+.contact-info div{border-bottom:1px solid var(--line);padding-bottom:12px}
+.contact-info small{display:block;font-size:11.5px;color:var(--stone);letter-spacing:.14em}
+.contact-info b{font-size:19px;color:var(--steel);letter-spacing:.06em;word-break:break-all}
+/* footer */
+footer{background:var(--steel);color:#c9d6de;padding:44px 0 120px;font-size:13px}
+footer .fb{font-size:22px;color:#fff;letter-spacing:.22em}
+footer .fg{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:end}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer nav a{text-decoration:none;color:#c9d6de}
+footer .copy{margin-top:26px;padding-top:14px;border-top:1px solid #34505f;font-size:11px;color:#8ea3b0;letter-spacing:.06em}
+/* bbar */
+#bbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;grid-template-columns:repeat(3,1fr);background:var(--steel);border-top:1px solid var(--silver);padding-bottom:env(safe-area-inset-bottom)}
+#bbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:58px;color:#fff;text-decoration:none;font-size:11.5px;letter-spacing:.08em}
+#bbar a+a{border-left:1px solid #34505f}
+#bbar a:last-child{background:var(--stone)}
+#bbar svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.4}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(13,20,26,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 14px 40px}
+#lb.show{display:flex}
+#lbImg{max-width:min(92vw,980px);max-height:68vh;width:auto;min-width:min(72vw,360px);object-fit:contain;background:#0d1114}
+#lbCap{color:#fff;font-size:14px;letter-spacing:.1em;margin-top:12px;text-align:center}
+#lbCnt{color:#8ea3b0;font-size:12px;letter-spacing:.2em;margin-top:2px}
+#lb button{position:absolute;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;width:46px;height:46px;cursor:pointer;font-size:18px}
+#lb .cl{top:12px;right:12px}
+#lb .pv{left:12px;top:50%;transform:translateY(-50%)}
+#lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+@media (max-width:900px){
+ .hero-grid,.about-grid,.panel-grid,.sim-grid,.acc-grid,.form-wrap,footer .fg{grid-template-columns:1fr}
+ #gal{grid-template-columns:repeat(3,1fr)}
+ .flow{grid-template-columns:1fr 1fr}
+ .flow li:nth-child(3){padding-left:0;border-left:0}
+}
+@media (max-width:760px){
+ #menuBtn{display:block}
+ #gnav{position:fixed;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:6px 20px 20px;border-bottom:1px solid var(--steel);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.3s;z-index:39}
+ #gnav.open{transform:none;opacity:1;visibility:visible}
+ #gnav a{padding:14px 2px;border-bottom:1px solid var(--line);font-size:15px}
+ #bbar{display:grid}
+ section{padding:50px 0}
+ .hero{padding:22px 0 34px}
+ .hero-img{order:-1}
+ .news li{grid-template-columns:1fr;gap:2px}
+ ul.ng{grid-template-columns:1fr}
+ .cal-wrap{grid-template-columns:1fr}
+ .row2{grid-template-columns:1fr}
+ .wrap{padding:0 18px}
+ .sim{padding:24px 16px}
+ .tabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible;border-bottom:0;gap:0}
+ .tabs button{border:1px solid var(--line);margin:-1px 0 0 -1px;background:#fff;padding:11px 6px;font-size:13.5px;border-bottom:1px solid var(--line)}
+ .tabs button.on{background:var(--steel);color:#fff;border-color:var(--steel)}
+ #simSum dl{grid-template-columns:6.5em 1fr}
+}
+@media (max-width:420px){.flow{grid-template-columns:1fr}.flow li+li{padding-left:0;border-left:0}.facts b{font-size:19px}}
+</style>
+<meta property="og:title" content="Nobori Hamono Ten" />
+<meta property="og:description" content="大阪府茨木市で昭和46年創業の刃物と大工道具の専門店。手作業による刃物の研ぎ修理や、木工用手道具・砥石の販売を行っています。" />
+<meta property="og:url" content="https://present-quartz-9kff.here.now/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://here.now/og/present-quartz-9kff.jpg" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta name="twitter:image" content="https://here.now/og/present-quartz-9kff.jpg" />
+<meta name="twitter:card" content="summary_large_image" /></head>
+<body class="lock">
+<div id="intro" aria-label="オープニング">
+ <div class="stage"><svg viewBox="0 0 400 200" aria-hidden="true">
+<defs>
+<linearGradient id="gStone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9bac4"/><stop offset=".55" stop-color="#6f8d9c"/><stop offset="1" stop-color="#4a6b7c"/></linearGradient>
+<linearGradient id="gBlade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3d4c"/><stop offset=".45" stop-color="#1d2d3a"/><stop offset=".5" stop-color="#8ea3b0"/><stop offset="1" stop-color="#d9e1e6"/></linearGradient>
+<linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcc29c"/><stop offset="1" stop-color="#b8935f"/></linearGradient>
+<linearGradient id="gFlash" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="cBlade"><path d="M122 60 L332 60 Q350 62 362 80 Q300 92 122 92 Z"/></clipPath>
+</defs>
+<line class="rule" x1="0" y1="168" x2="400" y2="168" stroke="#8ea3b0" stroke-width="1"/>
+<path d="M24 138 L376 138 L384 146 L384 160 L16 160 L16 146 Z" fill="url(#gWood)"/>
+<line x1="16" y1="149" x2="384" y2="149" stroke="#a88553" stroke-width=".6" opacity=".7"/>
+<path d="M66 104 L334 104 L342 112 L342 138 L58 138 L58 112 Z" fill="url(#gStone)"/>
+<line x1="70" y1="108" x2="330" y2="108" stroke="#ebeff2" stroke-width="1" opacity=".55"/>
+<g class="knife">
+<path d="M122 60 L332 60 Q350 62 362 80 Q300 92 122 92 Z" fill="url(#gBlade)"/>
+<line x1="126" y1="76" x2="346" y2="76" stroke="#c7d3da" stroke-width=".8" opacity=".9"/>
+<rect x="104" y="64" width="20" height="24" fill="#2b2f33"/>
+<path d="M30 66 L104 64 L104 88 L30 86 Q24 76 30 66 Z" fill="url(#gWood)"/>
+<line x1="38" y1="72" x2="100" y2="71" stroke="#a88553" stroke-width=".6" opacity=".6"/>
+<g clip-path="url(#cBlade)"><rect class="flash" x="90" y="50" width="70" height="50" fill="url(#gFlash)" transform-origin="0 0"/></g>
+</g>
+<g class="glint" style="transform-origin:362px 80px"><path d="M362 66 L364 78 L376 80 L364 82 L362 94 L360 82 L348 80 L360 78 Z" fill="#fff"/><circle cx="362" cy="80" r="2.2" fill="#fff"/></g>
+</svg></div>
+ <div class="intro-txt">
+  <span class="tag">大阪・茨木　刃物と大工道具</span>
+  <h1 class="min"><span>のぼり刃物店</span></h1>
+  <p class="sub min"><span>研ぎ澄ます、手仕事の道具。</span></p>
+ </div>
+ <button id="skip" type="button">スキップ</button>
+</div>
+
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#top"><span class="mark min">刃</span><span><b class="min">のぼり刃物店</b><small>OSAKA IBARAKI SINCE 1971</small></span></a>
+  <nav id="gnav" aria-label="メニュー">
+   <a href="#news">お知らせ</a><a href="#about">店舗案内</a><a href="#menu">研ぎ・修理</a><a href="#lineup">取扱い品</a><a href="#flow">ご依頼の流れ</a><a href="#access">アクセス</a><a href="#contact">お問い合わせ</a>
+  </nav>
+  <button id="menuBtn" type="button" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i><i></i></button>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <p class="kicker">昭和四十六年創業　大阪府茨木市</p>
+   <h2 class="min">刃を研ぎ、<br>道具を手渡す。</h2>
+   <p class="lead">大工道具・木工用の手道具・砥石を中心に、家庭用刃物まで。店の一角の作業場で、研ぎは一本一本手作業で承っています。</p>
+   <div class="status" id="status"><span class="dot"></span><span id="statusTxt">営業状況を確認中</span><span id="statusSub"></span></div>
+   <div class="hero-btns"><a class="btn" href="#menu">研ぎ・修理のご案内</a><a class="btn ghost" href="#access">営業日とアクセス</a></div>
+  </div>
+  <figure class="hero-img"><img class="cut" src="img/togi-hands.jpg" alt="砥石で刃物を研ぐ手元" width="1600" height="622"><figcaption class="cap">研ぎは一本ずつ手作業で</figcaption></figure>
+ </div>
+</div>
+
+<section id="news">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">NEWS<b>01</b></span><h3 class="min">お知らせ</h3><p>INFORMATION</p></div>
+  <ul class="news reveal">
+   <li><time>2026.10.18</time><div><h4><span class="lb">研ぎ</span>2026年度 研ぎお預かり〆切について</h4><p>年内の研ぎお預かりは <strong>12月15日（火）お預かり分まで</strong> の予定です。手作業のため出来る数に限りがあり、お預かり数や体調により予定日より早く締め切らせていただく場合があります。お早めのご依頼をお願いいたします。</p></div></li>
+   <li><time>2026.11.26</time><div><h4><span class="lb w">休業</span>年末年始休業のお知らせ</h4><p><strong>2026年12月31日（木）〜2027年1月5日（火）</strong>は年末年始休業です。12月30日（水）は 10:00〜17:00 で営業します。1月は 11日（月・成人の日）、13・14日、20・21日、27・28日が休業予定です。</p></div></li>
+   <li><time>2025.10.21</time><div><h4><span class="lb">研ぎ</span>刃物研ぎお預かりについてのお願い</h4><p>持病の療養をしながら手作業で研ぎ修理を行っております。急な体調不良等により、通常よりもお預かり日数をいただく場合がございます。ご理解とご協力をお願い申し上げます。</p></div></li>
+  </ul>
+ </div>
+</section>
+
+<section id="about" class="alt">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">ABOUT<b>02</b></span><h3 class="min">店舗案内</h3><p>OUR SHOP</p></div>
+  <div class="about-grid">
+   <div class="about-txt reveal">
+    <p>昭和46年、修行先の目立屋から独立し、以来この茨木の地で刃物屋を営んでいます。たくさんの職人さんに教えを乞いながら、お客さんに育てていただいた店です。</p>
+    <p class="quote min">つくる人達をつなぐ場所。</p>
+    <p>店内には刃物・木工具を中心とした大工道具や家庭用刃物、砥石が並びます。道具は手造りのため一点一点に違いがあります。実物を手に取ってお選びいただけますので、ご来店前に在庫確認のご連絡をいただけると確実です。</p>
+    <div class="facts"><div><b class="min">1971</b><span>昭和46年創業</span></div><div><b class="min">15</b><span>取扱い分類</span></div><div><b class="min">1本ずつ</b><span>手作業の研ぎ</span></div></div>
+   </div>
+   <div class="photos reveal" id="shopPhotos">
+    <figure class="gitem" role="button" tabindex="0" data-src="img/storefront.jpg" data-cap="のぼり刃物店　店構え"><img src="img/storefront.jpg" alt="のぼり刃物店の店構え" loading="lazy" width="1200" height="750"><figcaption>店構え</figcaption></figure>
+    <figure class="gitem" role="button" tabindex="0" data-src="img/tennai.jpg" data-cap="道具が並ぶ店内"><img src="img/tennai.jpg" alt="道具が並ぶ店内" loading="lazy" width="320" height="200"><figcaption>店内</figcaption></figure>
+    <figure class="gitem" role="button" tabindex="0" data-src="img/nokogiri-teeth.jpg" data-cap="鋸の刃"><img src="img/nokogiri-teeth.jpg" alt="鋸の刃のクローズアップ" loading="lazy" width="1600" height="622"><figcaption>鋸</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">SERVICE<b>03</b></span><h3 class="min">研ぎ・修理</h3><p>SHARPENING &amp; REPAIR</p></div>
+  <div class="tabs reveal" id="menuTabs" role="tablist">
+   <button type="button" class="on" data-t="togi" role="tab">刃物研ぎ</button>
+   <button type="button" data-t="saw" role="tab">のこぎり</button>
+   <button type="button" data-t="dai" role="tab">台打ち・柄挿げ</button>
+   <button type="button" data-t="ng" role="tab">お預かりできない刃物</button>
+  </div>
+  <div class="panel on" id="pn-togi" role="tabpanel">
+   <div class="panel-grid">
+    <div><table class="spec"><tr><th>お預かり期間</th><td>平常時 2週間〜</td></tr><tr><th>作業</th><td>一本一本、手作業で研ぎます</td></tr><tr><th>年内〆切</th><td>12月15日（火）お預かり分まで（予定）</td></tr><tr><th>料金</th><td>刃物の種類・状態を拝見してご案内します</td></tr></table>
+    <p class="note">※急な体調不良等により、通常よりもお預かり日数をいただく場合がございます。予めご了承ください。</p></div>
+    <img class="cut" src="img/togi-hands.jpg" alt="砥石で研ぐ手元" loading="lazy" width="1600" height="622">
+   </div>
+  </div>
+  <div class="panel" id="pn-saw" role="tabpanel">
+   <div class="panel-grid">
+    <div><table class="spec"><tr><th>本職用鋸</th><td>外注でのお預かりで承っております</td></tr><tr><th>当店での目立</th><td>現在休業させていただいております</td></tr><tr><th>納期</th><td>外注のため未定です</td></tr></table></div>
+    <img class="cut" src="img/nokogiri-teeth.jpg" alt="鋸の刃" loading="lazy" width="1600" height="622">
+   </div>
+  </div>
+  <div class="panel" id="pn-dai" role="tabpanel">
+   <div class="panel-grid">
+    <div><table class="spec"><tr><th>鉋の台打ち</th><td>三木や新潟の専門の職人さんに依頼します</td></tr><tr><th>鑿の柄挿げ</th><td>三木や新潟の専門の職人さんに依頼します</td></tr><tr><th>納期</th><td>外注のため未定です</td></tr></table></div>
+    <img class="cut" src="img/hagane-forge.jpg" alt="赤く熱した鋼" loading="lazy" width="1600" height="622">
+   </div>
+  </div>
+  <div class="panel" id="pn-ng" role="tabpanel">
+   <ul class="ng"><li>研ぎなどにより大きく変形している刃物</li><li>本焼き包丁</li><li>美容・理容・医療用刃物</li><li>金切鋏など</li><li>鏡面研ぎ・化粧研ぎなど</li><li>その他はお問い合わせください</li></ul>
+  </div>
+
+  <div class="sim cut reveal" id="sim">
+   <h4 class="min">研ぎお預かり <span style="display:inline-block">目安シミュレーター</span></h4>
+   <p class="simlead">刃物の種類と持ち込み予定日から、お預かりの可否・期間の目安・年内〆切をその場で確認できます。</p>
+   <div class="sim-grid">
+    <div>
+     <label for="sKind">刃物・ご依頼の種類</label>
+     <select id="sKind"><option value="std">刃物研ぎ（鉋刃・鑿・小刀・包丁など）</option><option value="saw">本職用鋸の目立て</option><option value="dai">鉋の台打ち・鑿の柄挿げ</option><option value="honyaki">本焼き包丁</option><option value="beauty">美容・理容・医療用刃物</option><option value="kanakiri">金切鋏</option><option value="other">その他の刃物</option></select>
+     <label for="sFinish">仕上げ</label>
+     <select id="sFinish"><option value="normal">通常の研ぎ</option><option value="mirror">鏡面研ぎ・化粧研ぎ</option></select>
+     <label for="sCond">刃物の状態</label>
+     <select id="sCond"><option value="ok">大きな変形はない</option><option value="deform">研ぎなどで大きく変形している</option></select>
+     <label for="sDate">持ち込み予定日</label>
+     <input type="date" id="sDate">
+    </div>
+    <div id="simSum" aria-live="polite"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="lineup" class="alt">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">TOOLS<b>04</b></span><h3 class="min">取扱い品</h3><p>TOOL LIST</p></div>
+  <p class="reveal" style="margin:-8px 0 22px">大工道具・木工用の手道具・砥石を中心に取り扱っています。写真をタップすると拡大表示します。</p>
+  <div id="gal" class="reveal">
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-jougi.jpg" data-cap="定規（さしがね）"><img src="img/tool-jougi.jpg" alt="定規（さしがね）" loading="lazy" width="200" height="200"><figcaption>定規（さしがね）</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-sumitsubo.jpg" data-cap="墨壺"><img src="img/tool-sumitsubo.jpg" alt="墨壺" loading="lazy" width="200" height="200"><figcaption>墨壺</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-ono.jpg" data-cap="斧類"><img src="img/tool-ono.jpg" alt="斧類" loading="lazy" width="200" height="200"><figcaption>斧類</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-nokogiri.jpg" data-cap="鋸（のこぎり）"><img src="img/tool-nokogiri.jpg" alt="鋸（のこぎり）" loading="lazy" width="200" height="200"><figcaption>鋸（のこぎり）</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-kehiki.jpg" data-cap="罫引・白引"><img src="img/tool-kehiki.jpg" alt="罫引・白引" loading="lazy" width="200" height="200"><figcaption>罫引・白引</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-kogatana.jpg" data-cap="小刀"><img src="img/tool-kogatana.jpg" alt="小刀" loading="lazy" width="200" height="200"><figcaption>小刀</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-kanna.jpg" data-cap="鉋（かんな）"><img src="img/tool-kanna.jpg" alt="鉋（かんな）" loading="lazy" width="200" height="200"><figcaption>鉋（かんな）</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-nomi.jpg" data-cap="鑿（のみ）"><img src="img/tool-nomi.jpg" alt="鑿（のみ）" loading="lazy" width="200" height="200"><figcaption>鑿（のみ）</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-genno.jpg" data-cap="玄翁・槌"><img src="img/tool-genno.jpg" alt="玄翁・槌" loading="lazy" width="200" height="200"><figcaption>玄翁・槌</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-kuginuki.jpg" data-cap="釘抜・釘〆"><img src="img/tool-kuginuki.jpg" alt="釘抜・釘〆" loading="lazy" width="200" height="200"><figcaption>釘抜・釘〆</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-toishi.jpg" data-cap="砥石"><img src="img/tool-toishi.jpg" alt="砥石" loading="lazy" width="200" height="200"><figcaption>砥石</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-itaku.jpg" data-cap="委託品"><img src="img/tool-itaku.jpg" alt="委託品" loading="lazy" width="200" height="200"><figcaption>委託品</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-kuradashi.jpg" data-cap="蔵出し品"><img src="img/tool-kuradashi.jpg" alt="蔵出し品" loading="lazy" width="200" height="200"><figcaption>蔵出し品</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-oteire.jpg" data-cap="刃物のお手入れ品"><img src="img/tool-oteire.jpg" alt="刃物のお手入れ品" loading="lazy" width="200" height="200"><figcaption>刃物のお手入れ品</figcaption></figure>
+<figure class="gitem" role="button" tabindex="0" data-src="img/tool-sonota.jpg" data-cap="その他の刃物・道具"><img src="img/tool-sonota.jpg" alt="その他の刃物・道具" loading="lazy" width="200" height="200"><figcaption>その他の刃物・道具</figcaption></figure>
+  </div>
+  <h4 class="min reveal" style="margin-top:34px;color:var(--steel);letter-spacing:.12em">取扱いメーカー</h4>
+  <div class="makers reveal"><span>相豊ハンマー</span><span>大内鑿製作所</span><span>清久</span><span>圭三郎</span><span>関川</span><span>高橋和己特殊鑿製作所</span><span>田齋のみ製作所</span><span>千代鶴貞秀</span><span>常三郎</span><span>梅心子</span><span>ヒシカ工業</span><span>舟弘</span><span>松井精密工業</span><span>光川順太郎鋸製作所</span><span>山本鉋製作所</span></div>
+ </div>
+</section>
+
+<section id="flow">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">FLOW<b>05</b></span><h3 class="min">研ぎのご依頼の流れ</h3><p>HOW TO ORDER</p></div>
+  <ol class="flow reveal">
+   <li><b class="min">01</b><h4>ご相談</h4><p>お電話（営業時間内）または店頭で、刃物の種類や状態をお知らせください。</p></li>
+   <li><b class="min">02</b><h4>お持ち込み</h4><p>店頭で刃物を拝見し、お預かりできるかを確認します。</p></li>
+   <li><b class="min">03</b><h4>手作業で研ぎ</h4><p>お預かり期間は平常時2週間〜。一本一本手作業で研ぎます。</p></li>
+   <li><b class="min">04</b><h4>お引き取り</h4><p>仕上がった刃物を店頭でお渡しします。</p></li>
+  </ol>
+  <div class="qas reveal">
+   <div class="qa"><button type="button" aria-expanded="false">研ぎのお預かり期間はどのくらいですか？</button><div class="a">平常時2週間〜です。手作業のため、お預かり数や急な体調不良等により通常より日数をいただく場合がございます。</div></div>
+   <div class="qa"><button type="button" aria-expanded="false">年内に研ぎを頼むにはいつまでに持ち込めばいいですか？</button><div class="a">2026年は12月15日（火）お預かり分までの予定です。お預かり数により早めに締め切る場合がありますので、お早めにご依頼ください。</div></div>
+   <div class="qa"><button type="button" aria-expanded="false">駐車場はありますか？</button><div class="a">専用駐車場はございません。3,000円以上の商品ご購入で、近隣の対象駐車場（茨木市 中央公園駐車場・茨木市役所駐車場・三井のリパーク 茨木新庄町第３）で使える割引券2枚（200円相当）を発行しています。研ぎ修理の代金は商品購入代金に含まれません。</div></div>
+   <div class="qa"><button type="button" aria-expanded="false">購入した道具を使える状態に調整してもらえますか？</button><div class="a">ほとんどの刃物・道具は、お使いになる前に研ぎや台仕込みなどが必要です。購入品の仕込み・調整・お手入れは、お客様ご自身でお願いしております。</div></div>
+   <div class="qa"><button type="button" aria-expanded="false">クレジットカードは使えますか？</button><div class="a">Visaカードをご利用いただけます。なお免税販売・数量による値引きは行っておりません。</div></div>
+   <div class="qa"><button type="button" aria-expanded="false">来店前に在庫を確認できますか？</button><div class="a">はい。手造りの道具は一点一点違いがありますので、ご来店前に在庫確認のご連絡をおすすめしています。お電話は休業日を除く営業時間内に承ります。</div></div>
+  </div>
+ </div>
+</section>
+
+<section id="access" class="alt">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">ACCESS<b>06</b></span><h3 class="min">営業日とアクセス</h3><p>HOURS &amp; ACCESS</p></div>
+  <div class="acc-grid">
+   <div class="reveal">
+    <table class="hours"><tr><th>平日</th><td>9:00〜18:00</td></tr><tr><th>土・日</th><td>10:00〜17:00</td></tr><tr><th>定休日</th><td>水曜・木曜・祝祭日<br><span class="note">※夏季・年末年始・その他臨時休業あり</span></td></tr></table>
+    <div class="cal-wrap" id="cals"></div>
+    <div class="legend"><span><i></i>休業日</span><span><i class="d"></i>研ぎお預かり〆切予定</span><span><i class="s"></i>変則営業（10:00〜17:00）</span></div>
+   </div>
+   <div class="reveal">
+    <p class="kicker">ADDRESS</p>
+    <p class="addr min">〒567-0883<br>大阪府茨木市大手町7-24</p>
+    <div class="route">
+     <div><b>阪急</b><strong>阪急京都線「茨木市駅」</strong><span>徒歩 約10分</span></div>
+     <div><b>JR</b><strong>JR京都線「茨木駅」</strong><span>徒歩 約15分</span></div>
+    </div>
+    <p class="note">当店には専用駐車場がございません。3,000円以上の商品ご購入で、下記駐車場で使える割引券2枚（200円相当）を発行しています（研ぎ修理代金は対象外）。</p>
+    <div class="park">
+     <div><h5>茨木市 中央公園駐車場（市営）</h5>茨木市駅前4丁目8-38／約300台／地下1階自走式・高さ2.3m／8:00〜20:00 30分毎100円／当店まで徒歩約5分</div>
+     <div><h5>茨木市役所駐車場（市営）</h5>茨木市駅前3丁目8／約800台／24時間・平置き自走式・高さ2.60m／8:00〜20:00 30分毎100円／当店まで徒歩約6分</div>
+     <div><h5>三井のリパーク 茨木新庄町第３</h5>茨木市新庄町11-7／5台／24時間／8:00〜20:00 25分毎200円・最大1,000円（2025年10月時点）／当店まで徒歩約1分</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">CONTACT<b>07</b></span><h3 class="min">ご相談・お問い合わせ</h3><p>RESERVATION</p></div>
+  <div class="form-wrap">
+   <div class="contact-info reveal">
+    <div><small>TEL / FAX（電話・FAX兼用）</small><b class="min">072-624-0146</b></div>
+    <div><small>E-mail</small><b style="font-size:16px">noborihamonoten@nifty.com</b></div>
+    <div><small>受付時間</small>平日 9:00〜18:00／土日 10:00〜17:00<br>水曜・木曜・祝祭日は定休日</div>
+    <p class="note">フォームは来店・研ぎ持ち込みのご予約とご相談用です。定休日は選択できません。</p>
+   </div>
+   <div class="reveal">
+    <form id="rForm" novalidate>
+     <div class="row2">
+      <div class="field"><label for="fName">お名前<em>必須</em></label><input id="fName" autocomplete="name" placeholder="例）茨木 太郎"><span class="err" id="eName"></span></div>
+      <div class="field"><label for="fTel">お電話番号<em>必須</em></label><input id="fTel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）090-1234-5678"><span class="err" id="eTel"></span></div>
+     </div>
+     <div class="field"><label for="fMail">メールアドレス</label><input id="fMail" type="email" inputmode="email" autocomplete="email" placeholder="任意"><span class="err" id="eMail"></span></div>
+     <div class="field"><label for="fMenu">ご用件<em>必須</em></label><select id="fMenu"><option value="">選択してください</option><option>研ぎ・修理のご相談</option><option>研ぎ品のお持ち込み予約</option><option>商品の在庫確認・ご来店予約</option><option>その他のお問い合わせ</option></select><span class="err" id="eMenu"></span></div>
+     <div class="row2">
+      <div class="field"><label for="fdate">ご来店希望日<em>必須</em></label><input id="fdate" type="date"><span class="err" id="eDate"></span><span class="hint" id="hDate"></span></div>
+      <div class="field"><label for="fTime">ご来店時間帯<em>必須</em></label><select id="fTime"><option value="">選択してください</option><option value="w">9:00〜10:00（平日のみ）</option><option>10:00〜12:00</option><option>12:00〜14:00</option><option>14:00〜16:00</option><option>16:00〜17:00</option><option value="w">17:00〜18:00（平日のみ）</option></select><span class="err" id="eTime"></span></div>
+     </div>
+     <div class="field"><label for="fMsg">刃物の種類・ご相談内容</label><textarea id="fMsg" placeholder="例）鉋刃1枚・鑿2本の研ぎを相談したい"></textarea></div>
+     <button class="btn" type="submit" style="width:100%">内容を確認して送信する</button>
+     <p class="note" style="text-align:center">※見本サイトのため、実際には送信されません。</p>
+    </form>
+    <div id="fDone" role="status"><div class="chk"><span>✓</span></div><h4 class="min">受付が完了しました（デモ）</h4><p id="fDoneTxt"></p><button type="button" class="btn ghost" id="fBack">フォームに戻る</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div><p class="fb min">のぼり刃物店</p><p>〒567-0883 大阪府茨木市大手町7-24<br>TEL・FAX 072-624-0146<br>平日 9:00〜18:00／土日 10:00〜17:00（水・木・祝祭日 定休）</p></div>
+   <nav><a href="#news">お知らせ</a><a href="#about">店舗案内</a><a href="#menu">研ぎ・修理</a><a href="#lineup">取扱い品</a><a href="#access">アクセス</a><a href="#contact">お問い合わせ</a></nav>
+  </div>
+  <p class="copy">© のぼり刃物店　掲載の文章・画像の無断使用を禁じます。</p>
+ </div>
+</footer>
+
+<nav id="bbar" aria-label="クイックメニュー">
+ <a href="tel:0726240146"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>電話する</a>
+ <a href="#access"><svg viewBox="0 0 24 24"><path d="M12 22s7-7.5 7-12.5A7 7 0 0 0 5 9.5C5 14.5 12 22 12 22z"/><circle cx="12" cy="9.5" r="2.5"/></svg>アクセス</a>
+ <a href="#contact"><svg viewBox="0 0 24 24"><path d="M4 20 L18 6 l2 2 L6 22 H4z M15 9l2 2"/></svg>研ぎ相談</a>
+</nav>
+
+<div id="lb" aria-hidden="true" role="dialog" aria-label="写真の拡大表示">
+ <button type="button" class="cl" aria-label="閉じる">✕</button>
+ <button type="button" class="pv" aria-label="前の写真">‹</button>
+ <img id="lbImg" alt="">
+ <p id="lbCap"></p><p id="lbCnt"></p>
+ <button type="button" class="nx" aria-label="次の写真">›</button>
+</div>
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+/* intro */
+var intro=$('#intro'),done=false;
+function endIntro(){if(done)return;done=true;intro.classList.add('gone');document.body.classList.remove('lock');}
+setTimeout(endIntro,3000);
+$('#skip').addEventListener('click',function(e){e.stopPropagation();endIntro();});
+intro.addEventListener('click',endIntro);
+document.addEventListener('keydown',function(e){if(!done&&(e.key==='Escape'||e.key==='Enter')){e.preventDefault();endIntro();}});
+/* calendar data (JST) */
+var HOL={};['2026-01-01','2026-01-12','2026-02-11','2026-02-23','2026-03-20','2026-04-29','2026-05-03','2026-05-04','2026-05-05','2026-05-06','2026-07-20','2026-08-11','2026-09-21','2026-09-22','2026-09-23','2026-10-12','2026-11-03','2026-11-23','2027-01-01','2027-01-11','2027-02-11','2027-02-23','2027-03-21','2027-03-22','2027-04-29','2027-05-03','2027-05-04','2027-05-05','2027-07-19','2027-08-11','2027-09-20','2027-09-23','2027-10-11','2027-11-03','2027-11-23'].forEach(function(k){HOL[k]=1});
+var SPECIAL={'2026-12-30':['10:00','17:00','変則営業'],'2027-01-06':null,'2027-01-07':null};
+var DEADLINE='2026-12-15',NY0='2026-12-31',NY1='2027-01-05';
+var WD=['日','月','火','水','木','金','土'];
+function p2(n){return (n<10?'0':'')+n}
+function key(d){return d.getUTCFullYear()+'-'+p2(d.getUTCMonth()+1)+'-'+p2(d.getUTCDate())}
+function jstNow(){return new Date(Date.now()+9*3600000)}
+function mk(k){var a=k.split('-');return new Date(Date.UTC(+a[0],+a[1]-1,+a[2]))}
+function lab(d){return (d.getUTCMonth()+1)+'/'+d.getUTCDate()+'（'+WD[d.getUTCDay()]+'）'}
+function day(d){var k=key(d),w=d.getUTCDay();
+ if(k>=NY0&&k<=NY1)return{closed:true,why:'年末年始休業'};
+ if(SPECIAL.hasOwnProperty(k)){var s=SPECIAL[k];if(s)return{closed:false,o:s[0],c:s[1],note:s[2]};return{closed:false,o:'9:00',c:'18:00',note:'営業日'};}
+ if(w===3||w===4)return{closed:true,why:'定休日（水・木）'};
+ if(HOL[k])return{closed:true,why:'祝祭日のため休業'};
+ return (w===0||w===6)?{closed:false,o:'10:00',c:'17:00'}:{closed:false,o:'9:00',c:'18:00'};}
+function mins(t){var a=t.split(':');return +a[0]*60+ +a[1]}
+function nextOpen(d){var x=new Date(d.getTime());for(var i=0;i<30;i++){x=new Date(x.getTime()+864e5);var r=day(x);if(!r.closed)return {d:x,r:r};}return null}
+/* status */
+function status(){var n=jstNow(),r=day(n),m=n.getUTCHours()*60+n.getUTCMinutes(),el=$('#status'),t,s,cls;
+ if(r.closed){var no=nextOpen(n);t='本日は'+r.why+'です';s='次の営業日：'+lab(no.d)+' '+no.r.o+'〜'+no.r.c;cls='closed';}
+ else if(m<mins(r.o)){t='本日は'+r.o+'から営業します';s='本日の営業時間 '+r.o+'〜'+r.c+(r.note&&r.note!=='営業日'?'（'+r.note+'）':'');cls='closed';}
+ else if(m<mins(r.c)){t='ただいま営業中です';s='本日の営業時間 '+r.o+'〜'+r.c+(r.note&&r.note!=='営業日'?'（'+r.note+'）':'');cls='open';}
+ else{var no2=nextOpen(n);t='本日の営業は終了しました';s='次の営業日：'+lab(no2.d)+' '+no2.r.o+'〜'+no2.r.c;cls='closed';}
+ var k=key(n);if(k<=DEADLINE)s+='／年内の研ぎお預かりは12/15（火）まで（予定）';else if(k<NY0)s+='／年内の研ぎお預かりは締め切り予定日を過ぎています';
+ el.className='status '+cls;$('#statusTxt').textContent=t;$('#statusSub').textContent=s;}
+status();setInterval(status,60000);
+/* calendars */
+(function(){var wrap=$('#cals'),today=key(jstNow());[[2026,12],[2027,1]].forEach(function(ym){var y=ym[0],m=ym[1],first=new Date(Date.UTC(y,m-1,1)),days=new Date(Date.UTC(y,m,0)).getUTCDate(),h='<div class="cal"><h5>'+y+'年 '+m+'月</h5><table><tr>'+WD.map(function(w){return '<th>'+w+'</th>'}).join('')+'</tr><tr>';
+ for(var i=0;i<first.getUTCDay();i++)h+='<td></td>';
+ for(var d=1;d<=days;d++){var dt=new Date(Date.UTC(y,m-1,d)),k=key(dt),r=day(dt),c=[];if(r.closed)c.push('c');if(k===DEADLINE)c.push('d');if(SPECIAL[k])c.push('s');if(k===today)c.push('t');
+  h+='<td class="'+c.join(' ')+'" title="'+(r.closed?r.why:(r.o+'〜'+r.c))+'">'+d+'</td>';if(dt.getUTCDay()===6&&d<days)h+='</tr><tr>';}
+ h+='</tr></table></div>';wrap.insertAdjacentHTML('beforeend',h);});})();
+/* nav */
+var mb=$('#menuBtn'),nav=$('#gnav');
+mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.classList.toggle('x',o);mb.setAttribute('aria-expanded',o);});
+$$('#gnav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');mb.classList.remove('x');mb.setAttribute('aria-expanded','false');});});
+/* reveal */
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});$$('.reveal').forEach(function(e){io.observe(e)});}else $$('.reveal').forEach(function(e){e.classList.add('in')});
+/* tabs */
+$$('#menuTabs button').forEach(function(b){b.addEventListener('click',function(){$$('#menuTabs button').forEach(function(x){x.classList.toggle('on',x===b)});$$('#menu .panel').forEach(function(p){p.classList.toggle('on',p.id==='pn-'+b.dataset.t)});});});
+/* simulator */
+var tm=new Date(jstNow().getTime()+864e5);$('#sDate').value=key(tm);$('#sDate').min=key(jstNow());
+function sim(){var kd=$('#sKind').value,fi=$('#sFinish').value,co=$('#sCond').value,dv=$('#sDate').value,res,cls,per,ret='—',dl='—',dd='—';
+ var NG={honyaki:'本焼き包丁',beauty:'美容・理容・医療用刃物',kanakiri:'金切鋏'};
+ if(NG[kd]){res='お預かりできない刃物です';cls='ng';per='—';}
+ else if(fi==='mirror'){res='鏡面研ぎ・化粧研ぎはお預かりできません';cls='ng';per='—';}
+ else if(co==='deform'){res='大きく変形した刃物はお預かりできません';cls='ng';per='—';}
+ else if(kd==='saw'){res='外注でのお預かりになります';cls='wait';per='外注のため納期未定（当店での鋸目立は休業中）';}
+ else if(kd==='dai'){res='専門の職人さんへの外注になります';cls='wait';per='外注のため納期未定（三木・新潟の職人さんに依頼）';}
+ else if(kd==='other'){res='店頭・お電話でご相談ください';cls='wait';per='刃物を拝見してご案内します';}
+ else{res='お預かりの対象です';cls='ok';per='平常時 2週間〜';}
+ if(dv){var d=mk(dv),r=day(d);dd=lab(d)+'：'+(r.closed?r.why+'のため持ち込みできません':'営業 '+r.o+'〜'+r.c);
+  if(cls!=='ng'){var k=dv;dl=k<=DEADLINE?'年内お預かりの予定内です（12/15まで）':(k<'2027-01-01'?'年内の研ぎお預かり〆切予定（12/15）を過ぎています。お預かりの可否は店頭・お電話でご確認ください':'通常受付');
+   if(cls==='ok'&&!r.closed&&!(k>DEADLINE&&k<'2027-01-01')){var x=new Date(d.getTime()+14*864e5);while(day(x).closed)x=new Date(x.getTime()+864e5);ret=lab(x)+' 以降（目安）';}}}
+ $('#simSum').innerHTML='<p class="res '+cls+'"><i></i>'+res+'</p><dl><dt>お預かり期間</dt><dd>'+per+'</dd><dt>持ち込み日</dt><dd>'+dd+'</dd><dt>年内〆切</dt><dd>'+dl+'</dd><dt>お渡し目安</dt><dd>'+ret+'</dd></dl><p class="fee">研ぎの料金は刃物の種類・状態を拝見してご案内します。お預かり数や体調により日数をいただく場合があります。お電話 072-624-0146（営業時間内）</p>';}
+['#sKind','#sFinish','#sCond','#sDate'].forEach(function(s){$(s).addEventListener('change',sim);$(s).addEventListener('input',sim);});sim();
+/* lightbox */
+var lb=$('#lb'),li=$('#lbImg'),cur=[],ci=0;
+function show(){var g=cur[ci];li.src=g.dataset.src;li.alt=g.dataset.cap;$('#lbCap').textContent=g.dataset.cap;$('#lbCnt').textContent=(ci+1)+' / '+cur.length;}
+function open(g){cur=$$('.gitem',g.parentNode);ci=cur.indexOf(g);show();lb.classList.add('show');lb.setAttribute('aria-hidden','false');document.body.classList.add('lock');}
+function close(){lb.classList.remove('show');lb.setAttribute('aria-hidden','true');document.body.classList.remove('lock');}
+function mv(n){ci=(ci+n+cur.length)%cur.length;show();}
+$$('.gitem').forEach(function(g){g.addEventListener('click',function(){open(g)});g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(g);}});});
+$('#lb .cl').addEventListener('click',close);$('#lb .nx').addEventListener('click',function(e){e.stopPropagation();mv(1)});$('#lb .pv').addEventListener('click',function(e){e.stopPropagation();mv(-1)});
+lb.addEventListener('click',function(e){if(e.target===lb)close();});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='Escape')close();else if(e.key==='ArrowRight')mv(1);else if(e.key==='ArrowLeft')mv(-1);});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)mv(dx<0?1:-1);sx=null;});
+/* faq */
+$$('.qa button').forEach(function(b){b.addEventListener('click',function(){var o=b.parentNode.classList.toggle('open');b.setAttribute('aria-expanded',o);});});
+/* form */
+var fd=$('#fdate');fd.min=key(tm);
+function chkDate(){var v=fd.value,e=$('#eDate'),h=$('#hDate');e.textContent='';h.textContent='';if(!v)return false;var d=mk(v);
+ if(v<fd.min){e.textContent='明日以降の日付を選択してください';return false;}
+ var r=day(d);if(r.closed){e.textContent=lab(d)+'は'+r.why+'です。別の日をお選びください';return false;}
+ h.textContent=lab(d)+' 営業 '+r.o+'〜'+r.c;
+ if($('#fMenu').value==='研ぎ品のお持ち込み予約'&&v>DEADLINE&&v<'2027-01-01')h.textContent+='（年内の研ぎお預かり〆切予定日を過ぎています）';
+ return true;}
+fd.addEventListener('change',chkDate);fd.addEventListener('input',chkDate);$('#fMenu').addEventListener('change',function(){if(fd.value)chkDate();});
+$('#rForm').addEventListener('submit',function(ev){ev.preventDefault();var ok=true;
+ function req(id,eid,msg){var v=$(id).value.trim();$(eid).textContent=v?'':msg;if(!v)ok=false;return v;}
+ var nm=req('#fName','#eName','お名前を入力してください');var tl=req('#fTel','#eTel','お電話番号を入力してください');
+ if(tl&&!/^[0-9０-９()（）\-－ ]{10,15}$/.test(tl)){$('#eTel').textContent='電話番号の形式をご確認ください';ok=false;}
+ var ml=$('#fMail').value.trim();$('#eMail').textContent='';if(ml&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(ml)){$('#eMail').textContent='メールアドレスの形式をご確認ください';ok=false;}
+ var mn=req('#fMenu','#eMenu','ご用件を選択してください');
+ if(!fd.value){$('#eDate').textContent='ご来店希望日を選択してください';ok=false;}else if(!chkDate())ok=false;
+ var ts=$('#fTime'),tv=ts.value;$('#eTime').textContent='';if(!tv){$('#eTime').textContent='時間帯を選択してください';ok=false;}
+ else if(tv==='w'&&fd.value){var r=day(mk(fd.value));if(!r.closed&&r.o!=='9:00'){$('#eTime').textContent='この日は10:00〜17:00の営業です';ok=false;}}
+ if(!ok){var f=$$('#rForm .err').filter(function(e){return e.textContent})[0];if(f)f.parentNode.scrollIntoView({block:'center',behavior:'smooth'});return;}
+ $('#fDoneTxt').textContent='お名前：'+nm+' 様\nご用件：'+mn+'\nご来店希望：'+lab(mk(fd.value))+' '+ts.options[ts.selectedIndex].text+'\n\n※こちらは見本サイトのデモ表示です。実際の予約・送信は行われていません。';
+ $('#rForm').style.display='none';$('#fDone').classList.add('show');});
+$('#fBack').addEventListener('click',function(){$('#fDone').classList.remove('show');$('#rForm').style.display='';});
+})();
+</script>
+</body>
+</html>
