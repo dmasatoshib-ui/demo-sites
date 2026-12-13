@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>旅人の家 舎とまや｜小樽のまちを見渡しながらのんびりできる古民家の宿</title>
+<meta name="description" content="北海道小樽市・手宮の坂の上にある古民家の旅人宿「舎とまや」。一人旅の方、ライダーさん、自転車・とほの方大歓迎。">
+<meta name="theme-color" content="#ff6a13">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yusei+Magic&family=Yomogi&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fffdf6;--paper2:#fbf5e6;--ink:#2b2019;--sub:#6b5a4d;--orange:#ff6a13;--red:#f2401a;--teal:#0a9a96;--roof:#a3342c;--green:#5fb43f;--wood:#8a5532;--wood2:#6b3f22;--sky:#dcedf5;--lamp:#ffcf5a;
+--hand:"Yusei Magic","Zen Maru Gothic",sans-serif;--note:"Yomogi","Zen Maru Gothic",sans-serif;--body:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.85;overflow-x:clip;-webkit-text-size-adjust:100%;
+background-image:radial-gradient(rgba(138,85,50,.05) 1px,transparent 1.2px);background-size:7px 7px}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:var(--teal)}
+button{font-family:inherit;cursor:pointer}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dots{border:0;border-top:3px dotted var(--red);margin:0}
+
+/* ========== OPENING ========== */
+#intro{position:fixed;inset:0;z-index:200;background:#d9ebf4;perspective:1700px;overflow:hidden;cursor:pointer;
+  animation:introBg .55s 2.8s ease forwards}
+@keyframes introBg{to{background-color:rgba(217,235,244,0)}}
+#intro.out{transition:opacity .35s;opacity:0;pointer-events:none}
+#intro.gone{display:none}
+.ip{position:absolute;inset:12px;border-radius:16px;background:var(--paper);
+  background-image:radial-gradient(rgba(138,85,50,.06) 1px,transparent 1.2px);background-size:7px 7px;
+  box-shadow:0 18px 50px rgba(40,60,80,.18),0 2px 0 #eadfc8;transform-origin:left center;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3.6vh,36px);padding:28px 16px 84px;
+  animation:ipIn .35s ease both, ipFlip .58s 2.8s cubic-bezier(.62,.04,.42,1) forwards}
+@keyframes ipIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes ipFlip{0%{transform:rotateY(0);opacity:1}75%{opacity:1}100%{transform:rotateY(-102deg);opacity:0}}
+.ip::before{content:"";position:absolute;inset:9px;border:3px dotted var(--orange);border-radius:11px;pointer-events:none;
+  animation:drawBox .7s .1s ease-out both}
+@keyframes drawBox{from{clip-path:inset(0 100% 100% 0)}60%{clip-path:inset(0 0 60% 0)}to{clip-path:inset(0 0 0 0)}}
+.ip::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;border-radius:0 0 16px 16px;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 100%,rgba(205,228,240,.7),transparent 70%)}
+.i-head{text-align:center;position:relative;z-index:2}
+.i-kicker{margin:0;font-family:var(--note);font-size:clamp(15px,4vw,20px);letter-spacing:.42em;color:var(--wood);text-indent:.42em;
+  animation:rise .45s .15s ease both}
+.i-title{margin:12px 0 0;font-family:var(--hand);font-weight:400;font-size:clamp(46px,13vw,80px);line-height:1.12;letter-spacing:.06em;color:var(--ink)}
+.i-title span{display:inline-block;animation:stamp .5s calc(.32s + var(--i)*.09s) cubic-bezier(.25,1.6,.5,1) both}
+.i-title span:first-child{color:var(--roof)}
+@keyframes stamp{from{opacity:0;transform:scale(1.9) rotate(-14deg)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.i-stage{position:relative;z-index:1;width:min(84vw,500px,calc((100vh - 380px)*2));aspect-ratio:2/1;perspective:900px}
+.i-stage::after{content:"";position:absolute;left:4%;right:4%;bottom:-5%;height:12%;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(80,110,140,.28),transparent);animation:shadowIn .7s .55s ease both;z-index:-1}
+@keyframes shadowIn{from{transform:scaleX(.1);opacity:0}to{transform:none;opacity:1}}
+.house{position:relative;width:100%;aspect-ratio:2/1;transform-origin:50% 100%}
+.house img{width:100%;height:100%;user-select:none;-webkit-user-drag:none}
+.i-stage .house{animation:popup .75s .55s cubic-bezier(.3,.9,.4,1) both}
+@keyframes popup{0%{transform:rotateX(86deg);opacity:0}12%{opacity:1}68%{transform:rotateX(-10deg)}84%{transform:rotateX(4deg)}100%{transform:none;opacity:1}}
+.win{position:absolute;pointer-events:none;border-radius:3px}
+.win.arch{border-radius:45% 45% 3px 3px}
+.win::before{content:"";position:absolute;inset:0;border-radius:inherit;background:#4d5d78;mix-blend-mode:multiply;opacity:0}
+.win::after{content:"";position:absolute;inset:-6%;border-radius:inherit;box-shadow:0 0 14px 5px rgba(255,196,70,.75),inset 0 0 10px rgba(255,214,110,.9);opacity:0}
+.i-stage .win::before{opacity:.92;animation:lightsOff .35s calc(1.08s + var(--d)*.09s) ease forwards}
+.i-stage .win::after{animation:glowOn .5s calc(1.08s + var(--d)*.09s) ease forwards}
+@keyframes lightsOff{0%{opacity:.92}40%{opacity:.3}55%{opacity:.7}100%{opacity:0}}
+@keyframes glowOn{0%{opacity:0}40%{opacity:1}55%{opacity:.4}100%{opacity:1}}
+.w1{left:59.8%;top:25.6%;width:7.4%;height:11%}
+.w2{left:58.9%;top:63.6%;width:11.4%;height:16.4%}
+.w3{left:26.1%;top:64.6%;width:3.4%;height:17.4%}
+.w4{left:32.8%;top:64.6%;width:3.4%;height:17.4%}
+.w5{left:48.2%;top:63.4%;width:5.8%;height:13.6%}
+.smoke{position:absolute;left:68.6%;top:1%;width:0;height:0;pointer-events:none}
+.smoke i{position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 0 0 1.5px rgba(120,130,150,.35);opacity:0;
+  animation:puff 2.6s calc(var(--s)*.85s) ease-out infinite}
+.i-stage .smoke i{animation-delay:calc(1.15s + var(--s)*.5s);animation-iteration-count:2}
+@keyframes puff{0%{opacity:0;transform:translate(0,0) scale(.4)}15%{opacity:.95}100%{opacity:0;transform:translate(26px,-46px) scale(2.1)}}
+.i-msg{margin:0;position:relative;z-index:2;font-family:var(--note);font-size:clamp(20px,5.6vw,28px);color:var(--red);letter-spacing:.12em;
+  animation:rise .35s 1.18s ease both}
+.i-msg .note{display:inline-block;animation:bob 1s 1.5s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-5px) rotate(12deg)}}
+.i-skip{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);z-index:3;border:2px solid #e9dcc6;background:#fff;color:var(--sub);
+  font-size:13px;letter-spacing:.08em;padding:7px 16px;border-radius:99px;white-space:nowrap;
+  animation:fadeIn .4s .5s both, fadeOut .3s 2.62s forwards}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes fadeOut{to{opacity:0;visibility:hidden}}
+.flake{position:absolute;top:-12px;width:var(--z);height:var(--z);border-radius:50%;background:#fff;box-shadow:0 0 3px rgba(120,150,180,.55);pointer-events:none;z-index:4;
+  animation:fall var(--t) linear var(--dl) infinite}
+@keyframes fall{from{transform:translate(0,-10px)}to{transform:translate(var(--x),105vh)}}
+
+/* ========== HEADER ========== */
+.site-h{position:sticky;top:0;z-index:50;background:rgba(255,253,246,.94);backdrop-filter:blur(6px)}
+.h-row{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 16px}
+.brand{display:flex;flex-direction:column;line-height:1.05;text-decoration:none;color:var(--ink)}
+.brand small{font-family:var(--note);font-size:11px;letter-spacing:.3em;color:var(--wood)}
+.brand b{font-family:var(--hand);font-weight:400;font-size:26px;letter-spacing:.05em}
+.brand b em{font-style:normal;color:var(--roof)}
+.tel-pill{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;border:2px dashed var(--orange);border-radius:99px;padding:5px 12px;white-space:nowrap}
+.band{background:var(--orange);box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
+.band ul{list-style:none;margin:0 auto;padding:0 6px;max-width:1080px;display:flex;justify-content:space-around}
+.band a{display:block;color:#fff;text-decoration:none;font-family:var(--hand);font-size:15px;letter-spacing:.08em;padding:7px 6px 6px;position:relative;white-space:nowrap}
+.band a::after{content:"";position:absolute;left:20%;right:20%;bottom:3px;height:2px;background:#fff;border-radius:2px;transform:scaleX(0);transition:transform .25s}
+.band a:hover::after,.band a.on::after{transform:none}
+
+/* ========== HERO ========== */
+.hero{max-width:1080px;margin:auto;padding:22px 16px 34px;display:grid;gap:18px}
+.kicker{margin:0;font-family:var(--note);color:var(--wood);font-size:15px;letter-spacing:.1em}
+.kicker::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--orange);margin-right:8px;vertical-align:1px}
+.hero-title{margin:6px 0 10px;font-family:var(--hand);font-weight:400;font-size:clamp(24px,6.6vw,42px);line-height:1.38;letter-spacing:.02em}
+.hero-title>span{display:block}
+.hero-title .hl{background:linear-gradient(transparent 62%,rgba(255,207,90,.6) 62%);padding:0 2px}
+.lead{margin:0;font-size:14.5px;color:#4a3b30}
+.hero.go .hero-copy>*{animation:rise .6s calc(var(--k)*.1s) ease both}
+.stage{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(#bfe0f0,#e9f5fa 70%);
+  border:3px solid #fff;box-shadow:0 0 0 2px #eadfc8,0 14px 34px rgba(60,90,120,.16);transition:background .9s;isolation:isolate}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.stage .sun{position:absolute;right:9%;top:10%;width:13%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff8d8 30%,rgba(255,236,170,.0) 70%);transition:opacity .9s,transform .9s}
+.stage .moon{position:absolute;right:11%;top:11%;width:8%;aspect-ratio:1;border-radius:50%;box-shadow:inset -7px -3px 0 0 #fff2c4;opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s}
+.stage .stars{position:absolute;inset:0 0 45% 0;opacity:0;transition:opacity .9s;
+  background-image:radial-gradient(1.4px 1.4px at 12% 20%,#fff,transparent),radial-gradient(1.2px 1.2px at 30% 40%,#fff,transparent),radial-gradient(1.6px 1.6px at 52% 14%,#fff,transparent),radial-gradient(1.2px 1.2px at 74% 32%,#fff,transparent),radial-gradient(1.4px 1.4px at 88% 50%,#fff,transparent),radial-gradient(1.2px 1.2px at 22% 60%,#fff,transparent),radial-gradient(1.3px 1.3px at 64% 56%,#fff,transparent)}
+.stage .town{position:absolute;left:0;right:0;bottom:9%;height:16%;opacity:0;transition:opacity 1.1s;z-index:0;
+  background-image:radial-gradient(2px 2px at 6% 70%,#ffd36a,transparent),radial-gradient(2px 2px at 13% 40%,#ffe7a0,transparent),radial-gradient(2px 2px at 21% 80%,#ffc94d,transparent),radial-gradient(2px 2px at 28% 55%,#fff,transparent),radial-gradient(2px 2px at 37% 75%,#ffd36a,transparent),radial-gradient(2px 2px at 63% 70%,#ffe7a0,transparent),radial-gradient(2px 2px at 71% 45%,#ffd36a,transparent),radial-gradient(2px 2px at 79% 80%,#fff,transparent),radial-gradient(2px 2px at 86% 60%,#ffc94d,transparent),radial-gradient(2px 2px at 94% 76%,#ffd36a,transparent);animation:twinkle 2.4s ease-in-out infinite alternate}
+@keyframes twinkle{to{filter:brightness(1.5)}}
+.stage .snowbank{position:absolute;left:-2%;right:-2%;bottom:0;height:17%;z-index:1;background:#fff;border-radius:50% 50% 0 0/60% 60% 0 0;box-shadow:0 -4px 0 rgba(200,222,235,.8)}
+.stage .house{position:absolute;left:7%;width:86%;bottom:7%;z-index:2;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hero.go .stage .house{animation:popup .8s .05s cubic-bezier(.3,.9,.4,1) both}
+.stage .win::after{opacity:.55;transition:opacity .9s}
+.stage .house img{transition:filter .9s}
+.stage.night{background:linear-gradient(#142545,#2f4673 72%)}
+.stage.night .sun{opacity:0;transform:translateY(20px)}
+.stage.night .moon,.stage.night .stars,.stage.night .town{opacity:1;transform:none}
+.stage.night .house img{filter:brightness(.62) saturate(.85) hue-rotate(-8deg)}
+.stage.night .win::after{opacity:1;box-shadow:0 0 22px 9px rgba(255,190,60,.85),inset 0 0 14px rgba(255,226,140,1);background:rgba(255,214,110,.55)}
+.stage.night .snowbank{background:#dfe8f6;box-shadow:0 -4px 0 rgba(150,170,210,.6)}
+.dn{position:absolute;right:10px;top:10px;z-index:5;border:2px solid #fff;background:rgba(255,255,255,.88);color:var(--ink);border-radius:99px;padding:5px 12px 5px 10px;font-size:12.5px;font-weight:700;display:flex;align-items:center;gap:6px;box-shadow:0 3px 10px rgba(0,0,0,.12)}
+.stage.night .dn{background:rgba(20,37,69,.75);color:#fff2c4;border-color:#fff2c4}
+.tap-hint{position:absolute;left:10px;top:12px;z-index:5;font-family:var(--note);font-size:12.5px;color:var(--wood2);background:rgba(255,255,255,.75);padding:2px 10px;border-radius:99px}
+.stage.night .tap-hint{color:#fff2c4;background:rgba(20,37,69,.6)}
+.bubble{position:absolute;z-index:6;left:50%;top:6%;transform:translate(-50%,0) scale(.6);opacity:0;pointer-events:none;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:3px 14px;font-family:var(--note);font-size:15px;white-space:nowrap;color:var(--red)}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-9px;width:12px;height:12px;background:#fff;border:2px solid var(--ink);border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg)}
+.bubble.pop{animation:bub 1.8s ease forwards}
+@keyframes bub{0%{opacity:0;transform:translate(-50%,10px) scale(.6)}15%{opacity:1;transform:translate(-50%,0) scale(1.05)}25%{transform:translate(-50%,0) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-8px) scale(1)}}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;border:0;transition:transform .2s,box-shadow .2s}
+.btn:active{transform:translateY(2px)}
+.btn-o{background:var(--orange);color:#fff;box-shadow:0 4px 0 #c94e05}
+.btn-l{background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink)}
+.cta .btn{flex:1 1 100%}
+@media(min-width:520px){.cta .btn{flex:1 1 200px}}
+.board{display:flex;align-items:center;position:relative;background:#fff;border:2px solid #eadfc8;border-radius:14px;padding:12px 14px 12px 82px;min-height:64px;overflow:hidden}
+.board b{position:absolute;left:12px;top:50%;transform:translateY(-50%) rotate(-6deg);font-family:var(--hand);font-weight:400;color:#fff;background:var(--red);border-radius:8px;padding:3px 8px;font-size:13px}
+.board p{margin:0;font-size:13.5px;line-height:1.6;transition:opacity .45s,transform .45s}
+.board p.swap{opacity:0;transform:translateY(8px)}
+@media(min-width:900px){
+  .hero{grid-template-columns:1fr 1.15fr;align-items:center;padding:40px 24px 50px;column-gap:40px}
+  .hero-copy{grid-column:1}
+  .stage{grid-column:2;grid-row:1 / span 2}
+  .cta{grid-column:1;align-self:start}
+  .board{grid-column:1 / -1}
+  .lead{font-size:15.5px}
+  .hero-title{font-size:34px}
+}
+
+/* ========== SECTIONS ========== */
+.sec{max-width:1080px;margin:auto;padding:64px 16px}
+.sec-h{text-align:center;margin-bottom:30px}
+.sec-h .cap{display:block;font-family:var(--note);color:var(--teal);font-size:14px;letter-spacing:.2em;margin-bottom:8px}
+.sign{position:relative;display:inline-block;font-family:var(--hand);font-weight:400;font-size:clamp(24px,6vw,32px);color:#fff9ec;letter-spacing:.08em;margin:0;padding:6px 26px 8px;border-radius:8px;transform:rotate(-1.5deg);
+  background:repeating-linear-gradient(176deg,rgba(0,0,0,0) 0 9px,rgba(0,0,0,.08) 9px 10px),linear-gradient(#9b6238,#7a4a29);box-shadow:0 4px 0 #4f2d16,0 10px 18px rgba(80,45,20,.2)}
+.sign::before,.sign::after{content:"";position:absolute;top:50%;width:7px;height:7px;border-radius:50%;background:#e7d3b4;box-shadow:inset -1px -1px 0 rgba(0,0,0,.35);transform:translateY(-50%)}
+.sign::before{left:9px}.sign::after{right:9px}
+.sec-h .dots{max-width:220px;margin:18px auto 0}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.3,1)}
+.rv.in{opacity:1;transform:none}
+.intro-text{max-width:720px;margin:0 auto 30px;font-size:15px;text-align:left}
+.intro-text p{margin:0 0 12px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr);gap:16px}}
+.fc{perspective:900px;border:0;padding:0;background:none;min-height:172px;text-align:left;color:inherit}
+.fc-in{position:relative;display:block;width:100%;height:100%;min-height:172px;transition:transform .7s cubic-bezier(.3,1.3,.5,1);transform-style:preserve-3d}
+.fc[aria-pressed=true] .fc-in{transform:rotateY(180deg)}
+.fc-f,.fc-b{position:absolute;inset:0;border-radius:16px;padding:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.fc-f{background:#fff;border:2px solid #eadfc8;box-shadow:0 4px 0 #eadfc8}
+.fc-f .ico{font-size:30px;line-height:1}
+.fc-f strong{font-family:var(--hand);font-weight:400;font-size:17px;line-height:1.45;margin-top:10px}
+.fc-f small{margin-top:auto;font-family:var(--note);color:var(--orange);font-size:12px}
+.fc-b{transform:rotateY(180deg);background:var(--orange);color:#fff;font-size:13.5px;line-height:1.7;box-shadow:0 4px 0 #c94e05}
+.fc-b em{font-style:normal;font-family:var(--hand);font-size:15px;display:block;margin-bottom:4px}
+
+/* rates */
+.rates{display:grid;gap:18px}
+@media(min-width:880px){.rates{grid-template-columns:1fr 1.1fr}}
+.ticket{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px;position:relative;box-shadow:6px 6px 0 var(--lamp)}
+.ticket h3{margin:0 0 10px;font-family:var(--hand);font-weight:400;font-size:20px}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0;border-bottom:2px dotted #e6d8c0}
+.price-row:last-of-type{border-bottom:0}
+.price-row span{font-size:14.5px}
+.price-row b{font-family:var(--hand);font-weight:400;font-size:22px;white-space:nowrap}
+.price-row b small{font-size:13px;font-family:var(--body)}
+.memo{margin-top:12px;background:var(--paper2);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.7}
+.memo li{margin:2px 0}
+.memo ul{margin:0;padding-left:1.1em}
+.calc{background:linear-gradient(#fff,#fff);border:2px dashed var(--orange);border-radius:18px;padding:18px}
+.calc h3{margin:0 0 4px;font-family:var(--hand);font-weight:400;font-size:20px}
+.calc .hint{margin:0 0 12px;font-size:12.5px;color:var(--sub)}
+.step-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;gap:8px}
+.step-row label{font-size:14.5px}
+.stepper{display:flex;align-items:center;gap:6px}
+.stepper button{width:38px;height:38px;border-radius:12px;border:2px solid var(--ink);background:#fff;font-size:18px;font-weight:700;line-height:1;color:var(--ink)}
+.stepper output{min-width:46px;text-align:center;font-family:var(--hand);font-size:20px}
+.tog{display:flex;justify-content:space-between;align-items:center;padding:8px 0;font-size:14.5px;gap:10px}
+.sw{position:relative;width:52px;height:30px;flex:none}
+.sw input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.sw i{position:absolute;inset:0;border-radius:99px;background:#e5dccd;transition:.25s;pointer-events:none}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:.25s}
+.sw input:checked+i{background:var(--teal)}
+.sw input:checked+i::after{transform:translateX(22px)}
+.sw input:focus-visible+i{outline:3px solid var(--lamp)}
+.total{margin-top:12px;background:var(--ink);color:#fff;border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.total span{font-size:13px}
+.total b{font-family:var(--hand);font-weight:400;font-size:30px;color:var(--lamp);white-space:nowrap}
+.total b.bump{animation:bump .35s ease}
+@keyframes bump{40%{transform:scale(1.12)}}
+.breakdown{font-size:12px;color:var(--sub);margin:8px 2px 0;line-height:1.6}
+
+/* room */
+.room{display:grid;gap:18px;align-items:start}
+@media(min-width:820px){.room{grid-template-columns:1fr 1fr}}
+.room-card{background:#fff;border-radius:18px;border:2px solid #eadfc8;padding:18px}
+.room-card h3{margin:0 0 8px;font-family:var(--hand);font-weight:400;font-size:20px}
+.bunk{display:flex;gap:12px;align-items:center;margin:8px 0 12px}
+.frame-s{flex:none;background:#fff;padding:6px 6px 22px;border-radius:4px;box-shadow:0 6px 14px rgba(0,0,0,.14);transform:rotate(-2.5deg);position:relative}
+.frame-s img{width:150px;height:auto;image-rendering:auto}
+.frame-s figcaption{position:absolute;left:0;right:0;bottom:3px;text-align:center;font-family:var(--note);font-size:11px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--paper2);border-radius:99px;padding:5px 12px;font-size:13px;border:1.5px solid #ecdfc6}
+.chips li b{color:var(--teal)}
+.pack{background:#fff;border-radius:18px;border:2px solid var(--ink);padding:18px;box-shadow:6px 6px 0 #cfe6ef}
+.pack h3{margin:0 0 4px;font-family:var(--hand);font-weight:400;font-size:20px}
+.pack p{margin:0 0 10px;font-size:13px;color:var(--sub)}
+.chk{display:flex;align-items:center;gap:12px;padding:10px 4px;border-bottom:2px dotted #eadfc8;cursor:pointer;font-size:14.5px}
+.chk input{appearance:none;-webkit-appearance:none;width:26px;height:26px;border:2px solid var(--ink);border-radius:7px;margin:0;flex:none;position:relative;background:#fff;cursor:pointer}
+.chk input:checked{background:var(--orange);border-color:var(--orange)}
+.chk input:checked::after{content:"";position:absolute;left:7px;top:2px;width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg);animation:tick .3s ease}
+@keyframes tick{from{transform:rotate(45deg) scale(0)}}
+.pack .done{margin-top:10px;font-family:var(--note);color:var(--teal);font-size:15px;min-height:1.8em;opacity:0;transition:opacity .3s}
+.pack .done.show{opacity:1}
+.foodmap{margin-top:18px;display:flex;gap:14px;align-items:center;background:var(--paper2);border-radius:16px;padding:12px;border:2px solid #eadfc8;text-align:left;width:100%;color:inherit}
+.foodmap img{width:120px;height:auto;border-radius:8px;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.12);flex:none}
+.foodmap span{font-size:13.5px}
+.foodmap strong{display:block;font-family:var(--hand);font-weight:400;font-size:17px}
+
+/* postcards */
+.pc-wrap{position:relative}
+.pc-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 8px 26px;scrollbar-width:none;overscroll-behavior-x:contain}
+.pc-track::-webkit-scrollbar{display:none}
+.pc{flex:0 0 min(76vw,300px);scroll-snap-align:center;background:#fff;border-radius:6px;padding:10px 10px 12px;box-shadow:0 8px 20px rgba(60,40,20,.15);transform:rotate(var(--r));transition:transform .35s;border:0;text-align:left;color:inherit;position:relative}
+.pc:hover,.pc:focus-visible{transform:rotate(0) translateY(-4px)}
+.pc .mat{aspect-ratio:4/3;background:#f3ecdd;border-radius:3px;display:flex;align-items:center;justify-content:center;overflow:hidden;
+  background-image:repeating-linear-gradient(45deg,rgba(138,85,50,.05) 0 6px,transparent 6px 12px)}
+.pc .mat img{max-width:92%;max-height:92%;width:auto;height:auto;border:4px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.pc .stamp{position:absolute;right:16px;top:16px;width:44px;height:52px;background:#fff;border:2px dashed var(--red);display:flex;align-items:center;justify-content:center;font-family:var(--hand);font-size:11px;color:var(--red);transform:rotate(6deg);line-height:1.2;text-align:center}
+.pc p{margin:8px 2px 0;font-family:var(--note);font-size:14px;display:flex;justify-content:space-between;gap:8px}
+.pc p small{color:var(--sub);font-family:var(--body);font-size:11px}
+.pc-ctrl{display:flex;align-items:center;justify-content:center;gap:14px}
+.pc-ctrl button.arr{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:18px;color:var(--ink)}
+.pc-dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:220px}
+.pc-dots i{width:8px;height:8px;border-radius:50%;background:#e1d3bb;transition:.25s}
+.pc-dots i.on{background:var(--orange);width:20px;border-radius:5px}
+.photo-note{text-align:center;font-size:12px;color:var(--sub);margin:10px 0 0}
+
+/* owner */
+.owner{display:grid;gap:20px}
+@media(min-width:860px){.owner{grid-template-columns:.9fr 1.1fr;align-items:start}}
+.owner-card{background:#fff;border:2px solid #eadfc8;border-radius:18px;padding:18px;position:relative}
+.owner-card h3{margin:0 0 6px;font-family:var(--hand);font-weight:400;font-size:21px}
+.owner-card .beru{float:right;margin:0 0 6px 10px;width:46px;height:65px}
+.owner-card p{font-size:14px;margin:0 0 10px}
+.route-box{position:relative}
+.route{position:relative;list-style:none;margin:0;padding:4px 0 4px 44px}
+.route::before{content:"";position:absolute;left:18px;top:8px;bottom:8px;border-left:3px dashed #e3d4bb}
+.route-box .fill{position:absolute;left:16.5px;top:8px;width:6px;height:0;background:var(--orange);border-radius:4px}
+.route-box .rider{position:absolute;left:4px;top:0;width:32px;height:45px;transition:top .15s linear;z-index:2}
+.route-box .rider img{width:32px;height:45px;image-rendering:auto}
+.route li{position:relative;padding:4px 0 18px}
+.route li::before{content:"";position:absolute;left:-32px;top:10px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #d8c7aa;transition:.3s}
+.route li.lit::before{border-color:var(--orange);background:var(--lamp)}
+.route b{display:block;font-family:var(--hand);font-weight:400;font-size:17px;color:var(--roof)}
+.route span{font-size:13.5px}
+
+/* access */
+.access{display:grid;gap:18px}
+@media(min-width:880px){.access{grid-template-columns:1.1fr .9fr}}
+.mapbtn{border:0;padding:8px;background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.1);width:100%;position:relative}
+.mapbtn img{width:100%;height:auto;border-radius:10px}
+.mapbtn small{position:absolute;right:16px;bottom:14px;background:rgba(255,255,255,.92);border-radius:99px;padding:2px 10px;font-size:12px;color:var(--sub)}
+.how{background:#fff;border:2px solid #eadfc8;border-radius:18px;padding:16px}
+.how h3{margin:0 0 6px;font-family:var(--hand);font-weight:400;font-size:19px}
+.how ul{margin:0;padding:0;list-style:none}
+.how li{padding:8px 0;border-bottom:2px dotted #eadfc8;font-size:14px;display:flex;gap:10px}
+.how li:last-child{border-bottom:0}
+.how li i{font-style:normal;font-size:20px;line-height:1.4}
+.warn{margin-top:10px;font-size:12.5px;background:#fff1ea;border-radius:10px;padding:8px 10px;color:#9c2e10}
+.michi{margin-top:22px;background:#fff;border-radius:20px;border:2px solid var(--ink);padding:16px;box-shadow:6px 6px 0 #cfe6ef}
+.michi h3{margin:0 0 4px;font-family:var(--hand);font-weight:400;font-size:20px}
+.michi>p{margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.michi-grid{display:grid;gap:16px}
+@media(min-width:820px){.michi-grid{grid-template-columns:1.1fr .9fr;align-items:center}}
+.michi-photo{position:relative;background:#f3ecdd;border-radius:12px;aspect-ratio:331/248;overflow:hidden}
+.michi-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .45s,transform .6s}
+.michi-photo img.hide{opacity:0;transform:scale(1.04)}
+.michi-ctrl{display:flex;align-items:center;gap:10px;margin-top:10px}
+.michi-ctrl input[type=range]{flex:1;accent-color:var(--orange);height:30px}
+.michi-ctrl output{font-family:var(--hand);font-size:18px;min-width:64px;text-align:right}
+.slope{position:relative}
+.slope svg{width:100%;height:auto;display:block}
+.slope .walker{transition:transform .5s cubic-bezier(.3,.9,.4,1)}
+.slope p{margin:6px 0 0;font-size:13.5px}
+.slope p b{font-family:var(--hand);font-weight:400;color:var(--red);font-size:20px}
+.walktext{margin-top:20px;font-size:14px;max-width:760px}
+.walktext p{margin:0 0 10px}
+
+/* reserve */
+.reserve{display:grid;gap:18px}
+@media(min-width:900px){.reserve{grid-template-columns:.85fr 1.15fr;align-items:start}}
+.contact{background:var(--orange);color:#fff;border-radius:20px;padding:20px;position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;right:-30px;bottom:-30px;width:140px;height:140px;border-radius:50%;border:3px dotted rgba(255,255,255,.5)}
+.contact h3{margin:0 0 8px;font-family:var(--hand);font-weight:400;font-size:22px}
+.contact a{color:#fff;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);border-radius:12px;padding:10px 12px;margin:8px 0;word-break:break-all;font-size:15px}
+.contact address{font-style:normal;font-size:14px;margin-top:10px;line-height:1.7}
+.contact .rule{background:#fff;color:var(--ink);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:12.5px;line-height:1.7}
+.contact .rule li{margin:2px 0}
+.contact .rule ul{margin:0;padding-left:1.1em}
+form.yado{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:18px;position:relative;box-shadow:6px 6px 0 var(--lamp)}
+form.yado h3{margin:0 0 4px;font-family:var(--hand);font-weight:400;font-size:20px}
+form.yado .hint{margin:0 0 12px;font-size:12.5px;color:var(--sub)}
+.fgrid{display:grid;gap:12px}
+@media(min-width:620px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .full{grid-column:1/-1}}
+.fld label,.fld .lbl{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+.fld label i,.fld .lbl i{font-style:normal;color:var(--orange);margin-right:4px;font-family:var(--hand)}
+.fld input,.fld select,.fld textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:2px solid #e3d4bb;background:var(--paper);color:var(--ink);min-height:46px}
+.fld textarea{min-height:90px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,106,19,.18)}
+.fld .err{display:none;color:#c22f0b;font-size:12px;margin-top:3px}
+.fld.bad input,.fld.bad select{border-color:#e2552e}
+.fld.bad .err{display:block}
+.radios{display:flex;gap:8px}
+.radios label{flex:1;margin:0;display:flex;align-items:center;justify-content:center;gap:6px;border:2px solid #e3d4bb;border-radius:12px;min-height:46px;font-weight:500;cursor:pointer;font-size:14px}
+.radios input{accent-color:var(--orange);width:18px;height:18px;min-height:0;margin:0}
+.radios label:has(input:checked){border-color:var(--orange);background:#fff4ec}
+form.yado .btn{width:100%;margin-top:14px;font-size:16px}
+.modal{position:fixed;inset:0;z-index:150;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(43,32,25,.55)}
+.modal.open{display:flex}
+.modal .sheet{background:var(--paper);border-radius:22px;max-width:480px;width:100%;max-height:88vh;overflow:auto;padding:22px 18px 18px;position:relative;animation:sheetIn .45s cubic-bezier(.3,1.4,.5,1)}
+@keyframes sheetIn{from{opacity:0;transform:translateY(30px) scale(.94)}}
+.sheet .env{width:70px;height:48px;margin:0 auto 8px;position:relative;background:#fff;border:2px solid var(--ink);border-radius:6px}
+.sheet .env::before{content:"";position:absolute;left:8px;right:8px;top:-2px;height:28px;border:2px solid var(--ink);border-top:0;border-radius:0 0 30px 30px/0 0 24px 24px;background:var(--lamp);transform-origin:top;animation:envFlap .6s .25s ease both}
+@keyframes envFlap{from{transform:scaleY(-1)}}
+.sheet h3{margin:0 0 6px;text-align:center;font-family:var(--hand);font-weight:400;font-size:21px}
+.sheet .demo{text-align:center;font-size:12px;color:var(--sub);margin:0 0 10px}
+.sheet dl{margin:0;background:#fff;border-radius:14px;padding:6px 12px;border:2px dotted #e3d4bb}
+.sheet dl div{display:flex;gap:10px;padding:6px 0;border-bottom:1px dashed #eadfc8;font-size:13.5px}
+.sheet dl div:last-child{border-bottom:0}
+.sheet dt{flex:none;width:7.5em;color:var(--sub)}
+.sheet dd{margin:0;word-break:break-all}
+.sheet .alert{background:#fff1ea;color:#9c2e10;border-radius:10px;padding:8px 10px;font-size:12.5px;margin-top:10px}
+.sheet .btn{width:100%;margin-top:12px}
+.lb{position:fixed;inset:0;z-index:160;background:rgba(24,30,40,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 10px 70px}
+.lb.open{display:flex}
+.lb figure{margin:0;max-width:min(94vw,900px);display:flex;flex-direction:column;align-items:center}
+.lb img{max-width:100%;max-height:70vh;width:auto;height:auto;background:#fff;padding:8px;border-radius:6px;animation:lbIn .35s ease}
+.lb img.up{min-width:min(78vw,520px);image-rendering:auto}
+@keyframes lbIn{from{opacity:0;transform:scale(.95)}}
+.lb figcaption{color:#fff;font-family:var(--note);margin-top:12px;font-size:15px;text-align:center}
+.lb .x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font-size:22px}
+.lb .nv{position:absolute;bottom:16px;width:48px;height:48px;border-radius:50%;border:2px solid #fff;background:rgba(255,255,255,.1);color:#fff;font-size:20px}
+.lb .nv.p{left:calc(50% - 64px)}.lb .nv.n{left:calc(50% + 16px)}
+footer{margin-top:30px;background:var(--wood2);color:#f7ead6;text-align:center;padding:34px 16px 40px;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:-14px;height:16px;background:radial-gradient(circle at 10px 0,transparent 10px,var(--wood2) 10.5px) 0 0/20px 16px repeat-x}
+footer b{font-family:var(--hand);font-weight:400;font-size:24px;display:block;color:#fff}
+footer p{margin:6px 0;font-size:13px}
+footer a{color:#ffe1a8}
+footer .demo-note{margin-top:14px;font-size:11.5px;opacity:.8}
+.totop{position:fixed;right:14px;bottom:16px;z-index:40;width:48px;height:48px;border-radius:50%;background:var(--orange);color:#fff;border:3px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.2);font-family:var(--hand);font-size:12px;line-height:1.1;opacity:0;transform:translateY(16px);transition:.3s;pointer-events:none}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+<meta property="og:title" content="Tabibito no Ie Tomaya" />
+<meta property="og:description" content="小樽のまちを見渡せる坂の上の古民家で、一人旅やライダー、自転車旅の方を歓迎する旅人宿です。" />
+<meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/tomaya/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+
+<div id="intro" role="region" aria-label="オープニング演出（タップでスキップ）" tabindex="0">
+  <div class="ip">
+    <div class="i-head">
+      <p class="i-kicker">旅人の家</p>
+      <h1 class="i-title" aria-label="舎とまや"><span style="--i:0">舎</span><span style="--i:1">と</span><span style="--i:2">ま</span><span style="--i:3">や</span></h1>
+    </div>
+    <div class="i-stage" aria-hidden="true">
+      <div class="house">
+        <img src="img/house.gif" alt="" width="750" height="375">
+        <span class="win w1" style="--d:0"></span><span class="win w2" style="--d:1"></span><span class="win arch w3" style="--d:2"></span><span class="win arch w4" style="--d:3"></span><span class="win w5" style="--d:4"></span>
+        <span class="smoke"><i style="--s:0"></i><i style="--s:1"></i><i style="--s:2"></i></span>
+      </div>
+    </div>
+    <p class="i-msg">おかえりなさい<span class="note">♪</span></p>
+  </div>
+  <button class="i-skip" type="button">タップでスキップ ▶</button>
+</div>
+
+<header class="site-h">
+  <div class="h-row">
+    <a class="brand" href="#top" aria-label="旅人の家 舎とまや トップへ"><small>旅人の家</small><b><em>舎</em>とまや</b></a>
+    <a class="tel-pill" href="tel:0134311454">☎ 0134-31-1454</a>
+  </div>
+  <nav class="band" aria-label="メニュー"><ul>
+    <li><a href="#about">宿のこと</a></li><li><a href="#stay">宿泊案内</a></li><li><a href="#photos">写真</a></li><li><a href="#access">舎地図</a></li><li><a href="#reserve">ご予約</a></li>
+  </ul></nav>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="kicker" style="--k:0">北海道・小樽　手宮の坂の上</p>
+    <h2 class="hero-title" style="--k:1"><span>小樽のまちを見渡しながら</span><span><span class="hl">のんびり</span>できる古民家の宿</span></h2>
+    <p class="lead" style="--k:2">一人旅の方、ライダーさん、自転車・とほの方etc 大歓迎です。旅のひとときを古い家、旅人の宿でゆっくりのんびりお過ごしください。</p>
+  </div>
+  <div class="stage" id="stage">
+    <div class="sun"></div><div class="moon"></div><div class="stars"></div><div class="town"></div>
+    <div class="snowbank"></div>
+    <div class="house" id="heroHouse" role="button" tabindex="0" aria-label="とまやをタップ">
+      <img src="img/house.gif" alt="舎とまやのイラスト（赤い屋根の古民家と旅人たち）" width="750" height="375">
+      <span class="win w1"></span><span class="win w2"></span><span class="win arch w3"></span><span class="win arch w4"></span><span class="win w5"></span>
+      <span class="smoke"><i style="--s:0"></i><i style="--s:1"></i><i style="--s:2"></i></span>
+    </div>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <span class="tap-hint">とまやをタップ♪</span>
+    <button class="dn" id="dn" type="button" aria-pressed="false"><span id="dnI">🌙</span><span id="dnT">夜のとまや</span></button>
+    <div class="bubble" id="bubble">おかえりなさい♪</div>
+  </div>
+  <div class="cta">
+    <a class="btn btn-o" href="#reserve">✉ ご予約・お問い合わせ</a>
+    <a class="btn btn-l" href="#stay">宿泊案内を見る</a>
+  </div>
+  <div class="board" aria-live="polite"><b>おしらせ</b><p id="notice">2026年4月1日より宿泊税300円が別途かかります。</p></div>
+</section>
+
+<hr class="dots" style="max-width:1048px;margin:0 auto">
+
+<section class="sec" id="about">
+  <div class="sec-h rv"><span class="cap">舎とまやのこと</span><h2 class="sign">旅人の家へ、ようこそ</h2><hr class="dots"></div>
+  <div class="intro-text rv">
+    <p>舎とまやは、小樽のまちを一望できる坂の上の古民家の宿です。一人旅の方、バイクの方、自転車の方、JRや徒歩の方も大歓迎です。</p>
+    <p>舎とまやでは旅人同士のふれあいを大切にしたいと思っています。夜はお茶やお酒を飲みながら（カンパ制です）一緒に楽しくすごしましょう！</p>
+  </div>
+  <div class="cards">
+    <button class="fc rv" type="button" aria-pressed="false"><span class="fc-in"><span class="fc-f"><span class="ico">🕰️</span><strong>チェックイン・アウトの時間はありません</strong><small>タップしてめくる ↻</small></span><span class="fc-b"><em>のんびりどうぞ</em>チェックイン・チェックアウトの時間はありません。どうぞのんびりくつろいで過ごしてください。</span></span></button>
+    <button class="fc rv" type="button" aria-pressed="false"><span class="fc-in"><span class="fc-f"><span class="ico">🍵</span><strong>夜はお茶やお酒を飲みながら</strong><small>タップしてめくる ↻</small></span><span class="fc-b"><em>カンパ制です</em>旅人同士のふれあいを大切に。夜はお茶やお酒を飲みながら一緒に楽しくすごしましょう！</span></span></button>
+    <button class="fc rv" type="button" aria-pressed="false"><span class="fc-in"><span class="fc-f"><span class="ico">🎸</span><strong>“床の間コンサート”</strong><small>タップしてめくる ↻</small></span><span class="fc-b"><em>ギターやピアノもありますょ</em>旅のみなさんとかわるがわるの“床の間コンサート”になることも♪（だいたい0時くらいが消灯時間）</span></span></button>
+    <button class="fc rv" type="button" aria-pressed="false"><span class="fc-in"><span class="fc-f"><span class="ico">🔥</span><strong>青春の夜景＆薪ストーブ</strong><small>タップしてめくる ↻</small></span><span class="fc-b"><em>坂の上から一望</em>小樽のまちを一望できる坂の上の古民家。夜景と薪ストーブのあたたかさをどうぞ。</span></span></button>
+    <button class="fc rv" type="button" aria-pressed="false"><span class="fc-in"><span class="fc-f"><span class="ico">⛴️</span><strong>夜のフェリーで小樽に着く方も</strong><small>タップしてめくる ↻</small></span><span class="fc-b"><em>フェリーターミナルへお迎え</em>舞鶴から小樽へのフェリーでお越しの徒歩の方はお迎えに行きます（要予約。お迎えに行けない場合もあるので必ず電話でご確認ください）。</span></span></button>
+    <button class="fc rv" type="button" aria-pressed="false"><span class="fc-in"><span class="fc-f"><span class="ico">🏍️</span><strong>ライダー・チャリダー・とほダー歓迎</strong><small>タップしてめくる ↻</small></span><span class="fc-b"><em>みんな旅人</em>一人旅の方、バイクの方、自転車の方、JRや徒歩の方も大歓迎です。駐車場もあります（予約時にお申し出ください）。</span></span></button>
+  </div>
+</section>
+
+<section class="sec" id="stay" style="padding-top:20px">
+  <div class="sec-h rv"><span class="cap">宿泊案内</span><h2 class="sign">料金とお部屋</h2><hr class="dots"></div>
+  <div class="rates">
+    <div class="ticket rv">
+      <h3>料金（1泊・おひとり）</h3>
+      <div class="price-row"><span>素泊まり</span><b>3,500<small>円</small></b></div>
+      <div class="price-row"><span>25歳以下の方</span><b>2,900<small>円</small></b></div>
+      <div class="price-row"><span>朝食</span><b>550<small>円</small></b></div>
+      <div class="price-row"><span>暖房費（冬季）</span><b>200<small>円</small></b></div>
+      <div class="memo"><ul>
+        <li>2026年4月1日より宿泊税300円が別途かかります。</li>
+        <li>2026年ゴールデンウイークより素泊まり料金を3,500円に改定（25歳以下は2,900円のまま）。</li>
+        <li>夕食提供はありません。小樽のおいしいお店を紹介しています。</li>
+      </ul></div>
+    </div>
+    <div class="calc rv" id="calc">
+      <h3>🧮 宿代かんたん計算</h3>
+      <p class="hint">人数と泊数を選ぶと目安が出ます（実際の金額は宿へご確認ください）。</p>
+      <div class="step-row"><label>泊数</label><div class="stepper" data-k="n" data-min="1" data-max="14"><button type="button" aria-label="減らす">−</button><output>1泊</output><button type="button" aria-label="増やす">＋</button></div></div>
+      <div class="step-row"><label>おとな（26歳以上）</label><div class="stepper" data-k="a" data-min="0" data-max="12"><button type="button" aria-label="減らす">−</button><output>1名</output><button type="button" aria-label="増やす">＋</button></div></div>
+      <div class="step-row"><label>25歳以下の方</label><div class="stepper" data-k="y" data-min="0" data-max="12"><button type="button" aria-label="減らす">−</button><output>0名</output><button type="button" aria-label="増やす">＋</button></div></div>
+      <div class="tog"><span>朝食をつける（550円）</span><span class="sw"><input type="checkbox" id="cB" aria-label="朝食をつける"><i></i></span></div>
+      <div class="tog"><span>冬季の暖房費（200円）</span><span class="sw"><input type="checkbox" id="cW" checked aria-label="冬季の暖房費"><i></i></span></div>
+      <div class="tog"><span>宿泊税（300円・別途）</span><span class="sw"><input type="checkbox" id="cT" checked aria-label="宿泊税"><i></i></span></div>
+      <div class="total"><span>合計の目安</span><b id="tot">4,000円</b></div>
+      <p class="breakdown" id="bd"></p>
+    </div>
+  </div>
+
+  <div class="room" style="margin-top:22px">
+    <div class="room-card rv">
+      <h3>🛏️ お部屋</h3>
+      <div class="bunk">
+        <figure class="frame-s" style="margin:0"><img src="img/info4.jpg" alt="お部屋（写真は女性部屋）" width="150" height="100"><figcaption>写真は女性部屋</figcaption></figure>
+        <div style="font-size:14px"><b style="font-family:var(--hand);font-weight:400;font-size:18px">男女別相部屋</b><br>定員12名<br>和風洋室（2段ベッド）2室<br>※寝具有り</div>
+      </div>
+      <ul class="chips">
+        <li>洗濯機・乾燥機 <b>有</b></li><li>駐車場 <b>有</b>（予約時に申し出）</li><li>談話室 <b>無線LAN</b></li><li>だいたい0時ごろ消灯</li><li>セルフサービス</li><li>飲食は談話室で</li><li>喫煙は宿外で</li>
+      </ul>
+      <button class="foodmap" type="button" data-lb="townmap"><img src="img/townmap.gif" alt="舎とまや小樽マップ" width="750" height="515"><span><strong>小樽のおいしいお店マップ</strong>夕食提供はありません。おいしいお店を紹介しています。タップで拡大 🔍</span></button>
+    </div>
+    <div class="pack rv">
+      <h3>🎒 持ちものチェック</h3>
+      <p>タオル、歯ブラシなどはありません。各自でご用意ください。</p>
+      <label class="chk"><input type="checkbox">タオル</label>
+      <label class="chk"><input type="checkbox">歯ブラシ</label>
+      <label class="chk"><input type="checkbox">小樽の坂道を歩けるくつ（最後の坂は勾配22%！）</label>
+      <label class="chk"><input type="checkbox">旅の話とちょっとのカンパ</label>
+      <div class="done" id="packDone">準備ばっちり！気をつけてお越しください♪</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="photos" style="padding-top:20px">
+  <div class="sec-h rv"><span class="cap">とまやあれこれ</span><h2 class="sign">旅先からの絵はがき</h2><hr class="dots"></div>
+  <div class="pc-wrap rv">
+    <div class="pc-track" id="pcTrack"></div>
+    <div class="pc-ctrl"><button class="arr" type="button" id="pcPrev" aria-label="前の写真">←</button><div class="pc-dots" id="pcDots"></div><button class="arr" type="button" id="pcNext" aria-label="次の写真">→</button></div>
+    <p class="photo-note">左右にスワイプ・タップで拡大できます</p>
+  </div>
+</section>
+
+<section class="sec" id="owner" style="padding-top:20px">
+  <div class="sec-h rv"><span class="cap">舎とまやの主のこと</span><h2 class="sign">宿主「ベル」の旅路</h2><hr class="dots"></div>
+  <div class="owner">
+    <div class="owner-card rv">
+      <img class="beru" src="img/beru.gif" alt="宿主ベルのイラスト" width="46" height="65">
+      <h3>自称とまや用務員だけど、宿主です。</h3>
+      <p>ギターを弾きます。うたいます。北海道内で旅人のあつまる宿のスタッフをしたりもしていました。「ベル」はその頃勝手につけられたあだなです。</p>
+      <p>ベル（吉倉淳）のオリジナルであり、とまやのテーマソングになりつつある「道」のプロモーションビデオを、yukio yamamotoさんが作ってくださいました。</p>
+    </div>
+    <div class="route-box rv">
+      <span class="fill" id="routeFill"></span>
+      <span class="rider" id="rider"><img src="img/beru.gif" alt="" width="32" height="45"></span>
+    <ol class="route" id="route">
+      <li><b>1971年　浜松</b><span>浜松うまれ、浜松出身。</span></li>
+      <li><b>21歳　旅立ち</b><span>バイク（ビラーゴ）に乗って浜松をとび出る。</span></li>
+      <li><b>富良野</b><span>農家さんの庭にテントを張らせてもらって農業バイト。</span></li>
+      <li><b>西表島</b><span>浜に数ヶ月テントを張ってサトウキビ刈りバイトに通う。</span></li>
+      <li><b>礼文島</b><span>4年くらい住む（冬も）。</span></li>
+      <li><b>1999年〜　小樽</b><span>古い家を直したり増やしたりして、とまやをはじめました。</span></li>
+    </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="access" style="padding-top:20px">
+  <div class="sec-h rv"><span class="cap">舎地図</span><h2 class="sign">坂道をのぼってきてください</h2><hr class="dots"></div>
+  <div class="access">
+    <button class="mapbtn rv" type="button" data-lb="map"><img src="img/map.gif" alt="舎とまや地図：北海道小樽市末広町19-10" width="750" height="322"><small>タップで拡大 🔍</small></button>
+    <div class="how rv">
+      <h3>アクセス</h3>
+      <ul>
+        <li><i>🚌</i><span>小樽駅〜バス（手宮行き または 高島3丁目行き）10分「手宮」下車 → 徒歩10分</span></li>
+        <li><i>⛴️</i><span>フェリーターミナル → 車・バイクで10分</span></li>
+        <li><i>🚶</i><span>小樽駅から歩いて30〜40分。お散歩がてら歩いてくるのもオススメ。</span></li>
+        <li><i>☎</i><span>もしも迷われたら、すぐお電話ください（0134-31-1454）</span></li>
+      </ul>
+      <p class="warn">※グーグルマップの歩きルートは間違っているので参考にされないでください。</p>
+    </div>
+  </div>
+  <div class="michi rv">
+    <h3>📷 みちのり写真で予習</h3>
+    <p>写真の番号順に進むと、とまやに着きます。スライダーで坂道をのぼってみてください。</p>
+    <div class="michi-grid">
+      <div>
+        <div class="michi-photo" id="michiPhoto"><img src="img/michi01.jpg" alt="みちのり写真 1" width="331" height="248"></div>
+        <div class="michi-ctrl"><button class="arr" type="button" id="mPrev" aria-label="前へ" style="width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);background:#fff">←</button><input type="range" id="mRange" min="1" max="10" value="1" aria-label="みちのり写真の番号"><button class="arr" type="button" id="mNext" aria-label="次へ" style="width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);background:#fff">→</button><output id="mOut">1 / 10</output></div>
+      </div>
+      <div class="slope">
+        <svg viewBox="0 0 320 170" role="img" aria-label="とまやへの坂道のイメージ">
+          <defs><linearGradient id="hill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9f5fa"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+          <rect width="320" height="170" rx="14" fill="url(#hill)"/>
+          <path d="M0 160 L120 158 C170 156 200 130 240 80 L262 54 L320 50 L320 170 L0 170Z" fill="#fff" stroke="#cfe0ea" stroke-width="3"/>
+          <path id="slopePath" d="M8 156 L120 154 C170 152 200 128 240 78 L262 52 L300 48" fill="none" stroke="#f2401a" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+          <g transform="translate(266 10)"><rect x="0" y="16" width="34" height="24" fill="#8a5532" stroke="#2b2019" stroke-width="2"/><path d="M-4 18 L17 2 L38 18Z" fill="#a3342c" stroke="#2b2019" stroke-width="2"/><rect x="12" y="24" width="9" height="10" fill="#ffcf5a"/></g>
+          <text x="14" y="140" font-size="11" fill="#6b5a4d" font-family="Zen Maru Gothic">小樽駅・手宮方面</text>
+          <text x="188" y="150" font-size="13" fill="#f2401a" font-family="Yusei Magic">勾配22%!</text>
+          <g class="walker" id="walker"><circle cx="0" cy="-16" r="6" fill="#ffcf5a" stroke="#2b2019" stroke-width="2"/><path d="M0 -10 L0 2 M0 2 L-5 10 M0 2 L5 10 M0 -6 L-6 -1 M0 -6 L6 -2" stroke="#2b2019" stroke-width="2.4" stroke-linecap="round" fill="none"/></g>
+        </svg>
+        <p>最後の坂道はこう配<b>22%</b>！日本最北限の栗林のある手宮公園沿いの坂道です。すばらしい景色が待っています。</p>
+      </div>
+    </div>
+  </div>
+  <div class="walktext rv">
+    <p>観光の人たちで賑やかな運河だけでなく、昔のままの運河の幅が残り船も停泊している北運河もぜひ歩いてみてください。運河公園や朝市を見ながら来れば、すぐにとまやへの坂道に。</p>
+    <p>とまやは、手宮という町の、坂の上にあります。下町情緒のある町で、古い長屋やのら猫たちの姿に思わずカメラのシャッターをきりたくなったりも。ふとみつけた小路にはいってみる、そんな散歩が楽しい町ですよ。</p>
+  </div>
+</section>
+
+<section class="sec" id="reserve" style="padding-top:20px">
+  <div class="sec-h rv"><span class="cap">ご予約・お問い合わせ</span><h2 class="sign">宿帳にひとこと</h2><hr class="dots"></div>
+  <div class="reserve">
+    <div class="contact rv">
+      <h3>ご予約はメール・お電話で</h3>
+      <a href="tel:0134311454">☎ 0134-31-1454</a>
+      <a href="mailto:tomayaco@gmail.com">✉ tomayaco@gmail.com</a>
+      <address>〒047-0042<br>北海道小樽市末広町19-10</address>
+      <div class="rule"><ul>
+        <li>3日前〜当日はお電話でご予約ください。</li>
+        <li>とまやからの確認のメールまたは電話が到着した時点で予約が成立します。</li>
+        <li>3日以内にとまやからのメールが届かない場合、メール不着のおそれがありますのでお電話での確認をお願いします。</li>
+        <li>お休みすることがありますので、ご宿泊の際は必ず事前にご連絡ください。休館期間があります。</li>
+      </ul></div>
+    </div>
+    <form class="yado rv" id="yado" novalidate>
+      <h3>✉ メール予約フォーム（見本）</h3>
+      <p class="hint">メール予約に必要な①〜⑩をまとめて入力できるフォームの見本です。</p>
+      <div class="fgrid">
+        <div class="fld"><label for="f1"><i>①</i>お名前</label><input id="f1" name="お名前" autocomplete="name" required><div class="err">お名前を入力してください</div></div>
+        <div class="fld"><label for="f2"><i>②</i>お電話番号</label><input id="f2" name="お電話番号" type="tel" autocomplete="tel" required><div class="err">お電話番号を入力してください</div></div>
+        <div class="fld full"><label for="f3"><i>③</i>メールアドレス</label><input id="f3" name="メールアドレス" type="email" autocomplete="email" required><div class="err">メールアドレスを正しく入力してください</div></div>
+        <div class="fld"><label for="f4"><i>④</i>宿泊日</label><input id="f4" name="宿泊日" type="date" required><div class="err">宿泊日を選んでください</div></div>
+        <div class="fld"><span class="lbl"><i>⑤</i>朝食の有無</span><div class="radios"><label><input type="radio" name="朝食" value="あり">あり</label><label><input type="radio" name="朝食" value="なし" checked>なし</label></div></div>
+        <div class="fld"><label for="f6"><i>⑥</i>宿泊人数</label><select id="f6" name="宿泊人数"><option>1名</option><option>2名</option><option>3名</option><option>4名</option><option>5名以上</option></select></div>
+        <div class="fld"><label for="f7"><i>⑦</i>性別</label><input id="f7" name="性別" placeholder="例：男性1名、女性1名" required><div class="err">性別を入力してください（男女別相部屋のため）</div></div>
+        <div class="fld"><label for="f8"><i>⑧</i>だいたいの到着時刻</label><select id="f8" name="到着時刻"><option>15時ごろ</option><option>16時ごろ</option><option>17時ごろ</option><option>18時ごろ</option><option>19時ごろ</option><option>20時以降</option><option>フェリー到着後（夜）</option></select></div>
+        <div class="fld"><label for="f9"><i>⑨</i>交通手段</label><select id="f9" name="交通手段"><option>バイク</option><option>自転車</option><option>JR・バス・徒歩</option><option>車</option><option>フェリー（徒歩）</option><option>その他</option></select></div>
+        <div class="fld full"><label for="f10"><i>⑩</i>ご質問</label><textarea id="f10" name="ご質問" placeholder="ご質問があればどうぞ"></textarea></div>
+      </div>
+      <button class="btn btn-o" type="submit">内容を確認する ✉</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <b>舎とまや</b>
+  <p>小樽のまちを見渡しながらのんびりできる古民家の宿</p>
+  <p>〒047-0042 北海道小樽市末広町19-10<br>TEL <a href="tel:0134311454">0134-31-1454</a>　/　<a href="mailto:tomayaco@gmail.com">tomayaco@gmail.com</a></p>
+  <p class="demo-note">※このページはホームページ リニューアルのご提案用の見本（デモ）です。掲載内容・写真は現在の公式サイトより引用しています。</p>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="ページの上へ">▲<br>TOP</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="sheet">
+    <div class="env" aria-hidden="true"></div>
+    <h3 id="mTitle">宿帳、うけとりました♪</h3>
+    <p class="demo">※見本サイトのため、実際には送信されません</p>
+    <dl id="mList"></dl>
+    <div class="alert" id="mAlert" hidden></div>
+    <p style="font-size:12.5px;margin:10px 0 0;color:var(--sub)">とまやからの確認のメールまたは電話が到着した時点で予約が成立します。</p>
+    <button class="btn btn-o" type="button" id="mClose">とじる</button>
+  </div>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="写真の拡大表示">
+  <button class="x" type="button" id="lbX" aria-label="閉じる">×</button>
+  <figure><img id="lbImg" src="img/house.gif" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="nv p" type="button" id="lbP" aria-label="前へ">←</button><button class="nv n" type="button" id="lbN" aria-label="次へ">→</button>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ---------- intro ---------- */
+const intro=$('#intro'); let done=false;
+window.__introDone=()=>done;
+function finish(fast){
+  if(done) return; done=true;
+  document.body.classList.remove('lock');
+  $('.hero').classList.add('go');
+  if(fast){intro.classList.add('out'); setTimeout(()=>intro.classList.add('gone'),360);} else intro.classList.add('gone');
+  startSnow();
+}
+if(RM){ intro.classList.add('gone'); done=true; document.body.classList.remove('lock'); $('.hero').classList.add('go'); }
+else{
+  // drifting snow in the intro
+  const frag=document.createDocumentFragment();
+  for(let i=0;i<22;i++){const f=document.createElement('i');f.className='flake';const z=3+Math.random()*5;
+    f.style.cssText='left:'+(Math.random()*100)+'%;--z:'+z+'px;--t:'+(3.2+Math.random()*3)+'s;--dl:-'+(Math.random()*4)+'s;--x:'+(Math.random()*40-20)+'px;opacity:'+(.6+Math.random()*.4);frag.appendChild(f);}
+  intro.appendChild(frag);
+  $('.ip').addEventListener('animationend',e=>{if(e.animationName==='ipFlip') finish(false);});
+  intro.addEventListener('click',()=>finish(true));
+  intro.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ') {e.preventDefault();finish(true);}});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&!done) finish(true);});
+  setTimeout(()=>finish(true),20000);
+}
+/* ---------- snow canvas ---------- */
+let snowOn=false;
+function startSnow(){
+  if(snowOn) return; snowOn=true;
+  const c=$('#snow'), ctx=c.getContext('2d'), st=$('#stage'); let W=0,H=0,flakes=[],vis=true,raf=0;
+  function size(){const r=st.getBoundingClientRect();const d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;c.width=W*d;c.height=H*d;ctx.setTransform(d,0,0,d,0,0);
+    const n=Math.round(Math.min(90,W/6));flakes=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2.4,s:.25+Math.random()*.7,w:Math.random()*6.28}));}
+  function draw(move){ctx.clearRect(0,0,W,H);
+    for(const f of flakes){ if(move){f.y+=f.s;f.w+=.02;f.x+=Math.sin(f.w)*.35; if(f.y>H+4){f.y=-4;f.x=Math.random()*W;}}
+      ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fillStyle='rgba(255,255,255,.95)';ctx.shadowColor='rgba(110,150,190,.6)';ctx.shadowBlur=3;ctx.fill();}}
+  function loop(){draw(true); raf=vis&&!document.hidden?requestAnimationFrame(loop):0;}
+  size(); addEventListener('resize',()=>{size();if(RM)draw(false);});
+  if(RM){draw(false);return;}
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting; if(vis&&!raf) raf=requestAnimationFrame(loop);}).observe(st);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&vis&&!raf) raf=requestAnimationFrame(loop);});
+  raf=requestAnimationFrame(loop);
+}
+if(RM) startSnow();
+/* ---------- day / night ---------- */
+const stage=$('#stage'), dn=$('#dn');
+dn.addEventListener('click',()=>{const n=stage.classList.toggle('night');dn.setAttribute('aria-pressed',n);$('#dnI').textContent=n?'☀️':'🌙';$('#dnT').textContent=n?'昼のとまや':'夜のとまや';});
+const bubble=$('#bubble'), msgs=['おかえりなさい♪','旅のおはなし聞かせて♪','坂道おつかれさま！','今夜は床の間コンサート♪'];let mi=0;
+function hello(){bubble.textContent=msgs[mi++%msgs.length];bubble.classList.remove('pop');void bubble.offsetWidth;bubble.classList.add('pop');
+  const sm=$('#heroHouse .smoke');sm.querySelectorAll('i').forEach(i=>{i.style.animation='none';void i.offsetWidth;i.style.animation='';});}
+$('#heroHouse').addEventListener('click',hello);
+$('#heroHouse').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();hello();}});
+/* ---------- notices ---------- */
+const notices=['2026年4月1日より宿泊税300円が別途かかります。','2026年ゴールデンウイークより素泊まり料金を3,500円に改定しました（25歳以下は2,900円のまま）。','お休みすることがあります。ご宿泊の際は必ず事前にご連絡ください。休館期間があります。'];
+let ni=0;const np=$('#notice');
+setInterval(()=>{if(document.hidden)return;np.classList.add('swap');setTimeout(()=>{ni=(ni+1)%notices.length;np.textContent=notices[ni];np.classList.remove('swap');},450);},4800);
+/* ---------- reveal ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.classList.contains('fc')?(i%3)*80:0)+'ms';io.observe(el);});
+/* ---------- flip cards ---------- */
+$$('.fc').forEach(b=>b.addEventListener('click',()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')));
+/* ---------- calculator ---------- */
+const S={n:1,a:1,y:0};const yen=v=>v.toLocaleString('ja-JP')+'円';
+function calc(){const p=S.a+S.y, pn=p*S.n;
+  const base=(S.a*3500+S.y*2900)*S.n, b=$('#cB').checked?550*pn:0, w=$('#cW').checked?200*pn:0, t=$('#cT').checked?300*pn:0, tot=base+b+w+t;
+  const el=$('#tot');el.textContent=yen(tot);el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');
+  $('#bd').textContent=p?('宿泊 '+yen(base)+(b?' ＋ 朝食 '+yen(b):'')+(w?' ＋ 暖房費 '+yen(w):'')+(t?' ＋ 宿泊税 '+yen(t):'')+'（'+p+'名×'+S.n+'泊の目安）'):'人数を選んでください';}
+$$('.stepper').forEach(sp=>{const k=sp.dataset.k,mn=+sp.dataset.min,mx=+sp.dataset.max,o=sp.querySelector('output'),[m,pl]=sp.querySelectorAll('button');
+  const u=()=>{o.textContent=S[k]+(k==='n'?'泊':'名');calc();};
+  m.addEventListener('click',()=>{if(S[k]>mn){S[k]--;u();}});pl.addEventListener('click',()=>{if(S[k]<mx){S[k]++;u();}});});
+['#cB','#cW','#cT'].forEach(s=>$(s).addEventListener('change',calc));calc();
+/* ---------- packing ---------- */
+const packs=$$('.pack input');packs.forEach(c=>c.addEventListener('change',()=>$('#packDone').classList.toggle('show',packs.every(x=>x.checked))));
+/* ---------- postcards & lightbox ---------- */
+const photos=[
+ ['info1.jpg','おかえりなさい♪','とまや写真①'],['info2.jpg','ある夜の床の間','とまや写真②'],['info3.jpg','青春の夜景＆薪ストーブ','とまや写真③'],['info4.jpg','お部屋（写真は女性部屋）','とまや写真④'],
+ ['c1.jpg','木立と古い家並み','あれこれ'],['c2.jpg','緑の小道','あれこれ'],['c3.jpg','風鈴の窓辺','あれこれ'],['c4.jpg','ギターの並ぶ部屋','あれこれ'],
+ ['c5.jpg','窓辺の桜','あれこれ'],['c6.jpg','夜景の見える台所','あれこれ'],['c7.jpg','雪の夕暮れ','あれこれ'],['c8.jpg','雪景色の窓辺','あれこれ']];
+const extra={map:['map.gif','舎地図：北海道小樽市末広町19-10'],townmap:['townmap.gif','舎とまや小樽マップ（おいしいお店）']};
+const tr=$('#pcTrack'),dots=$('#pcDots');
+photos.forEach(([f,cap,tag],i)=>{const b=document.createElement('button');b.type='button';b.className='pc';b.style.setProperty('--r',((i%3)-1)*1.6+'deg');
+  b.innerHTML='<span class="mat"><img src="img/'+f+'" alt="'+cap+'"></span><span class="stamp">小樽<br>とまや</span><p>'+cap+'<small>'+String(i+1).padStart(2,'0')+'</small></p>';
+  b.addEventListener('click',()=>openLb(i));tr.appendChild(b);dots.appendChild(document.createElement('i'));});
+const cards=[...tr.children];
+function curIdx(){const c=tr.scrollLeft+tr.clientWidth/2;let bi=0,bd=1e9;cards.forEach((el,i)=>{const d=Math.abs(el.offsetLeft+el.offsetWidth/2-c);if(d<bd){bd=d;bi=i;}});return bi;}
+function upd(){const k=curIdx();[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===k));}
+tr.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd();
+const go=d=>{const k=Math.max(0,Math.min(cards.length-1,curIdx()+d));tr.scrollTo({left:cards[k].offsetLeft-(tr.clientWidth-cards[k].offsetWidth)/2,behavior:RM?'auto':'smooth'});};
+$('#pcPrev').addEventListener('click',()=>go(-1));$('#pcNext').addEventListener('click',()=>go(1));
+const lb=$('#lb'),li=$('#lbImg'),lc=$('#lbCap');let lbI=0,lbMode='g',lastFocus=null;
+function show(){ if(lbMode==='g'){const [f,c]=photos[lbI];li.src='img/'+f;li.alt=c;lc.textContent=c+'（'+(lbI+1)+' / '+photos.length+'）';li.className='up';$('#lbP').hidden=$('#lbN').hidden=false;}
+  else{const [f,c]=extra[lbMode];li.src='img/'+f;li.alt=c;lc.textContent=c;li.className='';$('#lbP').hidden=$('#lbN').hidden=true;}
+  li.style.animation='none';void li.offsetWidth;li.style.animation='';}
+function openLb(i,mode){lastFocus=document.activeElement;lbMode=mode||'g';lbI=i||0;show();lb.classList.add('open');document.body.classList.add('lock');$('#lbX').focus();}
+function closeLb(){lb.classList.remove('open');document.body.classList.remove('lock');lastFocus&&lastFocus.focus();}
+$$('[data-lb]').forEach(b=>b.addEventListener('click',()=>openLb(0,b.dataset.lb)));
+$('#lbX').addEventListener('click',closeLb);lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
+const step=d=>{if(lbMode!=='g')return;lbI=(lbI+d+photos.length)%photos.length;show();};
+$('#lbP').addEventListener('click',()=>step(-1));$('#lbN').addEventListener('click',()=>step(1));
+let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>45)step(dx<0?1:-1);tx=null;});
+/* ---------- owner route ---------- */
+const route=$('#route'),fill=$('#routeFill'),rider=$('#rider'),stops=$$('#route li');
+function routeUpd(){const r=route.getBoundingClientRect();const p=Math.max(0,Math.min(1,(innerHeight*.62-r.top)/(r.height)));const h=(r.height-50)*p;
+  fill.style.height=h+'px';rider.style.top=h+'px';stops.forEach(s=>s.classList.toggle('lit',s.offsetTop<=h+30));}
+addEventListener('scroll',()=>requestAnimationFrame(routeUpd),{passive:true});routeUpd();
+/* ---------- michinori ---------- */
+const mr=$('#mRange'),mo=$('#mOut'),mp=$('#michiPhoto'),walker=$('#walker'),path=$('#slopePath'),plen=path.getTotalLength();
+['02','03','04','05','06','07','08','09','10'].forEach(n=>{const im=new Image();im.src='img/michi'+n+'.jpg';});
+function setM(v){v=Math.max(1,Math.min(10,v));mr.value=v;mo.textContent=v+' / 10';
+  const old=mp.querySelector('img');const im=document.createElement('img');im.src='img/michi'+String(v).padStart(2,'0')+'.jpg';im.alt='みちのり写真 '+v;im.className='hide';mp.appendChild(im);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{im.classList.remove('hide');old.classList.add('hide');setTimeout(()=>old.remove(),500);}));
+  const pt=path.getPointAtLength(plen*(v-1)/9);walker.setAttribute('transform','translate('+pt.x+' '+(pt.y-10)+')');}
+mr.addEventListener('input',()=>setM(+mr.value));$('#mPrev').addEventListener('click',()=>setM(+mr.value-1));$('#mNext').addEventListener('click',()=>setM(+mr.value+1));
+(()=>{const pt=path.getPointAtLength(0);walker.setAttribute('transform','translate('+pt.x+' '+(pt.y-10)+')');})();
+/* ---------- form ---------- */
+const form=$('#yado'),modal=$('#modal');
+form.addEventListener('submit',e=>{e.preventDefault();let ok=true,first=null;
+  form.querySelectorAll('[required]').forEach(inp=>{const bad=!inp.value.trim()||(inp.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(inp.value));inp.closest('.fld').classList.toggle('bad',bad);if(bad){ok=false;first=first||inp;}});
+  if(!ok){first.focus();return;}
+  const fd=new FormData(form),dl=$('#mList');dl.innerHTML='';
+  for(const [k,v] of fd){const d=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v||'—';d.append(dt,dd);dl.appendChild(d);}
+  const al=$('#mAlert'),dv=$('#f4').value;let msg='';
+  if(dv){const days=Math.round((new Date(dv+'T00:00')-new Date(new Date().toDateString()))/864e5);if(days<0)msg='宿泊日が過去の日付になっています。';else if(days<=3)msg='3日前〜当日のご予約は、お電話（0134-31-1454）でお願いします。';}
+  al.hidden=!msg;al.textContent=msg;modal.classList.add('open');document.body.classList.add('lock');$('#mClose').focus();});
+form.querySelectorAll('input,select').forEach(i=>i.addEventListener('input',()=>i.closest('.fld').classList.remove('bad')));
+const closeM=()=>{modal.classList.remove('open');document.body.classList.remove('lock');};
+$('#mClose').addEventListener('click',closeM);modal.addEventListener('click',e=>{if(e.target===modal)closeM();});
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(lb.classList.contains('open'))closeLb();if(modal.classList.contains('open'))closeM();}
+  if(lb.classList.contains('open')){if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);}});
+/* ---------- nav / top ---------- */
+const tt=$('#totop');tt.addEventListener('click',()=>scrollTo({top:0,behavior:RM?'auto':'smooth'}));
+const secs=['about','stay','photos','access','reserve'].map(id=>document.getElementById(id));const links=$$('.band a');
+addEventListener('scroll',()=>{tt.classList.toggle('show',scrollY>600);let k=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)k=i;});links.forEach((a,i)=>a.classList.toggle('on',i===k));},{passive:true});
+})();
+</script>
+</body>
+</html>
