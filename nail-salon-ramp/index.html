@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>nail salon Ramp｜丸亀市飯野町のネイルサロン（nail art &amp; nail care）</title>
+<meta name="description" content="香川県丸亀市飯野町のネイルサロン nail salon Ramp。ハンド・フットのジェルネイル、自爪育成「最強のネイルケアコース」、キッズスペースあり。">
+<meta name="theme-color" content="#f7f1ec">
+<link rel="icon" href="img/logo-ramp.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pearl:#fbf7f3; --shell:#f4ece6; --blush:#efe2dd; --mauve:#a7848b; --mauve-d:#7a5a62; --plum:#4a3439;
+  --taupe:#8f7d74; --gold:#c6a467; --gold-l:#e9d7ad; --ink:#3d3135; --line:rgba(122,90,98,.16);
+  --glass:rgba(255,255,255,.62); --r-nail:50% 50% 18px 18px / 58% 58% 18px 18px;
+  --en:"Cormorant Garamond","Times New Roman",serif; --jp:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--jp);color:var(--ink);background:var(--pearl);line-height:1.85;font-size:15px;overflow-x:hidden;letter-spacing:.02em}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.en{font-family:var(--en);font-style:italic;letter-spacing:.06em}
+h2.ttl{margin:0 0 6px;font-weight:500;font-size:clamp(24px,6vw,34px);line-height:1.4;color:var(--plum)}
+.kicker{display:flex;align-items:center;gap:10px;font-family:var(--en);font-style:italic;color:var(--gold);font-size:17px;letter-spacing:.12em;margin:0 0 4px}
+.kicker::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.lead{color:var(--taupe);margin:0 0 26px;font-size:14px}
+section{padding:78px 0;position:relative}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== Intro ===== */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(120% 80% at 50% 30%,#fffdfb 0%,#f6eee9 55%,#eadcd6 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;transition:opacity .5s ease,visibility .5s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#skip{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:12px;color:var(--mauve-d);letter-spacing:.1em;backdrop-filter:blur(6px)}
+.stage{position:relative;width:300px;height:262px;flex:none;overflow:hidden;background:radial-gradient(closest-side at 50% 42%,rgba(255,255,255,.95),rgba(255,255,255,0))}
+.chip{position:absolute;left:123px;top:22px;width:54px;height:98px;border-radius:var(--r-nail);transform-origin:50% 182%;background:rgba(255,255,255,.7);box-shadow:0 6px 14px rgba(122,90,98,.16),inset 0 0 0 1px rgba(255,255,255,.9);overflow:hidden;transform:rotate(0deg);opacity:0;animation:chipIn .35s ease .15s forwards,fan .8s cubic-bezier(.3,1.4,.5,1) .45s forwards}
+.chip::before{content:"";position:absolute;inset:0;background:var(--c);transform:scaleY(0);transform-origin:50% 100%;animation:paint .32s ease-out forwards;animation-delay:var(--pd)}
+.chip::after{content:"";position:absolute;top:-20%;left:-80%;width:45%;height:140%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);transform:skewX(-18deg);animation:gloss .55s ease-in-out forwards;animation-delay:var(--gd)}
+.chip i{position:absolute;inset:0;display:none;background-image:radial-gradient(circle,rgba(255,255,255,.95) 0 1px,transparent 1.6px),radial-gradient(circle,rgba(233,215,173,.95) 0 1.2px,transparent 1.8px);background-size:9px 11px,13px 9px;background-position:0 0,4px 5px;opacity:0;animation:fadeIn .4s ease forwards;animation-delay:var(--gd)}
+.c1 i,.c5 i,.c3 i{display:block}
+.c1{--a:-34deg;--c:linear-gradient(160deg,#ead9d4,#c9a8ad);--pd:1.0s;--gd:1.95s}
+.c2{--a:-17deg;--c:linear-gradient(160deg,#cfb3b6,#9d7880);--pd:1.18s;--gd:2.02s}
+.c3{--a:0deg;--c:linear-gradient(160deg,#f6eee6,#e4d3c6);--pd:1.36s;--gd:2.09s}
+.c4{--a:17deg;--c:linear-gradient(160deg,#c3b2a8,#8f7d74);--pd:1.54s;--gd:2.16s}
+.c5{--a:34deg;--c:linear-gradient(160deg,#f1e3bd,#c6a467);--pd:1.72s;--gd:2.23s}
+.bottle{position:absolute;left:118px;top:172px;width:64px;height:80px;opacity:0;animation:rise .5s ease .05s forwards}
+.bottle .cap{position:absolute;left:19px;top:0;width:26px;height:30px;border-radius:5px 5px 3px 3px;background:linear-gradient(90deg,#b8945a,#f1e1b6 45%,#b8945a)}
+.bottle .body{position:absolute;left:4px;top:28px;width:56px;height:50px;border-radius:14px 14px 18px 18px;background:linear-gradient(120deg,rgba(255,255,255,.75),rgba(255,255,255,.25)),linear-gradient(0deg,#a7848b 0 62%,rgba(167,132,139,.25) 62%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8),0 4px 8px rgba(74,52,57,.14)}
+.bottle .body::after{content:"";position:absolute;left:9px;top:8px;width:7px;height:30px;border-radius:6px;background:rgba(255,255,255,.75)}
+.spark{position:absolute;width:var(--s,14px);height:var(--s,14px);background:linear-gradient(135deg,#fff,var(--gold-l));clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:0;transform:scale(.2);animation:twinkle 1s ease-in-out forwards;animation-delay:var(--d)}
+.intro-txt{text-align:center;margin-top:20px;flex:none;width:min(320px,100%)}
+.intro-txt .tag{display:block;font-family:var(--en);font-style:italic;color:var(--gold);letter-spacing:.24em;font-size:15px;opacity:0;animation:up .6s ease 1.25s forwards}
+.intro-txt h1{margin:2px 0 4px;font-family:var(--en);font-weight:500;font-style:italic;font-size:42px;line-height:1.2;color:var(--plum);letter-spacing:.03em;opacity:0;animation:up .7s ease 1.5s forwards}
+.intro-txt .sub{display:block;font-size:12px;color:var(--taupe);letter-spacing:.18em;opacity:0;animation:up .6s ease 1.85s forwards}
+@keyframes chipIn{to{opacity:1}}
+@keyframes fan{to{transform:rotate(var(--a))}}
+@keyframes paint{to{transform:scaleY(1)}}
+@keyframes gloss{to{left:140%}}
+@keyframes fadeIn{to{opacity:.85}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes twinkle{0%{opacity:0;transform:scale(.2) rotate(0)}45%{opacity:1;transform:scale(1) rotate(45deg)}100%{opacity:.0;transform:scale(.5) rotate(90deg)}}
+
+/* ===== Header ===== */
+header.top{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .4s,box-shadow .4s}
+header.top.scrolled{background:rgba(251,247,243,.86);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand img{width:44px;height:44px;object-fit:contain}
+.brand b{font-family:var(--en);font-style:italic;font-weight:600;font-size:21px;color:var(--plum);line-height:1}
+.brand small{display:block;font-size:10px;color:var(--taupe);letter-spacing:.14em;font-family:var(--en)}
+#gnav{display:flex;gap:22px;font-size:13px}
+#gnav a{text-decoration:none;color:var(--mauve-d);position:relative}
+#gnav a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+#gnav a:hover::after{transform:scaleX(1)}
+#gnav .nav-cta{background:var(--mauve-d);color:#fff;padding:4px 16px;border-radius:999px}
+#gnav .nav-cta::after{display:none}
+#menuBtn{display:none;width:44px;height:44px;border:0;background:var(--glass);border-radius:50%;position:relative}
+#menuBtn span{position:absolute;left:13px;right:13px;height:1.5px;background:var(--plum);transition:.3s}
+#menuBtn span:nth-child(1){top:17px}#menuBtn span:nth-child(2){top:26px}
+body.nav-open #menuBtn span:nth-child(1){top:21.5px;transform:rotate(45deg)}
+body.nav-open #menuBtn span:nth-child(2){top:21.5px;transform:rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{padding:96px 0 40px;background:radial-gradient(80% 60% at 85% 20%,#f1e3dd 0%,transparent 70%),radial-gradient(60% 50% at 0% 90%,#efe5d6 0%,transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hello{font-family:var(--en);font-style:italic;font-size:clamp(54px,15vw,92px);line-height:1;color:var(--mauve);margin:0}
+.hero h2{font-weight:500;font-size:clamp(22px,5.6vw,34px);line-height:1.6;margin:10px 0 14px;color:var(--plum)}
+.hero p.msg{color:var(--taupe);font-size:14px;margin:0 0 22px}
+.today{display:inline-flex;align-items:center;gap:10px;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 10px;font-size:13px;margin-bottom:20px;backdrop-filter:blur(6px)}
+.today .dot{width:10px;height:10px;border-radius:50%;background:#8cae8f;box-shadow:0 0 0 4px rgba(140,174,143,.2)}
+.today.off .dot{background:#c98a8a;box-shadow:0 0 0 4px rgba(201,138,138,.2)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 24px;border-radius:999px;text-decoration:none;font-size:14px;border:1px solid var(--mauve-d);transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(122,90,98,.2)}
+.btn.fill{background:linear-gradient(135deg,var(--mauve-d),#94707a);color:#fff;border-color:transparent}
+.btn.ghost{background:rgba(255,255,255,.6);color:var(--mauve-d)}
+.btn.gold{background:linear-gradient(135deg,#b8945a,#dcc08a);color:#fff;border-color:transparent}
+.hero-facts{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.hero-facts li{font-size:12px;padding:4px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--mauve-d)}
+.tips{position:relative;height:440px}
+.tip{position:absolute;border-radius:var(--r-nail);overflow:hidden;box-shadow:0 18px 40px rgba(74,52,57,.18);border:5px solid #fff}
+.tip img{width:100%;height:100%;object-fit:cover}
+.tip::after{content:"";position:absolute;top:-30%;left:-90%;width:40%;height:160%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-18deg);animation:shine 6s ease-in-out infinite;animation-delay:var(--sd,0s)}
+.t1{width:44%;height:76%;left:2%;top:12%;--sd:.2s}
+.t2{width:40%;height:68%;left:32%;top:0;z-index:2;--sd:1.4s}
+.t3{width:36%;height:58%;right:0;top:30%;--sd:2.6s}
+@keyframes shine{0%,62%{left:-90%}82%,100%{left:150%}}
+.float-spark{position:absolute;width:18px;height:18px;background:var(--gold);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:fl 3.2s ease-in-out infinite;opacity:.8}
+@keyframes fl{0%,100%{transform:scale(.6) rotate(0);opacity:.3}50%{transform:scale(1) rotate(45deg);opacity:.95}}
+
+/* ===== Pillars ===== */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pillar{background:#fff;border-radius:28px;padding:16px 16px 22px;border:1px solid var(--line);text-decoration:none;transition:transform .35s,box-shadow .35s}
+.pillar:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(122,90,98,.14)}
+.pillar .ph{aspect-ratio:4/3;border-radius:20px;overflow:hidden;margin-bottom:14px;background:var(--shell)}
+.pillar .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.pillar:hover .ph img{transform:scale(1.05)}
+.pillar h3{margin:0;font-weight:500;color:var(--plum);font-size:18px}
+.pillar h3 .en{display:block;color:var(--gold);font-size:15px}
+.pillar p{margin:6px 0 0;font-size:13px;color:var(--taupe)}
+
+/* ===== Calendar ===== */
+.cal-sec{background:linear-gradient(180deg,var(--pearl),var(--shell))}
+.cal-box{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start}
+.cal-card{background:#fff;border-radius:26px;padding:20px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(122,90,98,.08)}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.cal-head h3{margin:0;font-family:var(--en);font-style:italic;font-weight:500;font-size:26px;color:var(--plum)}
+.mbtns{display:flex;gap:6px;background:var(--shell);padding:4px;border-radius:999px}
+.mbtns button{border:0;background:transparent;padding:6px 14px;border-radius:999px;font-size:13px;color:var(--mauve-d)}
+.mbtns button.on{background:#fff;box-shadow:0 2px 8px rgba(122,90,98,.15)}
+.grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.grid7 .wd{text-align:center;font-size:11px;color:var(--taupe);font-family:var(--en);letter-spacing:.05em}
+.grid7 .wd.sun{color:#b56b6b}.grid7 .wd.sat{color:#6b7fb5}
+.day{min-height:58px;border-radius:12px;border:1px solid var(--line);background:var(--pearl);padding:4px 2px;text-align:center;font-size:13px;line-height:1.25;transition:transform .2s,background .2s;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.day:hover{transform:translateY(-2px)}
+.day b{font-weight:500}
+.day small{font-size:9.5px;color:var(--mauve-d);word-break:keep-all}
+.day.off{background:linear-gradient(160deg,#f3dede,#ead0d3);border-color:transparent}
+.day.off small{color:#a24f5a;font-weight:700}
+.day.blank{visibility:hidden}
+.day.today{outline:2px solid var(--gold);outline-offset:1px}
+.day.sel{background:#fff;box-shadow:0 0 0 2px var(--mauve) inset}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--taupe);margin-top:12px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:5px;vertical-align:-2px;background:var(--c)}
+.daynote{margin-top:12px;padding:10px 14px;border-radius:14px;background:var(--shell);font-size:13px;min-height:44px}
+.hours{background:#fff;border-radius:26px;padding:22px;border:1px solid var(--line)}
+.hours dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:14px}
+.hours dt{color:var(--gold);font-family:var(--en);font-style:italic;font-size:15px}
+.hours dd{margin:0}
+.notes{margin:14px 0 0;padding:0;list-style:none;font-size:12.5px;color:var(--taupe)}
+.notes li{padding-left:1.1em;text-indent:-1.1em;margin-bottom:4px}
+.notes li::before{content:"※"}
+.calthumbs{display:flex;gap:10px;margin-top:14px}
+.calthumbs button{border:1px solid var(--line);background:#fff;border-radius:14px;padding:4px;width:84px}
+.calthumbs button img{border-radius:10px;aspect-ratio:1;object-fit:cover}
+.calthumbs button span{display:block;font-size:10.5px;color:var(--taupe)}
+
+/* ===== Menu tabs ===== */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px;margin-bottom:22px;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 20px;font-size:14px;color:var(--mauve-d);transition:.3s}
+.tabs button.on{background:var(--plum);color:#fff;border-color:var(--plum)}
+.panel{display:none}
+.panel.on{display:grid;grid-template-columns:1fr 300px;gap:28px;animation:pin .5s ease}
+@keyframes pin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.mgroup{background:#fff;border-radius:22px;border:1px solid var(--line);padding:18px 20px;margin-bottom:14px}
+.mgroup h3{margin:0 0 2px;font-size:16px;font-weight:700;color:var(--plum);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.mgroup h3 small{font-weight:400;color:var(--taupe);font-size:12px}
+.mgroup h3::before{content:"";width:10px;height:14px;border-radius:var(--r-nail);background:linear-gradient(160deg,var(--gold-l),var(--mauve));flex:none;align-self:center}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.row:last-of-type{border-bottom:0}
+.row .p{font-family:var(--en);font-size:19px;font-weight:600;color:var(--mauve-d);white-space:nowrap}
+.mnote{font-size:12px;color:var(--taupe);margin:6px 0 0}
+.side-ph{border-radius:var(--r-nail);overflow:hidden;border:6px solid #fff;box-shadow:0 14px 30px rgba(74,52,57,.14);aspect-ratio:3/4;align-self:start;position:sticky;top:84px}
+.side-ph img{width:100%;height:100%;object-fit:cover}
+
+/* ===== Care ===== */
+.care-sec{background:linear-gradient(180deg,var(--shell),#f7efe8)}
+.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.checks{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.checks label{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:11px 14px;font-size:14px;cursor:pointer;transition:.25s}
+.checks label{position:relative}.checks input{position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.checks .bx{flex:none;width:22px;height:26px;border-radius:var(--r-nail);border:1.5px solid var(--mauve);position:relative;transition:.25s}
+.checks input:checked+.bx{background:linear-gradient(160deg,var(--gold-l),var(--mauve));border-color:transparent}
+.checks input:checked+.bx::after{content:"";position:absolute;left:7px;top:5px;width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.checks input:checked~span{color:var(--plum);font-weight:500}
+.checks label:has(input:checked){background:#fff8f3;border-color:rgba(198,164,103,.55)}
+.cresult{margin-top:12px;padding:14px 18px;border-radius:18px;background:var(--plum);color:#fff;font-size:14px;transition:.4s}
+.cresult b{color:var(--gold-l);font-size:20px;font-family:var(--en)}
+.care-text{background:#fff;border-radius:26px;padding:22px;border:1px solid var(--line)}
+.care-text p{margin:0 0 12px;font-size:14px}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.case{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.case button{border:0;padding:0;background:none;width:100%;display:block}
+.case img{width:100%;aspect-ratio:1;object-fit:cover}
+.case div{padding:12px 16px 16px;font-size:13px}
+.case b{color:var(--plum)}
+.course{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.ccard{border-radius:26px;padding:22px;background:linear-gradient(150deg,#fff,#f8efe9);border:1px solid rgba(198,164,103,.35);position:relative;overflow:hidden}
+.ccard::after{content:"";position:absolute;top:-40%;left:-60%;width:30%;height:180%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);transform:skewX(-18deg);transition:left 1s ease}
+.ccard:hover::after{left:140%}
+.ccard h3{margin:0 0 4px;font-size:17px;color:var(--plum)}
+.ccard .price{font-family:var(--en);font-size:38px;font-weight:600;color:var(--mauve-d);line-height:1.2}
+.ccard .price small{font-family:var(--jp);font-size:13px;font-weight:400;color:var(--taupe);margin-left:6px}
+.ccard ul{margin:8px 0 0;padding-left:1.2em;font-size:13px;color:var(--ink)}
+.badge{display:inline-block;font-size:11px;background:var(--gold);color:#fff;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px;counter-reset:f}
+.flow button{border:0;background:#fff;border-radius:22px;padding:8px;border:1px solid var(--line)}
+.flow img{border-radius:16px;aspect-ratio:1;object-fit:cover}
+.cards-row{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;margin-top:16px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.cards-row button{flex:none;width:170px;border:0;padding:0;background:#fff;border-radius:18px;overflow:hidden;scroll-snap-align:start;border:1px solid var(--line)}
+.cards-row img{aspect-ratio:1;object-fit:cover}
+.subh{font-size:17px;color:var(--plum);margin:40px 0 4px;font-weight:700}
+.arrival{margin-top:18px;background:#fff;border-radius:18px;padding:14px 18px;font-size:13px;border-left:4px solid var(--gold)}
+
+/* ===== Gallery ===== */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:13px;color:var(--mauve-d);transition:.3s}
+.filters button.on{background:linear-gradient(135deg,#b8945a,#dcc08a);color:#fff;border-color:transparent}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal button{border:0;padding:0;background:var(--shell);border-radius:20px;overflow:hidden;position:relative;aspect-ratio:1;transition:opacity .4s,transform .4s}
+.gal button:nth-child(5n+1){border-radius:var(--r-nail)}
+.gal button img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.gal button:hover img{transform:scale(1.06)}
+.gal button span{position:absolute;left:8px;bottom:8px;font-size:11px;background:rgba(255,255,255,.85);border-radius:999px;padding:1px 10px;color:var(--mauve-d)}
+.gal button.hide{display:none}
+.gal button.pop{animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.sns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+/* ===== Kids ===== */
+.kids-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.kids-text{background:#fff;border-radius:28px;padding:24px;border:1px solid var(--line);font-size:14px}
+.kids-text p{margin:0 0 10px}
+.kids-ph{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kids-ph button{border:0;padding:0;border-radius:18px;overflow:hidden;aspect-ratio:1;background:var(--shell)}
+.kids-ph button:first-child{grid-column:span 2;grid-row:span 2;border-radius:var(--r-nail)}
+.kids-ph img{width:100%;height:100%;object-fit:cover}
+
+/* ===== Goods ===== */
+.goods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.good{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;font-size:13px}
+.good b{display:block;color:var(--plum);font-size:14px}
+.good .p{font-family:var(--en);font-size:19px;color:var(--mauve-d);font-weight:600}
+.good em{font-style:normal;color:var(--gold);font-size:11px;letter-spacing:.1em}
+
+/* ===== Access ===== */
+.acc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.info{margin:0;background:#fff;border-radius:26px;border:1px solid var(--line);overflow:hidden}
+.info div{display:grid;grid-template-columns:7.5em 1fr;border-bottom:1px solid var(--line);font-size:14px}
+.info div:last-child{border-bottom:0}
+.info dt{background:var(--shell);padding:11px 14px;color:var(--mauve-d);font-size:13px}
+.info dd{margin:0;padding:11px 14px;min-width:0;overflow-wrap:anywhere}
+.acc-ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.acc-ph button{border:0;padding:0;border-radius:20px;overflow:hidden;aspect-ratio:1;background:var(--shell)}
+.acc-ph img{width:100%;height:100%;object-fit:cover}
+
+/* ===== Reserve ===== */
+.res-sec{background:linear-gradient(180deg,#f7efe8,var(--blush))}
+.ways{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+.way{background:#fff;border-radius:22px;padding:18px 16px;border:1px solid var(--line);text-decoration:none;text-align:center;transition:.3s;min-width:0}
+.way:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(122,90,98,.14)}
+.way .ic{width:42px;height:48px;margin:0 auto 8px;border-radius:var(--r-nail);background:linear-gradient(160deg,var(--gold-l),var(--mauve));display:grid;place-items:center;color:#fff;font-size:18px}
+.way b{display:block;color:var(--plum);font-size:15px}
+.way small{display:block;color:var(--taupe);font-size:12px;overflow-wrap:anywhere}
+.need{background:#fff;border-radius:22px;padding:18px 20px;border:1px solid var(--line);font-size:13.5px;margin-bottom:28px}
+.need ul{margin:6px 0 0;padding-left:1.2em;columns:2;column-gap:28px}
+form#rform{background:rgba(255,255,255,.8);backdrop-filter:blur(8px);border-radius:28px;padding:24px;border:1px solid rgba(255,255,255,.9);box-shadow:0 20px 40px rgba(122,90,98,.12);display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label,.field .lb{font-size:13px;color:var(--mauve-d);font-weight:500}
+.field .req{font-size:10px;background:var(--mauve-d);color:#fff;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.field input,.field select,.field textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid rgba(122,90,98,.28);border-radius:14px;padding:11px 14px;min-height:48px;transition:border .2s,box-shadow .2s}
+.field input[type="date"]{display:block;line-height:1.3;text-align:left}
+.field input[type="date"]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--mauve-d) 50%),linear-gradient(135deg,var(--mauve-d) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(198,164,103,.2)}
+.field.bad input,.field.bad select,.field.bad .seg{border-color:#c46a6a;box-shadow:0 0 0 3px rgba(196,106,106,.15)}
+.field .err{display:none;font-size:12px;color:#b14f4f}
+.field.bad .err{display:block}
+.seg{display:flex;gap:6px;border:1px solid transparent;border-radius:16px;flex-wrap:wrap}
+.seg label{flex:1 1 auto;min-width:0}
+.seg label{position:relative}.seg input,.field .seg input{position:absolute;left:0;top:0;width:1px!important;height:1px!important;min-height:0!important;padding:0;border:0;opacity:0;pointer-events:none}
+.seg span{display:block;text-align:center;border:1px solid rgba(122,90,98,.28);border-radius:999px;padding:10px 12px;background:#fff;font-size:13px;cursor:pointer;transition:.25s;white-space:nowrap}
+.seg input:checked+span{background:var(--plum);color:#fff;border-color:var(--plum)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:13px}
+.chk input{width:20px;height:20px;min-height:0;flex:none;margin-top:3px;accent-color:var(--mauve-d);-webkit-appearance:auto;appearance:auto}
+.submit{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:8px}
+.submit .btn{min-width:240px;font-size:15px}
+.submit small{font-size:12px;color:var(--taupe);text-align:center}
+#done{display:none;grid-column:1/-1;text-align:center;padding:20px 10px}
+#done.show{display:block;animation:pin .6s ease}
+#done .ok{width:64px;height:74px;margin:0 auto 10px;border-radius:var(--r-nail);background:linear-gradient(160deg,var(--gold-l),var(--mauve));display:grid;place-items:center;color:#fff;font-size:28px;position:relative;overflow:hidden}
+#done h3{margin:0 0 6px;color:var(--plum)}
+#doneList{text-align:left;display:inline-block;margin:10px auto;padding:12px 18px 12px 34px;background:#fff;border-radius:16px;font-size:13px;max-width:100%}
+form#rform.sent .field,form#rform.sent .submit{display:none}
+
+/* ===== Footer / Bbar / LB ===== */
+footer{background:var(--plum);color:#efe3de;padding:44px 0 110px;font-size:13px}
+footer .fl{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start}
+footer .fbrand{font-family:var(--en);font-style:italic;font-size:28px;color:#fff;line-height:1.2}
+footer small.demo{display:block;margin-top:26px;color:#c9b6b4;font-size:11px}
+#bbar{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:45;display:none;grid-template-columns:1fr 1fr 1.2fr;gap:6px;background:rgba(74,52,57,.92);backdrop-filter:blur(10px);border-radius:22px;padding:6px;transform:translateY(130%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#bbar.show{transform:none}
+#bbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;font-size:11px;padding:7px 2px;border-radius:16px;line-height:1.3}
+#bbar a b{font-size:13px}
+#bbar a.main{background:linear-gradient(135deg,#b8945a,#dcc08a)}
+#lb{position:fixed;inset:0;z-index:90;background:rgba(43,30,34,.92);display:flex;align-items:center;justify-content:center;flex-direction:column;opacity:0;visibility:hidden;transition:.35s;padding:56px 12px 70px}
+#lb.show{opacity:1;visibility:visible}
+#lb img{max-width:min(92vw,900px);max-height:calc(100vh - 170px);border-radius:18px;object-fit:contain;transition:transform .35s,opacity .35s;touch-action:pan-y}
+#lb p{color:#f3e7e3;font-size:13px;margin:12px 0 0;text-align:center}
+#lb button{position:absolute;z-index:3;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:50%;width:46px;height:46px;font-size:20px}
+#lb .x{top:12px;right:12px}
+#lb .pv{left:10px;top:50%;transform:translateY(-50%)}
+#lb .nx{right:10px;top:50%;transform:translateY(-50%)}
+#lb .cnt{position:absolute;top:22px;left:20px;color:#d9c7c2;font-size:12px;font-family:var(--en);letter-spacing:.1em}
+
+/* ===== Responsive ===== */
+.sp{display:none}
+@media (max-width:900px){
+  .sp{display:inline}
+  #gnav{position:fixed;inset:0;background:rgba(251,247,243,.97);backdrop-filter:blur(10px);flex-direction:column;align-items:center;justify-content:center;gap:22px;font-size:17px;opacity:0;visibility:hidden;transition:.35s;z-index:-1}
+  body.nav-open #gnav{opacity:1;visibility:visible}
+  #menuBtn{display:block}
+  .hero-grid,.cal-box,.check-grid,.kids-grid,.acc-grid{grid-template-columns:1fr}
+  .tips{height:auto;aspect-ratio:1/0.95;order:-1}
+  .panel.on{grid-template-columns:1fr}
+  .side-ph{position:relative;top:0;max-width:260px;margin:0 auto;order:-1;aspect-ratio:4/3;border-radius:28px}
+  .pillars{grid-template-columns:1fr;gap:14px}
+  .pillar{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;padding:12px}
+  .pillar .ph{margin:0;aspect-ratio:1;border-radius:var(--r-nail)}
+  .cases{grid-template-columns:1fr;gap:12px}
+  .case{display:grid;grid-template-columns:120px 1fr}
+  .case img{height:100%}
+  .course{grid-template-columns:1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .ways{grid-template-columns:1fr 1fr}
+  form#rform{grid-template-columns:1fr;padding:18px}
+  .need ul{columns:1}
+  #bbar{display:grid}
+  section{padding:62px 0}
+}
+@media (max-width:380px){
+  .wrap{width:calc(100% - 28px)}
+  .day{min-height:52px}
+  .day small{font-size:8.5px}
+  .grid7{gap:3px}
+  .cal-card{padding:14px 10px}
+  .info div{grid-template-columns:6.4em 1fr}
+  .hero h2{font-size:21px}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+<meta property="og:title" content="nail salon Ramp" />
+<meta property="og:description" content="香川県丸亀市飯野町にあるネイルサロン。ハンド・フットのジェルネイルや自爪育成コースを提供し、キッズスペースも完備しています。" />
+<meta property="og:url" content="https://vowful-flame-48n4.here.now/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://here.now/og/vowful-flame-48n4.jpg" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta name="twitter:image" content="https://here.now/og/vowful-flame-48n4.jpg" />
+<meta name="twitter:card" content="summary_large_image" /></head>
+<body class="lock">
+
+<div id="intro" role="dialog" aria-label="オープニング">
+  <button id="skip" type="button">SKIP</button>
+  <div class="stage" aria-hidden="true">
+    <div class="chip c1"><i></i></div><div class="chip c2"><i></i></div><div class="chip c3"><i></i></div><div class="chip c4"><i></i></div><div class="chip c5"><i></i></div>
+    <div class="bottle"><div class="cap"></div><div class="body"></div></div>
+    <span class="spark" style="left:30px;top:40px;--d:2.0s;--s:16px"></span>
+    <span class="spark" style="left:250px;top:30px;--d:2.15s;--s:18px"></span>
+    <span class="spark" style="left:146px;top:4px;--d:2.3s;--s:12px"></span>
+    <span class="spark" style="left:58px;top:150px;--d:2.4s;--s:10px"></span>
+    <span class="spark" style="left:232px;top:146px;--d:2.25s;--s:12px"></span>
+    <span class="spark" style="left:200px;top:210px;--d:2.5s;--s:9px"></span>
+  </div>
+  <div class="intro-txt">
+    <span class="tag">nail art &amp; nail care</span>
+    <h1>nail salon Ramp</h1>
+    <span class="sub">香川県丸亀市飯野町のネイルサロン</span>
+  </div>
+</div>
+
+<header class="top" id="hdr">
+  <div class="wrap hbar">
+    <a class="brand" href="#top"><img src="img/logo-ramp.png" alt="nail salon Ramp ロゴ"><span><b>Ramp</b><small>nail art &amp; nail care</small></span></a>
+    <nav id="gnav">
+      <a href="#calendar">定休日</a><a href="#menu">メニュー・料金</a><a href="#care">自爪育成</a><a href="#gallery">ギャラリー</a><a href="#kids">キッズスペース</a><a href="#access">店舗情報</a><a href="#reserve" class="nav-cta">ご予約</a>
+    </nav>
+    <button id="menuBtn" type="button" aria-label="メニュー"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="hello">hello,</p>
+      <h2>この場所でネイルをしようと<br>選んでくださった<br class="sp">お客様のために。</h2>
+      <p class="msg">少しでも良い時間を過ごしていただけますように――<br>丸亀市飯野町の小さなネイルサロン「nail salon Ramp」です。</p>
+      <div class="today" id="today"><span class="dot"></span><span id="todayTxt">営業時間 9:00〜18:00（予約優先）</span></div>
+      <div class="hero-cta"><a class="btn fill" href="#reserve">ご予約・ご相談</a><a class="btn ghost" href="#menu">メニュー・料金</a></div>
+      <ul class="hero-facts"><li>ハンド・フットジェル</li><li>自爪育成ケア</li><li>キッズスペースあり</li><li>駐車場あり</li><li>キャッシュレス可</li></ul>
+    </div>
+    <div class="tips reveal" aria-hidden="false">
+      <div class="tip t1"><img src="img/hand-2.jpg" alt="ハンドジェルのデザイン"></div>
+      <div class="tip t2"><img src="img/hand-1.jpg" alt="ワンカラーのハンドジェル"></div>
+      <div class="tip t3"><img src="img/foot-1.jpg" alt="フットジェルのデザイン"></div>
+      <span class="float-spark" style="left:28%;top:4%"></span>
+      <span class="float-spark" style="right:6%;top:18%;animation-delay:1s;width:12px;height:12px"></span>
+      <span class="float-spark" style="left:6%;bottom:6%;animation-delay:2s;width:14px;height:14px"></span>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:30px">
+  <div class="wrap">
+    <p class="kicker reveal">our salon</p>
+    <h2 class="ttl reveal">nail art &amp; nail care</h2>
+    <p class="lead reveal">ジェルネイルで指先を彩るアートと、本来の綺麗な爪へ導くケア。お子様連れでも過ごしやすいサロンです。</p>
+    <div class="pillars">
+      <a class="pillar reveal" href="#menu"><div class="ph"><img src="img/hand-chip.jpg" alt="オーダーチップ"></div><div><h3><span class="en">nail art</span>ハンド・フットのジェル</h3><p>ソフトジェル・ハードジェル・フットジェル、オーダーチップやピールオフジェルも。</p></div></a>
+      <a class="pillar reveal" href="#care"><div class="ph"><img src="img/care-beforeafter.jpg" alt="ケアの施術前後"></div><div><h3><span class="en">nail care</span>最強のネイルケアコース</h3><p>深爪・噛み爪・二枚爪など、お悩みの爪をケアのみで本来の綺麗な爪に。</p></div></a>
+      <a class="pillar reveal" href="#kids"><div class="ph"><img src="img/kids-tent.jpg" alt="キッズスペースのテント"></div><div><h3><span class="en">kids space</span>キッズスペース</h3><p>施術スペースから見える、秘密基地みたいなテントがあります。</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="cal-sec" id="calendar">
+  <div class="wrap">
+    <p class="kicker reveal">calendar</p>
+    <h2 class="ttl reveal">定休日・営業カレンダー</h2>
+    <p class="lead reveal">2026年12月・2027年1月の定休日と閉店時間です。日付をタップすると詳細が表示されます。</p>
+    <div class="cal-box">
+      <div class="cal-card reveal">
+        <div class="cal-head"><h3 id="calTitle">December 2026</h3><div class="mbtns" id="mbtns"><button type="button" data-m="2026-12" class="on">12月</button><button type="button" data-m="2027-01">1月</button></div></div>
+        <div class="grid7" id="calGrid"></div>
+        <div class="legend"><span style="--c:linear-gradient(160deg,#f3dede,#ead0d3)">定休日</span><span style="--c:var(--pearl);border:0">営業日（閉店時間）</span><span style="--c:var(--gold)">本日</span></div>
+        <div class="daynote" id="dayNote">日付をタップしてください。</div>
+      </div>
+      <div class="hours reveal">
+        <dl>
+          <dt>open</dt><dd>9:00〜18:00（閉店）<br><small style="color:var(--taupe)">日によって閉店時間が異なります。カレンダーをご確認ください。</small></dd>
+          <dt>holiday</dt><dd>12月：3・7・12・16・20・22・24・31日<br>1月：1〜6・11・16・19・24・26日</dd>
+          <dt>reserve</dt><dd>予約優先</dd>
+        </dl>
+        <ul class="notes">
+          <li>12月のカレンダーで時間記載のない日は18時まで営業しております。</li>
+          <li>12月30日は15時までの営業です。</li>
+          <li>お問い合わせいただいたら18時以降の受付可能な日もあります。</li>
+          <li>16時以降のご予約は+1,000円の時間外料金がかかります（16時以降のご予約でも18時までに施術が終わった方には料金はいただきません）。</li>
+        </ul>
+        <div class="calthumbs">
+          <button type="button" data-lb="img/cal-2026-12.jpg" data-cap="12月の定休日（公式カレンダー）"><img src="img/cal-2026-12.jpg" alt="12月の定休日カレンダー"><span>12月の原本</span></button>
+          <button type="button" data-lb="img/cal-2027-01.jpg" data-cap="1月の定休日（公式カレンダー）"><img src="img/cal-2027-01.jpg" alt="1月の定休日カレンダー"><span>1月の原本</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <p class="kicker reveal">menu &amp; price</p>
+    <h2 class="ttl reveal">メニュー・料金</h2>
+    <p class="lead reveal">タブを切り替えてご覧ください。</p>
+    <div class="tabs reveal" id="tabs" role="tablist">
+      <button type="button" data-k="hand" class="on">ハンド</button><button type="button" data-k="foot">フット</button><button type="button" data-k="care">ケア</button><button type="button" data-k="goods">物販</button>
+    </div>
+    <div class="panel on" data-p="hand">
+      <div>
+        <div class="mgroup"><h3>ソフトジェル<small>〔自爪の長さで行います〕</small></h3>
+          <div class="row"><span>クリア</span><span class="p">¥4,000</span></div>
+          <div class="row"><span>カラー or ラメ</span><span class="p">¥5,800</span></div>
+          <div class="row"><span>セパレート、ななめ、バルーン等</span><span class="p">¥6,300</span></div>
+          <div class="row"><span>フレンチ、マーブル等</span><span class="p">¥7,000</span></div>
+          <p class="mnote">※当店の付け替えの方は除去代無料。</p></div>
+        <div class="mgroup"><h3>ハードジェル<small>〔人工的に長さを出します〕</small></h3>
+          <div class="row"><span>クリア</span><span class="p">¥7,000</span></div>
+          <div class="row"><span>カラー or ラメ</span><span class="p">¥8,800</span></div>
+          <div class="row"><span>セパレート、ななめ、バルーン等</span><span class="p">¥9,300</span></div>
+          <div class="row"><span>フレンチ、マーブル等</span><span class="p">¥10,000</span></div></div>
+        <div class="mgroup"><h3>ジェル除去</h3>
+          <div class="row"><span>ソフトジェル除去</span><span class="p">¥2,500</span></div>
+          <div class="row"><span>ハードジェル除去</span><span class="p">¥3,500</span></div>
+          <div class="row"><span>スカルプ除去</span><span class="p">¥4,500</span></div></div>
+        <div class="mgroup"><h3>オーダーチップ</h3>
+          <div class="row"><span>オーダーチップ（サイズ合わせ＋1色付き＋ジェル仕上げ）</span><span class="p">¥5,800</span></div>
+          <p class="mnote">※アートの量によって値段が変動します　※作成に1週間から10日ほどいただきます</p></div>
+        <div class="mgroup"><h3>ピールオフジェル<small>（3日〜1週間くらいのもちです）</small></h3>
+          <div class="row"><span>ピールオフジェル</span><span class="p">¥2,900</span></div>
+          <p class="mnote">※ご自身で剥がしていただけるジェルネイルです</p></div>
+      </div>
+      <div class="side-ph"><img src="img/hand-3.jpg" alt="ハンドジェルの施術"></div>
+    </div>
+    <div class="panel" data-p="foot">
+      <div>
+        <div class="mgroup"><h3>フットジェル<small>〔自爪の長さで行います〕</small></h3>
+          <div class="row"><span>クリア</span><span class="p">¥4,000</span></div>
+          <div class="row"><span>カラー or ラメ</span><span class="p">¥5,800</span></div>
+          <div class="row"><span>セパレート、ななめ、バルーン等</span><span class="p">¥6,300</span></div>
+          <div class="row"><span>フレンチ、マーブル等</span><span class="p">¥7,000</span></div>
+          <p class="mnote">※当店の付け替えの方は除去代無料。</p></div>
+        <div class="mgroup"><h3>ジェル除去</h3>
+          <div class="row"><span>ソフトジェル除去</span><span class="p">¥2,500</span></div>
+          <div class="row"><span>ハードジェル除去</span><span class="p">¥3,500</span></div>
+          <div class="row"><span>スカルプ除去</span><span class="p">¥4,500</span></div></div>
+        <div class="mgroup"><h3>フットコース</h3>
+          <div class="row"><span>フットバス＋形整え＋甘皮処理＋ピールオフジェル</span><span class="p">¥4,500</span></div></div>
+        <div class="mgroup"><h3>角質除去</h3>
+          <div class="row"><span>角質除去（FOOT角質ケア・20分）</span><span class="p">¥2,200</span></div></div>
+        <div class="mgroup"><h3>フットピールオフジェル<small>（3日〜1週間くらいのもちです）</small></h3>
+          <div class="row"><span>フットピールオフジェル</span><span class="p">¥2,200</span></div>
+          <p class="mnote">※ご自身で剥がしていただけるジェルネイルです</p></div>
+      </div>
+      <div class="side-ph"><img src="img/foot-bath.jpg" alt="フットバス"></div>
+    </div>
+    <div class="panel" data-p="care">
+      <div>
+        <div class="mgroup"><h3>最強のネイルケア 1回お試しコース</h3>
+          <div class="row"><span>施術1回</span><span class="p">¥6,500</span></div>
+          <p class="mnote">“最強ネイルケアコース”を一回お試しできます。そのままコースをされる場合はお試し料金分を引かせていただきます。※LINEクーポンがあるのでぜひご登録ください。</p></div>
+        <div class="mgroup"><h3>最強のネイルケア 3ヶ月コース</h3>
+          <div class="row"><span>施術合計10回</span><span class="p">¥67,200</span></div>
+          <p class="mnote">3ヶ月に8〜10回ほどご来店いただき“自爪育成”を行います。一括・都度払い（1回 ¥6,720）どちらでも。</p></div>
+        <div class="mgroup"><h3>ハンドケアコース</h3>
+          <div class="row"><span>形整え＋甘皮処理＋つやだし</span><span class="p">¥3,000</span></div>
+          <p class="mnote">甘皮、ささくれなど綺麗にとりのぞきます。※地爪育成はできません。<br>※ケアコース＋マニキュアのセットでカラーリング 通常¥1,650→+¥1,000で塗れます。</p></div>
+        <div class="mgroup"><h3>パラフィンパック</h3>
+          <div class="row"><span>ロウのパックで保湿を行います</span><span class="p">¥1,000</span></div></div>
+      </div>
+      <div class="side-ph"><img src="img/care-paraffin.jpg" alt="パラフィンパック"></div>
+    </div>
+    <div class="panel" data-p="goods">
+      <div>
+        <div class="goods">
+          <div class="good"><em>nail oil</em><b>moment【moon】</b>ゼラニウムの香り。momentのシリーズの中でも一番人気、しっとりしたテクスチャー<div class="p">¥2,970</div></div>
+          <div class="good"><em>nail oil</em><b>SPARITUAL</b>アップルをベースにシトラスとジンジャーの甘く爽やかな香り<div class="p">¥2,300</div></div>
+          <div class="good"><em>nail oil</em><b>SHAREYDVA &amp;neuf.</b>石鹸のような優しい香り、さっぱりとした使い心地<div class="p">¥2,120</div></div>
+          <div class="good"><em>nail oil</em><b>KOKOIST ホワイトティー</b>スウィートアーモンドオイルをベースにホホバオイル・ココナッツオイルを配合。staff No.1の香り<div class="p">10ml ¥1,980 ／ 30ml ¥3,980</div></div>
+          <div class="good"><em>hand cream</em><b>noiro</b>トワイライトシトラス（夕暮れの香り）／レディブーケ（フルーティフローラルの香り）<div class="p">各 ¥1,380</div></div>
+          <div class="good"><em>hand cream</em><b>EORA ハンドジェルクリーム</b>SC（白）：潤うのにべたつかない美容液発想／スピキュール（グレー）：天然の微細針 CICAスピキュール配合<div class="p">各 ¥990</div></div>
+        </div>
+        <p class="mnote">※公式サイト掲載の物販案内より。</p>
+      </div>
+      <div class="side-ph"><button type="button" data-lb="img/shop-items.jpg" data-cap="物販のご案内" style="border:0;padding:0;width:100%;height:100%;background:none"><img src="img/shop-items.jpg" alt="物販のご案内" style="width:100%;height:100%;object-fit:cover"></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="care-sec" id="care">
+  <div class="wrap">
+    <p class="kicker reveal">nail care</p>
+    <h2 class="ttl reveal">自爪育成「最強のネイルケアコース」</h2>
+    <p class="lead reveal">コンプレックスのあるお爪、痛んだお爪の形をきれいにし、健康で丈夫な爪に育成するケアです。</p>
+    <div class="check-grid">
+      <div class="reveal">
+        <p style="margin:0 0 10px;font-weight:500;color:var(--plum)">こんなお悩みありませんか？（タップでチェック）</p>
+        <ul class="checks" id="checks">
+          <li><label><input type="checkbox"><i class="bx"></i><span>爪に自信がない</span></label></li>
+          <li><label><input type="checkbox"><i class="bx"></i><span>爪のピンクの部分を伸ばしたい</span></label></li>
+          <li><label><input type="checkbox"><i class="bx"></i><span>爪の形にコンプレックスがある</span></label></li>
+          <li><label><input type="checkbox"><i class="bx"></i><span>爪が薄い、折れやすい</span></label></li>
+          <li><label><input type="checkbox"><i class="bx"></i><span>人前で爪を見せるのが恥ずかしい</span></label></li>
+          <li><label><input type="checkbox"><i class="bx"></i><span>噛み爪、二枚爪、深爪、むしり爪に悩んでいる</span></label></li>
+          <li><label><input type="checkbox"><i class="bx"></i><span>ジェルで爪が痛んでペラペラ</span></label></li>
+          <li><label><input type="checkbox"><i class="bx"></i><span>仕事などでジェルやマニキュアはできないけど爪を綺麗にしたい</span></label></li>
+          <li><label><input type="checkbox"><i class="bx"></i><span>本気で爪を綺麗にしたい</span></label></li>
+        </ul>
+        <div class="cresult" id="cresult">当てはまる項目をチェックしてみてください。</div>
+      </div>
+      <div class="care-text reveal">
+        <p>当サロンでは、欠ける爪、割れる爪、小さい爪、貝爪など、コンプレックスでお悩みの爪を『お手入れ』する『最強のネイルケアコース』をしています。爪のケアのみで本来の綺麗な爪にしていきます。</p>
+        <p>『噛み爪』『二枚爪』『深爪』でお悩みの方もご相談ください。“最強のネイルケアコース”では爪のお手入れに加え、乾燥から爪を保護し潤いのある指先へと導きます。</p>
+        <p>サロンでのケアと共に、ご自宅で“ホームケア”をしていただきます。サロンに来られない間にもホームケアを続けて頂くことで、綺麗なお爪を保つことが出来ます。</p>
+        <p style="margin:0;font-size:13px;color:var(--taupe)">ジェルなどは使わずネイルケアのみで育成していきます。お仕事でネイルがダメな方でも大丈夫です。</p>
+      </div>
+    </div>
+
+    <h3 class="subh reveal">施術例</h3>
+    <p class="lead reveal" style="margin-bottom:0">※効果については個人差があります</p>
+    <div class="cases">
+      <div class="case reveal"><button type="button" data-lb="img/care-case40.jpg" data-cap="40代女性・長年の深爪"><img src="img/care-case40.jpg" alt="施術例 40代女性"></button><div><b>40代女性</b><br>お悩み：長年の深爪<br>3か月の間に10回来店／一回60分程度</div></div>
+      <div class="case reveal"><button type="button" data-lb="img/care-case30.jpg" data-cap="30代女性・深爪、ピンクの部分を増やしたい"><img src="img/care-case30.jpg" alt="施術例 30代女性"></button><div><b>30代女性</b><br>お悩み：深爪、ピンクの部分を増やしたい<br>3か月の間に10回来店／一回60分程度</div></div>
+      <div class="case reveal"><button type="button" data-lb="img/care-case20.jpg" data-cap="20代女性・爪の形"><img src="img/care-case20.jpg" alt="施術例 20代女性"></button><div><b>20代女性</b><br>お悩み：爪の形<br>3か月の間に10回来店／一回60分程度</div></div>
+    </div>
+
+    <div class="course">
+      <div class="ccard reveal"><span class="badge">まずはお試し</span><h3>最強のネイルケア 1回お試しコース</h3><div class="price">¥6,500<small>施術1回</small></div><ul><li>LINEの友達登録でお得なクーポンが届きます</li><li>コースご契約の方はお試し料金をコース料金から引かせていただきます</li></ul></div>
+      <div class="ccard reveal"><span class="badge">3ヶ月で自爪育成</span><h3>最強のネイルケア 3ヶ月コース</h3><div class="price">¥67,200<small>全8〜10回</small></div><ul><li>ホームケア用品なども全て含まれています</li><li>最初の1ヶ月程度は週に1回、その後は10日〜2週間に1回</li><li>所要時間：初回90分（カウンセリング有り）、2回目以降60分</li><li>お支払いは一括・都度払い（1回 ¥6,720）どちらでも</li></ul></div>
+    </div>
+
+    <h3 class="subh reveal">ご予約、当日の流れ</h3>
+    <div class="flow">
+      <button type="button" class="reveal" data-lb="img/flow-1.jpg" data-cap="①カウンセリング"><img src="img/flow-1.jpg" alt="①カウンセリング"></button>
+      <button type="button" class="reveal" data-lb="img/flow-2.jpg" data-cap="②地爪育成のためのケア"><img src="img/flow-2.jpg" alt="②地爪育成のためのケア"></button>
+      <button type="button" class="reveal" data-lb="img/flow-3.jpg" data-cap="③ホームケアについて"><img src="img/flow-3.jpg" alt="③ホームケアについて"></button>
+    </div>
+    <div class="arrival reveal">丸亀市飯野町の回天パチンコさんの隣にあります。道に迷われた場合はお気軽にお問合せ下さい。ご予約10分以上遅れる場合は施術できなくなる場合がございます。電話にてご連絡下さい（0877-22-0612）。</div>
+    <h3 class="subh reveal">コースのご案内（タップで拡大）</h3>
+    <div class="cards-row reveal">
+      <button type="button" data-lb="img/course-trial.jpg" data-cap="地爪育成 最強のネイルケアコース お試し体験"><img src="img/course-trial.jpg" alt="お試し体験"></button>
+      <button type="button" data-lb="img/course-about.jpg" data-cap="“地爪の育成”とは？"><img src="img/course-about.jpg" alt="地爪の育成とは"></button>
+      <button type="button" data-lb="img/course-term.jpg" data-cap="どのくらい通えばいいの？"><img src="img/course-term.jpg" alt="通う期間"></button>
+      <button type="button" data-lb="img/course-price.jpg" data-cap="価格はどのくらい？"><img src="img/course-price.jpg" alt="価格"></button>
+      <button type="button" data-lb="img/course-request.jpg" data-cap="地爪育成するにあたってのお願い"><img src="img/course-request.jpg" alt="お願い"></button>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <p class="kicker reveal">gallery</p>
+    <h2 class="ttl reveal">ギャラリー</h2>
+    <p class="lead reveal">カテゴリを切り替えて、タップで拡大（スワイプで次の写真）。</p>
+    <div class="filters reveal" id="filters">
+      <button type="button" data-c="all" class="on">すべて</button><button type="button" data-c="hand">ハンド</button><button type="button" data-c="foot">フット</button><button type="button" data-c="care">ケア</button><button type="button" data-c="salon">サロン</button>
+    </div>
+    <div class="gal reveal" id="gal">
+      <button type="button" data-c="hand" data-lb="img/hand-2.jpg" data-cap="ハンドジェル"><img src="img/hand-2.jpg" alt="ハンドジェル" loading="lazy"><span>hand</span></button>
+      <button type="button" data-c="hand" data-lb="img/hand-1.jpg" data-cap="ハンドジェル"><img src="img/hand-1.jpg" alt="ハンドジェル" loading="lazy"><span>hand</span></button>
+      <button type="button" data-c="hand" data-lb="img/hand-chip.jpg" data-cap="オーダーチップ"><img src="img/hand-chip.jpg" alt="オーダーチップ" loading="lazy"><span>hand</span></button>
+      <button type="button" data-c="hand" data-lb="img/hand-3.jpg" data-cap="ハンドジェルの施術"><img src="img/hand-3.jpg" alt="ハンドジェルの施術" loading="lazy"><span>hand</span></button>
+      <button type="button" data-c="hand" data-lb="img/hand-peel.jpg" data-cap="ピールオフジェル"><img src="img/hand-peel.jpg" alt="ピールオフジェル" loading="lazy"><span>hand</span></button>
+      <button type="button" data-c="foot" data-lb="img/foot-1.jpg" data-cap="フットジェル"><img src="img/foot-1.jpg" alt="フットジェル" loading="lazy"><span>foot</span></button>
+      <button type="button" data-c="foot" data-lb="img/foot-2.jpg" data-cap="フット"><img src="img/foot-2.jpg" alt="フット" loading="lazy"><span>foot</span></button>
+      <button type="button" data-c="foot" data-lb="img/foot-bath.jpg" data-cap="フットバス"><img src="img/foot-bath.jpg" alt="フットバス" loading="lazy"><span>foot</span></button>
+      <button type="button" data-c="foot" data-lb="img/foot-kakushitsu.jpg" data-cap="FOOT角質ケア ¥2,200（20分）"><img src="img/foot-kakushitsu.jpg" alt="フット角質ケア" loading="lazy"><span>foot</span></button>
+      <button type="button" data-c="care" data-lb="img/care-beforeafter.jpg" data-cap="ハンドケア before / after"><img src="img/care-beforeafter.jpg" alt="ケア before after" loading="lazy"><span>care</span></button>
+      <button type="button" data-c="care" data-lb="img/care-intro.jpg" data-cap="“地爪育成”して自分本来の爪に"><img src="img/care-intro.jpg" alt="地爪育成" loading="lazy"><span>care</span></button>
+      <button type="button" data-c="care" data-lb="img/care-oil.jpg" data-cap="ネイルケア"><img src="img/care-oil.jpg" alt="ネイルケア" loading="lazy"><span>care</span></button>
+      <button type="button" data-c="care" data-lb="img/care-dropper.jpg" data-cap="ご自宅で簡単にしていただけるホームケア用品"><img src="img/care-dropper.jpg" alt="ホームケア" loading="lazy"><span>care</span></button>
+      <button type="button" data-c="care" data-lb="img/care-paraffin.jpg" data-cap="パラフィンパック ¥1,000"><img src="img/care-paraffin.jpg" alt="パラフィンパック" loading="lazy"><span>care</span></button>
+      <button type="button" data-c="care" data-lb="img/tile-care.jpg" data-cap="自爪育成ケアコース"><img src="img/tile-care.jpg" alt="ケアコース" loading="lazy"><span>care</span></button>
+      <button type="button" data-c="salon" data-lb="img/shop-interior.jpg" data-cap="店内"><img src="img/shop-interior.jpg" alt="店内" loading="lazy"><span>salon</span></button>
+      <button type="button" data-c="salon" data-lb="img/shop-counter.jpg" data-cap="店内のディスプレイ"><img src="img/shop-counter.jpg" alt="店内ディスプレイ" loading="lazy"><span>salon</span></button>
+      <button type="button" data-c="salon" data-lb="img/shop-plate.jpg" data-cap="エントランス"><img src="img/shop-plate.jpg" alt="エントランス" loading="lazy"><span>salon</span></button>
+      <button type="button" data-c="salon" data-lb="img/shop-lamp.jpg" data-cap="入口のランプ"><img src="img/shop-lamp.jpg" alt="入口のランプ" loading="lazy"><span>salon</span></button>
+      <button type="button" data-c="salon" data-lb="img/shop-sign.jpg" data-cap="看板"><img src="img/shop-sign.jpg" alt="看板" loading="lazy"><span>salon</span></button>
+    </div>
+    <div class="sns reveal">
+      <a class="btn ghost" href="https://www.instagram.com/nailsalonramp/" target="_blank" rel="noopener">Instagram（nail art）</a>
+      <a class="btn ghost" href="https://www.instagram.com/nailcare_ramp/" target="_blank" rel="noopener">Instagram（nail care）</a>
+      <a class="btn ghost" href="https://nailbook.jp/nail-salon/10512/" target="_blank" rel="noopener">Nailbook</a>
+    </div>
+  </div>
+</section>
+
+<section class="care-sec" id="kids">
+  <div class="wrap kids-grid">
+    <div>
+      <p class="kicker reveal">kids space</p>
+      <h2 class="ttl reveal">キッズスペース</h2>
+      <div class="kids-text reveal">
+        <p>小さなお子様連れのお客さまでも、施術スペースから見えるキッズスペースがあります！</p>
+        <p>子どもが大好きな秘密基地みたいなテントに、好きなものを持ち込んで遊んでください。大きなボードにシールを貼ったりお絵かき、塗り絵もあります。</p>
+        <p>YouTubeも、映画やアニメが見れるAmazonのプライムビデオも、Disney＋も見れるので長時間かかる施術にも！</p>
+        <p style="margin:0">もちろんベビーカーやお膝の上にお子様がいても大丈夫です。赤ちゃんでしたらベビーベッドのご用意も可能です。飲食可能なのでお子様の好きなものをご持参ください。</p>
+      </div>
+    </div>
+    <div class="kids-ph reveal">
+      <button type="button" data-lb="img/kids-tent.jpg" data-cap="秘密基地みたいなテント"><img src="img/kids-tent.jpg" alt="キッズスペースのテント" loading="lazy"></button>
+      <button type="button" data-lb="img/kids-inside.jpg" data-cap="テントの中"><img src="img/kids-inside.jpg" alt="テントの中" loading="lazy"></button>
+      <button type="button" data-lb="img/kids-toys.jpg" data-cap="おもちゃ"><img src="img/kids-toys.jpg" alt="おもちゃ" loading="lazy"></button>
+      <button type="button" data-lb="img/kids-board.jpg" data-cap="シールやお絵かきのボード"><img src="img/kids-board.jpg" alt="ボード" loading="lazy"></button>
+      <button type="button" data-lb="img/kids-video.jpg" data-cap="YouTube・プライムビデオ・Disney＋"><img src="img/kids-video.jpg" alt="動画" loading="lazy"></button>
+      <button type="button" data-lb="img/kids-bed.jpg" data-cap="ベビーベッド"><img src="img/kids-bed.jpg" alt="ベビーベッド" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="wrap">
+    <p class="kicker reveal">salon info</p>
+    <h2 class="ttl reveal">店舗紹介・アクセス</h2>
+    <p class="lead reveal">丸亀市飯野町、回天パチンコさんの隣にあります。</p>
+    <div class="acc-grid">
+      <dl class="info reveal">
+        <div><dt>店舗名</dt><dd>nail salon Ramp</dd></div>
+        <div><dt>住所</dt><dd>〒763-0084<br>香川県丸亀市飯野町東二甲1381-20</dd></div>
+        <div><dt>電話/FAX</dt><dd><a href="tel:0877220612">0877-22-0612</a></dd></div>
+        <div><dt>メール</dt><dd><a href="mailto:nailsalon_ramp@yahoo.co.jp">nailsalon_ramp@yahoo.co.jp</a></dd></div>
+        <div><dt>営業時間</dt><dd>AM9:00〜PM18:00〔閉店〕<br><small>※お問い合わせいただいたら18時以降の受付可能な日もあります。<br>※16時以降のご予約は+1,000円の時間外料金がかかります。</small></dd></div>
+        <div><dt>定休日</dt><dd><a href="#calendar">定休日カレンダーをご覧ください</a></dd></div>
+        <div><dt>座席数</dt><dd>2席</dd></div>
+        <div><dt>駐車場</dt><dd>あり</dd></div>
+        <div><dt>禁煙/喫煙</dt><dd>完全禁煙</dd></div>
+        <div><dt>予約</dt><dd>予約優先</dd></div>
+        <div><dt>個室</dt><dd>なし</dd></div>
+        <div><dt>お支払い</dt><dd>クレジットカード、QR決済、電子マネー利用可 <button type="button" data-lb="img/payment.jpg" data-cap="ご利用いただける決済" style="border:0;background:none;color:var(--mauve-d);text-decoration:underline;padding:0;font-size:13px">対応ブランドを見る</button></dd></div>
+      </dl>
+      <div>
+        <div class="acc-ph reveal">
+          <button type="button" data-lb="img/shop-sign.jpg" data-cap="看板"><img src="img/shop-sign.jpg" alt="看板" loading="lazy"></button>
+          <button type="button" data-lb="img/shop-lamp.jpg" data-cap="入口のランプ"><img src="img/shop-lamp.jpg" alt="入口のランプ" loading="lazy"></button>
+          <button type="button" data-lb="img/shop-interior.jpg" data-cap="店内"><img src="img/shop-interior.jpg" alt="店内" loading="lazy"></button>
+          <button type="button" data-lb="img/shop-work.jpg" data-cap="施術の様子"><img src="img/shop-work.jpg" alt="施術の様子" loading="lazy"></button>
+        </div>
+        <div class="hero-cta reveal" style="margin-top:16px"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%A6%99%E5%B7%9D%E7%9C%8C%E4%B8%B8%E4%BA%80%E5%B8%82%E9%A3%AF%E9%87%8E%E7%94%BA%E6%9D%B1%E4%BA%8C%E7%94%B21381-20" target="_blank" rel="noopener">Googleマップで見る</a><a class="btn ghost" href="tel:0877220612">電話する</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="res-sec" id="reserve">
+  <div class="wrap">
+    <p class="kicker reveal">reservation</p>
+    <h2 class="ttl reveal">ご予約・お問い合わせ</h2>
+    <p class="lead reveal">ご予約でも、ご相談でも、お気軽にご連絡ください。</p>
+    <div class="ways">
+      <a class="way reveal" href="https://reserva.be/ramp" target="_blank" rel="noopener"><div class="ic">✦</div><b>予約サイト</b><small>直接連絡をとらずに予約できます</small></a>
+      <a class="way reveal" href="https://lin.ee/2UBsUL2" target="_blank" rel="noopener"><div class="ic">✉</div><b>LINE</b><small>友だち登録でクーポンも</small></a>
+      <a class="way reveal" href="mailto:nailsalon_ramp@yahoo.co.jp"><div class="ic">@</div><b>メール</b><small>nailsalon_ramp@yahoo.co.jp</small></a>
+      <a class="way reveal" href="tel:0877220612"><div class="ic">☏</div><b>お電話</b><small>0877-22-0612</small></a>
+    </div>
+    <div class="need reveal"><b style="color:var(--plum)">LINE・メールでのご予約の際は、以下をお送りください</b>
+      <ul><li>お名前</li><li>電話番号</li><li>ご希望のメニュー（マニキュア、ジェルetc.）</li><li>自爪 or 長さだし</li><li>今のお爪に何かついているか</li><li>ご希望の日時（第3希望くらいまで）</li></ul>
+      <p class="mnote">返信は1日以内です。定休日や長期休みの場合は休みに応じてになります。お急ぎの場合はお電話でお願いします。当日キャンセル等はお電話ください。</p>
+    </div>
+    <form id="rform" class="reveal" novalidate>
+      <div class="field"><label for="fname">お名前<span class="req">必須</span></label><input id="fname" type="text" autocomplete="name" placeholder="例）山田 花子"><span class="err">お名前をご入力ください</span></div>
+      <div class="field"><label for="ftel">電話番号<span class="req">必須</span></label><input id="ftel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）090-0000-0000"><span class="err">電話番号をご入力ください</span></div>
+      <div class="field"><label for="fmenu">ご希望のメニュー<span class="req">必須</span></label><select id="fmenu"><option value="">選択してください</option><option>ハンド ソフトジェル</option><option>ハンド ハードジェル</option><option>フットジェル</option><option>フットコース</option><option>角質除去</option><option>ピールオフジェル</option><option>オーダーチップ</option><option>最強のネイルケア 1回お試しコース</option><option>最強のネイルケア 3ヶ月コース</option><option>ハンドケアコース</option><option>ジェル除去のみ</option><option>相談したい</option></select><span class="err">メニューを選択してください</span></div>
+      <div class="field"><span class="lb">自爪 or 長さだし<span class="req">必須</span></span><div class="seg" id="flen"><label><input type="radio" name="len" value="自爪"><span>自爪</span></label><label><input type="radio" name="len" value="長さだし"><span>長さだし</span></label><label><input type="radio" name="len" value="未定・相談"><span>相談したい</span></label></div><span class="err">いずれかを選択してください</span></div>
+      <div class="field"><label for="fnow">今のお爪に何かついているか</label><select id="fnow"><option value="">選択してください</option><option>何もついていない</option><option>当店のジェルがついている</option><option>他店のジェル・スカルプがついている</option><option>マニキュアがついている</option></select></div>
+      <div class="field"><label for="fdate">第1希望日<span class="req">必須</span></label><input id="fdate" type="date"><span class="err">ご希望日を選択してください（定休日を除く）</span></div>
+      <div class="field"><label for="ftime">第1希望の時間</label><select id="ftime"><option value="">選択してください</option><option>9:00</option><option>9:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00以降（時間外料金+1,000円）</option></select></div>
+      <div class="field"><label for="falt">第2・第3希望</label><input id="falt" type="text" placeholder="例）12/18 午前、12/21 13時以降"></div>
+      <div class="field full"><label for="fmsg">ご相談・ご要望</label><textarea id="fmsg" rows="3" placeholder="爪のお悩みやデザインのご希望など"></textarea></div>
+      <div class="field full"><label class="chk"><input type="checkbox" id="fkids"><span>キッズスペースを利用予定（お子様連れ）</span></label></div>
+      <div class="submit"><button class="btn fill" type="submit">内容を確認して送信（デモ）</button><small>※このフォームは見本サイト用のデモです。実際には送信されません。</small></div>
+      <div id="done"><div class="ok">✓</div><h3>ご予約リクエストを受け付けました（デモ）</h3><p style="margin:0;font-size:13px;color:var(--taupe)">見本サイトのため、実際の送信は行われていません。</p><ul id="doneList"></ul><div><button type="button" class="btn ghost" id="again">入力に戻る</button></div></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fl">
+      <div><div class="fbrand">nail salon Ramp</div><div class="en" style="color:var(--gold-l)">nail art &amp; nail care</div></div>
+      <div>〒763-0084 香川県丸亀市飯野町東二甲1381-20<br>TEL/FAX 0877-22-0612<br>nailsalon_ramp@yahoo.co.jp<br>営業時間 9:00〜18:00（閉店）／予約優先</div>
+    </div>
+    <small class="demo">※本ページはホームページリニューアルのご提案用見本です。掲載情報・写真は公式サイト掲載内容に基づいています。</small>
+  </div>
+</footer>
+
+<nav id="bbar" aria-label="クイックアクセス">
+  <a href="tel:0877220612"><b>☏</b>電話</a>
+  <a href="#calendar"><b>✦</b>定休日</a>
+  <a href="#reserve" class="main"><b>ご予約</b>LINE・WEB</a>
+</nav>
+
+<div id="lb" aria-hidden="true">
+  <span class="cnt" id="lbCnt"></span>
+  <button type="button" class="x" aria-label="閉じる">×</button>
+  <button type="button" class="pv" aria-label="前へ">‹</button>
+  <img src="img/hand-1.jpg" alt="拡大画像">
+  <p></p>
+  <button type="button" class="nx" aria-label="次へ">›</button>
+</div>
+
+<script>
+(function(){
+  var intro=document.getElementById('intro'), body=document.body, done=false;
+  function endIntro(){ if(done) return; done=true; intro.classList.add('gone'); body.classList.remove('lock'); setTimeout(function(){intro.style.display='none';},600); }
+  var tm=setTimeout(endIntro,3200);
+  intro.addEventListener('click',function(){clearTimeout(tm);endIntro();});
+  document.addEventListener('keydown',function(e){ if(!done && (e.key==='Escape'||e.key==='Enter'||e.key===' ')){ e.preventDefault(); clearTimeout(tm); endIntro(); } });
+
+  var hdr=document.getElementById('hdr'), bbar=document.getElementById('bbar');
+  function onScroll(){ var y=window.scrollY; hdr.classList.toggle('scrolled',y>20); bbar.classList.toggle('show',y>500); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  document.getElementById('menuBtn').addEventListener('click',function(){ body.classList.toggle('nav-open'); });
+  document.querySelectorAll('#gnav a').forEach(function(a){ a.addEventListener('click',function(){ body.classList.remove('nav-open'); }); });
+
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* calendar */
+  var CAL={
+    '2026-12':{off:[3,7,12,16,20,22,24,31],t:{1:'17時閉店',2:'14時閉店',4:'17時閉店',5:'16時半閉店',8:'17時閉店',9:'14時閉店',10:'16時閉店',11:'17時閉店',14:'17時半閉店',15:'17時閉店',17:'16時閉店',18:'17時閉店',19:'16時半閉店',21:'17時半閉店',23:'14時閉店',25:'17時閉店',26:'16時半閉店',28:'16時半閉店',30:'15時まで営業'},def:'18時まで営業',title:'December 2026'},
+    '2027-01':{off:[1,2,3,4,5,6,11,16,19,24,26],t:{7:'16時閉店',8:'17時閉店',9:'15時閉店',12:'17時閉店',13:'14時閉店',14:'16時閉店',15:'17時閉店',18:'17時半閉店',20:'14時閉店',21:'16時閉店',22:'17時閉店',23:'16時半閉店',25:'17時半閉店',27:'14時閉店',28:'16時閉店',29:'17時閉店',30:'16時半閉店'},def:'時間記載なし',title:'January 2027'}
+  };
+  var WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var now=new Date(Date.now()+9*3600e3); var tY=now.getUTCFullYear(), tM=now.getUTCMonth()+1, tD=now.getUTCDate();
+  var grid=document.getElementById('calGrid'), note=document.getElementById('dayNote');
+  function info(key,d){ var c=CAL[key]; if(c.off.indexOf(d)>=0) return {off:true,txt:'定休日'}; return {off:false,txt:c.t[d]||c.def}; }
+  function render(key){
+    var c=CAL[key], y=+key.slice(0,4), m=+key.slice(5);
+    document.getElementById('calTitle').textContent=c.title;
+    var h=''; WD.forEach(function(w,i){ h+='<div class="wd'+(i===0?' sun':i===6?' sat':'')+'">'+w+'</div>'; });
+    var first=new Date(Date.UTC(y,m-1,1)).getUTCDay(), days=new Date(Date.UTC(y,m,0)).getUTCDate();
+    for(var i=0;i<first;i++) h+='<div class="day blank"></div>';
+    for(var d=1;d<=days;d++){ var f=info(key,d); var isT=(y===tY&&m===tM&&d===tD);
+      h+='<button type="button" class="day'+(f.off?' off':'')+(isT?' today':'')+'" data-d="'+d+'"><b>'+d+'</b><small>'+(f.off?'定休日':f.txt.replace('閉店','').replace('まで営業','まで').replace('時間記載なし','—'))+'</small></button>'; }
+    grid.innerHTML=h; grid.dataset.key=key;
+    note.textContent='日付をタップしてください。';
+  }
+  grid.addEventListener('click',function(e){ var b=e.target.closest('.day'); if(!b||b.classList.contains('blank')) return;
+    grid.querySelectorAll('.sel').forEach(function(x){x.classList.remove('sel')}); b.classList.add('sel');
+    var key=grid.dataset.key, d=+b.dataset.d, f=info(key,d), m=+key.slice(5);
+    var w='日月火水木金土'[new Date(Date.UTC(+key.slice(0,4),m-1,d)).getUTCDay()];
+    note.innerHTML='<b>'+m+'月'+d+'日（'+w+'）</b>：'+(f.off?'定休日です。':(f.txt==='時間記載なし'?'公式カレンダーに時間の記載はありません（通常の営業時間は9:00〜18:00）。':f.txt+'です。'));
+  });
+  document.getElementById('mbtns').addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
+    this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)}); render(b.dataset.m); });
+  var startKey=(tY===2027&&tM===1)?'2027-01':'2026-12'; render(startKey);
+  if(startKey==='2027-01'){ document.querySelectorAll('#mbtns button').forEach(function(x){x.classList.toggle('on',x.dataset.m==='2027-01')}); }
+  var tk=tY+'-'+(tM<10?'0':'')+tM;
+  if(CAL[tk]){ var f=info(tk,tD); var el=document.getElementById('today');
+    document.getElementById('todayTxt').textContent='本日（'+tM+'/'+tD+'）は'+(f.off?'定休日です':(f.txt==='時間記載なし'?'9:00〜18:00の営業予定です':f.txt.replace('閉店','閉店')+'（9:00〜）'));
+    if(f.off) el.classList.add('off'); }
+
+  /* tabs */
+  var tabs=document.getElementById('tabs');
+  tabs.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
+    tabs.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.dataset.p===b.dataset.k)}); });
+
+  /* checklist */
+  var cr=document.getElementById('cresult');
+  document.getElementById('checks').addEventListener('change',function(){ var n=this.querySelectorAll('input:checked').length;
+    cr.innerHTML= n? '<b>'+n+'</b> 項目が当てはまりました。どれかひとつでも当てはまる方は、ぜひご相談ください♡' : '当てはまる項目をチェックしてみてください。'; });
+
+  /* gallery filter */
+  var gal=document.getElementById('gal');
+  document.getElementById('filters').addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
+    this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+    gal.querySelectorAll('button').forEach(function(it){ var show=b.dataset.c==='all'||it.dataset.c===b.dataset.c; it.classList.toggle('hide',!show); if(show){it.classList.remove('pop'); void it.offsetWidth; it.classList.add('pop');} }); });
+
+  /* lightbox */
+  var lb=document.getElementById('lb'), lbImg=lb.querySelector('img'), lbCap=lb.querySelector('p'), lbCnt=document.getElementById('lbCnt'), list=[], idx=0;
+  function groupOf(el){ var g=el.closest('#gal'); if(g) return [].slice.call(g.querySelectorAll('button[data-lb]:not(.hide)'));
+    var p=el.parentElement.closest('.kids-ph,.cards-row,.flow,.cases,.acc-ph,.calthumbs'); if(p) return [].slice.call(p.querySelectorAll('[data-lb]')); return [el]; }
+  function show(i){ idx=(i+list.length)%list.length; var el=list[idx]; lbImg.style.opacity=0;
+    setTimeout(function(){ lbImg.src=el.dataset.lb; lbImg.alt=el.dataset.cap||''; lbCap.textContent=el.dataset.cap||''; lbCnt.textContent=(idx+1)+' / '+list.length; lbImg.style.opacity=1; },120);
+    lb.querySelector('.pv').style.display=lb.querySelector('.nx').style.display=list.length>1?'':'none'; }
+  document.addEventListener('click',function(e){ var t=e.target.closest('[data-lb]'); if(!t) return; list=groupOf(t); show(list.indexOf(t)); lb.classList.add('show'); lb.setAttribute('aria-hidden','false'); body.classList.add('lock'); });
+  function close(){ lb.classList.remove('show'); lb.setAttribute('aria-hidden','true'); if(done) body.classList.remove('lock'); }
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.querySelector('.pv').addEventListener('click',function(){show(idx-1)});
+  lb.querySelector('.nx').addEventListener('click',function(){show(idx+1)});
+  lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+  document.addEventListener('keydown',function(e){ if(!lb.classList.contains('show')) return; if(e.key==='Escape') close(); if(e.key==='ArrowRight') show(idx+1); if(e.key==='ArrowLeft') show(idx-1); });
+  var sx=null; lb.addEventListener('touchstart',function(e){ sx=e.touches[0].clientX; },{passive:true});
+  lb.addEventListener('touchend',function(e){ if(sx===null) return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>45) show(idx+(dx<0?1:-1)); sx=null; });
+
+  /* form */
+  var form=document.getElementById('rform');
+  var fdate=document.getElementById('fdate'); var td=new Date(Date.now()+9*3600e3); fdate.min=td.toISOString().slice(0,10);
+  function setBad(id,bad){ var f=(document.getElementById(id)).closest('.field'); f.classList.toggle('bad',bad); return !bad; }
+  function closedDay(v){ if(!v) return false; var k=v.slice(0,7), d=+v.slice(8); return CAL[k]&&CAL[k].off.indexOf(d)>=0; }
+  form.addEventListener('submit',function(e){ e.preventDefault();
+    var ok=true;
+    ok=setBad('fname',!document.getElementById('fname').value.trim())&&ok;
+    ok=setBad('ftel',!/^[0-9０-９\-－ ]{10,14}$/.test(document.getElementById('ftel').value.trim()))&&ok;
+    ok=setBad('fmenu',!document.getElementById('fmenu').value)&&ok;
+    ok=setBad('flen',!form.querySelector('input[name=len]:checked'))&&ok;
+    ok=setBad('fdate',!fdate.value||closedDay(fdate.value))&&ok;
+    if(!ok){ var b=form.querySelector('.field.bad'); if(b) b.scrollIntoView({behavior:'smooth',block:'center'}); return; }
+    var items=[['お名前',document.getElementById('fname').value],['電話番号',document.getElementById('ftel').value],['メニュー',document.getElementById('fmenu').value],['自爪 or 長さだし',form.querySelector('input[name=len]:checked').value],['今のお爪',document.getElementById('fnow').value||'未選択'],['第1希望',fdate.value+' '+(document.getElementById('ftime').value||'')],['第2・第3希望',document.getElementById('falt').value||'—'],['キッズスペース',document.getElementById('fkids').checked?'利用予定':'—']];
+    var ul=document.getElementById('doneList'); ul.innerHTML='';
+    items.forEach(function(it){ var li=document.createElement('li'); li.textContent=it[0]+'：'+it[1]; ul.appendChild(li); });
+    form.classList.add('sent'); document.getElementById('done').classList.add('show'); form.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  form.addEventListener('input',function(e){ var f=e.target.closest('.field'); if(f) f.classList.remove('bad'); });
+  form.addEventListener('change',function(e){ var f=e.target.closest('.field'); if(f) f.classList.remove('bad'); });
+  document.getElementById('again').addEventListener('click',function(){ form.classList.remove('sent'); document.getElementById('done').classList.remove('show'); });
+})();
+</script>
+</body>
+</html>
