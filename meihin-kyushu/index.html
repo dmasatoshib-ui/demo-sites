@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>銘品九州｜九州・沖縄こだわりの特産品をお取り寄せ（リニューアル見本）</title>
+<meta name="description" content="九州・沖縄各県のこだわりの特産品が集まりました。銘品九州は、こだわりの九州・沖縄ブランドとして、各地の特産品をお取り寄せ頂けます。">
+<meta name="theme-color" content="#1f3a7a">
+<link rel="icon" href="data:,">
+<style>
+:root{--ai:#1f3a7a;--ai2:#2f5fae;--ai3:#c9d6ee;--haku:#f8f7f2;--haku2:#eeece3;--yuzu:#f3c432;--yuzu2:#fbe9a6;--shu:#cf4426;--ink:#1b2233;--mute:#5b6478;--line:#d9dde6;
+--mincho:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","Noto Serif CJK JP",serif;--sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--haku);line-height:1.8;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:var(--ai)}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sometsuke{background-color:var(--haku);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28' viewBox='0 0 56 28'%3E%3Cg fill='none' stroke='%231f3a7a' stroke-opacity='.07' stroke-width='1.2'%3E%3Cpath d='M0 28a28 28 0 0 1 56 0M8 28a20 20 0 0 1 40 0M16 28a12 12 0 0 1 24 0M-28 14a28 28 0 0 1 56 0M28 14a28 28 0 0 1 56 0'/%3E%3C/g%3E%3C/svg%3E")}
+/* ===== intro ===== */
+#intro{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3vh,28px);padding:56px 20px 30px;transition:opacity .45s ease,visibility .45s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#intro .stage{position:relative;width:min(92vw,600px);display:flex;flex-direction:column;align-items:center;gap:12px;flex:none}
+#intro .stage svg{width:min(80vw,36vh,320px);height:auto;aspect-ratio:1/1;display:block;overflow:hidden}
+.ip{display:grid;grid-template-columns:repeat(4,clamp(48px,15vw,64px));gap:8px 12px}
+@media (min-width:700px){.ip{grid-template-columns:repeat(8,64px)}}
+.ipc{position:relative;width:100%;aspect-ratio:1/1;opacity:0;transform:scale(.4) translateY(12px);transition:opacity .3s,transform .4s cubic-bezier(.2,1.5,.4,1)}
+.ipc .c{width:100%;height:100%;border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--ai),0 4px 10px rgba(31,58,122,.18)}
+.ipc img{width:100%;height:100%;object-fit:cover}
+.ipc b{position:absolute;right:-3px;bottom:-3px;width:18px;height:18px;border-radius:4px;background:var(--shu);color:#fff;font-family:var(--mincho);font-size:10px;display:grid;place-items:center}
+.ipc.on{opacity:1;transform:none}
+.i-shape{fill:#fff;stroke:var(--ai);stroke-width:2.2;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.1s .15s ease forwards}
+.i-oki{fill:#fff;stroke:var(--ai);stroke-width:1.6;opacity:0;animation:fadein .4s .9s forwards}
+.i-box{fill:none;stroke:var(--ai);stroke-width:1;stroke-dasharray:4 4;opacity:0;animation:fadein .4s .8s forwards}
+.i-route{fill:none;stroke:var(--shu);stroke-width:1.4;stroke-dasharray:3 4;opacity:0}
+.i-dot circle.glow{fill:var(--yuzu);opacity:0;transform-box:fill-box;transform-origin:center}
+.i-dot circle.core{fill:#fff;stroke:var(--ai);stroke-width:1.6}
+.i-dot text{font-family:var(--mincho);font-size:13px;font-weight:700;fill:var(--ai);text-anchor:middle;dominant-baseline:central}
+.i-dot{opacity:.25}
+.i-dot.on{opacity:1;transition:opacity .25s}
+.i-dot.on circle.glow{animation:glow 1.2s ease-out forwards}
+.i-dot.on circle.core{fill:var(--yuzu2)}
+.i-seal{opacity:0;transform-box:fill-box;transform-origin:center}
+.i-seal.on{animation:stamp .45s cubic-bezier(.2,1.6,.4,1) forwards}
+.i-noshi{opacity:0;transform-box:fill-box;transform-origin:left center;transform:scaleX(0)}
+.i-noshi.on{animation:noshi .5s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+@keyframes glow{0%{opacity:.85;transform:scale(.6)}100%{opacity:.35;transform:scale(1.25)}}
+@keyframes stamp{0%{opacity:0;transform:scale(1.3) rotate(-12deg)}100%{opacity:1;transform:scale(1) rotate(-6deg)}}
+@keyframes noshi{to{opacity:1;transform:scaleX(1)}}
+.intro-txt{text-align:center;max-width:92vw;flex:none}
+.intro-txt .tag{display:inline-block;font-size:clamp(11px,3.2vw,14px);letter-spacing:.14em;color:var(--ai);padding:3px 12px;border-top:1px solid var(--ai);border-bottom:1px solid var(--ai);opacity:0;transform:translateY(6px);transition:all .5s}
+.intro-txt h1{font-family:var(--mincho);font-size:clamp(36px,11vw,58px);letter-spacing:.18em;margin:12px 0 6px;padding-left:.18em;color:var(--ai);line-height:1.2}
+.intro-txt h1 span{display:inline-block;opacity:0;transform:translateY(14px);transition:opacity .45s,transform .45s}
+.intro-txt .sub{font-size:clamp(12px,3.5vw,15px);color:var(--mute);margin:0;opacity:0;transition:opacity .5s}
+#intro.t1 .tag{opacity:1;transform:none}
+#intro.t2 h1 span{opacity:1;transform:none}
+#intro.t3 .sub{opacity:1}
+#skip{position:absolute;top:max(12px,env(safe-area-inset-top));right:14px;background:#fff;border:1px solid var(--ai);color:var(--ai);border-radius:999px;padding:5px 14px;font-size:12px;letter-spacing:.08em}
+/* ===== header ===== */
+header.top{position:sticky;top:0;z-index:40;background:rgba(248,247,242,.94);backdrop-filter:blur(8px);border-bottom:2px solid var(--ai)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ai)}
+.seal{display:inline-grid;place-items:center;width:36px;height:36px;background:var(--shu);color:#fff;font-family:var(--mincho);font-weight:700;font-size:20px;border-radius:5px;transform:rotate(-4deg);flex:none}
+.logo b{font-family:var(--mincho);font-size:21px;letter-spacing:.12em;display:block;line-height:1.1}
+.logo small{font-size:10px;letter-spacing:.06em;color:var(--mute);display:block}
+#gnav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px}
+#gnav a{display:block;padding:8px 10px;text-decoration:none;color:var(--ink);font-size:14px;border-radius:6px}
+#gnav a:hover{background:var(--ai3)}
+#menuBtn{display:none;background:none;border:1px solid var(--ai);border-radius:8px;width:44px;height:40px;position:relative}
+#menuBtn i{position:absolute;left:11px;right:11px;height:2px;background:var(--ai);transition:.3s}
+#menuBtn i:nth-child(1){top:13px}#menuBtn i:nth-child(2){top:19px}#menuBtn i:nth-child(3){top:25px}
+body.nav-open #menuBtn i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+body.nav-open #menuBtn i:nth-child(2){opacity:0}
+body.nav-open #menuBtn i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:900px){
+ #menuBtn{display:block}
+ #gnav{position:fixed;top:64px;left:0;right:0;background:var(--haku);border-bottom:2px solid var(--ai);transform:translateY(-120%);visibility:hidden;transition:transform .35s ease,visibility .35s;max-height:calc(100vh - 64px);overflow:auto;z-index:39}
+ body.nav-open #gnav{transform:none;visibility:visible}
+ #gnav ul{flex-direction:column;padding:8px 16px 16px}
+ #gnav a{padding:12px 8px;border-bottom:1px dashed var(--line);font-size:15px}
+}
+/* ===== hero ===== */
+.hero{position:relative;padding:40px 0 30px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:center}
+.hero .kicker{font-size:13px;letter-spacing:.18em;color:var(--shu);font-weight:700;margin:0}
+.hero h2{font-family:var(--mincho);font-size:clamp(25px,4.2vw,46px);line-height:1.45;margin:10px 0 14px;color:var(--ai);letter-spacing:.04em}
+.hero h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--yuzu2) 62%)}
+.hero p.lead{margin:0 0 20px;color:#333;font-size:15px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;border:2px solid var(--ai);transition:transform .2s,box-shadow .2s}
+.btn.pri{background:var(--ai);color:#fff}
+.btn.sec{background:#fff;color:var(--ai)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(31,58,122,.18)}
+.plate{position:relative;width:min(100%,460px);aspect-ratio:1/1;margin:0 auto;border-radius:50%;background:radial-gradient(circle,#fff 0 56%,var(--haku2) 57% 58%,#fff 59% 70%,var(--ai) 70.5% 72%,#fff 72.5% 100%);box-shadow:0 18px 40px rgba(31,58,122,.15),inset 0 0 0 6px #fff,inset 0 0 0 7px var(--ai3)}
+.plate .center{position:absolute;left:50%;top:50%;width:38%;aspect-ratio:1/1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;border:4px solid var(--yuzu);box-shadow:0 0 0 6px #fff}
+.plate .center img{width:100%;height:100%;object-fit:cover}
+.ring{position:absolute;inset:0;animation:spin 70s linear infinite}
+.ring .mame{position:absolute;width:21%;aspect-ratio:1/1;left:39.5%;top:39.5%;border-radius:50%;overflow:visible}
+.ring .mame .in{width:100%;height:100%;border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--ai),0 6px 14px rgba(0,0,0,.15);animation:spin 70s linear infinite reverse}
+.ring .mame img{width:100%;height:100%;object-fit:cover}
+.ring .mame .pf{position:absolute;right:-4px;bottom:-2px;background:var(--shu);color:#fff;font-family:var(--mincho);font-size:11px;font-weight:700;width:22px;height:22px;border-radius:4px;display:grid;place-items:center;animation:spin 70s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.plate .label{position:absolute;z-index:2;left:50%;bottom:-20px;transform:translateX(-50%);background:var(--ai);color:#fff;font-size:12px;letter-spacing:.1em;padding:4px 14px;border-radius:999px;white-space:nowrap}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:26px}.plate{width:min(92%,380px)}}
+/* notice ribbon */
+.ribbon{background:var(--ai);color:#fff;overflow:hidden;white-space:nowrap}
+.ribbon .track{display:inline-flex;gap:48px;padding:10px 0;animation:marq 36s linear infinite}
+.ribbon span{font-size:13px;letter-spacing:.04em}
+.ribbon b{color:var(--yuzu);margin-right:8px}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* sections */
+section.sec{padding:64px 0}
+.ttl{text-align:center;margin-bottom:30px}
+.ttl .en{font-size:11px;letter-spacing:.32em;color:var(--shu);font-weight:700}
+.ttl h2{font-family:var(--mincho);font-size:clamp(24px,5.6vw,34px);color:var(--ai);margin:6px 0 0;letter-spacing:.08em}
+.ttl p{color:var(--mute);margin:8px auto 0;max-width:640px;font-size:14px}
+.ttl h2::after{content:"";display:block;width:64px;height:8px;margin:12px auto 0;background:radial-gradient(circle at 4px 4px,var(--ai) 3px,transparent 3.5px) 0 0/16px 8px repeat-x}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+/* banpeiyu feature */
+.feat{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;background:#fff;border-radius:22px;padding:26px;box-shadow:0 10px 30px rgba(31,58,122,.08);position:relative;overflow:hidden}
+.feat::before{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:var(--yuzu2);opacity:.7}
+.feat > *{position:relative}
+.feat .ph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:8px}
+.feat .ph button{border:0;padding:0;background:none;border-radius:14px;overflow:hidden;position:relative}
+.feat .ph button:first-child{grid-row:1/3}
+.feat .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.feat .ph button:hover img{transform:scale(1.05)}
+.zoom{position:absolute;right:6px;bottom:6px;background:rgba(255,255,255,.92);color:var(--ai);font-size:11px;padding:2px 8px;border-radius:999px}
+.date{display:inline-block;background:var(--shu);color:#fff;font-size:12px;padding:3px 10px;border-radius:4px;letter-spacing:.06em}
+.feat h3{font-family:var(--mincho);font-size:clamp(22px,5vw,30px);color:var(--ai);margin:10px 0 6px}
+.feat .price{font-size:15px;margin:10px 0;padding:10px 14px;border-left:4px solid var(--yuzu);background:var(--haku)}
+.feat .price b{font-size:22px;color:var(--shu)}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.specs div{background:var(--haku);border-radius:10px;padding:10px 12px;font-size:13px}
+.specs div b{display:block;color:var(--ai);font-size:14px}
+.feat small{color:var(--mute);font-size:12px;display:block}
+@media (max-width:820px){.feat{grid-template-columns:1fr;padding:18px}}
+.cards-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 2px 12px;-webkit-overflow-scrolling:touch}
+.cards-row::-webkit-scrollbar{height:6px}.cards-row::-webkit-scrollbar-thumb{background:var(--ai3);border-radius:3px}
+.ncard{flex:0 0 min(78%,280px);scroll-snap-align:start;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.ncard button{border:0;padding:0;background:none}
+.ncard img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ncard .b{padding:12px 14px 14px}
+.ncard h4{margin:6px 0 4px;font-family:var(--mincho);color:var(--ai);font-size:17px}
+.ncard p{margin:0;font-size:13px;color:#444}
+.ncard .pr{margin-top:8px;font-weight:700;color:var(--shu);font-size:14px}
+.ncard .d{font-size:11px;color:var(--mute)}
+/* new year */
+.nenmatsu{background:var(--ai);color:#fff}
+.nenmatsu .ttl h2,.nenmatsu .ttl .en{color:#fff}.nenmatsu .ttl p{color:#d8e1f3}
+.nenmatsu .ttl h2::after{background-image:radial-gradient(circle at 4px 4px,var(--yuzu) 3px,transparent 3.5px)}
+.now{max-width:760px;margin:0 auto 22px;background:#fff;color:var(--ink);border-radius:14px;padding:14px 18px;display:flex;gap:12px;align-items:center}
+.now .dot{width:12px;height:12px;border-radius:50%;background:var(--yuzu);box-shadow:0 0 0 0 rgba(243,196,50,.7);animation:pulse 1.8s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(243,196,50,0)}100%{box-shadow:0 0 0 0 rgba(243,196,50,0)}}
+.now b{color:var(--ai)}
+.tl{list-style:none;margin:0 auto;padding:0;max-width:980px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+.tl li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:16px 14px;position:relative}
+.tl li.cur{background:#fff;color:var(--ink);border-color:var(--yuzu);box-shadow:0 0 0 3px var(--yuzu)}
+.tl li.cur .k{color:var(--shu)}
+.tl .k{font-size:12px;letter-spacing:.1em;color:var(--yuzu);font-weight:700}
+.tl .v{font-family:var(--mincho);font-size:20px;margin:4px 0;line-height:1.4}
+.tl p{margin:0;font-size:13px;opacity:.92}
+.tl li.stop{background:repeating-linear-gradient(-45deg,rgba(207,68,38,.35) 0 10px,rgba(207,68,38,.2) 10px 20px)}
+.tl li.stop.cur{background:#fff}
+.svc{max-width:980px;margin:20px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.svc div{background:rgba(255,255,255,.1);border-radius:14px;padding:14px 16px;font-size:13px}
+.svc h4{margin:0 0 6px;color:var(--yuzu);font-size:14px}
+.nenmatsu .note{max-width:980px;margin:14px auto 0;font-size:12px;opacity:.85}
+@media (max-width:820px){.tl{grid-template-columns:1fr}.svc{grid-template-columns:1fr}}
+/* products */
+.map-area{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;align-items:start}.map-area>*{min-width:0}
+.kmap{position:relative;width:100%;max-width:320px;margin:0 auto;aspect-ratio:1/1}
+.kmap svg{width:100%;height:100%}
+.kmap .pin{position:absolute;transform:translate(-50%,-50%);border:2px solid var(--ai);background:#fff;color:var(--ai);font-family:var(--mincho);font-weight:700;border-radius:999px;padding:3px 10px;font-size:13px;white-space:nowrap;transition:all .25s;box-shadow:0 3px 8px rgba(31,58,122,.15)}
+.kmap .pin.on{background:var(--ai);color:#fff;box-shadow:0 0 0 4px var(--yuzu)}
+.kmap .pin:hover{transform:translate(-50%,-50%) scale(1.08)}
+.modes{display:flex;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;width:max-content;max-width:100%;margin-bottom:12px}
+.modes button{border:0;background:none;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;color:var(--mute)}
+.modes button.on{background:var(--ai);color:#fff}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.tabs button{flex:none;border:1.5px solid var(--ai3);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px;color:var(--ai);transition:.2s}
+.tabs button.on{background:var(--yuzu);border-color:var(--yuzu);color:var(--ink);font-weight:700}
+.tabs button small{opacity:.7;margin-left:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-top:8px}
+.pcard{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;animation:pop .45s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+.pcard .imgb{border:0;padding:0;background:var(--haku2);position:relative;display:block;width:100%}
+.pcard img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pcard .pf{position:absolute;left:8px;top:8px;background:var(--shu);color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;font-weight:700}
+.pcard .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pcard h4{margin:0;font-family:var(--mincho);font-size:16px;color:var(--ai);line-height:1.45}
+.pcard .shop{font-size:12px;color:var(--mute)}
+.pcard .desc{font-size:12.5px;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:2px 0}
+.pcard .pr{margin-top:auto;font-size:13px;font-weight:700;color:var(--shu);border-top:1px dashed var(--line);padding-top:8px}
+.pcard .pr.per{color:var(--ai)}
+.more{display:block;margin:22px auto 0}
+.count{font-size:13px;color:var(--mute);margin:4px 0 0}
+@media (max-width:900px){.map-area{grid-template-columns:minmax(0,1fr)}.kmap{max-width:300px}}
+@media (max-width:420px){.grid{grid-template-columns:1fr 1fr;gap:10px}.pcard h4{font-size:14px}.pcard .desc{display:none}.pcard .pr{font-size:12px}.pcard .b{padding:8px 9px 10px}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.about p{font-size:15px}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:f}
+.flow li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 58px;position:relative;font-size:14px}
+.flow li::before{counter-increment:f;content:counter(f);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--ai);color:#fff;display:grid;place-items:center;font-weight:700}
+.flow li b{color:var(--ai)}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:29px;bottom:-11px;width:2px;height:10px;background:var(--ai3)}
+@media (max-width:820px){.about{grid-template-columns:1fr}}
+/* guide tabs */
+.gtabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
+.gtabs button{border:2px solid var(--ai);background:#fff;color:var(--ai);border-radius:10px;padding:8px 14px;font-weight:700;font-size:14px}
+.gtabs button.on{background:var(--ai);color:#fff}
+.gpanel{display:none;background:#fff;border-radius:18px;padding:22px;border:1px solid var(--line);max-width:880px;margin:0 auto}
+.gpanel.on{display:block;animation:pop .4s ease}
+.gpanel h3{font-family:var(--mincho);color:var(--ai);margin:0 0 10px;font-size:20px}
+.gpanel ul{padding-left:1.2em;margin:0}
+.gpanel li{margin:4px 0;font-size:14px}
+.steps{list-style:none;padding:0!important;display:grid;gap:8px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:start;background:var(--haku);border-radius:12px;padding:10px 12px;margin:0!important}
+.steps li span{width:36px;height:36px;border-radius:8px;background:var(--yuzu);display:grid;place-items:center;font-weight:700;color:var(--ink)}
+.steps li b{color:var(--ai);display:block}
+.pay{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pay div{background:var(--haku);border-radius:12px;padding:14px;font-size:13px}
+.pay h4{margin:0 0 6px;color:var(--ai);font-size:15px}
+@media (max-width:700px){.pay{grid-template-columns:1fr}}
+.qa details{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px auto;max-width:880px;overflow:hidden}
+.qa summary{list-style:none;padding:14px 46px 14px 52px;position:relative;font-weight:700;color:var(--ai);cursor:pointer;font-size:15px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::before{content:"Q";position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--ai);color:#fff;display:grid;place-items:center;font-size:13px}
+.qa summary::after{content:"+";position:absolute;right:18px;top:10px;font-size:22px;transition:transform .3s;color:var(--shu)}
+.qa details[open] summary::after{transform:rotate(45deg)}
+.qa .a{padding:0 18px 16px 52px;font-size:14px;color:#333}
+/* form */
+.formbox{max-width:760px;margin:0 auto;background:#fff;border-radius:22px;padding:24px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(31,58,122,.07)}
+.demo{background:var(--yuzu2);border-radius:10px;padding:10px 14px;font-size:13px;margin-bottom:16px}
+.field{margin-bottom:14px;min-width:0}
+.field label.l{display:block;font-weight:700;font-size:14px;margin-bottom:6px;color:var(--ai)}
+.field label.l .req{background:var(--shu);color:#fff;font-size:10px;padding:1px 6px;border-radius:3px;margin-left:6px;vertical-align:2px}
+.field input[type=text],.field input[type=email],.field input[type=tel],.field input[type=date],.field input[type=number],.field select,.field textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;font-size:16px;background:#fff;color:var(--ink);min-height:46px}
+.field input[type=date]{line-height:1.3;text-align:left}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--ai) 50%),linear-gradient(135deg,var(--ai) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ai2);box-shadow:0 0 0 3px var(--ai3)}
+.field.bad input,.field.bad select{border-color:var(--shu);background:#fff6f3}
+.field .err{display:none;color:var(--shu);font-size:12px;margin-top:4px}
+.field.bad .err{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row2 > .field{min-width:0}
+@media (max-width:560px){.row2{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ai3);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+.chips input{accent-color:var(--ai)}
+.chips label:has(input:checked){background:var(--ai);color:#fff;border-color:var(--ai)}
+.hint{font-size:12.5px;color:var(--shu);margin-top:6px;min-height:1em}
+.submit{width:100%;margin-top:6px;font-size:16px;padding:14px}
+#done{display:none;margin-top:18px;background:var(--haku);border:2px solid var(--ai);border-radius:16px;padding:18px}
+#done.show{display:block;animation:pop .45s ease}
+#done h3{margin:0 0 8px;font-family:var(--mincho);color:var(--ai)}
+#doneList{margin:0;padding:0;list-style:none;font-size:14px}
+#doneList li{padding:6px 0;border-bottom:1px dashed var(--line);display:grid;grid-template-columns:7.5em 1fr;gap:8px}
+#doneList li b{color:var(--ai)}
+/* company */
+.co{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:980px;margin:0 auto}
+.co dl{margin:0;background:#fff;border-radius:18px;padding:8px 20px;border:1px solid var(--line)}
+.co dl div{display:grid;grid-template-columns:8.5em 1fr;gap:10px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.co dl div:last-child{border:0}
+.co dt{color:var(--ai);font-weight:700}
+.co dd{margin:0;word-break:break-all}
+.telbox{background:var(--ai);color:#fff;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.telbox a.tel{color:#fff;font-size:28px;font-family:var(--mincho);text-decoration:none;letter-spacing:.06em}
+.telbox p{margin:0;font-size:13px;opacity:.9}
+@media (max-width:820px){.co{grid-template-columns:1fr}}
+footer{background:#14275a;color:#cdd7ee;text-align:center;padding:30px 20px 100px;font-size:12px}
+footer .logo{justify-content:center;color:#fff;margin-bottom:10px}
+footer .logo small{color:#cdd7ee}
+/* bottom bar */
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:1fr 1.3fr 1fr;background:#fff;border-top:2px solid var(--ai);padding:6px 6px calc(6px + env(safe-area-inset-bottom));gap:6px;transform:translateY(110%);transition:transform .35s}
+#bbar.show{transform:none}
+#bbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-size:11px;font-weight:700;border-radius:10px;padding:6px 2px;color:var(--ai);line-height:1.3}
+#bbar a.main{background:var(--ai);color:#fff}
+#bbar a.ny{background:var(--yuzu2);color:var(--ink)}
+#bbar svg{width:20px;height:20px;margin-bottom:2px}
+@media (max-width:900px){#bbar{display:grid}}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(14,26,58,.92);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:.3s;padding:20px}
+#lb.show{opacity:1;visibility:visible}
+#lb figure{margin:0;max-width:min(640px,100%);width:100%;background:#fff;border-radius:16px;overflow:hidden;transform:scale(.94);transition:transform .3s}
+#lb.show figure{transform:none}
+#lb img{width:100%;max-height:58vh;object-fit:contain;background:var(--haku2)}
+#lb figcaption{padding:12px 16px 16px;font-size:13px;max-height:30vh;overflow:auto}
+#lb figcaption b{font-family:var(--mincho);color:var(--ai);font-size:17px;display:block}
+#lb figcaption .pr{color:var(--shu);font-weight:700;margin-top:4px}
+#lb .x,#lb .pv,#lb .nx{position:absolute;z-index:3;background:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:20px;color:var(--ai);box-shadow:0 4px 12px rgba(0,0,0,.3)}
+#lb .x{top:14px;right:14px}
+#lb .pv{left:10px;top:50%;transform:translateY(-50%)}
+#lb .nx{right:10px;top:50%;transform:translateY(-50%)}
+#lbCnt{position:absolute;z-index:3;top:22px;left:50%;transform:translateX(-50%);color:#fff;font-size:13px;letter-spacing:.1em}
+@media (max-width:380px){.btn{padding:11px 15px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){.ring,.ring .mame .in,.ring .mame .pf,.ribbon .track{animation:none}}
+</style>
+<meta property="og:title" content="銘品九州" />
+<meta property="og:description" content="九州沖縄各県のこだわりの特産品を産地から直送でお取り寄せできるオンラインショッピングモールです。" />
+<meta property="og:url" content="https://eager-flint-wg2z.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+<div id="intro" class="sometsuke" role="dialog" aria-label="オープニング">
+  <button id="skip" type="button">スキップ ›</button>
+  <div class="stage" aria-hidden="true">
+    <div class="ip" id="ip"></div>
+    <svg viewBox="0 0 300 300">
+      <rect class="i-box" x="8" y="222" width="78" height="70" rx="6"/>
+      <path class="i-shape" d="M120,40 C150,28 185,40 205,58 C235,70 248,95 234,120 C228,150 234,185 222,215 C210,250 185,262 160,270 C140,276 118,268 108,250 C96,232 92,210 100,190 C92,176 84,160 90,146 C76,140 60,138 44,128 C30,118 34,100 50,96 C66,92 74,80 84,70 C96,56 106,46 120,40 Z"/>
+      <path class="i-oki" d="M60,236 C66,234 70,240 66,248 C62,258 52,266 44,274 C40,278 34,276 36,270 C40,262 50,252 54,244 C56,240 57,237 60,236 Z"/>
+      <g id="routes"></g>
+      <g class="i-noshi" id="noshi"><path d="M196,246 L286,236 L286,262 L196,272 Z" fill="#cf4426"/><path d="M196,250 L286,240 M196,268 L286,258" stroke="#fff" stroke-width="1.5"/><path d="M200,259 L232,255" stroke="#f3c432" stroke-width="3" stroke-linecap="round"/></g>
+      <g class="i-seal" id="iseal"><rect x="238" y="192" width="40" height="40" rx="5" fill="#cf4426"/><text x="258" y="213" fill="#fff" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central" style="font-family:serif">銘</text></g>
+    </svg>
+  </div>
+  <div class="intro-txt">
+    <span class="tag">九州・沖縄こだわりの特産品</span>
+    <h1 aria-label="銘品九州"><span>銘</span><span>品</span><span>九</span><span>州</span></h1>
+    <p class="sub">産地の味を、ご注文ごとに販売元から直送</p>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="seal">銘</span><span><b>銘品九州</b><small>こだわりの九州・沖縄ブランド</small></span></a>
+    <nav id="gnav" aria-label="メニュー"><ul>
+      <li><a href="#season">旬のお知らせ</a></li>
+      <li><a href="#nenmatsu">年末年始の発送</a></li>
+      <li><a href="#items">産地から探す</a></li>
+      <li><a href="#about">銘品九州とは</a></li>
+      <li><a href="#guide">ご利用案内</a></li>
+      <li><a href="#order">ご注文相談</a></li>
+      <li><a href="#company">運営者情報</a></li>
+    </ul></nav>
+    <button id="menuBtn" type="button" aria-label="メニューを開く"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero sometsuke">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">九州・沖縄 8県の産地から</p>
+      <h2>九州・沖縄の<br><em>こだわりの特産品</em>を、<br>産地からお取り寄せ。</h2>
+      <p class="lead">この土地ならではの風土や気候に育まれた品々の中から、珍しい商品や作り手のこだわりの商品を選りすぐり、「こだわりの九州・沖縄ブランド」として全国の皆様へご紹介しています。</p>
+      <div class="btns"><a class="btn pri" href="#items">産地から探す</a><a class="btn sec" href="#nenmatsu">年末年始の発送案内</a></div>
+    </div>
+    <div class="plate reveal" id="plate">
+      <div class="ring" id="ring"></div>
+      <div class="center"><img src="img/p/ja-yatsushiro-banpeiyu.jpg" alt="晩白柚：JAやつしろ（熊本県八代）"></div>
+      <span class="label">熊本・八代の晩白柚 ご注文受付中</span>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-label="お知らせ"><div class="track" id="ribbon"></div></div>
+
+<section class="sec" id="season">
+  <div class="wrap">
+    <div class="ttl reveal"><span class="en">SEASONAL NEWS</span><h2>旬のお知らせ</h2><p>インフォメーションに掲載中の、今季の販売開始情報です。</p></div>
+    <article class="feat reveal">
+      <div class="ph">
+        <button type="button" data-g="0"><img src="img/p/ja-yatsushiro-banpeiyu.jpg" alt="晩白柚"><span class="zoom">拡大</span></button>
+        <button type="button" data-g="1"><img src="img/banpeiyu-tree.jpg" alt="樹上に実った晩白柚"><span class="zoom">拡大</span></button>
+        <button type="button" data-g="2"><img src="img/banpeiyu-size.jpg" alt="晩白柚のサイズ 左：2Lサイズ 右：Lサイズ"><span class="zoom">拡大</span></button>
+      </div>
+      <div>
+        <span class="date">2026.12.1 ご注文受付開始</span>
+        <h3>晩白柚（ばんぺいゆ）</h3>
+        <p style="margin:0;font-size:14px">熊本：JAやつしろ（熊本県八代）</p>
+        <p style="font-size:14px">全国的に熊本八代の特産品として有名な晩白柚は、世界最大級の柑橘と言われ重さ2kg前後、直径18cm前後の大きな文旦系の柑橘です。香りが良く、果汁豊富で優しい甘さと程良い酸味をお楽しみ頂ける晩白柚を、産地より厳選してお届けいたします。</p>
+        <div class="price">価格：2L（青秀）2玉　<b>¥5,200</b>（税込）〜</div>
+        <div class="specs">
+          <div><b>2Lサイズ</b>重さおよそ2kg前後・大きさ約20cm程度</div>
+          <div><b>Lサイズ</b>重さおよそ1.6kg前後・大きさ17cm程度</div>
+          <div><b>国内シェア約9割</b>熊本県八代地域が日本最大の産地</div>
+          <div><b>保存</b>風通しの良い冷暗所なら常温で1ヶ月程度</div>
+        </div>
+        <small>化粧箱入りは形や外皮の色合いが特に優れた「赤秀」品、6玉入りは形が若干いびつ・外皮に色ムラやキズがありますが味わいには遜色ない「無印」品です。</small>
+      </div>
+    </article>
+    <div class="cards-row reveal" id="news"></div>
+  </div>
+</section>
+
+<section class="sec nenmatsu" id="nenmatsu">
+  <div class="wrap">
+    <div class="ttl reveal"><span class="en">YEAR-END SHIPPING</span><h2>年末年始の発送のご案内</h2><p>販売各店の休業等により、下記期間中は商品の発送を休止させて頂きます。</p></div>
+    <div class="now reveal" id="nowBox"><span class="dot"></span><div id="nowTxt">本日の状況を確認しています…</div></div>
+    <ol class="tl reveal" id="tl">
+      <li data-from="2026-12-01" data-to="2026-12-21"><div class="k">年内最終発送</div><div class="v">12月21日（月）<br>までのご注文分</div><p>ご準備出来次第、順次年内発送（お届け日のご指定はお受け出来ません）</p></li>
+      <li data-from="2026-12-22" data-to="2026-12-28"><div class="k">12月22日（火）以降</div><div class="v">年明けの発送</div><p>12月22日（火）以降のご注文分は年明けの発送となります</p></li>
+      <li class="stop" data-from="2026-12-29" data-to="2027-01-04"><div class="k">発送休止期間</div><div class="v">2026年12月29日〜<br>2027年1月4日</div><p>（7日間）</p></li>
+      <li data-from="2027-01-05" data-to="2027-01-31"><div class="k">年始最初発送</div><div class="v">2027年1月5日から<br>順次発送</div><p>年始当初は混み合います為、お届け日指定がお受け出来ない場合があります</p></li>
+    </ol>
+    <p class="note reveal">※一部店舗や商品では、上記よりも早い終了の場合が御座います（該当する場合は個別にご案内）。※一部店舗や商品の年始初出荷は、1月12日以降となります。年末・年始は、通常より商品お届けに時間がかかる場合が御座います。</p>
+    <div class="svc reveal">
+      <div><h4>メールでの対応</h4>12/29〜1/4はお休みを頂きます。期間中のご注文の確認メールやご質問等のお返事は1/5以降となります。</div>
+      <div><h4>お電話での対応</h4>年内：12/28 17:00まで／12/29〜1/4はお休み／年始：1/5 10:00より通常営業</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sometsuke" id="items">
+  <div class="wrap">
+    <div class="ttl reveal"><span class="en">FIND BY ORIGIN</span><h2>産地から探す</h2><p>地図の県名をタップ、または品目別に切り替えて、九州・沖縄の特産品をお選びいただけます。写真をタップすると拡大します。</p></div>
+    <div class="map-area">
+      <div class="kmap reveal" id="kmap">
+        <svg viewBox="0 0 300 300" aria-hidden="true">
+          <rect x="8" y="222" width="78" height="70" rx="6" fill="none" stroke="#1f3a7a" stroke-width="1" stroke-dasharray="4 4"/>
+          <path d="M120,40 C150,28 185,40 205,58 C235,70 248,95 234,120 C228,150 234,185 222,215 C210,250 185,262 160,270 C140,276 118,268 108,250 C96,232 92,210 100,190 C92,176 84,160 90,146 C76,140 60,138 44,128 C30,118 34,100 50,96 C66,92 74,80 84,70 C96,56 106,46 120,40 Z" fill="#fff" stroke="#1f3a7a" stroke-width="2"/>
+          <path d="M60,236 C66,234 70,240 66,248 C62,258 52,266 44,274 C40,278 34,276 36,270 C40,262 50,252 54,244 C56,240 57,237 60,236 Z" fill="#fff" stroke="#1f3a7a" stroke-width="1.6"/>
+        </svg>
+      </div>
+      <div>
+        <div class="modes" id="modes"><button type="button" class="on" data-mode="pref">県別</button><button type="button" data-mode="cat">品目別</button></div>
+        <div class="tabs" id="tabs" role="tablist"></div>
+        <p class="count" id="count"></p>
+        <div class="grid" id="grid"></div>
+        <button type="button" class="btn sec more" id="more">もっと見る</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <div class="ttl" style="text-align:left"><span class="en">ABOUT</span><h2>銘品九州とは</h2></div>
+      <p>日本各地には、その土地に根ざした文化や味が御座います。ここ九州・沖縄にもこの土地ならではの風土や気候に育まれた、多くの品々が御座います。</p>
+      <p>「銘品九州」では、お客様が各販売元店舗で買った時と同じ状態というスタイルを保つために、当社で在庫を持っておくのでは無く、ご注文毎に販売元より直送で商品をお送りいたしております。</p>
+    </div>
+    <ol class="flow reveal">
+      <li><b>ご注文</b>　サイト内の注文フォーマットからご注文</li>
+      <li><b>銘品九州（運営元 くれない堂）が受付</b>　各販売元へ連絡</li>
+      <li><b>各販売元がご用意</b>　九州・沖縄の産地で</li>
+      <li><b>産地から直送</b>　ご指定のお届け先へ直接お届け</li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sometsuke" id="guide">
+  <div class="wrap">
+    <div class="ttl reveal"><span class="en">GUIDE</span><h2>ご利用案内</h2></div>
+    <div class="gtabs" id="gtabs">
+      <button type="button" class="on" data-p="flow">お買い物の流れ</button>
+      <button type="button" data-p="ship">送料</button>
+      <button type="button" data-p="pay">お支払い</button>
+      <button type="button" data-p="deli">お届け・返品</button>
+    </div>
+    <div class="gpanel on" data-p="flow">
+      <h3>各店舗ページからのお買い物の流れ</h3>
+      <ol class="steps">
+        <li><span>1</span><div><b>商品注文ページへ</b>各店舗のトップ画面で「商品のご案内」を選びます。</div></li>
+        <li><span>2</span><div><b>商品の選択</b>商品分類から、決めた商品の写真を選ぶと取扱商品一覧へ移動します。</div></li>
+        <li><span>3</span><div><b>購入商品・数量の決定</b>購入数量を選び「この商品をかごに入れる」。</div></li>
+        <li><span>4</span><div><b>購入商品・数量の確認</b>内容を確認して「ご注文ページ」へ（この時点ではまだご注文は成立していません）。</div></li>
+        <li><span>5</span><div><b>お客様情報の記入・支払い方法選択</b>のし紙・お届け日時等のご指定は「通信欄」をご利用下さい。</div></li>
+        <li><span>6</span><div><b>ご注文決定</b>内容を確認し「この内容で注文する」でご注文完了です。</div></li>
+        <li><span>7</span><div><b>確認メール・ご案内メール</b>自動返信の確認メールの後、送料や各種手数料を含めたお支払い総額と、取消・変更が可能な最終時間をご案内するメールが届きます。</div></li>
+      </ol>
+    </div>
+    <div class="gpanel" data-p="ship">
+      <h3>送料について</h3>
+      <ul>
+        <li>銘品九州では、地域・重量別の料金となっております［一部店舗を除く］。</li>
+        <li>商品は産直でのお届けですので、店舗毎、お届け先毎に頂戴致します。</li>
+        <li>銘品九州内の複数の店舗で同じ送り先にご注文いただいた場合、送料は店舗毎にかかります。</li>
+        <li>同じ店舗にて複数のお送り先宛にご注文いただいた場合、お届け先毎に送料がかかります。</li>
+        <li>各店の送料は、各店舗ページの「お支払い・配送方法のご案内」からご確認頂けます。</li>
+      </ul>
+    </div>
+    <div class="gpanel" data-p="pay">
+      <h3>お支払い方法（3種類）</h3>
+      <div class="pay">
+        <div><h4>クレジットカード決済</h4>イオンレジによるメールリンク式（オフライン）決済。ご注文完了後に届く「クレジットカード決済のご案内」メール内のURLから、お客様専用の決済サイトでお手続きいただきます。カード情報（番号等）は当社では保持致しません。</div>
+        <div><h4>コンビニ決済（NP後払い）</h4>払込用紙が商品とは別に1週間前後で郵送されますので、請求書発行から14日以内にお支払い下さい。別途取扱手数料がかかります。ご利用限度額は累計残高で50,000円（税別）迄です。</div>
+        <div><h4>代金引換</h4>商品お届け時、運送会社ドライバーに代金をお支払い下さい。手数料（330円）はお客様負担となります。</div>
+      </div>
+    </div>
+    <div class="gpanel" data-p="deli">
+      <h3>お届け・返品について</h3>
+      <ul>
+        <li>ご注文頂き決済等の完了からお届けまで1週間程度としております（運送事情・商品受注状況により若干の変更がある場合があります）。</li>
+        <li>着日指定は可能な場合お受けいたしますが、通常は商品がご準備出来次第の順次発送です。時間指定は運送会社の配達可能時間帯で対応します。いずれも通信欄にご記入下さい。</li>
+        <li>複数店舗にわたるご注文は、商品発送を数回に分割させて頂く場合がございます。</li>
+        <li>海外への発送は、日持ちの関係等により受付しておりません。</li>
+        <li>取扱商品が食品の為、注文完了後の返品は不良品の場合を除きお受け致しかねます。不良品の場合は商品到着後1週間以内にご連絡下さい（着払い返送を受けた後に良品と交換いたします）。</li>
+      </ul>
+    </div>
+    <div class="qa" style="margin-top:28px">
+      <details class="reveal"><summary>注文した商品は、どこから届けられるのですか？</summary><div class="a">ご注文頂きました内容を、「銘品九州」運営元であります「くれない堂」にて受付いたしまして、各販売元へ連絡を入れます。その後各販売元より直接、商品をご指定のお届け先にお届け致します。</div></details>
+      <details class="reveal"><summary>2つのお店の商品を同時に注文しました、一緒に送ってくれるのですか？</summary><div class="a">商品は各販売元より直送の形を取っております。同時に2軒のお店にご注文頂きました場合でも、商品はそれぞれのお店からのお届けとなりますので、送料はそれぞれ頂く形となり、お届け時間も別々となります。</div></details>
+      <details class="reveal"><summary>贈り物にしたいのですが、請求書等の印刷物はどうなるのですか？</summary><div class="a">贈り物の場合、納品書・請求書等の添付は無く商品のみご指定のお届け先にお届けいたします。尚、コンビニ決済の場合、払込用紙は商品とは別途ご依頼主様宛にお送りさせて頂きます。</div></details>
+      <details class="reveal"><summary>注文はホームページからだけしか出来ませんか？</summary><div class="a">ご注文頂けます方法は、サイト内の注文フォーマットのみでございます。メールやFAX、お電話でのご注文はお受けしておりません。</div></details>
+      <details class="reveal"><summary>注文した商品をキャンセルしたいのですが？</summary><div class="a">ご注文内容確認メールに記載のキャンセル受付期限の日時まではキャンセルが可能ですので、ご連絡下さい。それ以後のキャンセルはお受けできません。</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="order">
+  <div class="wrap">
+    <div class="ttl reveal"><span class="en">ORDER &amp; CONTACT</span><h2>お取り寄せご注文・お問い合わせ</h2><p>気になる銘品や、贈り物・お届け日のご相談をお寄せください。</p></div>
+    <div class="formbox reveal">
+      <div class="demo">※こちらはリニューアル見本のデモフォームです。送信しても実際には送られず、この画面に確認内容が表示されるだけです。</div>
+      <form id="rform" novalidate>
+        <div class="field"><label class="l">ご用件</label>
+          <div class="chips" id="fkind"><label><input type="radio" name="kind" value="ご注文のご相談" checked>ご注文のご相談</label><label><input type="radio" name="kind" value="商品についてのお問い合わせ">商品について</label><label><input type="radio" name="kind" value="その他のお問い合わせ">その他</label></div></div>
+        <div class="row2">
+          <div class="field"><label class="l" for="fname">お名前<span class="req">必須</span></label><input type="text" id="fname" autocomplete="name" placeholder="例）九州 花子"><div class="err">お名前をご入力ください</div></div>
+          <div class="field"><label class="l" for="fmail">メールアドレス<span class="req">必須</span></label><input type="email" id="fmail" autocomplete="email" placeholder="例）hanako@example.jp"><div class="err">メールアドレスを正しくご入力ください</div></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label class="l" for="ftel">お電話番号</label><input type="tel" id="ftel" autocomplete="tel" placeholder="例）090-0000-0000"></div>
+          <div class="field"><label class="l" for="fqty">数量</label><input type="number" id="fqty" min="1" max="99" value="1" inputmode="numeric"></div>
+        </div>
+        <div class="field"><label class="l" for="fitem">気になる商品<span class="req">必須</span></label><select id="fitem"><option value="">選択してください</option></select><div class="err">商品をお選びください</div></div>
+        <div class="field"><label class="l" for="fdate">お届け希望日</label><input type="date" id="fdate" min="2026-12-14"><div class="hint" id="dhint"></div></div>
+        <div class="field"><label class="l">贈り物</label><div class="chips"><label><input type="checkbox" id="fgift">贈り物として（のし紙のご相談）</label></div></div>
+        <div class="field"><label class="l" for="fmsg">通信欄</label><textarea id="fmsg" placeholder="のし紙・お届け日時のご指定、ご質問などをご記入ください"></textarea></div>
+        <button type="submit" class="btn pri submit">内容を確認して送信（デモ）</button>
+      </form>
+      <div id="done" aria-live="polite"><h3>送信内容（デモ）</h3><ul id="doneList"></ul><p style="font-size:13px;margin:10px 0 0">実際のサイトでは、ご記入のメールアドレスへ自動返信の確認メールが届き、その後、送料や手数料を含めたご案内メールが届く流れです。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sometsuke" id="company">
+  <div class="wrap">
+    <div class="ttl reveal"><span class="en">COMPANY</span><h2>運営者情報</h2></div>
+    <div class="co reveal">
+      <dl>
+        <div><dt>サイト名</dt><dd>銘品九州（九州・沖縄のオンラインショッピングモール）</dd></div>
+        <div><dt>販売運営元</dt><dd>くれない堂</dd></div>
+        <div><dt>運営統括責任者</dt><dd>紅 慎太郎</dd></div>
+        <div><dt>所在地</dt><dd>福岡県北九州市小倉北区足立2丁目4－9</dd></div>
+        <div><dt>TEL / FAX</dt><dd>093-921-4754 ／ FAX 093-921-4753</dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:info@meihin-kyushu.com">info@meihin-kyushu.com</a></dd></div>
+      </dl>
+      <div class="telbox">
+        <span style="font-size:13px;letter-spacing:.1em;color:var(--yuzu)">銘品九州 サービスセンター</span>
+        <a class="tel" href="tel:0939214754">093-921-4754</a>
+        <p>AM10:00〜PM5:00（土日祝日休み）</p>
+        <p>※ご注文はサイト内の注文フォーマットのみで承っております（メール・FAX・お電話でのご注文は不可）。掲載商品やご注文内容についてのお問い合わせはお気軽にどうぞ。</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo"><span class="seal">銘</span><span><b>銘品九州</b><small>こだわりの九州・沖縄ブランド</small></span></div>
+  <p>Copyright(c) くれない堂 All rights reserved.</p>
+  <p style="opacity:.7">※本ページはリニューアル提案用の見本です。</p>
+</footer>
+
+<nav id="bbar" aria-label="クイックメニュー">
+  <a href="tel:0939214754"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>お問い合わせ電話</a>
+  <a class="main" href="#order"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 7h-3.2A3 3 0 0 0 12 3.8 3 3 0 0 0 7.2 7H4a1 1 0 0 0-1 1v3h18V8a1 1 0 0 0-1-1zM9.5 5a1.5 1.5 0 0 1 1.5 1.5V7H9.5a1 1 0 0 1 0-2zm5 2H13v-.5A1.5 1.5 0 1 1 14.5 7zM4 13v7a1 1 0 0 0 1 1h6v-8zm9 8h6a1 1 0 0 0 1-1v-7h-7z"/></svg>お取り寄せ相談</a>
+  <a class="ny" href="#nenmatsu"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zm-2 8h14v10H5z"/></svg>年末年始の発送</a>
+</nav>
+
+<div id="lb" aria-hidden="true">
+  <span id="lbCnt"></span>
+  <button class="x" type="button" aria-label="閉じる">✕</button>
+  <button class="pv" type="button" aria-label="前へ">‹</button>
+  <figure><img id="lbImg" src="img/p/ja-yatsushiro-banpeiyu.jpg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="nx" type="button" aria-label="次へ">›</button>
+</div>
+
+<script>
+var ITEMS=[{"id":0,"shop":"アセローラフレッシュ","area":"沖縄県本部","pk":"okinawa","cats":["nousan"],"name":"アセローラ製品","price":"ぴゅあなアセロラ500ml ¥2,100(税込)","period":null,"desc":"沖縄県本部町は、日本のアセローラ栽培の先駆けの地として知られ、この地で栽培収穫された沖縄産アセローラ果実を使った、果汁100%ピューレやりんご酢につけ仕上げた濃縮タイプのシロップ、実入りのドリンクなど、アセローラを使った貴重な商品をお楽しみ頂けます。","img":"img/p/acerola-fresh-acerola.jpg"},{"id":1,"shop":"キャラメルプディング","area":"熊本県南阿蘇","pk":"kumamoto","cats":["kashi"],"name":"こだわりプリン","price":"6本入¥1,920(税込)","period":null,"desc":"世界最大級のカルデラを誇る阿蘇山のすそのに広がる大自然豊かな南阿蘇。この環境の元、おいしく安心して食べられる商品をお届けしたいとの想いから、阿蘇の地卵と低温殺菌した阿蘇小国のジャージー牛乳を使い、手作りで仕上げたこだわりのプリンは、やさしくオーソドックスな味わいながら素材の味を十分に楽しめるプリンで御座います。","img":"img/p/caramel-pudding-caramelpurin.jpg"},{"id":2,"shop":"チョーコー醤油","area":"長崎県長崎","pk":"nagasaki","cats":["sozai"],"name":"金富良醤油","price":"1本¥5,076(税込)","period":null,"desc":"鎖国時代に海外と唯一の窓口であった長崎からインド洋に向け出航したオランダ船に、波佐見焼の染付白磁の徳利瓶(通称:コンプラ瓶)に入った海外に初めて渡った「金富良醤油」が積み込まれ、その味はヨーロッパの食通をうならせたと言われています。チョーコー醤油ではこのコンプラ瓶に厳選素材を使用した本醸造丸大豆醤油を詰め現代に再現致しました。","img":"img/p/choko-konpurashoyu.jpg"},{"id":3,"shop":"チョーコー醤油","area":"長崎県長崎","pk":"nagasaki","cats":["sozai"],"name":"有機味噌・有機醤油","price":"有機味噌(麦)500g¥1,058(税込)~","period":null,"desc":"有機JAS認定の大豆・小麦・米と、天日塩を使用した、JAS規格特級・超特選の「有機醤油」や有機醤油を使った「だしの素」、有機JAS認定の無添加生みそ「有機あわせ味噌」や九州ならではの「有機麦味噌」等の有機商品で御座います。","img":"img/p/choko-yuukishoyumiso.jpg"},{"id":4,"shop":"チョーコー醤油","area":"長崎県長崎","pk":"nagasaki","cats":["sozai"],"name":"鮮度密封ボトルシリーズ","price":"むらさき生しょうゆ210ml¥453(税込)~","period":null,"desc":"美味しさそのまま使うたびに新鮮さを保つ密封ボトルに入れた新しいカタチのお醤油。「超特選生しょうゆ」や「かけしょうゆ」など5種類、どれも味と香りが大切な一品だからこそ鮮度密封ボトルで味わって頂きたいお醤油です。","img":"img/p/choko-sendobottle.jpg"},{"id":5,"shop":"でいごフーズ","area":"沖縄県糸満","pk":"okinawa","cats":["souzai","sozai"],"name":"島らっきょう","price":"50g袋¥850(税込)","period":null,"desc":"島らっきょうはユリ科の多年草で、本土のものに比べ小ぶりで強い香りが特徴です。沖縄では塩漬けや天ぷら等にして酒の肴として親しまれています。当社では契約農家などから厳選した島らっきょうを使い、一皮一皮手作業で皮を剥き、適度な辛味、かすかな塩味、しゃきしゃきとした食感を最大限に引き出し手作りの味を大切にしております。","img":"img/p/deigofoods-rakkyo.jpg"},{"id":6,"shop":"でいごフーズ","area":"沖縄県糸満","pk":"okinawa","cats":["souzai","sozai"],"name":"パパイヤキムチ","price":"100g袋¥480(税込)","period":null,"desc":"沖縄では馴染みが深く、酵素の含有量が多いことでも注目の青パパイヤを使ったキムチ漬け。パパイヤならではの歯ごたえとほのかな甘味がピリ辛のキムチと相まった南国ならではの一品です。","img":"img/p/deigofoods-papayakimuchi.jpg"},{"id":7,"shop":"でいごフーズ","area":"沖縄県糸満","pk":"okinawa","cats":["souzai","sozai"],"name":"島とうがらし調味料","price":"120ml¥600(税込)","period":null,"desc":"沖縄産の島とうがらしを使った調味料。島とうがらしを泡盛に入れたコーレーグスや、米麹で仕込んだ、島とうがらし入りの醤油など、沖縄料理にはもちろん、様々な料理に辛さと旨みを加えます。","img":"img/p/deigofoods-koregusu.jpg"},{"id":8,"shop":"遠藤金川堂","area":"福岡県朝倉","pk":"fukuoka","cats":["suisan"],"name":"川茸(かわたけ)","price":"130g入¥2,160(税込)","period":null,"desc":"藍藻類、学名スイゼンジノリと言われ約300年前より高級珍味として賞される天然の淡水のりで、現在では福岡朝倉の清流黄金川が全国唯一の産地です。寛政年間よりの川茸製造販売元であります遠藤金川堂がお届けする川茸は、豊富なミネラルやビタミンを含む自然食品で、その豊かな食感と風味をお楽しみ頂けます。","img":"img/p/endokanagawado-kawatake.jpg"},{"id":9,"shop":"遠藤金川堂","area":"福岡県朝倉","pk":"fukuoka","cats":["suisan"],"name":"川茸よせ 黄金川","price":"1ヶ¥648(税込)","period":null,"desc":"川茸を育てる清泉流「黄金川」から名を取った、貴重な川茸(スイゼンジノリ)が入ったさしみコンニャクです。緑鮮やかな色合いと喉ごしの良い食感は、酢醤油や酢味噌で手軽に味わって頂くことが出来る逸品です。","img":"img/p/endokanagawado-koganegawa.jpg"},{"id":10,"shop":"福岡有明海漁連","area":"福岡県柳川","pk":"fukuoka","cats":["suisan"],"name":"福岡有明のり","price":"四つ切3パック¥480(税込)~","period":null,"desc":"福岡県有明海沿岸での海苔の生産は、全国でもトップ3に入る一大生産地で、有明海にそそぐ筑後川や矢部川の豊富な栄養分と、日本最大の干満差を利用した養殖方法で、最上級の海苔が採れることで有名です。艶のある黒褐色で香り高く口溶け良く、舌の上に広がる甘さと磯の香り、選び抜かれた海苔が「福岡有明のり」です。","img":"img/p/fukuokaariakekai-gyoren-nori.jpg"},{"id":11,"shop":"グリーンプラン新城","area":"沖縄県今帰仁","pk":"okinawa","cats":["sonota"],"name":"沖縄月桃製品","price":"蒸留水100ml ¥1,000(税込)~","period":null,"desc":"沖縄本島北部、今帰仁村の自社農園で育てられた月桃(シマゲットウ)を使った商品。独自の蒸留法で抽出した100%の月桃蒸留水や、月桃を贅沢に使い全成分植物由来で出来た石けん、精製した月桃エッセンシャルオイルを贅沢に配合した化粧水など、沖縄今帰仁産の月桃製品をお届けいたします。","img":"img/p/greenplan-shinjo-gettoutop.jpg"},{"id":12,"shop":"グリーンティ五島","area":"長崎県福江","pk":"nagasaki","cats":["inryou"],"name":"五島つばき茶","price":"リーフ50g:¥1,080","period":null,"desc":"> 長崎県五島列島は、椿の自生地として知られております。このヤブツバキの葉を煎じるとつばき茶となりますがこのままだと苦くて飲みにくい為、当園の有機緑茶と合わせることで飲みやすいつばき茶に仕上げました。2種類の茶葉を合わせる際、長崎県や大学などにより共同研究開発された特許製法により、美味しく機能性の期待できる五島つばき茶としてお届けしております。","img":"img/p/greentea-goto-tsubakicha.jpg"},{"id":13,"shop":"ハドムフードサービス","area":"沖縄県那覇","pk":"okinawa","cats":["souzai"],"name":"琉球じーまーみ豆腐","price":"16個入:¥2,400(税込)","period":null,"desc":"「じーまーみ」とは、沖縄の言葉で「地豆(じまめ)」すなわち落花生を意味します。生の落花生をすりつぶし濾したものにデンプンを加え固めたもので、通常の豆腐とは異なりもっちりとした食感と落花生の風味が良い琉球王朝時代から食されてきた沖縄の郷土食です。昔ながらの直火製法にこだわった味わいをお楽しみ下さい。","img":"img/p/hadm-foodservice-jimami.jpg"},{"id":14,"shop":"ハドムフードサービス","area":"沖縄県那覇","pk":"okinawa","cats":["souzai"],"name":"琉球じーまーみ豆腐(常温)","price":"12個セット:¥2,200(税込)","period":null,"desc":"従来の「琉球じーまーみとうふ」の味わいや食感をそのままに、運送や保管に便利な常温タイプのじーまーみとうふです。日持ちが長く、温度帯を気にしなくて良いので、手土産やプレゼントにも最適な一品です。","img":"img/p/hadm-foodservice-jimamib-s.jpg"},{"id":15,"shop":"八宝堂","area":"大分県別府","pk":"oita","cats":["nousan"],"name":"しいたけ佃煮","price":"佃煮各種¥756(税込)~","period":null,"desc":"大分は、椎茸栽培に適した気候と地形に恵まれ、全国でも有数の乾しいたけの産地として有名です。八宝堂は椎茸専門店として大分産の乾しいたけの販売と共に、この椎茸を使った数々の佃煮を製造しております。蜂蜜や水飴を使った無添加、無砂糖の八宝堂家伝のタレで炊き込んだ創業以来手作りの味わいをお届けしております。","img":"img/p/happodo-shiitaketukudani.jpg"},{"id":16,"shop":"八宝堂","area":"大分県別府","pk":"oita","cats":["nousan"],"name":"どんこ(乾しいたけ)","price":"箱詰¥3,780(税込)","period":null,"desc":"肉厚で丸みを帯びた「冬菇(どんこ)」と呼ばれる乾しいたけは、大分の原木椎茸を天日干しの上、薪の熱でじっくり乾かした薫り引き立つ乾しいたけで、栄養も多く、良い出汁を取ることが出来、歯ごたえもある大分の特産品で御座います。","img":"img/p/happodo-donkoshiitake.jpg"},{"id":17,"shop":"平和食品工業","area":"宮崎県国富","pk":"miyazaki","cats":["niku"],"name":"鶏の炭火焼","price":"3パックセット¥1,900(税込)~","period":null,"desc":"新鮮な鶏肉を炭火で豪快に焼き上げた宮崎を代表する味「鶏の炭火焼」 手焼きにこだわりじっくり仕上げた鶏の炭火焼は、香ばしく風味豊かな味わいと独特の歯応えをお楽しみ頂けます。商品は本格的な味わいそのままの冷蔵タイプと、保存に最適な常温タイプをご用意。ひむかの国自慢の逸品を是非一度お楽しみ下さい。","img":"img/p/heiwa-torisumibiyaki.jpg"},{"id":18,"shop":"平和食品工業","area":"宮崎県国富","pk":"miyazaki","cats":["niku"],"name":"チキン南蛮","price":"3袋セット¥2,000(税込)","period":null,"desc":"「チキン南蛮」は、やわらかい鶏の胸肉に衣をつけて揚げ甘酢ダレを染み込ませタルタルソースをかけた宮崎発祥の鶏料理で御座います。調理済みの「チキン南蛮」に甘酢ダレとタルタルソースをセットにした一品で、加熱して手早くお召し上がり頂けます。","img":"img/p/heiwa-chikinnanban.jpg"},{"id":19,"shop":"ひばり工房","area":"熊本県阿蘇","pk":"kumamoto","cats":["niku"],"name":"ハム・ソーセージ","price":"プレスハム¥972(税込)他","period":null,"desc":"厳選した良質の豚肉と、その味を引き立たせるオリジナルスパイスに、阿蘇が生み出す湧水が加わり、肉の旨味と食感を十分に引き出すために、手間と時間をかけて生み出された逸品。ひばり工房の原点でもあるプレスハムをはじめ、ソーセージやベーコンなど手造りならではの味わいをお楽しみ頂けます。","img":"img/p/hibari-koubou-top.jpg"},{"id":20,"shop":"ひかるのうえん","area":"佐賀県白石","pk":"saga","cats":["nousan"],"name":"天使のいちご","price":null,"period":"販売期間:1月~5月","desc":"白イチゴの一種である「天使のいちご」は、丸みのある円錐形で、果皮は白から桃白、つぶつぶは赤く、果肉は真っ白で美しく、程よい甘さと柔らかな酸味でバランスの良い希少な白イチゴです。手間暇を惜しまず栽培した当園自慢の「天使のいちご」を、最良の状態でお届け致します。","img":"img/p/hikarunouen-tenshinoichigo.jpg"},{"id":21,"shop":"廣八堂","area":"福岡県秋月","pk":"fukuoka","cats":["sozai"],"name":"本くず餅・本わらび餅","price":"6個箱入¥2,052(税込)~","period":null,"desc":"澱粉類のみでは無く本葛粉や本蕨粉をそれぞれ加えて仕上げることで、葛や蕨の特有の食感と味わいを持った一品としてお楽しみ頂けます。商品は、2種類の詰め合わせで常温で保存可能ですので手軽にお使い頂けます。","img":"img/p/hirohachido-motitop.jpg"},{"id":22,"shop":"廣八堂","area":"福岡県秋月","pk":"fukuoka","cats":["sozai"],"name":"葛湯(くず湯)","price":"23g×5袋入¥648(税込)~","period":null,"desc":"葛湯独特の味わいを大切にするために、良質の本葛粉を使用いたしました。熱湯を注ぐだけで手軽に、白糖、しょうが、抹茶、小豆、ゆずなど5種類の葛湯をお召し上がり頂けます。","img":"img/p/hirohachido-kuzuyu.jpg"},{"id":23,"shop":"百武青果","area":"佐賀県江北","pk":"saga","cats":["nousan"],"name":"佐賀れんこん","price":"3kg箱¥2,650(税込)","period":null,"desc":"佐賀県のほぼ中心に位置する江北町は、牛津川や六角川の間の肥沃でミネラル多い重粘土質の平野が広がり、高品質のレンコンの産地としても有名です。この土地で佐賀県特別栽培農産品の認定を受け栽培した、肉厚でしっかりとした食感が自慢の泥付きレンコンをお届けします。","img":"img/p/hyakutake-seika-renkon.jpg"},{"id":24,"shop":"百武青果","area":"佐賀県江北","pk":"saga","cats":["nousan"],"name":"佐賀れんこん(真空)","price":"250g×4袋箱入¥1,500(税込)~","period":null,"desc":"弊社栽培の収穫仕立ての佐賀れんこんを電解水で殺菌洗浄し、一節毎に切り分け真空パックしたタイプ。冷蔵で日持ちもよく、小分けになっているので使いたい時に使いたい量だけ使える便利な一品です。","img":"img/p/hyakutake-seika-renkon-shinkutop.jpg"},{"id":25,"shop":"石川種麹店","area":"沖縄県北谷","pk":"okinawa","cats":["inryou"],"name":"黒麹玄米ドリンク","price":"10本箱入:¥5,400(税込)~","period":null,"desc":"国産玄米と黒麹で仕上げた、素材の良さを最大限に引き出した沖縄生まれの天然クエン酸飲料で、食物繊維やビタミン類等多くの栄養成分を含んでいますので、疲労回復、健康維持には最適な一品です。程よい酸味と甘さで美味しく飲みやすい、黒麹玄米ドリンクで御座います。","img":"img/p/ishikawa-tanekouji-kurokoujigenmai.jpg"},{"id":26,"shop":"JAあしきた","area":"熊本県芦北","pk":"kumamoto","cats":["nousan"],"name":"デコポン・甘夏缶詰","price":"甘夏缶詰10缶箱入 ¥4,800(税込)","period":null,"desc":"熊本を代表する柑橘、実の上部が盛り上がった形が特長の「デコポン」と、さっぱりとした酸味で長年親しまれる味わいの「甘夏」を、産地ならではの、新鮮さ、美味しさをそのままに缶詰にしました。生果のシーズン以外でも年間と通じて、2種類の味わいをお楽しみ頂けます。","img":"img/p/ja-ashikita-kanzume.jpg"},{"id":27,"shop":"JAあしきた","area":"熊本県芦北","pk":"kumamoto","cats":["nousan"],"name":"デコポン(青果)","price":"3kg[ハウス加温]¥6,200(税込)","period":null,"desc":"実の上部が盛り上がった形が特長的な熊本を代表する柑橘「デコポン」 糖度や酸値の基準をクリアした本場熊本の「デコポン」で御座います。シーズン中、ハウスもの(加温)から無加温、露地ものとリレーでお届けします。","img":"img/p/ja-ashikita-dekopon-s.jpg"},{"id":28,"shop":"JAあしきた","area":"熊本県芦北","pk":"kumamoto","cats":["nousan"],"name":"果肉入り柑橘ゼリー","price":"デコポンゼリー130g×12個 ¥4,200(税込)","period":null,"desc":"「デコポン」は、清見とポンカンをかけあわせた「不知火(品種名)」の内、光センサーを使用して糖度13度以上、クエン酸値1%以下の基準をクリアしたものに名付けた名称で、熊本が全国一の収穫量誇ります。デコポンは熊本を代表する柑橘で御座います。","img":"img/p/ja-ashikita-jelly-s.jpg"},{"id":29,"shop":"JAふくおか嘉穂","area":"福岡県飯塚","pk":"fukuoka","cats":["nousan"],"name":"とよみつひめ","price":null,"period":"販売期間:8月~10月","desc":"平成18年に品種登録され福岡県内のみで栽培される「いちじく(無花果)」で、糖度が17度前後と甘みが強くジューシー、白い果肉はとてもなめらかな食感で、プレミアムいちじくとして大変人気が御座います。県内でも有数の産地であるJAふくおか嘉穂より貴重な「赤秀」を選りすぐりお届けいたします。","img":"img/p/ja-fukuokakaho-toyomitsuhime.jpg"},{"id":30,"shop":"JAふくおか嘉穂","area":"福岡県飯塚","pk":"fukuoka","cats":["nousan"],"name":"博多あまおう","price":null,"period":"販売期間:12月~4月","desc":"平成17年に品種登録された福岡限定の苺です。「あまおう」の名の通り真っ赤で艶があり、まあるく大粒で、濃い甘さと程良い酸味が調和した、全国的にも大変人気の苺で御座います。","img":"img/p/ja-fukuokakaho-amaoutop.jpg"},{"id":31,"shop":"JAふくおか嘉穂","area":"福岡県飯塚","pk":"fukuoka","cats":["nousan"],"name":"冷蔵柿","price":null,"period":"販売期間:12月~1月","desc":"全国的にも福岡での生産量が多く、甘柿の代表品種である「富有柿」を、旬の時季に収穫したものから厳選して冷蔵貯蔵した冷蔵柿。旬の味わいをそのままに一つ一つ専用の袋に入れてお届けします。","img":"img/p/ja-fukuokakaho-reizo-kakitop.jpg"},{"id":32,"shop":"JA鹿児島みらい","area":"鹿児島県桜島","pk":"kagoshima","cats":["nousan"],"name":"桜島小みかん","price":"Lサイズ40玉化粧箱 ¥2,800(税込)~","period":null,"desc":"鹿児島を代表する名所「桜島」 今なお活火山として噴煙を上げ、その風景は全国的にも有名です。この桜島の地で栽培されるみかんは、通常の温州みかんよりも小さく「桜島小みかん」の名で12月の限られた期間のみ食べる事の出来る貴重な柑橘です。小粒ながら甘さや香りが凝縮された一品を桜島よりお届けいたします。","img":"img/p/ja-greenkagoshima-komikan.jpg"},{"id":33,"shop":"JA鹿児島いずみ","area":"鹿児島県出水","pk":"kagoshima","cats":["nousan"],"name":"赤土バレイショ","price":null,"period":"販売期間:1月~5月","desc":"鹿児島県の北部に位置する長島地域は、粘土質ながら水はけの良い赤土土壌で、温暖な気候と周囲を囲む海からのミネラルを含んだ潮風により、良質な馬鈴薯の産地として知られております。この地で収穫された美味しい赤土バレイショを、全国に先駆け早春から春にかけてお届けして参ります。","img":"img/p/ja-kagoshimaizumi-bareisho.jpg"},{"id":34,"shop":"JA鹿本","area":"熊本県山鹿","pk":"kumamoto","cats":["nousan"],"name":"アールスメロン","price":"2L百合1玉 ¥2,800(税込)~","period":null,"desc":"熊本はメロンの産地として有名で、JA鹿本管内では、通称「マスクメロン」とも呼ばれる網目模様が美しい高級メロンの代名詞でもあるアールスメロンの栽培が盛んです。きめ細やかな管理の下、甘く香りの良い逸品を、最新鋭の選果システムで選果してお届け致します。","img":"img/p/ja-kamoto-arusmelon2.jpg"},{"id":35,"shop":"JA鹿本","area":"熊本県山鹿","pk":"kumamoto","cats":["nousan"],"name":"いちご","price":null,"period":"販売期間:1月~3月","desc":"熊本はいちごの収穫量全国3位を誇ります。大玉で甘さ十分な「ひのしずく」や2015年に誕生した新品種「ゆうべに」の2種類で、熊本で育成されたオリジナル品種で御座います。熊本を代表するいちごをお楽しみ下さい。","img":"img/p/ja-kamoto-ichigo-s.jpg"},{"id":36,"shop":"JA鹿本","area":"熊本県山鹿","pk":"kumamoto","cats":["nousan"],"name":"小玉すいか(夢黒小玉)","price":null,"period":"販売期間:3月~6月","desc":"1玉2kg前後で、冷蔵庫にも入れやすく少人数でも食べきりサイズで、甘さや食感も大玉と比べて遜色ない、今人気のすいかです。","img":"img/p/ja-kamoto-kodamasuika-s.jpg"},{"id":37,"shop":"JAみやざき","area":"宮崎県串間","pk":"miyazaki","cats":["nousan"],"name":"ヤマダイかんしょ","price":"宮崎紅 Mサイズ5kg箱 ¥2,700(税込)~","period":null,"desc":"「宮崎紅」は宮崎県のオリジナルさつまいもで、高系14号に由来する系統の芋で御座います。中でも宮崎県南部串間地区で栽培収穫されるものは「ヤマダイかんしょ」の名でブランド甘藷として知られております。「赤ダイヤ」と呼ばれる程の赤紫の美しい外観で、ほくほくとした食感、やさしい甘さが特徴です。","img":"img/p/ja-miyazakikushima-yamadaikansyo.jpg"},{"id":38,"shop":"JAみやざき","area":"宮崎県串間","pk":"miyazaki","cats":["nousan"],"name":"べにまさり","price":"べにまさり Mサイズ5kg箱 ¥2,700(税込)~","period":null,"desc":"宮崎県下では近年栽培が開始されたさつまいもで、繊維質が少なくなめらかな食感で、上品な甘味が特徴です。焼き芋やふかし芋はもちろん、料理やお菓子の素材としても、幅広く使いやすいさつまいもです。","img":"img/p/ja-miyazakikushima-benimasari.jpg"},{"id":39,"shop":"JAながさき西海","area":"長崎県佐世保","pk":"nagasaki","cats":["nousan"],"name":"西海みかん","price":"味まる5kg ¥4,300(税込)","period":null,"desc":"佐世保市南部で生産される西海みかんは、「味まる」「味っ子」のブランドで販売しております。有機質の肥料を施し、園地全体の地面を白いシートで覆い、雨水をコントロールし反射光で陽射したっぷりで育てたみかんは、甘味が強く、味が濃く、各種基準をクリアした果実のみを、センサー選別してお届けしております。","img":"img/p/ja-nagasakisaikai-saikaimikan.jpg"},{"id":40,"shop":"JAながさき西海","area":"長崎県佐世保","pk":"nagasaki","cats":["nousan"],"name":"味っ子ストレートジュース","price":"250ml×6本:¥3,600(税込)~","period":null,"desc":"ブランドみかん「味っ子」のさせぼ温州のMサイズ以下を搾汁したストレートジュース。天然果汁100%の味わいは、原料のさせぼ温州の特徴でもあるコクや甘みを余すところなくお楽しみ頂けるます。","img":"img/p/ja-nagasakisaikai-juice-s.jpg"},{"id":41,"shop":"JAおきなわ","area":"沖縄県","pk":"okinawa","cats":["nousan"],"name":"沖縄黒糖","price":"(税込) 粟国島産黒糖200g ¥350 他","period":null,"desc":"さとうきびのみを使った純粋な黒砂糖は、上白糖や蜂蜜等の甘味料に比べ、ミネラルやビタミンを豊富に含むことから、日常生活で適度に取り入れることが昨今見直されています。現在「沖縄黒糖」は8つの離島にある工場で生産され、JAおきなわでは内5つの島の工場で、その島のさとうきびを使い生産しています。","img":"img/p/ja-okinawa-okinawakokuto.jpg"},{"id":42,"shop":"JAおきなわ","area":"沖縄県","pk":"okinawa","cats":["nousan"],"name":"シークヮーサー飲料","price":"JAおきなわのシークヮーサー 500ml×24本 ¥4,080(税込)","period":null,"desc":"沖縄を代表する農産物である「シークヮーサー」さわやかな酸味と香りは、まさに南国沖縄の味として親しまれています。シークヮーサーのストレート果汁や希釈タイプの飲料などをお届けします。","img":"img/p/ja-okinawa-shikuwasa-s.jpg"},{"id":43,"shop":"JAおきなわ","area":"沖縄県","pk":"okinawa","cats":["nousan"],"name":"蒟蒻ゼリー","price":"130g×8袋入 ¥1,950(税込)","period":null,"desc":"沖縄県産シークヮーサー・タンカン・パインアップル・カーブチー・アセロラを使用した、沖縄ならではの5種類の蒟蒻ゼリーに仕上げました。プルンとした食感と爽やかなフルーツの味わいを手軽にお楽しみ頂ける蒟蒻ゼリーです。","img":"img/p/ja-okinawa-jellytop.jpg"},{"id":44,"shop":"JAおきなわ北部","area":"沖縄県名護","pk":"okinawa","cats":["nousan"],"name":"アテモヤ","price":null,"period":"販売期間:1月~2月頃","desc":"「木になるアイスクリーム」とも呼ばれるアテモヤは、世界三大美果のひとつアンデス原産の「チェリモヤ」と「バンレイシ(シュガーアップル)」の交配種で、おうとつのある外見とは異なり、果肉は白くクリーミーで糖度20~25度と他の果物と比べても非常に甘く、まさに天然のアイスクリームにふさわしい大変貴重なトロピカルフルーツで御座います。","img":"img/p/ja-okinawahokubu-atemoya.jpg"},{"id":45,"shop":"JAおきなわ北部","area":"沖縄県名護","pk":"okinawa","cats":["nousan"],"name":"たんかん(桶柑)","price":null,"period":"販売期間:1月~2月頃","desc":"「ポンカン」と「オレンジ」の自然交雑から出来た柑橘で、沖縄では冬の柑橘の代表格で御座います。多汁で酸味が少なく甘さのある味わいで親しまれ、果皮は若干厚いものの手で剥くことが可能で、そのまま食べられる人気の一品です。","img":"img/p/ja-okinawahokubu-tankantop.jpg"},{"id":46,"shop":"JAおきなわ","area":"沖縄県","pk":"okinawa","cats":["nousan"],"name":"キーツマンゴー","price":null,"period":"販売期間:8月","desc":"太陽の恵みたっぷり、香り良くとろける濃厚な甘さ、トロピカルフルーツの代表格である完熟マンゴー。沖縄本島の南部地区で栽培され、JAの共選場にて選果選別された、安心してお召し上がり頂ける共選マンゴーです。シーズン後半は、グリーンの色合いと濃厚な甘さが特徴の貴重なキーツマンゴーをお届けします。","img":"img/p/ja-okinawananairobatake-k-mango.jpg"},{"id":47,"shop":"JAおきなわ","area":"沖縄県","pk":"okinawa","cats":["nousan"],"name":"沖縄県産マンゴー(アーウィン)","price":null,"period":"販売期間:7月","desc":"真っ赤な色合いで、完熟マンゴーの代名詞でもあるアーウィン種のマンゴー。沖縄の太陽をたっぷり浴び、芳醇な香りで甘さ十分な沖縄本島南部地域で生産されたJAの共選マンゴーで御座います。","img":"img/p/ja-okinawananairobatake-mangotop.jpg"},{"id":48,"shop":"JAおおいた","area":"大分県竹田","pk":"oita","cats":["nousan"],"name":"かぼす(青果)","price":"貯蔵もの2kg ¥3,600(税込)~","period":null,"desc":"大分を代表する特産品「かぼす」濃緑色で果汁が豊富、他の柑橘類に比較して、蟻酸・クエン酸・ビタミンC等が多く、爽やかな酸味と特有の香りで鍋物・揚げ物やドレッシング、焼酎割りなど様々な料理を引き立てます。夏~秋は旬の露地ものを、秋~冬かけては収穫期の味わいを保った低温貯蔵ものを大分竹田よりお届けします。","img":"img/p/ja-ooitamidori-kabosu-main.jpg"},{"id":49,"shop":"JAおおいた","area":"大分県竹田","pk":"oita","cats":["nousan"],"name":"かぼす果汁","price":"香母酢100%360ml瓶¥891(税込)~","period":null,"desc":"かぼすの芳醇な香りとまろやかな酸味を余すところ無く引き出した果汁100%の一品やかぼす果汁に本醸造のしょうゆ・みりんを加え、かつおと昆布のだしを利かせた香母酢ぽん酢で御座います。","img":"img/p/ja-ooitamidori-kabosuponzu-s.jpg"},{"id":50,"shop":"JAおおいた","area":"大分県宇佐院内","pk":"oita","cats":["nousan"],"name":"柚子胡椒","price":"60g瓶¥450(税込)~","period":null,"desc":"大分県北部に位置する宇佐市院内(いんない)は、九州でも屈指の柚子の産地で、この柚子を使った「柚子ごしょう」は、青柚子と青唐辛子、食塩で作った爽やかな香りと辛みで、北部九州では昔から親しまれている調味料です。鍋料理や刺身、焼き鳥にはもちろん、パスタやサラダなど様々な料理のひと味としてお楽しみ頂けます。","img":"img/p/ja-ooitausa-yuzugosho.jpg"},{"id":51,"shop":"JAおおいた","area":"大分県宇佐院内","pk":"oita","cats":["nousan"],"name":"柚子酢・ゆずぽん酢","price":"柚子酢300ml¥1,150(税込)","period":null,"desc":"柚子酢は、宇佐院内の柚子から搾った100%の柚子果汁で、料理の素材としてお酒やお湯で割って飲み物としてお使い頂けます。ゆずぽん酢は、ゆず果汁と醤油などを合わせた香りの良いポン酢です。","img":"img/p/ja-ooitausa-yuzusu.jpg"},{"id":52,"shop":"JAおおいた","area":"大分県杵築山香","pk":"oita","cats":["inryou"],"name":"あま酒(甘酒)","price":"2本箱入¥2,200(税込)~","period":null,"desc":"豊かな自然が広がる山香は、赤土の肥沃な土地清らかで豊富な水、寒暖の差のある気候により美味しい米の産地として有名で、この「山香米」と米麹のみで防腐剤や保存料を一切使用せずに仕上げた甘酒は、ノンアルコールでブドウ糖による自然な甘さとビタミンや酵素類を豊富に含み、栄養補給に最適な自然の栄養ドリンクです。","img":"img/p/ja-ooitayamaga-amazake.jpg"},{"id":53,"shop":"JAやつしろ","area":"熊本県八代","pk":"kumamoto","cats":["nousan"],"name":"晩白柚","price":"2L(青秀)2玉 ¥5,200(税込)~","period":null,"desc":"全国的に熊本八代の特産品として有名な晩白柚は、世界最大級の柑橘と言われ重さ2kg前後、直径18cm前後の大きな文旦系の柑橘です。香りが良く、果汁豊富で優しい甘さと程良い酸味をお楽しみ頂ける晩白柚を、産地より厳選してお届けいたします。","img":"img/p/ja-yatsushiro-banpeiyu.jpg"},{"id":54,"shop":"JAやつしろ","area":"熊本県八代","pk":"kumamoto","cats":["nousan"],"name":"八代産生姜","price":"秀品バラ4kg箱 ¥7,500(税込)","period":null,"desc":"県内有数の産地東陽地区で栽培される生姜で、玉太りがよく香り高い一品として全国的にご愛顧頂いております。お届けする生姜は、根生姜(囲い生姜)を水洗いした洗い生姜で、通年でお届けしております。","img":"img/p/ja-yatsushiro-shoga-s.jpg"},{"id":55,"shop":"JAやつしろ","area":"熊本県八代","pk":"kumamoto","cats":["nousan"],"name":"太陽の子セレブ","price":null,"period":"販売期間:2月~4月","desc":"八代平野の干拓地で採れるトマトは、小ぶりながら味が濃く、甘さの強い「塩トマト」として知られています。「太陽の子セレブ」はこの塩トマトのブランド名で、糖度8度以上の高糖度トマトで御座います。","img":"img/p/ja-yatsushiro-shiotomato-s.jpg"},{"id":56,"shop":"長崎ジャージーファーム","area":"長崎県諫早","pk":"nagasaki","cats":["inryou","kashi"],"name":"母さん牛の牛乳","price":"800ml¥660(税込)~","period":null,"desc":"長崎県諫早のジャージーファームで飼育されるジャージー種と呼ばれる茶色の牛は、白黒模様のホルスタインに比べ採れる牛乳の量は少ない反面、栄養価が高く濃厚で原産地イギリスでは王室御用達として愛されていました。母さん牛の牛乳は、ジャージー牛の生乳を低温殺菌したノンホモ牛乳で自然に近い濃厚な味わいが特長です。","img":"img/p/jersey-farm-jerseygyunyu.jpg"},{"id":57,"shop":"長崎ジャージーファーム","area":"長崎県諫早","pk":"nagasaki","cats":["inryou","kashi"],"name":"オリジナルヨーグルト","price":"130g×10個入¥3,000(税込)~","period":null,"desc":"ジャージーファーム自慢のミルクを100%使用したオリジナルのヨーグルトです。口触りなめらかでしっかりとした酸味と濃厚かつ上品な味わいは、丹念に造り上げたことを実感して頂けるヨーグルトです。","img":"img/p/jersey-farm-yogurt.jpg"},{"id":58,"shop":"長崎ジャージーファーム","area":"長崎県諫早","pk":"nagasaki","cats":["inryou","kashi"],"name":"ジェラートアイスクリーム","price":"120ml×8個入¥2,800(税込)","period":null,"desc":"ジャージー牛のミルクをふんだんに使用した、ジャージーファームオリジナルのジェラートアイスクリーム。やさしい甘さながら濃厚なミルクの味わいをたっぷりに味わって頂ける自慢のジェラートです。","img":"img/p/jersey-farm-icecream.jpg"},{"id":59,"shop":"新松浦漁協","area":"長崎県松浦","pk":"nagasaki","cats":["suisan"],"name":"鷹ふく(トラフグ)","price":"ちり鍋セット ¥6,450(税込)~","period":null,"desc":"日本の食文化の中で長年食されてきた「ふぐ」 中でもトラフグはその美味しさや価格から、ふぐの王様と称され高級魚として好まれて来ました。長崎県は養殖トラフグの生産量日本一で、品質の良さは全国的に高い評価を頂いております。美味しく安全なトラフグをお届けして参ります。","img":"img/p/jf-shinmatsuura-top.jpg"},{"id":60,"shop":"JFおおいた佐賀関","area":"大分県佐賀関","pk":"oita","cats":["suisan"],"name":"関もの加工品","price":"関あじ一夜干し2枚 ¥1,650(税込)~","period":null,"desc":"関もの加工品は、全国的に有名な関あじや関さばなど、佐賀関で水揚げされるブランド魚を使い仕上げた、一夜干しやフライ、大分の郷土料理「りゅうきゅう」などの様々な商品で御座います。新鮮な素材を存分に生かした、大分佐賀関こだわりの美味しさを、いつでもお楽しみ頂けます。","img":"img/p/jfoita-saganoseki-top.jpg"},{"id":61,"shop":"鹿屋市漁協","area":"鹿児島県鹿屋","pk":"kagoshima","cats":["suisan"],"name":"かのやかんぱち","price":"フィーレ1入¥5,450(税込)","period":null,"desc":"カンパチ(間八)は暖海域に生息する大型魚で、刺身や寿司ネタ等で食べられる高級魚です。鹿児島県は、養殖カンパチの生産量日本一で、全国的に高い評価を受けております。かのやかんぱちは、優れた飼育環境、様々な管理体制の元、安心安全をモットーにコリコリとした食感の新鮮で美味しいカンパチをお届けしております。","img":"img/p/kanoyashi-gyokyou-kanpachi.jpg"},{"id":62,"shop":"川田食品","area":"佐賀県鹿島","pk":"saga","cats":["suisan"],"name":"むつごろう製品","price":"丸干し3本箱入 ¥864(税込)他","period":null,"desc":"佐賀・有明海の伝統的な味として親しまれてきた「むつごろう」を使った昔ながらの甘露煮やタレ漬込みし乾燥させて手軽に食べられる様にした丸干し、むつごろうの粉末を混ぜた新感覚のサブレなど様々なタイプのむつごろう商品を地元佐賀よりお届けいたします。","img":"img/p/kawata-shokuhin-mutsugoro.jpg"},{"id":63,"shop":"北川淡水","area":"宮崎県北川","pk":"miyazaki","cats":["suisan"],"name":"白焼うなぎ","price":"セット(小) ¥4,800(税込)~","period":null,"desc":"弊社の鰻は、宮崎県の北部を流れる清流「多良田川」の伏流水を使い、国内で捕獲されたシラスウナギのみを病気などを防ぐ薬品を一切使用せずに、こだわりの方法で大切に育てた逸品で御座います。ご注文を頂いてから捌き、丁寧に焼き上げ、ふっくらとうまみを凝縮した白焼きでお届けしております。","img":"img/p/kitagawatansui-shirayaki.jpg"},{"id":64,"shop":"北川淡水","area":"宮崎県北川","pk":"miyazaki","cats":["suisan"],"name":"そのままどんぶり","price":"1袋¥1,890(税込)","period":null,"desc":"愛情込めて育てた鰻を、自社自慢のタレで「昔懐かしい」味わいに仕上げた、手軽にお召し上がれる「うなぎ」で御座います。湯煎や電子レンジで温め白飯の上に、熱いお茶をかけてお茶漬けに、そのままを酒のつまみとしてお楽しみ頂けます。","img":"img/p/kitagawatansui-sonomamadonburi.jpg"},{"id":65,"shop":"木屋","area":"佐賀県呼子","pk":"saga","cats":["suisan"],"name":"阿つ焼(あつやき)","price":"小サイズ¥810(税込)~","period":null,"desc":"朝市やいかしゅうまいで有名な港町佐賀県呼子では、新鮮な白身魚のすり身と地卵、砂糖を使い鉄なべで丁寧に焼き上げた「阿つ焼」と呼ばれ百年以上親しまれる逸品があります。上品な甘さと柔らかな食感で蒲鉾と言うよりはカステラに近い味わいで、木屋では今なお一つ一つ丁寧に仕上げた呼子の「阿つ焼」をお届けします。","img":"img/p/kiya-atsuyaki.jpg"},{"id":66,"shop":"木屋","area":"佐賀県呼子","pk":"saga","cats":["suisan"],"name":"いかしゅうまい","price":"8個入¥1,296(税込)~","period":null,"desc":"今や呼子とは切っても切れない名物となった「いかしゅうまい」 白い花びらを集めた様にふんわりと柔らかく、新鮮なイカの旨みをぎゅっと包み込んだ口当たりの良い、木屋のいかしゅうまいです。","img":"img/p/kiya-shumaitop.jpg"},{"id":67,"shop":"木屋","area":"佐賀県呼子","pk":"saga","cats":["suisan"],"name":"いかの塩辛","price":"100g瓶入¥600(税込)~","period":null,"desc":"定番のいかのワタ入りの塩辛をはじめ、おさしみ用のいかを使った上品な味わいから、柚子こしょうや明太と合わせたものなど種類も様々、いかを知り尽くした木屋ならではの味わいをお楽しみ下さい。","img":"img/p/kiya-ikanoshiokartopi.jpg"},{"id":68,"shop":"小林甚製麺","area":"長崎県南島原","pk":"nagasaki","cats":["souzai"],"name":"島原そうめん","price":"4束入¥432(税込)~","period":null,"desc":"長崎県島原半島の南、西有家須川に江戸時代に伝えられ、長い歴史を持つ島原の手延べ素麺は、その地名から須川素麺とも呼ばれております。小林甚では厳選した原材料を使い、熟練した技を持つ「麺師」の手によって数日がかりで仕上げた素麺で、美しい艶、香りそしてコシが強く喉ごしのよさなど、どれをとっても満足して頂ける素麺で御座います。","img":"img/p/kobayashijin-shimabarasomen.jpg"},{"id":69,"shop":"小林甚製麺","area":"長崎県南島原","pk":"nagasaki","cats":["souzai"],"name":"甚五郎あごだしシリーズ","price":"3食入¥940(税込)","period":null,"desc":"長崎ではポピュラーな「焼きあご」から取った出汁。繊細で上品な味わいのスープと麺本来の美味しさを楽しんで頂くために作り上げた一品でらーめんと長崎ならではの味ちゃんぽんをご用意しました。可愛らしい飛魚(あご)の形のパッケージでお届けします。","img":"img/p/kobayashijin-agodashiseries.jpg"},{"id":70,"shop":"児玉商店","area":"熊本県玉名","pk":"kumamoto","cats":["kashi"],"name":"いきなりだご","price":"20ヶ入¥3,240(税込)~","period":null,"desc":"「だご」とは熊本の言葉で「団子」を意味し、芋とあんこを団子生地でいきなり(即席に)くるんで蒸し上げた事から「いきなりだご」と呼ばれ、ホクホクとしたさつま芋と小豆あんの美味しさがもっちりとした生地に詰まっています。児玉商店では、添加物・保存料を一切使用せずに出来たてを急速冷凍してお届け致します。","img":"img/p/kodama-ikinaridago.jpg"},{"id":71,"shop":"古閑牧場","area":"熊本県熊本","pk":"kumamoto","cats":["niku"],"name":"馬刺し","price":"300g¥3,600(税込)~","period":null,"desc":"今から約400年前の文禄・慶長の役の際、肥後の武将加藤清正が食したのが始まりと言われる馬肉は、その色合いから桜肉とも呼ばれ今日では熊本を代表する味として知られております。熊本県菊陽町にある当牧場では、生産、飼育、販売までを自社で行い、安全、安心にこだわった馬刺しをお届けしております。","img":"img/p/koga-farm-basashi.jpg"},{"id":72,"shop":"こやまだ油屋","area":"鹿児島県蒲生","pk":"kagoshima","cats":["sozai"],"name":"国産なたね油","price":"2本入¥3,024(税込)~","period":null,"desc":"近隣で栽培される国産の菜種を使い直下釜で煎り圧搾、自然沈殿、水洗加熱し、町特産の蒲生和紙で濾過した貴重な菜種油。酸化防止剤や添加物を使用していない昔ながらのなたね油で、脱色や脱臭をしていないので菜種本来の色合いや香りが御座います。腰の強い昔ながらの無添加の国産なたね油をお届けします。","img":"img/p/koyamada-nataneabura2.jpg"},{"id":73,"shop":"久米島漁協","area":"沖縄県久米島","pk":"okinawa","cats":["suisan"],"name":"久米島産車海老","price":"Mサイズ250g¥2,700(税込)~","period":null,"desc":"エビの中でも味の良さから高級食材とされる車海老は、そのほとんどが養殖物で、沖縄は全国1位の生産量を誇り、中でも久米島は県内最大の生産地です。久米島近海の海洋深層水、最適な気候環境の元、抗生物質や添加剤を一切含まない飼料で大切に育てた安全で美味しい車海老をお届けいたします。","img":"img/p/kumejima-gyokyou-kurumaebi.jpg"},{"id":74,"shop":"久米島漁協","area":"沖縄県久米島","pk":"okinawa","cats":["suisan"],"name":"久米島産もずく","price":"塩蔵500g×3パック(たれ付) ¥2,180(税込)~","period":null,"desc":"久米島産のもずくは、島周辺の遠浅できれいな海で栽培を行い収穫したもずくで御座います。収穫したもずくは久米島の海洋深層水で洗浄して鮮度の良いもずくを、塩蔵や乾燥してお届けしております。","img":"img/p/kumejima-gyokyou-mozuku-s.jpg"},{"id":75,"shop":"久米島漁協","area":"沖縄県久米島","pk":"okinawa","cats":["suisan"],"name":"久米島産アーサ","price":"乾燥アーサ20g×5袋 ¥2,350(税込)~","period":null,"desc":"アーサはヒトエグサと呼ばれる海藻で、沖縄では馴染み深い食材の一つです。久米島で栽培されたアーサを乾燥させたものをお届けいたします。汁物や各種料理の具材としてお使い頂けます。磯の香り豊かな一品をお楽しみ下さい。","img":"img/p/kumejima-gyokyou-arsa-s.jpg"},{"id":76,"shop":"久米島海洋深層水開発","area":"沖縄県久米島","pk":"okinawa","cats":["inryou","sozai"],"name":"球美の水・球美の塩","price":"球美の水2L×6本 ¥2,100(税込)~","period":null,"desc":"久米島沖で取水した海洋深層水を100%使用し、ミネラル成分をそのままに塩分を取り除いて出来た3種類の硬度の「球美の水」、深層水の栄養分をそのままに素材の旨味を生かすために蒸気釜で煮詰め天日干しで仕上げた「球美の塩」をお届けいたします。","img":"img/p/kumejima-kaiyoshinsosuikaihatsu-main-img-n.jpg"},{"id":77,"shop":"丸久鰹節店","area":"鹿児島県枕崎","pk":"kagoshima","cats":["suisan"],"name":"かつお味噌","price":"6パック入¥2,750(税込)","period":null,"desc":"鰹節の銘店が作る「かつお味噌」は、大きめの削り節を使い、味噌、酒、砂糖で味付けした添加物無しの鰹の旨みいっぱいの一品。ご飯のおともに、酒の肴に、お湯を注げば手早くみそ汁にもなります。","img":"img/p/maruhisa-katsuomiso.jpg"},{"id":78,"shop":"南橋商事","area":"鹿児島県鹿屋","pk":"kagoshima","cats":["nousan"],"name":"紅はるか(生芋)","price":"Sサイズ5kg箱 ¥2,400(税込)~","period":null,"desc":"「九州121号」と「春こがね」という品種の交配により出来たさつまいもの品種で、在来の品種よりも味や外観が「はるか」に優れている事から、「べにはるか」と名付けられました。糖度の高い品種ではありますが、貯蔵することで甘みを増し、焼き芋や天ぷらにすると強い甘さと滑らかな食感で、人気のさつまいもです。","img":"img/p/minamihashi-shoji-beniharuka.jpg"},{"id":79,"shop":"宮崎果汁","area":"宮崎県串間","pk":"miyazaki","cats":["inryou"],"name":"トロピカルドリンク","price":"2本セット¥3,600(税込)~","period":null,"desc":"自社農園で栽培した「ピンクグァバ」を使用したグァバドリンクや宮崎特産の「日向夏」や「マンゴー」、トロピカルフルーツである「パッションフルーツ」を使い、保存料や香料を入れることなく、果実を食べている様な果実感あふれるトロピカルドリンクで御座います。ストレートでも炭酸やお酒で割ってもお飲み頂けます。","img":"img/p/miyazakikajyu-tropicaldrink.jpg"},{"id":80,"shop":"宮崎果汁","area":"宮崎県串間","pk":"miyazaki","cats":["inryou"],"name":"グァバ茶","price":"ティーバッグ16入¥1,000(税込)~","period":null,"desc":"自社農園で栽培しているグァバでのみ仕上げた国産100%のグァバ茶で御座います。煮出すタイプのバラ葉と、ティーバッグに入れたタイプの2種類。ポリフェノール含みノンカフェインの健康茶、安心してお飲み頂ける自社栽培の国産グァバ茶です。","img":"img/p/miyazakikajyu-guavachatop.jpg"},{"id":81,"shop":"村上カラシレンコン店","area":"熊本県熊本","pk":"kumamoto","cats":["souzai"],"name":"熊本名産からし蓮根","price":"2本箱入¥2,160(税込)~","period":null,"desc":"蓮根に麦味噌、和辛子粉を詰めて衣をつけ油で揚げた物を肥後細川家初代忠利公に差し出したのが始まりと言われる「からし蓮根」は、切り口が細川家の家紋九曜の紋に似ていることから明治維新まで門外不出の味でした。シャキッとした蓮根の歯触り、ツンとくる辛さは肥後熊本の郷土食として親しまれております。","img":"img/p/murakamikarashirenkon-karashirenkon.jpg"},{"id":82,"shop":"なかまつ農園","area":"沖縄県石垣","pk":"okinawa","cats":["nousan"],"name":"パイナップル","price":null,"period":"販売期間:4月~7月頃","desc":"松ぼっくりの様な形と、りんごの様な味わいから名付けられたとも言われるパイナップル。パインはその多くが輸入品で、貴重な国産品はほぼ全てが沖縄県産です。県産のパインは、完熟させてから収穫するので、輸入品に比べ糖度が高く、香り、味が良いのが特徴です。シーズンに応じて様々なパインを、石垣島よりお届けします。","img":"img/p/nakamatsunoen-pine.jpg"},{"id":83,"shop":"南関食品","area":"熊本県南関","pk":"kumamoto","cats":["souzai"],"name":"南関あげ(関の揚)","price":"2枚×3袋¥750(税込)~","period":null,"desc":"四国松山よりこの地に移住した人々により伝えられたと言われる「南関あげ」は、常温で長期保存できる点が特徴で、豆腐を薄く切り水切りし油で揚げるという昔からの独自製法で、出来たての味わいを保つことが出来ます。通常の油揚げよりも大きく独自のひきのよい食感で、あげ巻き寿司など様々な食べ方が楽しめます。","img":"img/p/nankanshokuhin-nankanage.jpg"},{"id":84,"shop":"奥茶業組合","area":"沖縄県国頭","pk":"okinawa","cats":["inryou"],"name":"やんばるティー[紅茶]","price":"50g袋:¥780 [2026年産]","period":null,"desc":"緑茶と共に奥で作られている紅茶。緑茶同様素朴な作りのこの紅茶は、くせの無いやさしい味わいで、どなたにも好んでお飲み頂きやすい紅茶です。","img":"img/p/oku-kyodoten-kocha.jpg"},{"id":85,"shop":"ぷらっとぎょくとう","area":"熊本県玉東","pk":"kumamoto","cats":["inryou"],"name":"ハニーローザアイスクリーム","price":"各3個入¥2,700(税込)~","period":null,"desc":"ハニーローザは、果汁豊富、高糖度のスモモですが、生果はわずか10日間ほどしか味わうことの出来ない「幻のすもも」と言われております。この貴重な味わいをいつでもお召し上がり頂けるように、ハニーローザの果肉果汁を使いクリーミーなアイスクリームと爽やかなシャーベットに仕上げました。","img":"img/p/prat-gyokuto-ice.jpg"},{"id":86,"shop":"ぷらっとぎょくとう","area":"熊本県玉東","pk":"kumamoto","cats":["inryou"],"name":"コンフィチュール","price":"2本入¥1,620(税込)~","period":null,"desc":"貴重なハニーローザを余すことなく使い仕上げた贅沢なコンフィチュールで、すももならではの程良い酸味があり、果肉の食感も楽しめる一品で御座います。特産の梨のコンフィチュールとのセットも御座います。","img":"img/p/prat-gyokuto-confiture.jpg"},{"id":87,"shop":"琉球酥製造所 琉球T&P","area":"沖縄県","pk":"okinawa","cats":["souzai"],"name":"豆腐よう","price":"1瓶6個入:¥1,836(税込)~","period":null,"desc":"琉球王朝の時代に中国から伝わった「腐乳」を元に、沖縄独自の手法で豆腐を泡盛や麹で漬け込んだのが豆腐ようで御座います。かつては王族のみで食されていた珍味は、今では沖縄ならではの味として親しまれております。伝統本醸造手法により6ヶ月以上の長期に自然発酵で熟成させた豆腐ようをお届けしております。","img":"img/p/ryukyusu-toufuyo.jpg"},{"id":88,"shop":"佐賀関加工グループ","area":"大分県大分佐賀関","pk":"oita","cats":["suisan"],"name":"くろめ","price":"醤油味付¥885(税込)他","period":null,"desc":"豊後水道に面した佐賀関は、関さば・関あじの街として有名ですがこの海域で採れる海藻「くろめ」は、大分の郷土の味として親しまれています。一般的には「かじめ」とよばれるこの海藻の最大の特長は粘りで海の納豆とも称され食物繊維やミネラルが豊富です。醤油漬けや乾燥ものなど様々な商品をお届けします。","img":"img/p/saganoseki-kakougroup-kurome.jpg"},{"id":89,"shop":"佐賀関加工グループ","area":"大分県大分佐賀関","pk":"oita","cats":["suisan"],"name":"くろめ藻なか(味噌汁)","price":"くろめ藻なか4食入¥1,150(税込)~","period":null,"desc":"「くろめ」を刻み乾燥させたものを丸い最中種に詰め込みました。付属のだし入の味噌と藻なかを一つお椀に入れて、お湯を注げばとろみのある「くろめの味噌汁」が大変手軽にお召し上がり頂けます。","img":"img/p/saganoseki-kakougroup-monaka.jpg"},{"id":90,"shop":"佐賀関加工グループ","area":"大分県大分佐賀関","pk":"oita","cats":["suisan"],"name":"ひじき(海産物)","price":"ひじき佃煮¥745(税込)他","period":null,"desc":"豊かな漁場が広がる佐賀関の海産物。早吸の瀬戸と呼ばれる潮流の速い海域で育った天然のひじきを使った数々の自慢の商品をお届けします。","img":"img/p/saganoseki-kakougroup-kaisanbutsu.jpg"},{"id":91,"shop":"薩摩家","area":"鹿児島県鹿児島","pk":"kagoshima","cats":["souzai"],"name":"さつま揚げ","price":"¥648(税込)~","period":null,"desc":"鹿児島では「つけあげ」「つきあげ」とも呼ばれ古くから親しまれる郷土の味さつま揚げは、新鮮な魚を使った鹿児島ならではの練り物です。薩摩家では、甘みのある伝統的な味わいの「櫻島」と、甘さは抑えてすっきりとした味わいの「錦江」の2種類の味をご用意。多くの皆様に本場鹿児島のさつま揚げをお届け致しております。","img":"img/p/satsumaya-satsumaage.jpg"},{"id":92,"shop":"薩摩家","area":"鹿児島県鹿児島","pk":"kagoshima","cats":["souzai"],"name":"さつま揚げ(真空タイプ)","price":"各種入¥1,080(税込)~","period":null,"desc":"未開封冷蔵保存で通常のさつま揚げよりも作りたての味わいを長くお楽しみ頂ける真空タイプ。商品を種類毎に小分けして詰め合わせにしておりますので、贈り物にも最適な一品です。","img":"img/p/satsumaya-satsumaage-shinku.jpg"},{"id":93,"shop":"志賀食品","area":"熊本県阿蘇","pk":"kumamoto","cats":["souzai"],"name":"阿蘇たかな漬","price":"120g袋入¥410(税込)~","period":null,"desc":"阿蘇たかな漬けの原材料である阿蘇高菜は、高冷地独特の気候条件や阿蘇山の火山灰土壌などの悪条件の下で耐えしのぎ栽培される為、柔らかく味わいが良いのが特長です。契約農家で栽培された「阿蘇高菜」を志賀食品ならではの伝統の技で漬け込むことで、味わい深い熊本阿蘇名物の「阿蘇たかな漬」が生まれます。","img":"img/p/siga-takanazuke.jpg"},{"id":94,"shop":"スイートフーズ久米島","area":"沖縄県久米島","pk":"okinawa","cats":["nousan"],"name":"紅芋製品","price":"焼き紅芋300g5袋セット ¥3,290(税込)","period":null,"desc":"県の拠点産地の認定を受ける久米島で生産、収穫した紅芋を使った焼き芋や干し芋、料理やお菓子作り等の素材として使いやすい、ペーストやダイスカットなど様々な紅芋製品をお届けしております。また、久米島産のこがね芋をつかった同様の商品も合わせてご準備しております。","img":"img/p/sweetfoods-kumejima-main-img.jpg"},{"id":95,"shop":"渡具知","area":"沖縄県名護","pk":"okinawa","cats":["inryou","sonota","sozai"],"name":"飲む玄米","price":"12本入¥2,500(税込)","period":null,"desc":"玄米を臼で挽き黒糖や生姜を加えて出来た昔から沖縄の家庭で作られているスローフード。その由来は祭事の際に米から作る神酒(ミキ)とも言われています。お粥よりもなめらかでやさしい甘みは、くせが無く懐かしさを感じる味わいの自然飲料です。防腐剤や色素を一切使わず国産、島産にこだわって仕上げております。","img":"img/p/toguchi-genmai.jpg"},{"id":96,"shop":"渡具知","area":"沖縄県名護","pk":"okinawa","cats":["inryou","sonota","sozai"],"name":"島ハバネロ商品","price":"島ハバネロペースト¥432(税込)~","period":null,"desc":"沖縄県山原地区で収穫された「島ハバネロ」を使用した様々な激辛スパイスや商品は、「あがっ(沖縄の方言で「痛い」)」を試せる大人の味わいです。くせになる辛さを様々な料理でお楽しみ下さい。","img":"img/p/toguchi-habanerotop.jpg"},{"id":97,"shop":"渡具知","area":"沖縄県名護","pk":"okinawa","cats":["inryou","sonota","sozai"],"name":"島ノニ商品","price":"島のに100%ジュース¥3,888(税込)~","period":null,"desc":"「ハーブの女王」とも呼ばれ、他に類を見ないほどの多くの成分を含むと言われる強力な植物。本島北部の古宇利島をはじめとする契約農家で栽培したノニを使ったジュースやお茶をお届けいたします。","img":"img/p/toguchi-nonitop.jpg"},{"id":98,"shop":"とまと屋ファームえじま","area":"佐賀県佐賀","pk":"saga","cats":["nousan"],"name":"ひばりトマト","price":"加工品セット ¥4,000(税込)","period":null,"desc":"佐賀県川副は、明治時代以来の有明海の干拓地で、干潟由来のミネラル豊富な土地で栽培する「ひばりトマト」は、サンロードと言う栽培の難しい品種ですが、酸味と甘味のバランスが良い一般的なトマトとは一線を画す大玉トマトで御座います。この他様々なミニトマトやこだわりの加工品をお届けしております。","img":"img/p/tomatoyafarm-ejima-top.jpg"},{"id":99,"shop":"魚住商店","area":"長崎県長崎","pk":"nagasaki","cats":["suisan"],"name":"からすみ","price":"1腹¥4,320(税込)~","period":null,"desc":"越前の「うに」、尾張の「このわた」と並び三大珍味に数えられる、ボラの真子で出来た「カラスミ」は、一腹一腹時間をかけて仕上げ、形が唐の墨に似ていることから「唐墨(からすみ)」と名付けられ、豊臣秀吉も好んだと言われています。甘からず辛からず独特の香りで、食通を喜ばせる長崎の逸品として親しまれています。","img":"img/p/uozumi-karasumi.jpg"},{"id":100,"shop":"魚住商店","area":"長崎県長崎","pk":"nagasaki","cats":["suisan"],"name":"焼あごだし","price":"10g×8袋入¥810(税込)~","period":null,"desc":"焼きあごは「とびうお(飛魚)」をじっくり焼きあげ乾燥させたもので「だしの素」としても親しまれてきました。魚住商店では焼きあごを粉末にして使いやすい小分けパックに致しました。みそ汁やうどん、茶碗蒸しなど深みのある味わいをお楽しみ頂けます。","img":"img/p/uozumi-agodashi.jpg"},{"id":101,"shop":"魚住商店","area":"長崎県長崎","pk":"nagasaki","cats":["suisan"],"name":"辛子明太子","price":"中辛110g箱入¥1,080(税込)~","period":null,"desc":"北海の新鮮なスケトウダラの卵を原料に、弊社独自の製法にて漬け込み味付けした味わい深い辛子明太子で御座います。贈答用の箱入やご自宅用の切れ子タイプ、昆布漬タイプなど様々なタイプを取り揃えお届け致します。","img":"img/p/uozumi-mentaiko.jpg"},{"id":102,"shop":"宇都醸造","area":"鹿児島県福山","pk":"kagoshima","cats":["sonota"],"name":"壷仕込み玄米黒酢","price":"1本入¥2,430(税込)~","period":null,"desc":"「アマン」と呼ばれる壷で仕込んだ黒酢が、中国から薩摩半島を経て桜島と錦江湾を望む福山町に定着しました。太陽の熱を吸収しやすく最適な温度環境を作るかめ壷(アマン壷)に玄米と麹を入れ2年以上じっくりと発酵・熟成させることでコクとまろやかさを持つアミノ酸・ミネラル豊富な琥珀色の玄米黒酢となります。","img":"img/p/utojozo-genmaikurozu.jpg"},{"id":103,"shop":"宇都醸造","area":"鹿児島県福山","pk":"kagoshima","cats":["sonota"],"name":"蜂蜜黒酢(壷仕込黒酢使用)","price":"1本入¥2,160(税込)","period":null,"desc":"福山伝統の壷仕込み玄米黒酢に、蜂蜜とオリゴ糖を加えたまろやかで飲みやすい黒酢です。冷たい水で薄めてお飲み頂くのはもちろん、酢の物や三杯酢としても利用できる手軽で便利な一品です。","img":"img/p/utojozo-hachimitsukurozu.jpg"},{"id":104,"shop":"笑う芋には福来たる","area":"沖縄県金武","pk":"okinawa","cats":["nousan"],"name":"田芋(タイモ)","price":"田芋小芋1kg ¥1,600(税込)~","period":null,"desc":"沖縄本島東海岸中部に位置する金武町は、水が豊かなことから県内有数の田芋の生産地として知られております。「笑う芋には福来たる」では、植え付け、収穫、選別を手作業で行い、手間暇かけて作った田芋を生芋で冷凍保存し、都度炊いた物を真空パックする事で、賞味期限を延ばし年間を通してお届けしております。","img":"img/p/warauimo-taimo.jpg"},{"id":105,"shop":"山吉フード","area":"沖縄県名護","pk":"okinawa","cats":["niku"],"name":"チャーグー","price":"2点セット500g ¥4,000(税込)~","period":null,"desc":"沖縄県名護の県立北部農林高校の生徒が愛情をもって育てた出荷量の少ない貴重なブランド豚「チャーグー」 生肉を盛りつけるとみるみるうちに脂が溶け出すほど融点が低いのでくどくなく脂の甘さを感じ、旨味が強いお肉で御座います。バラやモモ等の詰合せですので、食べ比べをお楽しみ頂けます。","img":"img/p/yamayoshi-food-chagoo.jpg"}];
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var PREFS=[["fukuoka","福岡","福",148,62],["saga","佐賀","佐",92,82],["nagasaki","長崎","長",50,114],["kumamoto","熊本","熊",136,146],["oita","大分","大",206,94],["miyazaki","宮崎","宮",204,192],["kagoshima","鹿児島","鹿",136,232],["okinawa","沖縄","沖",46,252]];
+var CATS=[["nousan","青果・農産加工品"],["suisan","水産品"],["niku","肉加工品"],["souzai","惣菜・漬物・麺"],["sozai","素材・調味料・油"],["kashi","菓子"],["inryou","お茶・飲料・乳製品"],["sonota","その他"]];
+var NS="http://www.w3.org/2000/svg";
+/* ---- intro ---- */
+var heroPick=["ja-fukuokakaho-amaoutop","hyakutake-seika-renkon","uozumi-karasumi","murakamikarashirenkon-karashirenkon","ja-ooitamidori-kabosu-main","heiwa-torisumibiyaki","kanoyashi-gyokyou-kanpachi","kumejima-gyokyou-kurumaebi"];
+var pickItems=heroPick.map(function(k){return ITEMS.filter(function(x){return x.img.indexOf(k)>=0})[0]});
+var ip=document.getElementById("ip");pickItems.forEach(function(it,i){var d=document.createElement("div");d.className="ipc";d.innerHTML='<div class="c"><img src="'+it.img+'" alt=""></div><b>'+PREFS[i][2]+'</b>';ip.appendChild(d)});
+var intro=$("#intro"),svg=$("#intro svg"),routes=$("#routes"),timers=[],ended=false;
+PREFS.forEach(function(p){
+  var g=document.createElementNS(NS,"g");g.setAttribute("class","i-dot");
+  var c1=document.createElementNS(NS,"circle");c1.setAttribute("class","glow");c1.setAttribute("cx",p[3]);c1.setAttribute("cy",p[4]);c1.setAttribute("r",22);
+  var c2=document.createElementNS(NS,"circle");c2.setAttribute("class","core");c2.setAttribute("cx",p[3]);c2.setAttribute("cy",p[4]);c2.setAttribute("r",13);
+  var t=document.createElementNS(NS,"text");t.setAttribute("x",p[3]);t.setAttribute("y",p[4]);t.textContent=p[2];
+  g.appendChild(c1);g.appendChild(c2);g.appendChild(t);svg.appendChild(g);
+  if(p[0]!=="fukuoka"){var l=document.createElementNS(NS,"path");l.setAttribute("class","i-route");l.setAttribute("d","M148,62 L"+p[3]+","+p[4]);routes.appendChild(l);}
+});
+function T(f,ms){timers.push(setTimeout(f,ms))}
+function endIntro(){if(ended)return;ended=true;timers.forEach(clearTimeout);intro.classList.add("gone");document.body.classList.remove("lock");setTimeout(function(){intro.style.display="none"},500);}
+var dots=$$(".i-dot",svg),rts=$$(".i-route",svg);
+T(function(){intro.classList.add("t1")},350);
+var ipcs=$$(".ipc");dots.forEach(function(d,i){T(function(){d.classList.add("on");if(ipcs[i])ipcs[i].classList.add("on");if(i>0&&rts[i-1]){rts[i-1].style.transition="opacity .3s";rts[i-1].style.opacity=".8"}},600+i*170)});
+T(function(){intro.classList.add("t2")},1250);
+T(function(){$("#noshi").classList.add("on")},2000);
+T(function(){$("#iseal").classList.add("on")},2250);
+T(function(){intro.classList.add("t3")},1900);
+T(endIntro,3150);
+$$(".intro-txt h1 span").forEach(function(s,i){s.style.transitionDelay=(i*0.12)+"s"});
+intro.addEventListener("click",endIntro);
+intro.addEventListener("touchstart",endIntro,{passive:true});
+document.addEventListener("keydown",function(e){if(!ended&&(e.key==="Escape"||e.key==="Enter"||e.key===" ")){e.preventDefault();endIntro()}});
+if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){T(endIntro,1200)}
+/* ---- nav ---- */
+$("#menuBtn").addEventListener("click",function(){document.body.classList.toggle("nav-open")});
+$$("#gnav a").forEach(function(a){a.addEventListener("click",function(){document.body.classList.remove("nav-open")})});
+/* ---- hero ring ---- */
+var ring=$("#ring");
+heroPick.forEach(function(k,i){var it=ITEMS.filter(function(x){return x.img.indexOf(k)>=0})[0];if(!it)return;var a=i/8*Math.PI*2-Math.PI/2,R=35;
+  var m=document.createElement("div");m.className="mame";m.style.left=(39.5+R*Math.cos(a))+"%";m.style.top=(39.5+R*Math.sin(a))+"%";
+  m.innerHTML='<div class="in"><img src="'+it.img+'" alt="'+it.name+'（'+it.area+'）"></div><span class="pf">'+PREFS[i][2]+'</span>';ring.appendChild(m)});
+/* ---- ribbon & news ---- */
+var NEWS=[["2026.12.1","晩白柚","熊本：JAやつしろから「晩白柚」の販売を開始しました。","ja-yatsushiro-banpeiyu"],["2026.12.1","ハウスデコポン（加温）","本場熊本の「デコポン」、シーズン始めはハウス加温栽培の商品でのお届け。光センサー選別で基準をクリアしたデコポンです。","ja-ashikita-dekopon-s"],["2026.12.1","桜島小みかん","直径5cmにも満たない大きさで、12月の限られた期間のみ食べる事の出来る貴重な柑橘です。","ja-greenkagoshima-komikan"],["2026.11.20","佐賀れんこん","佐賀県特別栽培農産品の認定を受けた泥付きレンコンや、便利な真空パックれんこんをお届け。","hyakutake-seika-renkon"],["2026.11.8","西海みかん","JAながさき西海から「味っ子」「味まる」の販売を開始。センサー選別で糖度基準をクリアした高品質のみかんです。","ja-nagasakisaikai-saikaimikan"],["2026.11.3","かぼす（低温貯蔵もの）","旬の時季に収穫したものを低温貯蔵し、緑の色合いや味わいを保った「貯蔵かぼす」をお届けします。","ja-ooitamidori-kabosu-main"]];
+var LBL=["ご注文受付開始","ご注文受付開始","ご注文受付開始","販売開始","今季販売開始","販売開始"];var rb="";NEWS.forEach(function(n,i){rb+='<span><b>'+n[0]+'</b>「'+n[1]+'」'+LBL[i]+'</span>'});$("#ribbon").innerHTML=rb+rb;
+var newsItems=[];
+$("#news").innerHTML=NEWS.slice(1).map(function(n,i){var it=ITEMS.filter(function(x){return x.img.indexOf(n[3])>=0})[0];newsItems.push(it);
+  return '<article class="ncard"><button type="button" data-n="'+i+'"><img loading="lazy" src="'+it.img+'" alt="'+n[1]+'"></button><div class="b"><span class="d">情報掲載日：'+n[0]+'</span><h4>'+n[1]+'</h4><p>'+n[2]+'</p><p style="font-size:12px;color:#5b6478;margin-top:6px">'+it.shop+'（'+it.area+'）</p>'+(it.price?'<div class="pr">'+it.price+'</div>':'')+'</div></article>'}).join("");
+/* ---- year end status ---- */
+function ymd(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+var today=ymd(new Date()),cur=null;
+$$("#tl li").forEach(function(li){if(today>=li.dataset.from&&today<=li.dataset.to){li.classList.add("cur");cur=li}});
+var nt=$("#nowTxt");
+if(today<"2026-12-22"){var d0=new Date(2026,11,21),n0=new Date();n0.setHours(0,0,0,0);var left=Math.round((d0-n0)/86400000);nt.innerHTML="本日は<b>年内発送のご注文受付中</b>です。12月21日（月）までのご注文分は、ご準備出来次第順次年内発送（"+(left>0?"あと"+left+"日":"本日まで")+"）。";}
+else if(today<"2026-12-29"){nt.innerHTML="本日のご注文分は<b>年明けの発送</b>となります。";}
+else if(today<="2027-01-04"){nt.innerHTML="現在<b>発送休止期間中</b>です（2026年12月29日〜2027年1月4日）。年始は1月5日から順次発送いたします。";}
+else{nt.innerHTML="<b>年始の発送を再開</b>しています（2027年1月5日から順次発送）。";}
+/* ---- products ---- */
+var kmap=$("#kmap");
+PREFS.forEach(function(p){var b=document.createElement("button");b.type="button";b.className="pin";b.dataset.k=p[0];b.textContent=p[1];b.style.left=(p[3]/3)+"%";b.style.top=(p[4]/3)+"%";kmap.appendChild(b);
+  b.addEventListener("click",function(){setMode("pref");setKey(p[0]);var t=$("#tabs");if(innerWidth<900)$("#modes").scrollIntoView({behavior:"smooth",block:"start"})})});
+var state={mode:"pref",key:"all",shown:12},list=[];
+function tabsFor(){var src=state.mode==="pref"?PREFS:CATS;var h='<button type="button" data-k="all" class="'+(state.key==="all"?"on":"")+'">すべて<small>'+ITEMS.length+'</small></button>';
+  src.forEach(function(p){var n=ITEMS.filter(function(x){return state.mode==="pref"?x.pk===p[0]:x.cats.indexOf(p[0])>=0}).length;if(!n)return;h+='<button type="button" role="tab" data-k="'+p[0]+'" class="'+(state.key===p[0]?"on":"")+'">'+p[1]+'<small>'+n+'</small></button>'});$("#tabs").innerHTML=h}
+function prefName(k){for(var i=0;i<PREFS.length;i++)if(PREFS[i][0]===k)return PREFS[i][1];return""}
+function render(){list=ITEMS.filter(function(x){if(state.key==="all")return true;return state.mode==="pref"?x.pk===state.key:x.cats.indexOf(state.key)>=0});
+  var vis=list.slice(0,state.shown);
+  $("#grid").innerHTML=vis.map(function(x,i){return '<article class="pcard" style="animation-delay:'+(Math.min(i%12,11)*0.04)+'s"><button type="button" class="imgb" data-i="'+i+'"><img loading="lazy" src="'+x.img+'" alt="'+x.name+'：'+x.shop+'"><span class="pf">'+prefName(x.pk)+'</span></button><div class="b"><h4>'+x.name+'</h4><div class="shop">'+x.shop+'｜'+x.area+'</div><p class="desc">'+x.desc+'</p>'+(x.price?'<div class="pr">'+x.price+'</div>':'<div class="pr per">'+(x.period||"")+'</div>')+'</div></article>'}).join("");
+  var rest=list.length-vis.length;$("#more").style.display=rest>0?"block":"none";$("#more").textContent="もっと見る（残り"+rest+"件）";
+  var lab="すべて";if(state.key!=="all"){if(state.mode==="pref")lab=prefName(state.key)+"県";else CATS.forEach(function(c){if(c[0]===state.key)lab=c[1]})}$("#count").textContent=lab+"："+list.length+"品を掲載";
+  $$("#kmap .pin").forEach(function(b){b.classList.toggle("on",state.mode==="pref"&&b.dataset.k===state.key)})}
+function setKey(k){state.key=k;state.shown=12;tabsFor();render()}
+function setMode(m){if(state.mode!==m){state.mode=m;state.key="all";$$("#modes button").forEach(function(b){b.classList.toggle("on",b.dataset.mode===m)})}}
+$("#modes").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;setMode(b.dataset.mode);setKey("all")});
+$("#tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(b)setKey(b.dataset.k)});
+$("#more").addEventListener("click",function(){state.shown+=12;render()});
+$("#grid").addEventListener("click",function(e){var b=e.target.closest(".imgb");if(b)openLB(list.map(toLB),+b.dataset.i)});
+tabsFor();render();
+/* ---- lightbox ---- */
+function toLB(x){return {src:x.img,t:x.name,s:x.shop+"（"+x.area+"）",d:x.desc,p:x.price||x.period||""}}
+var lb=$("#lb"),lbList=[],lbI=0;
+function drawLB(){var o=lbList[lbI];$("#lbImg").src=o.src;$("#lbImg").alt=o.t;$("#lbCap").innerHTML="<b>"+o.t+"</b><span style='color:#5b6478'>"+o.s+"</span>"+(o.d?"<p style='margin:6px 0 0'>"+o.d+"</p>":"")+(o.p?"<div class='pr'>"+o.p+"</div>":"");$("#lbCnt").textContent=(lbI+1)+" / "+lbList.length}
+function openLB(l,i){lbList=l;lbI=i;drawLB();lb.classList.add("show");lb.setAttribute("aria-hidden","false")}
+function closeLB(){lb.classList.remove("show");lb.setAttribute("aria-hidden","true")}
+function step(n){lbI=(lbI+n+lbList.length)%lbList.length;drawLB()}
+$("#lb .x").addEventListener("click",closeLB);$("#lb .pv").addEventListener("click",function(){step(-1)});$("#lb .nx").addEventListener("click",function(){step(1)});
+lb.addEventListener("click",function(e){if(e.target===lb)closeLB()});
+var sx=null;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)step(dx<0?1:-1);sx=null});
+document.addEventListener("keydown",function(e){if(!lb.classList.contains("show"))return;if(e.key==="Escape")closeLB();if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+var BP=[{src:"img/p/ja-yatsushiro-banpeiyu.jpg",t:"晩白柚",s:"JAやつしろ（熊本県八代）",d:"世界最大級の柑橘と言われ重さ2kg前後、直径18cm前後の大きな文旦系の柑橘です。",p:"2L（青秀）2玉 ¥5,200（税込）〜"},{src:"img/banpeiyu-tree.jpg",t:"樹上に実った晩白柚",s:"JAやつしろ（熊本県八代）",d:"重さが2kgを超え人の頭ほどの大きさになる世界最大級の柑橘です。",p:""},{src:"img/banpeiyu-size.jpg",t:"晩白柚のサイズ（左：2L 右：L）",s:"JAやつしろ（熊本県八代）",d:"2Lサイズはおよそ2kg前後・約20cm程度、Lサイズはおよそ1.6kg前後・17cm程度です。",p:""}];
+$$(".feat .ph button").forEach(function(b){b.addEventListener("click",function(){openLB(BP,+b.dataset.g)})});
+$("#news").addEventListener("click",function(e){var b=e.target.closest("button[data-n]");if(b)openLB(newsItems.map(toLB),+b.dataset.n)});
+/* ---- guide tabs ---- */
+$("#gtabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;$$("#gtabs button").forEach(function(x){x.classList.toggle("on",x===b)});$$(".gpanel").forEach(function(p){p.classList.toggle("on",p.dataset.p===b.dataset.p)})});
+/* ---- form ---- */
+var sel=$("#fitem"),og="";PREFS.forEach(function(p){var its=ITEMS.filter(function(x){return x.pk===p[0]});if(!its.length)return;og+='<optgroup label="'+p[1]+'">'+its.map(function(x){return '<option value="'+x.id+'">'+x.name+'（'+x.shop+'）</option>'}).join("")+'</optgroup>'});sel.insertAdjacentHTML("beforeend",og);
+var dh=$("#dhint");$("#fdate").addEventListener("change",function(){var v=this.value;dh.textContent="";if(v>="2026-12-29"&&v<="2027-01-04")dh.textContent="※2026年12月29日〜2027年1月4日は発送休止期間です（年始は1月5日から順次発送）。";else if(v&&v<"2027-01-05"&&today>="2026-12-22")dh.textContent="※12月22日（火）以降のご注文分は年明けの発送となります。";else if(v&&v<="2026-12-31")dh.textContent="※年内発送は12月21日（月）までのご注文分です（年内はお届け日のご指定はお受け出来ません）。"});
+$("#rform").addEventListener("submit",function(e){e.preventDefault();var ok=true;
+  function chk(id,cond){var f=$("#"+id).closest(".field");f.classList.toggle("bad",!cond);if(!cond)ok=false}
+  chk("fname",$("#fname").value.trim().length>0);chk("fmail",/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($("#fmail").value.trim()));chk("fitem",sel.value!=="");
+  if(!ok){var b=$("#rform .field.bad");if(b)b.scrollIntoView({behavior:"smooth",block:"center"});return}
+  var it=ITEMS[+sel.value];var rows=[["ご用件",$("input[name=kind]:checked").value],["お名前",$("#fname").value],["メール",$("#fmail").value],["お電話",$("#ftel").value||"—"],["商品",it.name+"（"+it.shop+"）"],["数量",$("#fqty").value||"1"],["お届け希望日",$("#fdate").value||"指定なし"],["贈り物",$("#fgift").checked?"希望する":"—"],["通信欄",$("#fmsg").value||"—"]];
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+  $("#doneList").innerHTML=rows.map(function(r){return "<li><b>"+r[0]+"</b><span>"+esc(r[1])+"</span></li>"}).join("");$("#done").classList.add("show");$("#done").scrollIntoView({behavior:"smooth",block:"center"})});
+$$("#rform input,#rform select").forEach(function(el){el.addEventListener("input",function(){var f=el.closest(".field");if(f)f.classList.remove("bad")})});
+/* ---- reveal & bbar ---- */
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{threshold:.12,rootMargin:"0px 0px -30px 0px"});
+$$(".reveal").forEach(function(el){io.observe(el)});
+var bb=$("#bbar");addEventListener("scroll",function(){bb.classList.toggle("show",scrollY>600)},{passive:true});
+})();
+</script>
+</body>
+</html>
