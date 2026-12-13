@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>おたすけ整体 健康美｜仙台市青葉区錦ケ丘の整体（リニューアル見本）</title>
+<meta name="description" content="仙台市青葉区錦ケ丘の「おたすけ整体 健康美」。小沢流武術整体・やさしい手さすり整体・妊産婦整体。肩こり・腰痛から女性の不調までご相談ください。土日祝営業・予約制・駐車場あり。">
+<meta name="theme-color" content="#FBF5EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Ccircle cx=%2220%22 cy=%2220%22 r=%2216%22 fill=%22%23F0A060%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF5EC;--sand:#F1E4D2;--sand2:#E7D3BA;--apri:#F0A060;--terra:#C25E36;--terra-d:#9E4626;--ink:#3A3340;--ink2:#6B6170;--sky:#4E9AA0;--sky-l:#DDEFEF;--white:#fff;--r:22px;--sh:0 10px 30px -12px rgba(122,74,40,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--cream);line-height:1.85;letter-spacing:.03em;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== Intro ===== */
+#intro{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3vh,28px);padding:24px 20px 96px;background:radial-gradient(120% 70% at 50% 30%,#FFF9F0 0%,#FCEBD6 55%,#F6D8BC 100%);transition:opacity .5s ease,transform .5s ease,filter .5s ease;cursor:pointer}
+#intro.out{opacity:0;transform:scale(1.05);filter:blur(6px);pointer-events:none}
+#intro.gone{display:none}
+.stage{width:min(64vw,40vh,330px);aspect-ratio:1;position:relative;flex:none}
+.stage svg{width:100%;height:100%;display:block;overflow:hidden}
+.intro-txt{text-align:center;flex:none;max-width:100%}
+.intro-txt .yr{display:inline-block;font-size:clamp(11px,3.2vw,14px);letter-spacing:.2em;color:var(--terra);opacity:0;transform:translateY(8px);transition:all .6s ease}
+.intro-txt h1{font-size:clamp(23px,6.8vw,40px);font-weight:700;line-height:1.5;margin-top:6px;letter-spacing:.08em;opacity:0;transform:translateY(10px);transition:all .7s ease .1s}
+.intro-txt h1 small{display:block;font-size:.5em;letter-spacing:.3em;color:var(--ink2);font-weight:500}
+.intro-txt .sub{margin-top:10px;font-size:clamp(13px,3.8vw,17px);font-weight:700;letter-spacing:.25em;color:var(--ink);opacity:0;transition:opacity .6s ease .25s}
+#intro.t2 .yr,#intro.t2 h1,#intro.t2 .sub{opacity:1;transform:none}
+#skip{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);border:1.5px solid rgba(58,51,64,.35);background:rgba(255,255,255,.6);border-radius:99px;padding:8px 22px;font-size:13px;letter-spacing:.15em;backdrop-filter:blur(4px)}
+@media (max-height:520px){.stage{width:min(40vh,240px)}#intro{gap:8px}}
+
+/* ===== Header ===== */
+header{position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(194,94,54,.12)}header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(251,245,236,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo svg{width:38px;height:38px;flex:none}
+.logo b{display:block;font-size:16px;line-height:1.2;white-space:nowrap}
+.logo small{display:block;font-size:10px;color:var(--ink2);letter-spacing:.12em;white-space:nowrap}
+#gnav ul{display:flex;gap:4px;list-style:none}
+#gnav a{display:block;text-decoration:none;font-size:14px;padding:8px 12px;border-radius:99px;transition:background .25s}
+#gnav a:hover{background:var(--sand)}
+#gnav .nv-cta{background:var(--terra);color:#fff}
+#gnav .nv-cta:hover{background:var(--terra-d)}
+#menuBtn{display:none;width:44px;height:44px;border:none;background:var(--sand);border-radius:50%;position:relative;flex:none}
+#menuBtn i{position:absolute;left:13px;right:13px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
+#menuBtn i:nth-child(1){top:16px}#menuBtn i:nth-child(2){top:21px}#menuBtn i:nth-child(3){top:26px}
+.nav-open #menuBtn i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.nav-open #menuBtn i:nth-child(2){opacity:0}
+.nav-open #menuBtn i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+@media (max-width:960px){
+ #menuBtn{display:block}
+ #gnav{position:fixed;top:62px;left:0;right:0;bottom:0;background:var(--cream);transform:translateY(-8px);opacity:0;visibility:hidden;transition:all .35s ease;overflow:auto}
+ .nav-open #gnav{opacity:1;visibility:visible;transform:none}
+ #gnav ul{flex-direction:column;padding:18px 24px 120px;gap:2px}
+ #gnav a{font-size:17px;padding:14px 16px;border-bottom:1px dashed var(--sand2);border-radius:0}
+ #gnav .nv-cta{text-align:center;border-radius:99px;margin-top:14px;border:none}
+}
+
+/* ===== Hero ===== */
+.hero{position:relative;padding:44px 0 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;width:640px;height:640px;right:-180px;top:-200px;border-radius:50%;background:radial-gradient(circle,#FFE2BF 0%,rgba(255,226,191,0) 68%);animation:breathe 7s ease-in-out infinite;pointer-events:none}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.08);opacity:1}}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.14em;color:var(--terra);font-weight:700}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--apri);border-radius:2px}
+.nw{white-space:nowrap}.hero h2{font-size:clamp(22px,6.3vw,42px);line-height:1.5;margin:14px 0 18px;letter-spacing:.05em}
+.hero h2 em{font-style:normal;background:linear-gradient(transparent 62%,#FBD3AE 62%);padding:0 .1em}
+.hero .lead{font-size:15.5px;color:var(--ink2)}
+.hero .lead strong{color:var(--terra-d)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px;list-style:none}
+.chips li{font-size:12.5px;background:#fff;border:1px solid var(--sand2);border-radius:99px;padding:4px 12px;white-space:nowrap}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:99px;padding:14px 26px;font-weight:700;letter-spacing:.08em;transition:transform .25s,box-shadow .25s,background .25s;border:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--terra);color:#fff;box-shadow:0 10px 22px -10px rgba(194,94,54,.8)}
+.btn-sub{background:#fff;color:var(--ink);border:1.5px solid var(--sand2)}
+.btn svg{width:18px;height:18px}
+.hero-art{position:relative;aspect-ratio:1/1.02;max-width:440px;justify-self:center;width:100%}
+.blob{position:absolute;overflow:hidden;box-shadow:var(--sh);border:6px solid #fff;background:#fff}
+.blob img{width:100%;height:100%;object-fit:cover}
+.b1{width:66%;aspect-ratio:1.4;left:0;top:6%;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;animation:float 8s ease-in-out infinite}
+.b2{width:52%;aspect-ratio:1.38;right:0;top:46%;border-radius:58% 42% 50% 50%/45% 55% 45% 55%;animation:float 9s ease-in-out infinite -3s}
+.b3{width:34%;aspect-ratio:1;left:12%;bottom:0;border-radius:50%;animation:float 7s ease-in-out infinite -1.5s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.slogan{position:absolute;right:2%;top:2%;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.slogan span{background:var(--ink);color:#fff;font-weight:700;font-size:13px;padding:3px 12px;border-radius:99px;opacity:0;transform:translateX(14px);animation:slide .6s ease forwards}
+.slogan span:nth-child(2){animation-delay:.15s;background:var(--sky)}
+.slogan span:nth-child(3){animation-delay:.3s;background:var(--apri)}
+.slogan span:nth-child(4){animation-delay:.45s;background:var(--terra)}
+body.lock .slogan span{animation-play-state:paused}
+@keyframes slide{to{opacity:1;transform:none}}
+@media (max-width:820px){.hero{padding:26px 0 56px}.hero-g{grid-template-columns:1fr;gap:28px}.hero-art{max-width:360px}}
+
+/* ===== common section ===== */
+section{padding:84px 0;position:relative}
+.sec-h{text-align:center;margin-bottom:40px}
+.sec-h .en{display:block;font-size:12px;letter-spacing:.32em;color:var(--sky);font-weight:700}
+.sec-h h2{font-size:clamp(23px,5.6vw,34px);line-height:1.5;margin-top:6px}
+.sec-h p{color:var(--ink2);margin-top:10px;font-size:14.5px}
+.sun-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--apri);margin:0 8px;vertical-align:middle;box-shadow:0 0 0 5px rgba(240,160,96,.18)}
+.bg-sand{background:var(--sand)}
+.bg-white{background:#fff}
+.wave-top{position:absolute;left:0;right:0;top:-1px;height:40px;width:100%;display:block}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* promise */
+.promise{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:#fff;border-radius:28px;padding:32px;box-shadow:var(--sh);border:2px dashed #F3C9A4}
+.seal{width:118px;height:118px;border-radius:50%;background:var(--terra);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;line-height:1.3;position:relative}
+.seal::after{content:"";position:absolute;inset:6px;border:1.5px dashed rgba(255,255,255,.6);border-radius:50%}
+.seal b{font-size:22px}.seal small{font-size:11px}
+.promise h3{font-size:20px;margin-bottom:6px}
+.promise ul{margin:12px 0 0 1.1em;font-size:14px;color:var(--ink2)}
+.promise details{margin-top:12px;font-size:13.5px;color:var(--ink2)}
+.promise summary{cursor:pointer;color:var(--terra-d);font-weight:700}
+@media (max-width:640px){.promise{grid-template-columns:1fr;text-align:left;padding:24px 20px}.seal{margin:0 auto}}
+
+/* symptom guide */
+.sg-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:22px}
+.sg-tabs button{border:1.5px solid var(--sand2);background:#fff;border-radius:99px;padding:9px 16px;font-size:14px;font-weight:700;transition:all .25s}
+.sg-tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sg-panel{display:none;background:#fff;border-radius:var(--r);padding:28px;box-shadow:var(--sh)}
+.sg-panel.on{display:grid;grid-template-columns:1fr 1fr;gap:24px;animation:fadeup .5s ease}
+@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sg-panel h3{font-size:19px;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none}
+.tags li{background:var(--sky-l);color:#2F6B70;border-radius:10px;padding:4px 11px;font-size:13.5px}
+.sg-note{background:var(--cream);border-radius:16px;padding:18px;font-size:14px}
+.sg-note b{color:var(--terra-d)}
+@media (max-width:720px){.sg-panel.on{grid-template-columns:1fr;padding:22px 18px}}
+
+/* features */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;list-style:none}
+.feat li{background:#fff;border-radius:var(--r);padding:24px 22px;position:relative;box-shadow:0 6px 18px -12px rgba(0,0,0,.25);transition:transform .3s}
+.feat li:hover{transform:translateY(-4px)}
+.feat .n{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--apri),var(--terra));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:12px}
+.feat h3{font-size:16.5px;margin-bottom:4px;line-height:1.55}
+.feat p{font-size:13.5px;color:var(--ink2)}
+@media (max-width:860px){.feat{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.feat{grid-template-columns:1fr}}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;list-style:none;counter-reset:f;position:relative}
+.flow::before{content:"";position:absolute;left:4%;right:4%;top:30px;height:3px;background:repeating-linear-gradient(90deg,var(--apri) 0 10px,transparent 10px 18px);opacity:.6}
+.flow li{position:relative;text-align:center}
+.flow .ic{width:62px;height:62px;margin:0 auto 12px;border-radius:50%;background:#fff;border:3px solid var(--apri);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;color:var(--terra);position:relative;z-index:1;transition:background .4s,color .4s}
+.flow li.in .ic{background:var(--apri);color:#fff}
+.flow h3{font-size:16px}
+.flow p{font-size:13px;color:var(--ink2);text-align:left;margin-top:6px}
+.flow-note{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.flow-note span{background:#fff;border-radius:14px;padding:10px 16px;font-size:14px}
+.flow-note b{color:var(--terra-d)}
+@media (max-width:900px){.flow{grid-template-columns:1fr;gap:0}.flow::before{left:30px;right:auto;top:10px;bottom:10px;width:3px;height:auto;background:repeating-linear-gradient(180deg,var(--apri) 0 10px,transparent 10px 18px)}
+ .flow li{display:grid;grid-template-columns:62px 1fr;gap:16px;text-align:left;padding-bottom:20px}.flow .ic{margin:0}.flow p{margin-top:2px}}
+
+/* price */
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px;background:#fff;border-radius:99px;margin:0 auto 22px;max-width:max-content;box-shadow:0 4px 14px -10px rgba(0,0,0,.3)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{border:none;background:none;border-radius:99px;padding:10px 16px;font-size:14px;font-weight:700;white-space:nowrap;transition:background .25s,color .25s}
+.tabs button[aria-selected=true]{background:var(--terra);color:#fff}
+@media (max-width:700px){.tabs{max-width:100%;border-radius:18px}}
+.panel{display:none;background:#fff;border-radius:var(--r);padding:30px;box-shadow:var(--sh)}
+.panel.on{display:block;animation:fadeup .45s ease}
+.panel h3{font-size:19px;margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.badge{font-size:11.5px;background:var(--sky);color:#fff;border-radius:99px;padding:2px 10px;letter-spacing:.08em}
+.plist{list-style:none;margin-top:14px}
+.plist li{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:baseline;padding:14px 0;border-bottom:1px dashed var(--sand2)}
+.plist .nm{font-weight:700}
+.plist .nm small{display:block;font-weight:400;font-size:12.5px;color:var(--ink2)}
+.plist .pr{font-size:21px;font-weight:700;color:var(--terra-d);white-space:nowrap;text-align:right}
+.plist .pr small{font-size:12px;color:var(--ink2);font-weight:400;margin-left:2px}
+.pnote{margin-top:16px;font-size:13px;color:var(--ink2);background:var(--cream);border-radius:14px;padding:14px 16px}
+.pnote li{margin-left:1.1em}
+.pay{margin-top:20px;text-align:center;font-size:14px}
+.pay span{display:inline-block;background:#fff;border-radius:99px;padding:4px 14px;margin:3px;border:1px solid var(--sand2)}
+@media (max-width:560px){.panel{padding:22px 18px}.plist .pr{font-size:18px}}
+
+/* gallery */
+.gal-g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal-g button{border:none;padding:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px -12px rgba(0,0,0,.35);position:relative;aspect-ratio:4/3}
+.gal-g img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal-g button:hover img{transform:scale(1.06)}
+.gal-g button span{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.88);font-size:12px;border-radius:99px;padding:2px 10px}
+@media (max-width:760px){.gal-g{grid-template-columns:1fr 1fr;gap:10px}}
+.ash{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center}
+.ash .gal-g{grid-template-columns:repeat(3,1fr)}
+.ash h3{font-size:22px;line-height:1.5}
+.ash .price-pill{display:inline-flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.ash .price-pill span{background:var(--ink);color:#fff;border-radius:99px;padding:5px 14px;font-size:14px}
+@media (max-width:820px){.ash{grid-template-columns:1fr}}
+
+/* owner */
+.owner{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+.owner-ph{position:relative}
+.owner-ph .m{border-radius:50% 50% 46% 54%/52% 48% 52% 48%;overflow:hidden;border:7px solid #fff;box-shadow:var(--sh);aspect-ratio:1.2}
+.owner-ph .m img{width:100%;height:100%;object-fit:cover}
+.owner-ph .s{width:50%;position:absolute;right:-6px;bottom:-30px;border-radius:18px;overflow:hidden;border:5px solid #fff;box-shadow:var(--sh)}
+.owner h3{font-size:24px}
+.owner h3 small{font-size:14px;color:var(--ink2);font-weight:500;margin-left:8px}
+.owner .motto{margin:14px 0;font-weight:700;color:var(--terra-d);font-size:17px}
+.owner p{font-size:14.5px;color:var(--ink2);margin-bottom:10px}
+.timeline{list-style:none;border-left:3px solid var(--sand2);margin:18px 0 0 6px;padding-left:18px}
+.timeline li{position:relative;padding:4px 0 10px;font-size:14px}
+.timeline li::before{content:"";position:absolute;left:-26px;top:11px;width:13px;height:13px;border-radius:50%;background:var(--apri);border:3px solid var(--cream)}
+.timeline b{color:var(--terra-d);margin-right:8px}
+.quals{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin-top:16px}
+.quals li{font-size:12.5px;border:1px solid var(--sand2);border-radius:8px;padding:3px 10px;background:#fff}
+@media (max-width:820px){.owner{grid-template-columns:1fr}.owner-ph{width:100%;max-width:300px;margin:0 auto 30px}}
+
+/* hours */
+.hours{overflow:hidden;border-radius:var(--r);background:#fff;box-shadow:var(--sh)}
+.hours table{width:100%;border-collapse:collapse;text-align:center;font-size:14px;table-layout:fixed}
+.hours th,.hours td{padding:11px 2px;border-bottom:1px solid var(--sand)}
+.hours thead th{background:var(--ink);color:#fff;font-weight:700}
+.hours tbody th{font-weight:700;font-size:12.5px;width:30%;background:var(--cream)}
+.hours .o{color:var(--sky);font-size:18px}
+.hours .c{color:var(--terra);font-size:18px}
+.hours .x{color:#b5aaa0;font-size:12px}
+.hours-note{font-size:13px;color:var(--ink2);margin-top:14px;list-style:none}
+.hours-note li::before{content:"・"}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.faq details{background:#fff;border-radius:18px;box-shadow:0 4px 14px -10px rgba(0,0,0,.3);overflow:hidden}
+.faq summary{list-style:none;padding:18px 54px 18px 56px;position:relative;font-weight:700;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";position:absolute;left:18px;top:16px;width:28px;height:28px;border-radius:50%;background:var(--sky);color:#fff;text-align:center;line-height:28px;font-size:14px}
+.faq summary::after{content:"";position:absolute;right:22px;top:50%;width:10px;height:10px;border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);transform:translateY(-70%) rotate(45deg);transition:transform .3s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq .a{padding:0 22px 20px 56px;font-size:14.5px;color:var(--ink2);position:relative}
+.faq .a::before{content:"A";position:absolute;left:18px;top:0;width:28px;height:28px;border-radius:50%;background:var(--apri);color:#fff;text-align:center;line-height:28px;font-size:14px;font-weight:700}
+
+/* access */
+.acc-g{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.addr{background:#fff;border-radius:var(--r);padding:26px;box-shadow:var(--sh)}
+.addr h3{font-size:19px}
+.addr dl{display:grid;grid-template-columns:5.5em 1fr;gap:8px 10px;margin-top:14px;font-size:14px}
+.addr dt{font-weight:700;color:var(--terra-d)}
+.addr .lm{list-style:none;margin-top:14px;display:grid;gap:6px}
+.addr .lm li{background:var(--cream);border-radius:12px;padding:8px 12px;font-size:13.5px;display:flex;justify-content:space-between;gap:8px}
+.addr .lm b{color:var(--sky);white-space:nowrap}
+.route{background:#fff;border-radius:var(--r);padding:22px;box-shadow:var(--sh)}
+.route h3{font-size:18px;margin-bottom:12px}
+.rt-view{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--sand);max-width:400px;margin-inline:auto}
+.rt-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s,transform 4s ease;transform:scale(1.04)}
+.rt-view img.on{opacity:1;transform:scale(1)}
+.rt-step{position:absolute;left:12px;top:12px;background:var(--terra);color:#fff;border-radius:99px;padding:3px 14px;font-weight:700;font-size:14px;z-index:2}
+.rt-txt{min-height:112px;margin-top:14px;font-size:14px}
+.rt-txt b{display:block;font-size:15.5px;margin-bottom:4px}
+.rt-ctl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+.rt-ctl button.ar{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--sand2);background:#fff;font-size:18px}
+.rt-dots{display:flex;gap:6px}
+.rt-dots button{width:10px;height:10px;border-radius:50%;border:none;background:var(--sand2);padding:0;transition:all .3s}
+.rt-dots button.on{background:var(--terra);width:26px;border-radius:99px}
+@media (max-width:820px){.acc-g{grid-template-columns:1fr}}
+
+/* reserve */
+.rs-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}
+.contact-cards{display:grid;gap:12px}
+.cc{background:#fff;border-radius:20px;padding:20px;display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;box-shadow:0 6px 18px -12px rgba(0,0,0,.3);text-decoration:none}
+.cc .i{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--sky-l);color:var(--sky)}
+.cc .i svg{width:24px;height:24px}
+.cc b{display:block;font-size:19px;letter-spacing:.06em}
+.cc small{color:var(--ink2);font-size:12.5px;display:block;line-height:1.6}
+.cc.tel .i{background:#FCE3D2;color:var(--terra)}
+.line-box{display:flex;gap:14px;align-items:center}
+.line-box img{width:92px;height:92px;border-radius:10px;border:1px solid var(--sand2)}
+form#rform{background:#fff;border-radius:var(--r);padding:28px;box-shadow:var(--sh)}
+.demo-tag{display:inline-block;font-size:11.5px;background:var(--sand);border-radius:99px;padding:2px 10px;margin-bottom:12px}
+.field{margin-bottom:16px;min-width:0}
+.field>label,.field>.lb{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.field .req{font-size:11px;background:var(--terra);color:#fff;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.field input[type=text],.field input[type=tel],.field input[type=email],.field input[type=date],.field select,.field textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1.5px solid var(--sand2);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;background:#FFFCF8;color:var(--ink);min-height:48px;transition:border-color .25s,box-shadow .25s}
+.field input[type=date]{text-align:left;line-height:1.3}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--ink2) 50%),linear-gradient(135deg,var(--ink2) 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--apri);box-shadow:0 0 0 4px rgba(240,160,96,.2)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row2>.field{min-width:0}
+@media (max-width:520px){.row2{grid-template-columns:1fr}}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-block;border:1.5px solid var(--sand2);border-radius:99px;padding:8px 14px;font-size:14px;transition:all .2s;background:#FFFCF8}
+.seg input:checked+span{background:var(--sky);border-color:var(--sky);color:#fff}
+.seg input:focus-visible+span{box-shadow:0 0 0 3px rgba(78,154,160,.35)}
+.field.bad input,.field.bad select,.field.bad .seg span{border-color:#d0574a}
+.err{display:none;color:#c2453a;font-size:12.5px;margin-top:4px}
+.field.bad .err{display:block}
+.form-foot{font-size:12.5px;color:var(--ink2);margin:6px 0 16px}
+#rform button[type=submit]{width:100%}
+#done{position:fixed;inset:0;z-index:80;background:rgba(58,51,64,.5);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:all .35s}
+#done.show{opacity:1;visibility:visible}
+#done .bx{background:#fff;border-radius:26px;padding:30px 26px;max-width:440px;width:100%;text-align:center;transform:translateY(16px) scale(.97);transition:transform .4s}
+#done.show .bx{transform:none}
+#done .ok{width:66px;height:66px;margin:0 auto 12px;border-radius:50%;background:var(--sky-l);display:flex;align-items:center;justify-content:center}
+#done ul{list-style:none;text-align:left;background:var(--cream);border-radius:14px;padding:12px 16px;margin:14px 0;font-size:13.5px}
+#done li{padding:3px 0;border-bottom:1px dashed var(--sand2);word-break:break-all}
+#done li:last-child{border:none}
+@media (max-width:860px){.rs-g{grid-template-columns:1fr}form#rform{padding:22px 18px}}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(30,26,32,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:all .3s}
+#lb.show{opacity:1;visibility:visible}
+#lb img{max-width:min(92vw,720px);max-height:70vh;width:auto;border-radius:14px;image-rendering:auto;transform:scale(.96);transition:transform .35s}
+#lb.show img{transform:none}
+#lb p{color:#fff;margin-top:12px;font-size:14px;text-align:center}
+#lb .cl,#lb .pv,#lb .nx{position:absolute;border:none;background:rgba(255,255,255,.16);color:#fff;width:46px;height:46px;border-radius:50%;font-size:20px}
+#lb .cl{top:16px;right:16px}
+#lb .pv{left:12px;top:50%}
+#lb .nx{right:12px;top:50%}
+#lb small{color:rgba(255,255,255,.6);font-size:11.5px;margin-top:4px}
+
+/* footer & bottom bar */
+footer{background:var(--ink);color:#EDE4DA;padding:50px 0 120px;font-size:13.5px}
+.ft{display:grid;grid-template-columns:1.2fr 1fr;gap:30px}
+.ft .logo b{color:#fff}.ft .logo small{color:#bfb3a8}
+.ft p{margin-top:12px;color:#cfc3b8}
+.ft ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ft a{text-decoration:none;color:#EDE4DA}
+.copy{text-align:center;color:#a99d93;margin-top:30px;font-size:12px}
+@media (max-width:720px){.ft{grid-template-columns:1fr}}
+#bbar{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:50;display:none;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:8px;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-radius:20px;box-shadow:0 10px 30px -10px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#bbar.show{transform:none}
+#bbar a{display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;border-radius:14px;padding:11px 4px;font-weight:700;font-size:13.5px;white-space:nowrap}
+#bbar svg{width:17px;height:17px;flex:none}
+#bbar .t{background:#FCE3D2;color:var(--terra-d)}
+#bbar .l{background:var(--sky-l);color:#2F6B70}
+#bbar .r{background:var(--terra);color:#fff}
+@media (max-width:960px){#bbar{display:grid}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+<meta property="og:title" content="Otasuke Seitai Kenkoubi" />
+<meta property="og:description" content="仙台市青葉区錦ケ丘にある整体院。小沢流武術整体やさしい手さすり整体を用い、肩こり腰痛から女性の不調まで幅広く対応しています。" />
+<meta property="og:url" content="https://smooth-medley-6c47.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+
+<!-- ===== Opening ===== -->
+<div id="intro" role="dialog" aria-label="オープニング演出（タップでスキップ）">
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 300 300" id="isvg">
+      <defs>
+        <radialGradient id="gSun" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#FFD9A8"/><stop offset=".7" stop-color="#F6A863"/><stop offset="1" stop-color="#EE9150"/></radialGradient>
+        <radialGradient id="gGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFF4E3" stop-opacity=".95"/><stop offset="1" stop-color="#FFF4E3" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gHand" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".5" stop-color="#FFE7CC" stop-opacity=".55"/><stop offset="1" stop-color="#FFE7CC" stop-opacity="0"/></radialGradient>
+        <linearGradient id="gHill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E3CC"/><stop offset="1" stop-color="#F3D1B1"/></linearGradient>
+        <clipPath id="cStage"><rect x="0" y="0" width="300" height="300" rx="150"/></clipPath>
+      </defs>
+      <g clip-path="url(#cStage)">
+        <rect width="300" height="300" fill="#FFF6EA"/>
+        <circle id="iGlow" cx="150" cy="150" r="140" fill="url(#gGlow)" opacity="0"/>
+        <g id="iRays" opacity="0" style="transform-origin:150px 132px">
+          <g stroke="#F3B37A" stroke-width="5" stroke-linecap="round"><path d="M212.0 132.0L230.0 132.0"/><path d="M203.7 163.0L214.1 169.0"/><path d="M181.0 185.7L190.0 201.3"/><path d="M150.0 194.0L150.0 206.0"/><path d="M119.0 185.7L110.0 201.3"/><path d="M96.3 163.0L85.9 169.0"/><path d="M88.0 132.0L70.0 132.0"/><path d="M96.3 101.0L85.9 95.0"/><path d="M119.0 78.3L110.0 62.7"/><path d="M150.0 70.0L150.0 58.0"/><path d="M181.0 78.3L190.0 62.7"/><path d="M203.7 101.0L214.1 95.0"/></g>
+        </g>
+        <g id="iSun" transform="translate(0 90)" opacity="0">
+          <circle cx="150" cy="132" r="46" fill="url(#gSun)"/>
+          <g id="iFace" opacity="0" stroke="#7A3F22" stroke-width="3.2" fill="none" stroke-linecap="round">
+            <path d="M128 128q7-8 14 0"/><path d="M158 128q7-8 14 0"/><path d="M137 146q13 10 26 0"/>
+          </g>
+        </g>
+        <path id="iFill" d="" fill="url(#gHill)" opacity="0"/>
+        <path id="iLine" d="" fill="none" stroke="#C25E36" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle id="iHand" cx="-60" cy="215" r="52" fill="url(#gHand)"/>
+      </g>
+    </svg>
+  </div>
+  <div class="intro-txt">
+    <span class="yr">仙台・錦ケ丘の整体院</span>
+    <h1>からだが、ふわっと<small>ほどけていく</small></h1>
+    <p class="sub">おたすけ整体 健康美</p>
+  </div>
+  <button id="skip" type="button">スキップ ›</button>
+</div>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="17" r="9" fill="#F0A060"/><path d="M15.5 16.2q1.5-1.6 3 0M21.5 16.2q1.5-1.6 3 0" stroke="#3A3340" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M17 19.5q3 2.4 6 0" stroke="#3A3340" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M3 34q17-14 34 0" stroke="#C25E36" stroke-width="2.6" fill="none" stroke-linecap="round"/><g stroke="#F0A060" stroke-width="1.8" stroke-linecap="round"><path d="M20 3v2.5M8.5 7.5l1.8 1.8M31.5 7.5l-1.8 1.8M5 17h2.5M35 17h-2.5"/></g></svg><span><b>おたすけ整体 健康美</b><small>仙台市青葉区 錦ケ丘</small></span></a>
+    <nav id="gnav" aria-label="メインメニュー">
+      <ul>
+        <li><a href="#guide">症状別ガイド</a></li>
+        <li><a href="#flow">施術の流れ</a></li>
+        <li><a href="#price">料金</a></li>
+        <li><a href="#owner">代表紹介</a></li>
+        <li><a href="#hours">営業時間</a></li>
+        <li><a href="#faq">Q&amp;A</a></li>
+        <li><a href="#access">アクセス</a></li>
+        <li><a class="nv-cta" href="#reserve">ご予約・お問合せ</a></li>
+      </ul>
+    </nav>
+    <button id="menuBtn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="wrap hero-g">
+    <div>
+      <span class="eyebrow">仙台市青葉区 錦ケ丘｜小沢流武術整体</span>
+      <h2><span class="nw">肩こり、腰痛で</span><br><span class="nw">病院や治療院へ行っても</span><br><span class="nw"><em>満足しなかった</em>あなたへ。</span></h2>
+      <p class="lead">男性療術者にも関わらず<strong class="nw">女性患者さんが９０％</strong>を占め、<strong>3回以上リピートする店</strong>。仙台市愛子・錦ケ丘地区で「笑顔」と「健康」を取り戻す、おたすけ整体 健康美です。</p>
+      <ul class="chips">
+        <li>土日祝営業</li><li>予約制</li><li>駐車場あり</li><li>仕事帰りOK</li><li>部活帰りOK</li><li>お子様連れOK</li><li>最終受付20時</li><li>出張・訪問整体</li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-main" href="#reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>ご予約・お問合せ</a>
+        <a class="btn btn-sub" href="tel:0223916408"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>022-391-6408</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="blob b1"><img src="img/room-2.jpg" alt="明るい施術室とベッド" width="200" height="140"></div>
+      <div class="blob b2"><img src="img/owner-3.jpg" alt="代表の鷲岳 透" width="184" height="127"></div>
+      <div class="blob b3"><img src="img/front.jpg" alt="おたすけ整体 健康美の外観" width="160" height="120"></div>
+      <div class="slogan" aria-label="合言葉：あなたの！明日の！元気と！美！のために"><span>あなたの！</span><span>明日の！</span><span>元気と！</span><span>美！のために</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Promise ===== -->
+<section class="bg-white" style="padding:60px 0">
+  <div class="wrap">
+    <div class="promise reveal">
+      <div class="seal"><small>初めての方へ</small><b>安心返金</b><small>保証制度</small></div>
+      <div>
+        <h3>初回の施術でご満足いただけなかった場合、施術料金はいただきません。</h3>
+        <p style="font-size:14.5px;color:var(--ink2)">整体は保険適用ではなく自費での施術です。初めての方にも安心してご予約いただけるよう、初めての方を対象とした「安心返金保証制度」を設けています。</p>
+        <ul>
+          <li>姿勢・体の動かしやすさ・関節の動く範囲・自覚症状などの変化が一つもなかった場合が対象です。</li>
+          <li>初回施術終了後24時間以内に、メールまたはLINEでお申し出ください。</li>
+        </ul>
+        <details>
+          <summary>ご利用時の注意点</summary>
+          <ul>
+            <li>本制度は無料体験やお試しキャンペーンではなく、初めての方に安心してご来店いただくための制度です。</li>
+            <li>本制度をご利用された方は、次回以降の施術はお断りいたします。</li>
+            <li>「思ったほど症状に変化がなかった」「希望する施術方法ではなかった」「初めから返金目的と思われる」場合は対象外です。</li>
+            <li>クレジットカードやQR決済の場合は、キャンセルが可能な場合は当店で処理いたします。</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Symptom guide ===== -->
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">SYMPTOM GUIDE</span><h2>お悩みから探す<span class="sun-dot"></span>症状別ガイド</h2><p>当院で良い変化や改善が確認された症状の一部です。タブを切り替えてご覧ください。</p></div>
+    <div class="sg-tabs reveal" role="tablist" id="sgTabs">
+      <button role="tab" aria-selected="true" data-k="pain">痛み・こり</button>
+      <button role="tab" aria-selected="false" data-k="woman">女性・妊産婦</button>
+      <button role="tab" aria-selected="false" data-k="kids">こども・スポーツ</button>
+      <button role="tab" aria-selected="false" data-k="body">冷え・自律神経</button>
+      <button role="tab" aria-selected="false" data-k="hard">難病難治症状</button>
+    </div>
+    <div class="sg-panel on" data-k="pain">
+      <div><h3>肩こり・腰痛・関節の痛み</h3><ul class="tags"><li>肩こり・肩痛</li><li>首こり</li><li>腰痛</li><li>ぎっくり腰</li><li>腰椎椎間板ヘルニア</li><li>坐骨神経痛</li><li>股関節痛</li><li>ひざ痛・変形性膝関節症</li><li>関節痛（ひじ痛）</li><li>頭痛</li><li>寝違い</li><li>ムチウチ症</li><li>こむら返り・足のつり</li><li>腱鞘炎・ばね指</li><li>レントゲンやMRIで異常なし</li><li>加齢だから・・・</li></ul></div>
+      <div class="sg-note"><b>こんな方におすすめ</b><br>カラダが辛いけれど痛いのがいやという方にもオススメです。無理な矯正はせず、変化を確認するために体の状態を毎回確認します。痛みがある場合は、週に２〜３回の来店をおすすめしています。<br><br><b>目安メニュー</b>：新規初回 5,000円（〜60分）</div>
+    </div>
+    <div class="sg-panel" data-k="woman">
+      <div><h3>女性の不調・妊産婦さん</h3><ul class="tags"><li>生理痛・生理不順</li><li>婦人科系の不調</li><li>不妊症（妊活）</li><li>子宮内膜症</li><li>妊婦さんの肩こり・腰痛・坐骨神経痛</li><li>産前産後の腰痛・神経痛</li><li>出産後の骨盤調整</li><li>骨盤のゆがみ</li><li>むくみ</li><li>O脚・小顔矯正</li><li>ダイエット</li></ul></div>
+      <div class="sg-note"><b>妊娠中の方もOK</b><br>仰向けや横向き、座っての整体療術ができますので、安定期に入られたらご安心してお越しください。３〜８０歳の方や妊娠中の方もOKな「おたすけ整体」です。<br><br><b>特に婦人科系はお任せください</b>（不妊症・重い生理痛・生理不順・子宮内膜症・子宮筋腫 など）</div>
+    </div>
+    <div class="sg-panel" data-k="kids">
+      <div><h3>こども・学生・スポーツ</h3><ul class="tags"><li>オスグッド（成長痛）</li><li>ジャンパー膝</li><li>足首のねんざ</li><li>スポーツ障害</li><li>試合前の調整</li><li>起立性調節障害（OD）</li><li>アトピー・アレルギー</li><li>ぜんそく</li></ul></div>
+      <div class="sg-note"><b>部活帰りOK・高校生以下料金あり</b><br>スポーツ現場では、古武術腱引き正体や筋連動術を用いています。高校生以下は指定症状の学生料金をご用意しています（学生証の提示をお願いする場合があります）。<br><br><b>目安メニュー</b>：高校生以下 2回目以降 1,000〜2,000円（〜45分）</div>
+    </div>
+    <div class="sg-panel" data-k="body">
+      <div><h3>冷え・内臓・自律神経</h3><ul class="tags"><li>低体温・冷え性</li><li>手足先・お腹の冷え</li><li>便秘</li><li>めまい・メニエル</li><li>眼精疲労</li><li>慢性疲労</li><li>うつ・不安症</li><li>難聴</li><li>手腕足のシビレ・むくみ</li><li>骨粗しょう症</li></ul></div>
+      <div class="sg-note"><b>温めて、ゆるめる</b><br>足温浴で足を温め、全身を特殊毛布でくるみ血行促進と筋肉の緊張を解放します。陶板浴をプラスした整体も行っています。自律神経由来の症状は、遠隔療法やオンライン療法も可能です。</div>
+    </div>
+    <div class="sg-panel" data-k="hard">
+      <div><h3>難病難治症状サポート施術</h3><ul class="tags"><li>がん全般</li><li>パーキンソン症候群</li><li>橋本病・バセドウ病</li><li>糖尿病</li><li>子宮頸がん・乳がん</li><li>先天性以外の難病難症状</li></ul></div>
+      <div class="sg-note"><b>無料相談（1回のみ・30分・対面のみ）</b><br>がん系の場合は腫瘍マーカー値（SCC）が記載された検査項目書類（最初の検診時の1枚と直近の1枚）または診断書、がん以外の場合は診断書をお持ちください。無料相談を受けた方は体験施術（20分 2,000円）が可能です。<br><br><small>※この難病難治症状サポート施術は医療行為ではありません。何かの診断をするものではありませんので、ご承知おきください。</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Features ===== -->
+<section class="bg-sand">
+  <svg class="wave-top" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v8c-240 30-480 30-720 12S240-2 0 20z" fill="#FBF5EC"/></svg>
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">OUR CARE</span><h2>おたすけ整体 健康美は・・・</h2><p>やさしく、さすり、揺らしていく整体です。</p></div>
+    <ul class="feat">
+      <li class="reveal"><div class="n">1</div><h3>整体療術の前に手を消毒しています</h3><p>清潔な手で、一人ひとりに丁寧に向き合います。</p></li>
+      <li class="reveal d1"><div class="n">2</div><h3>どうなりたいかを、よく聴きます</h3><p>体の状態を良く聴き、どうしてもらいたいか、どうなりたいかを判断して療術しています。</p></li>
+      <li class="reveal d2"><div class="n">3</div><h3>５年後、10年後の健康まで</h3><p>型にはまった療術ではなく、いかに早く良くなっていただくか、さらに将来の健康をいつも考え提案しています。</p></li>
+      <li class="reveal"><div class="n">4</div><h3>痛いのがいやな方にもオススメ</h3><p>やさしい手さすり整体。症状が取れた後の超健康＆若返り効果も期待できます。</p></li>
+      <li class="reveal d1"><div class="n">5</div><h3>３〜８０歳、妊娠中の方もOK</h3><p>お子様連れでのご来院もOK。ご家族みんなのからだのメンテナンスに。</p></li>
+      <li class="reveal d2"><div class="n">6</div><h3>血管年齢・ストレス度が計れます</h3><p>血管年齢、肉体的・精神的ストレス度、血中酸素濃度のチェックができます。</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== Flow ===== -->
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">FLOW</span><h2>施術の流れ</h2><p>カウンセリングから説明までで約15分。無理な矯正はいたしません。</p></div>
+    <ol class="flow">
+      <li class="reveal"><div class="ic">1</div><div><h3>カウンセリング</h3><p>受付表から現在の症状、気になる所、病歴、今の症状をどのようにしたいかなどを確認します。</p></div></li>
+      <li class="reveal d1"><div class="ic">2</div><div><h3>評価</h3><p>姿勢評価、関節の可動評価を中心に、どのように症状が出るのかを確認します（初回及び必要に応じて）。</p></div></li>
+      <li class="reveal d2"><div class="ic">3</div><div><h3>説明</h3><p>症状が出ている原因と、症状を改善・維持させるための方法を説明します。</p></div></li>
+      <li class="reveal"><div class="ic">4</div><div><h3>療術</h3><p>初回（約60分）はとにかく症状を緩和。2回目以降（基本45分）は改善と、元気・健康になるためのアドバイスも。</p></div></li>
+      <li class="reveal d1"><div class="ic">5</div><div><h3>アフターケア</h3><p>日常生活での注意点や、健康になる為の維持・予防法、自宅での改善維持法をお伝えします。</p></div></li>
+      <li class="reveal d2"><div class="ic">6</div><div><h3>次回予約・会計</h3><p>予定が立てられる方は次回のご予約を。次回の予約は強制していませんので安心してご来店ください。</p></div></li>
+    </ol>
+    <div class="flow-note reveal"><span><b>服装</b>：スカート以外の動きやすい服装で（患者着もご用意しています）</span><span><b>メンテナンス</b>：改善後は１ヶ月に１回の来院がおすすめ</span></div>
+  </div>
+</section>
+
+<!-- ===== Price ===== -->
+<section id="price" class="bg-sand">
+  <svg class="wave-top" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v20C1200-2 960 34 720 20S240 2 0 14z" fill="#FBF5EC"/></svg>
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">PRICE</span><h2>整体の料金</h2><p>2026年1月から料金が変わりました（表示はすべて税込）。</p></div>
+    <div class="tabs reveal" role="tablist" id="tabs">
+      <button role="tab" aria-selected="true" data-k="general">一般</button>
+      <button role="tab" aria-selected="false" data-k="student">高校生以下</button>
+      <button role="tab" aria-selected="false" data-k="course">集中コース</button>
+      <button role="tab" aria-selected="false" data-k="visit">出張・オンライン</button>
+      <button role="tab" aria-selected="false" data-k="option">オプション</button>
+    </div>
+    <div class="panel on" data-k="general">
+      <h3>一般の特定症状と女性の不調全般 <span class="badge">2026年1月改定</span></h3>
+      <ul class="plist">
+        <li><span class="nm">新規初回<small>〜60分（説明・施術）</small></span><span class="pr">5,000<small>円</small></span></li>
+        <li><span class="nm">新規初回（当店利用者様からのご紹介）<small>管理台帳でお名前が確認できない場合は対象外</small></span><span class="pr">4,000<small>円</small></span></li>
+        <li><span class="nm">2回目以降｜約1ヶ月以内の来店<small>最終来店から5週間以内・〜45分</small></span><span class="pr">3,000<small>円</small></span></li>
+        <li><span class="nm">2回目以降｜約2ヶ月以内の来店<small>最終来店から9週間以内・〜45分</small></span><span class="pr">4,000<small>円</small></span></li>
+        <li><span class="nm">2回目以降｜約2ヶ月超の来店<small>最終来店から9週間超・〜45分</small></span><span class="pr">5,000<small>円</small></span></li>
+        <li><span class="nm">回数券6回<small>短期で改善／有効期限6週間／1回限定（1回あたり2,500円）</small></span><span class="pr">15,000<small>円</small></span></li>
+        <li><span class="nm">ゆったり・まったり<small>〜90分／お時間のある方・リラクゼーション</small></span><span class="pr">9,000<small>円</small></span></li>
+        <li><span class="nm">健康診断改善コース<small>〜60分／1年かけて判定をアップさせる運動・食事アドバイス</small></span><span class="pr">6,000<small>円</small></span></li>
+      </ul>
+      <div class="pnote"><ul>
+        <li>9週間以内・超に来店し、次の来店が5・9週間以内の場合は3,000円・4,000円です。</li>
+        <li>時間外（9:00前、21:00以降、日曜の午後）はプラス2,000円です。</li>
+        <li>2026年1月現在で1年以上ご来店がない方は、新規料金5,000円をいただきます。</li>
+        <li>2027年1月から、健康診断に向けた体質改善を含めた施術を行います。</li>
+      </ul></div>
+    </div>
+    <div class="panel" data-k="student">
+      <h3>高校生以下の指定症状 <span class="badge">2026年1月改定</span></h3>
+      <ul class="plist">
+        <li><span class="nm">新規初回<small>〜60分／下記の2回目以降料金に加算</small></span><span class="pr">+1,000<small>円</small></span></li>
+        <li><span class="nm">2回目以降｜小学生以下<small>最終来店から9週間（約2ヶ月）以内・〜45分</small></span><span class="pr">1,000<small>円</small></span></li>
+        <li><span class="nm">2回目以降｜中学生<small>最終来店から9週間（約2ヶ月）以内・〜45分</small></span><span class="pr">1,500<small>円</small></span></li>
+        <li><span class="nm">2回目以降｜高校生<small>最終来店から9週間（約2ヶ月）以内・〜45分</small></span><span class="pr">2,000<small>円</small></span></li>
+        <li><span class="nm">最終来店から9週間（約2ヶ月）超<small>〜45分</small></span><span class="pr">上記+1,000<small>円</small></span></li>
+      </ul>
+      <div class="pnote"><ul>
+        <li>指定症状：アトピー・アレルギー・起立性調節障害・神経発達症・生理痛・ぜんそく・側弯症・便秘・スポーツケア・女児の不調全般 など</li>
+        <li>学生証の提示を求める場合がありますので、ご了承ください。</li>
+      </ul></div>
+    </div>
+    <div class="panel" data-k="course">
+      <h3>結果にこだわる整体｜6分野の集中コース</h3>
+      <p style="font-size:14px;color:var(--ink2)">がん・糖尿病・アトピー・不妊・難病指定・認知の6分野（〜75分）</p>
+      <ul class="plist">
+        <li><span class="nm">短期集中コース<small>3ヶ月12週間・24回</small></span><span class="pr">64,800<small>円</small></span></li>
+        <li><span class="nm">通常コース<small>6ヶ月25週間・25回</small></span><span class="pr">70,000<small>円</small></span></li>
+        <li><span class="nm">ゆったりコース<small>12ヶ月50週間・50回</small></span><span class="pr">145,000<small>円</small></span></li>
+        <li><span class="nm">無料相談<small>1回のみ・30分（対面のみ）</small></span><span class="pr">0<small>円</small></span></li>
+        <li><span class="nm">体験施術<small>1回のみ・無料相談を受けた方・20分</small></span><span class="pr">2,000<small>円</small></span></li>
+      </ul>
+      <div class="pnote"><ul>
+        <li>対象者：臓器やリンパ節を切除していない方</li>
+        <li>施術内容：お腹（内臓）を押します／血行を促進／ゆらしたり関節を動かしたり／背骨骨盤調整</li>
+        <li>この難病難治症状サポート施術は医療行為ではありません。何かの診断をするものではありませんので、ご承知おきください。</li>
+      </ul></div>
+    </div>
+    <div class="panel" data-k="visit">
+      <h3>出張訪問整体・オンライン</h3>
+      <ul class="plist">
+        <li><span class="nm">出張訪問 初回<small>基本施術代5,000円＋出張距離の料金・60分以内</small></span><span class="pr">5,000<small>円〜</small></span></li>
+        <li><span class="nm">出張料金<small>当店から10kmごと</small></span><span class="pr">+1,000<small>円</small></span></li>
+        <li><span class="nm">出張 75分 ／ 90分</span><span class="pr" style="font-size:17px">7,000 ／ 9,000<small>円</small></span></li>
+        <li><span class="nm">遠隔療法<small>細胞活性動画付き・時間縛りなし</small></span><span class="pr">月5,000<small>円</small></span></li>
+        <li><span class="nm">オンライン療法<small>ゆったり軸調整・時間を予約でオンライン対応</small></span><span class="pr">20分3,000<small>円</small></span></li>
+        <li><span class="nm">脳リフレッシュ<small>料金は一般に同じ・30分程度／月5,000円で動画提供</small></span><span class="pr" style="font-size:16px">一般料金</span></li>
+      </ul>
+      <div class="pnote"><ul>
+        <li>高速利用の場合は高速代、100km超はガソリン代をいただきます。出張料金は高校生以下も同額です。</li>
+        <li>出張訪問可能日：月〜日／営業時間内（月〜土・祝 9:00〜20:00、日 9:00〜12:00）。営業時間外はプラス2,000円。</li>
+        <li>予約は前日、もしくは当日の18時までにお願いいたします。療術は60分以内であれば何人でもOKです。</li>
+        <li>遠隔療法・オンライン療法は自律神経由来の症状の場合に可能です。</li>
+      </ul></div>
+    </div>
+    <div class="panel" data-k="option">
+      <h3>オプション・物販</h3>
+      <ul class="plist">
+        <li><span class="nm">陶板浴｜私が必要と判断した患者様</span><span class="pr">無料</span></li>
+        <li><span class="nm">陶板浴｜同伴者様<small>20分</small></span><span class="pr">500<small>円</small></span></li>
+        <li><span class="nm">陶板浴｜体験したい方<small>20分</small></span><span class="pr">1,000<small>円</small></span></li>
+        <li><span class="nm">波動測定＆調整｜基本<small>約15分</small></span><span class="pr">1,000<small>円</small></span></li>
+        <li><span class="nm">波動測定＆調整｜詳細<small>約30分</small></span><span class="pr">2,000<small>円</small></span></li>
+        <li><span class="nm">小さな整体師「足半（あしなか）」<small>就寝用 ／ 室内履き用</small></span><span class="pr" style="font-size:17px">4,400 ／ 5,500<small>円</small></span></li>
+      </ul>
+      <div class="pnote"><ul><li>予約時間を過ぎてキャンセルされた場合、次回施術時にキャンセル時の料金を加算させていただくか、予約をお断りさせていただく場合があります。</li><li>最終来店時刻は20時です。20時のご予約で遅れる場合は時間外料金2,000円の加算となります。</li></ul></div>
+    </div>
+    <p class="pay reveal">お支払い方法：<span>現金</span><span>PayPay</span><span>クレジットカード</span></p>
+  </div>
+</section>
+
+<!-- ===== Ashinaka ===== -->
+<section id="ashinaka">
+  <div class="wrap ash">
+    <div class="reveal">
+      <span class="eyebrow">ORIGINAL ITEM</span>
+      <h3 style="margin-top:10px">小さな整体師<br>「足半（あしなか）」</h3>
+      <p style="margin-top:12px;color:var(--ink2);font-size:14.5px">履いて寝るだけで、むくみ、冷え、腰痛などに。室内で履いて生活するだけで、上記＋外反母趾、ダイエットの期待も。小さな整体師「足半」が私の分身となり、持続的に諸症状と戦います＼(^o^)／</p>
+      <div class="price-pill"><span>就寝用 4,400円</span><span>室内履き用 5,500円</span></div>
+    </div>
+    <div class="gal-g gal reveal d1" data-gal="ashi">
+      <button type="button" data-lb="img/ashinaka-1.jpg" data-cap="カラフルな足半"><img src="img/ashinaka-1.jpg" alt="足半" loading="lazy" width="240" height="180"></button>
+      <button type="button" data-lb="img/ashinaka-2.jpg" data-cap="足半（就寝用）"><img src="img/ashinaka-2.jpg" alt="足半 就寝用" loading="lazy" width="256" height="192"></button>
+      <button type="button" data-lb="img/ashinaka-3.jpg" data-cap="足に履いたところ"><img src="img/ashinaka-3.jpg" alt="足半を履いたところ" loading="lazy" width="256" height="192"></button>
+      <button type="button" data-lb="img/ashinaka-4.jpg" data-cap="いろいろな柄の足半"><img src="img/ashinaka-4.jpg" alt="いろいろな柄の足半" loading="lazy" width="256" height="192"></button>
+      <button type="button" data-lb="img/ashinaka-5.jpg" data-cap="和柄の足半"><img src="img/ashinaka-5.jpg" alt="和柄の足半" loading="lazy" width="256" height="192"></button>
+      <button type="button" data-lb="img/ashinaka-6.jpg" data-cap="包装した足半"><img src="img/ashinaka-6.jpg" alt="包装した足半" loading="lazy" width="256" height="192"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Room ===== -->
+<section id="room" class="bg-white">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">ROOM</span><h2>やわらかな光の、院内</h2><p>写真をタップすると拡大できます。</p></div>
+    <div class="gal-g gal reveal" data-gal="room">
+      <button type="button" data-lb="img/room-1.jpg" data-cap="待合スペース"><img src="img/room-1.jpg" alt="待合スペース" loading="lazy" width="229" height="164"><span>待合</span></button>
+      <button type="button" data-lb="img/room-2.jpg" data-cap="施術ベッド"><img src="img/room-2.jpg" alt="施術ベッド" loading="lazy" width="200" height="140"><span>施術室</span></button>
+      <button type="button" data-lb="img/room-4.jpg" data-cap="窓から光が入る施術室"><img src="img/room-4.jpg" alt="施術室" loading="lazy" width="160" height="140"><span>施術室</span></button>
+      <button type="button" data-lb="img/room-3.jpg" data-cap="受付・カウンセリングスペース"><img src="img/room-3.jpg" alt="受付" loading="lazy" width="219" height="145"><span>受付</span></button>
+      <button type="button" data-lb="img/room-5.jpg" data-cap="ソファのある待合"><img src="img/room-5.jpg" alt="待合のソファ" loading="lazy" width="160" height="140"><span>待合</span></button>
+      <button type="button" data-lb="img/room-6.jpg" data-cap="掲示板・院内のご案内"><img src="img/room-6.jpg" alt="院内の掲示" loading="lazy" width="160" height="140"><span>ご案内</span></button>
+      <button type="button" data-lb="img/room-7.jpg" data-cap="玄関カウンター"><img src="img/room-7.jpg" alt="玄関カウンター" loading="lazy" width="160" height="140"><span>玄関</span></button>
+      <button type="button" data-lb="img/buruburu.jpg" data-cap="ブルブルマシーン（玄関入って右手）"><img src="img/buruburu.jpg" alt="ブルブルマシーン" loading="lazy" width="160" height="120"><span>ブルブルマシーン</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Owner ===== -->
+<section id="owner">
+  <div class="wrap owner">
+    <div class="owner-ph reveal">
+      <div class="m"><img src="img/owner-1.jpg" alt="代表 鷲岳 透" width="160" height="132"></div>
+      <div class="s"><img src="img/owner-2.jpg" alt="骨格模型と代表" width="178" height="133"></div>
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">PROFILE</span>
+      <h3 style="margin-top:8px">鷲岳 透<small>わしおか とおる／代表</small></h3>
+      <p class="motto">「あなたの！ 明日の！ 元気と！ 美！ のために」</p>
+      <p>北海道・函館生まれ。サラリーマン生活20年の間に健康関係の方や治療家の方とのお付き合いがあり、体のことに興味を持って色々勉強しました。その経験の中で、体の痛みや、つらさ、苦しみなどを「理解すること」が出来るようになりました。</p>
+      <p>ゴルフ、野球、特にサッカーが大好きな自称「健康オタク」。温厚な性格ですが「あなた」を元気にする為の「元気玉」を持っています。</p>
+      <ul class="timeline">
+        <li><b>2006年</b>仙台にて開業</li>
+        <li><b>2021年9月</b>がん患者さんへのサポート施術完成</li>
+        <li><b>2022年2月</b>小沢流武術整体 第一期認定講師</li>
+      </ul>
+      <ul class="quals">
+        <li>やさしい手さすり整体 代表</li><li>内臓機能活性法</li><li>小沢流武術整体 第一期認定講師</li><li>アッチッチ温熱療法師</li><li>腱引き正体 療術師</li><li>骨トントン</li><li>揺らし</li><li>普通救命講習修了</li><li>陶板浴取り入れ店</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Hours ===== -->
+<section id="hours" class="bg-sand">
+  <svg class="wave-top" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v8c-240 30-480 30-720 12S240-2 0 20z" fill="#FBF5EC"/></svg>
+  <div class="wrap" style="max-width:820px">
+    <div class="sec-h reveal"><span class="en">HOURS</span><h2>営業時間</h2><p>月〜土・祝 9:00〜21:00／日 9:00〜12:00（最終受付20時）</p></div>
+    <div class="hours reveal">
+      <table>
+        <thead><tr><th scope="col">時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th><th>祝</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">9:00〜12:00</th><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="c">●</td><td class="c">●</td></tr>
+          <tr><th scope="row">13:00〜19:00</th><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="x">休み</td><td class="c">●</td></tr>
+          <tr><th scope="row">19:00〜21:00</th><td class="c">●</td><td class="c">●</td><td class="c">●</td><td class="c">●</td><td class="c">●</td><td class="c">●</td><td class="x">休み</td><td class="c">●</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="hours-note reveal">
+      <li><span style="color:var(--sky)">○</span>は予約優先、<span style="color:var(--terra)">●</span>は完全予約です。</li>
+      <li>当日予約は18時まで対応いたします。最終予約は20時です。</li>
+      <li>時間外施術（9:00前、21:00以降、日曜の午後）はプラス2,000円です。</li>
+      <li>定休日：日曜日の午後／指定日（日曜日の午前中は営業）</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">Q&amp;A</span><h2>よくあるご質問</h2><p>療術中はお電話に長くお答えできないため、こちらも参考にしてください。</p></div>
+    <div class="faq">
+      <details class="reveal"><summary>どんな方の来院が多いですか？</summary><div class="a">「腰痛」「肩痛」「ひざ痛（オスグッド含む）」の方、そして「ギックリ腰」の方が多いです。年齢は30〜40代の方が４割、50〜60代の方が４割。男女比は女性が９割、男性が１割です。最近は「10代のオスグッドの子ども」と「五十肩」「ねんざ」の方が増えています。</div></details>
+      <details class="reveal"><summary>1回で回復しますか？</summary><div class="a">ごく軽い症状の方でしたら１回の療術で楽になりますが、多くの方は「体の冷え」と「体の歪み」を抱えていますので、１回で回復するとは約束できません。個人差はありますが、重症でなければ平均的には2〜3回通う内に「気にならなくなった」と感じる方が多いです。</div></details>
+      <details class="reveal"><summary>何日おきに通えばいいですか？</summary><div class="a">痛みのある場合は、週に２〜３回程度通っていただきたいと思います。お体の様子をみながら１週間、２週間と間隔をあけていきましょう。</div></details>
+      <details class="reveal"><summary>どんな服装で行けばいいですか？</summary><div class="a">スカート以外の、動きやすい服装でいらしてください（ジーンズは硬いのでご遠慮ください）。ジャージやスウェットのようなやわらかい素材のものが助かります。患者着も用意していますので気軽にお越しください。</div></details>
+      <details class="reveal"><summary>妊婦ですが療術できますか？</summary><div class="a">仰向けや横向き、座っての整体療術ができますので、安定期に入られたらご安心してお越しください。出産後の骨盤調整にいらっしゃる方もいます。</div></details>
+      <details class="reveal"><summary>療術は痛くないですか？</summary><div class="a">体のバランスがずれている場合は、筋肉や腱の調整をしますので多少の痛みを伴うことがありますが、頭部への療術は皆さん「気持ちいい」とおっしゃってくださいます。温熱療法の場合は「温かかった」「気持ちよかった」とおっしゃる方が多いです（マッサージではありません）。</div></details>
+      <details class="reveal"><summary>骨盤矯正・小顔矯正・O脚矯正はやっていますか？</summary><div class="a">骨盤矯正は、毎回の検査で調整が必要と判断した場合に行います（追加料金はいただきません）。「小顔矯正」「O脚矯正」ともに対応しております。</div></details>
+      <details class="reveal"><summary>２人で行ってもいいですか？</summary><div class="a">お２人でいらしても構いません。ただし、私が最初から最後まで責任を持って行っておりますので、お１人ずつの対応となります。</div></details>
+      <details class="reveal"><summary>キャンセルはできますか？</summary><div class="a">キャンセルや変更は、前日までにお願いします。無断キャンセル（連絡なし）の場合は、残念ですが、次回の予約をお断りさせていただく場合があります。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Access ===== -->
+<section id="access" class="bg-white">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">ACCESS</span><h2>アクセス</h2><p>道路に看板が出せない地域のため、道順を写真でご案内します。</p></div>
+    <div class="acc-g">
+      <div class="addr reveal">
+        <h3>おたすけ整体 健康美</h3>
+        <dl>
+          <dt>住所</dt><dd>〒989-3123<br>宮城県仙台市青葉区錦ケ丘8丁目2-5</dd>
+          <dt>電話</dt><dd><a href="tel:0223916408">022-391-6408</a>（予約制）</dd>
+          <dt>駐車場</dt><dd>カーポート内に3台分のスペース（ゆったり2台分にラインを引いています）</dd>
+          <dt>目印</dt><dd>アウトレットモールとセブンイレブンを目指してお越しください</dd>
+        </dl>
+        <ul class="lm">
+          <li>仙台ヒルサイドモールから秋保方面すぐ<b>400m・徒歩5分</b></li>
+          <li>セブンイレブン錦ケ丘店から<b>200m・徒歩3分</b></li>
+          <li>ミニストップ錦ケ丘店から<b>350m</b></li>
+          <li>仙台市天文台から<b>550m・徒歩5分</b></li>
+        </ul>
+        <div class="btns" style="margin-top:18px"><a class="btn btn-sub" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E9%8C%A6%E3%82%B1%E4%B8%988%E4%B8%81%E7%9B%AE2-5" target="_blank" rel="noopener">Googleマップで開く</a></div>
+      </div>
+      <div class="route reveal d1" id="route">
+        <h3>お車での道順（国道48号バイパスから）</h3>
+        <div class="rt-view">
+          <span class="rt-step" id="rtNum">STEP 1</span>
+          <img class="on" src="img/route-2.jpg" alt="道順1" width="160" height="120">
+          <img src="img/route-3.jpg" alt="道順2" width="160" height="120" loading="lazy">
+          <img src="img/route-4.jpg" alt="道順3" width="160" height="120" loading="lazy">
+          <img src="img/route-5.jpg" alt="道順4" width="160" height="120" loading="lazy">
+          <img src="img/route-6.jpg" alt="道順5" width="160" height="120" loading="lazy">
+          <img src="img/front.jpg" alt="道順6 到着" width="160" height="120" loading="lazy">
+        </div>
+        <div class="rt-txt" id="rtTxt" aria-live="polite"></div>
+        <div class="rt-ctl"><button class="ar" type="button" id="rtPrev" aria-label="前のステップ">‹</button><div class="rt-dots" id="rtDots"></div><button class="ar" type="button" id="rtNext" aria-label="次のステップ">›</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Reserve ===== -->
+<section id="reserve">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">RESERVATION</span><h2>ご予約・お問合せ</h2><p>完全予約制です。初めての方は、なるべく希望日の数日前にご予約ください。</p></div>
+    <div class="rs-g">
+      <div class="contact-cards reveal">
+        <a class="cc tel" href="tel:0223916408"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>お電話でのご予約・お問合せ</small><b>022-391-6408</b><small>当日予約は18時まで</small></span></a>
+        <div class="cc"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5c0 4.1-4 7.5-9 7.5-1 0-2-.1-2.9-.4L4 20.5l1.3-3.6C3.9 15.6 3 13.6 3 11.5 3 7.4 7 4 12 4s9 3.4 9 7.5z"/></svg></span><div><small>LINEでのご予約・お問合せ</small><div class="line-box"><img src="img/line-qr.jpg" alt="LINE QRコード" width="600" height="600" loading="lazy"><span><b style="font-size:16px">ID：825kenkoubi</b><small>登録名：鷲岳 おたすけ整体 健康美</small></span></div></div></div>
+        <a class="cc" href="mailto:morinomiyako825@gmail.com"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></svg></span><span><small>メールでのお問合せ</small><b style="font-size:15px;word-break:break-all">morinomiyako825@gmail.com</b></span></a>
+        <p style="font-size:12.5px;color:var(--ink2);padding:0 6px">施術中はメール・LINEに気付かない場合がありますので、メール・LINEでのご予約は翌日以降分とさせていただいております。</p>
+      </div>
+      <form id="rform" class="reveal d1" novalidate>
+        <span class="demo-tag">デモフォーム（実際には送信されません）</span>
+        <div class="field" id="fUse"><span class="lb">ご来院について<span class="req">必須</span></span>
+          <div class="seg" id="fuse">
+            <label><input type="radio" name="use" value="はじめて"><span>はじめて</span></label>
+            <label><input type="radio" name="use" value="2回目以降"><span>2回目以降</span></label>
+            <label><input type="radio" name="use" value="出張訪問を希望"><span>出張訪問を希望</span></label>
+            <label><input type="radio" name="use" value="無料相談（難病難治症状）"><span>無料相談</span></label>
+          </div><p class="err">いずれかを選択してください</p></div>
+        <div class="row2">
+          <div class="field"><label for="fname">お名前<span class="req">必須</span></label><input id="fname" type="text" autocomplete="name" placeholder="例）仙台 花子"><p class="err">お名前を入力してください</p></div>
+          <div class="field"><label for="ftel">お電話番号<span class="req">必須</span></label><input id="ftel" type="tel" autocomplete="tel" inputmode="tel" placeholder="例）090-1234-5678"><p class="err">お電話番号を入力してください</p></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="fdate">ご希望日<span class="req">必須</span></label><input id="fdate" type="date"><p class="err">ご希望日を選択してください</p></div>
+          <div class="field"><label for="ftime">ご希望の時間帯</label><select id="ftime"><option>9:00〜12:00</option><option>13:00〜19:00</option><option>19:00〜20:00（最終受付）</option><option>相談して決めたい</option></select></div>
+        </div>
+        <div class="field"><label for="fsym">気になる症状</label><select id="fsym"><option value="">選択してください</option><option>肩こり・首こり</option><option>腰痛・ぎっくり腰</option><option>ひざ・股関節・関節の痛み</option><option>頭痛・めまい</option><option>生理痛・婦人科系・妊活</option><option>妊婦さん・産後の骨盤</option><option>オスグッド・スポーツ障害</option><option>冷え・便秘・自律神経</option><option>難病難治症状のご相談</option><option>その他</option></select></div>
+        <div class="field"><label for="fmsg">ご質問・ご要望</label><textarea id="fmsg" rows="3" placeholder="症状や、ご希望などをご記入ください"></textarea></div>
+        <p class="form-foot">※デモのため入力内容は送信・保存されません。実際のご予約はお電話・LINE・メールにてお願いいたします。</p>
+        <button class="btn btn-main" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>内容を確認して送信（デモ）</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="17" r="9" fill="#F0A060"/><path d="M15.5 16.2q1.5-1.6 3 0M21.5 16.2q1.5-1.6 3 0" stroke="#3A3340" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M17 19.5q3 2.4 6 0" stroke="#3A3340" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M3 34q17-14 34 0" stroke="#C25E36" stroke-width="2.6" fill="none" stroke-linecap="round"/><g stroke="#F0A060" stroke-width="1.8" stroke-linecap="round"><path d="M20 3v2.5M8.5 7.5l1.8 1.8M31.5 7.5l-1.8 1.8M5 17h2.5M35 17h-2.5"/></g></svg><span><b>おたすけ整体 健康美</b><small>小沢流武術整体・やさしい手さすり整体</small></span></a>
+        <p>〒989-3123 宮城県仙台市青葉区錦ケ丘8丁目2-5<br>TEL 022-391-6408（予約制）<br>月〜土・祝 9:00〜21:00／日 9:00〜12:00（最終受付20時）</p>
+        <p style="font-size:12px">仙台市で愛子や落合、栗生、折立の皆さんの肩こり・腰痛を整体でサポートしています。</p>
+      </div>
+      <ul>
+        <li><a href="#guide">症状別ガイド</a></li><li><a href="#flow">施術の流れ</a></li><li><a href="#price">料金</a></li><li><a href="#ashinaka">足半</a></li><li><a href="#room">院内</a></li><li><a href="#owner">代表紹介</a></li><li><a href="#hours">営業時間</a></li><li><a href="#faq">Q&amp;A</a></li><li><a href="#access">アクセス</a></li><li><a href="#reserve">ご予約</a></li>
+      </ul>
+    </div>
+    <p class="copy">© おたすけ整体 健康美　｜　リニューアル見本サイト</p>
+  </div>
+</footer>
+
+<div id="bbar" aria-label="ご予約ショートカット">
+  <a class="t" href="tel:0223916408"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>電話</a>
+  <a class="l" href="#reserve" data-line><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5c0 4.1-4 7.5-9 7.5-1 0-2-.1-2.9-.4L4 20.5l1.3-3.6C3.9 15.6 3 13.6 3 11.5 3 7.4 7 4 12 4s9 3.4 9 7.5z"/></svg>LINE</a>
+  <a class="r" href="#reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>予約する</a>
+</div>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="写真の拡大表示">
+  <button class="cl" type="button" aria-label="閉じる">✕</button>
+  <button class="pv" type="button" aria-label="前の写真">‹</button>
+  <img src="img/room-1.jpg" alt="">
+  <p></p><small></small>
+  <button class="nx" type="button" aria-label="次の写真">›</button>
+</div>
+
+<div id="done" role="dialog" aria-modal="true" aria-labelledby="doneH">
+  <div class="bx">
+    <div class="ok"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#4E9AA0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+    <h3 id="doneH">送信ありがとうございます（デモ）</h3>
+    <p style="font-size:13.5px;color:var(--ink2)">以下の内容で受け付けました。実際の運用では、確認のご連絡を差し上げます。</p>
+    <ul id="doneList"></ul>
+    <button class="btn btn-main" type="button" id="doneClose">閉じる</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var body=document.body, intro=document.getElementById('intro');
+  /* ---------- Opening ---------- */
+  var line=document.getElementById('iLine'), fill=document.getElementById('iFill'), hand=document.getElementById('iHand'),
+      sun=document.getElementById('iSun'), rays=document.getElementById('iRays'), face=document.getElementById('iFace'), glow=document.getElementById('iGlow');
+  var N=90, t0=performance.now(), ended=false, raf=0, DUR=2900;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+  function ease(x){x=clamp(x,0,1);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;}
+  function build(sweep, draw){
+    var d='', pts=[];
+    for(var i=0;i<=N;i++){
+      var u=i/N, amp=clamp((u-sweep)*4.5,0,1); /* 左から順に「さすられて」ほどける */
+      var x=40+220*u + amp*16*Math.sin(2*Math.PI*6*u);
+      var y=232-58*Math.sin(Math.PI*u) + amp*(20*Math.sin(2*Math.PI*6*u+1.4)+7*Math.sin(2*Math.PI*15*u));
+      pts.push([x,y]);
+    }
+    var cnt=Math.max(2,Math.round(pts.length*draw));
+    for(i=0;i<cnt;i++){d+=(i?'L':'M')+pts[i][0].toFixed(1)+' '+pts[i][1].toFixed(1);}
+    line.setAttribute('d',d);
+    var f='M0 300L0 '+pts[0][1].toFixed(1);
+    for(i=0;i<pts.length;i++) f+='L'+pts[i][0].toFixed(1)+' '+pts[i][1].toFixed(1);
+    f+='L300 '+pts[pts.length-1][1].toFixed(1)+'L300 300Z';
+    fill.setAttribute('d',f);
+  }
+  function frame(now){
+    var t=now-t0;
+    var draw=ease(t/750), sweep=-0.25+1.5*ease((t-700)/1200);
+    build(sweep, draw);
+    hand.setAttribute('cx',(40+220*clamp(sweep+0.12,-.5,1.4)).toFixed(1));
+    hand.setAttribute('cy',(232-58*Math.sin(Math.PI*clamp(sweep+0.12,0,1))).toFixed(1));
+    hand.setAttribute('opacity',(t>700&&t<2100?1:Math.max(0,1-(t-2100)/300)).toFixed(2));
+    var smooth=ease((t-1500)/500);
+    fill.setAttribute('opacity',smooth.toFixed(2));
+    var rise=ease((t-1350)/900);
+    sun.setAttribute('transform','translate(0 '+(90-90*rise).toFixed(1)+')');
+    sun.setAttribute('opacity',clamp(rise*1.6,0,1).toFixed(2));
+    rays.setAttribute('opacity',ease((t-1900)/500).toFixed(2));
+    rays.style.transform='rotate('+((t/40)%360).toFixed(1)+'deg)';
+    face.setAttribute('opacity',ease((t-2150)/350).toFixed(2));
+    glow.setAttribute('opacity',ease((t-1700)/700).toFixed(2));
+    if(t>1650 && !intro.classList.contains('t2')) intro.classList.add('t2');
+    if(t>=DUR){finish();return;}
+    if(!ended) raf=requestAnimationFrame(frame);
+  }
+  function finish(){
+    if(ended) return; ended=true; cancelAnimationFrame(raf);
+    intro.classList.add('t2','out');
+    body.classList.remove('lock');
+    setTimeout(function(){intro.classList.add('gone');intro.setAttribute('aria-hidden','true');},500);
+    revealCheck();
+  }
+  build(-0.25,0);
+  if(reduce){ build(2,1); finish(); } else raf=requestAnimationFrame(frame);
+  intro.addEventListener('click',finish);
+  document.getElementById('skip').addEventListener('click',function(e){e.stopPropagation();finish();});
+  document.addEventListener('keydown',function(e){ if(!ended&&(e.key==='Escape'||e.key==='Enter'||e.key===' ')){e.preventDefault();finish();} });
+
+  /* ---------- Menu ---------- */
+  var mb=document.getElementById('menuBtn');
+  mb.addEventListener('click',function(){var o=body.classList.toggle('nav-open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');});
+  document.querySelectorAll('#gnav a').forEach(function(a){a.addEventListener('click',function(){body.classList.remove('nav-open');mb.setAttribute('aria-expanded','false');});});
+
+  /* ---------- Reveal ---------- */
+  var rv=[].slice.call(document.querySelectorAll('.reveal,.flow li'));
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
+  function revealCheck(){ rv.forEach(function(el){ if(io) io.observe(el); else el.classList.add('in'); }); }
+
+  /* ---------- Tabs (generic) ---------- */
+  function tabs(listId, panelSel){
+    var list=document.getElementById(listId), btns=list.querySelectorAll('button'), panels=document.querySelectorAll(panelSel);
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      btns.forEach(function(x){x.setAttribute('aria-selected',x===b);});
+      panels.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-k')===b.getAttribute('data-k'));});
+      b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+    });});
+  }
+  tabs('sgTabs','.sg-panel'); tabs('tabs','.panel');
+
+  /* ---------- Lightbox ---------- */
+  var lb=document.getElementById('lb'), lbImg=lb.querySelector('img'), lbCap=lb.querySelector('p'), lbCnt=lb.querySelector('small'), cur=[], ci=0;
+  function show(i){ ci=(i+cur.length)%cur.length; var b=cur[ci]; lbImg.src=b.getAttribute('data-lb'); lbImg.alt=b.getAttribute('data-cap'); lbCap.textContent=b.getAttribute('data-cap'); lbCnt.textContent=(ci+1)+' / '+cur.length; }
+  document.querySelectorAll('.gal button[data-lb]').forEach(function(b){b.addEventListener('click',function(){ cur=[].slice.call(b.closest('.gal').querySelectorAll('button[data-lb]')); show(cur.indexOf(b)); lb.classList.add('show'); body.style.overflow='hidden'; });});
+  function closeLb(){lb.classList.remove('show');body.style.overflow='';}
+  lb.querySelector('.cl').addEventListener('click',closeLb);
+  lb.querySelector('.nx').addEventListener('click',function(e){e.stopPropagation();show(ci+1);});
+  lb.querySelector('.pv').addEventListener('click',function(e){e.stopPropagation();show(ci-1);});
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+  document.addEventListener('keydown',function(e){ if(!lb.classList.contains('show'))return; if(e.key==='Escape')closeLb(); if(e.key==='ArrowRight')show(ci+1); if(e.key==='ArrowLeft')show(ci-1); });
+  var sx=0; lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+  lb.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50)show(ci+(dx<0?1:-1));});
+
+  /* ---------- Route stepper ---------- */
+  var steps=[
+    ['国道48号バイパスを西方面へ','歩道橋のある交差点を左折（錦ケ丘、アウトレット、天文台、秋保方面へ）。右折するとJR愛子駅方面です。'],
+    ['1km程坂をのぼり、右折','天文台・秋保方面（最初の信号・角にセブンイレブン）へ右折（T字交差点）。この坂を真直ぐ行くと左手にアウトレットです。'],
+    ['正面に天文台','右折した正面に天文台、左手にセブンイレブン。道路は左右１車線ずつになります。'],
+    ['セブンイレブンを過ぎたら右ウインカー','セブンイレブンの駐車場を過ぎたら右のウインカーを。30m行くと右手に建物があり、その手前を右折。電柱に巻き看板があります！'],
+    ['右折して真直ぐ50m','先程の建物の手前を右折して真直ぐ50m走ると左手に見えてきます（右手は原っぱです）。'],
+    ['到着・いらっしゃいませ！','駐車場にジュースの自販機。カーポートの柱がありますのでご注意を。ミニストップまで行っちゃったら、行き過ぎですヨ！']
+  ];
+  var rImgs=document.querySelectorAll('.rt-view img'), rTxt=document.getElementById('rtTxt'), rNum=document.getElementById('rtNum'), rDots=document.getElementById('rtDots'), ri=0;
+  steps.forEach(function(s,i){var d=document.createElement('button');d.type='button';d.setAttribute('aria-label','ステップ'+(i+1));d.addEventListener('click',function(){go(i);});rDots.appendChild(d);});
+  function go(i){ ri=(i+steps.length)%steps.length; rImgs.forEach(function(im,k){im.classList.toggle('on',k===ri);}); [].forEach.call(rDots.children,function(d,k){d.classList.toggle('on',k===ri);}); rNum.textContent='STEP '+(ri+1); rTxt.innerHTML='<b>'+steps[ri][0]+'</b>'+steps[ri][1]; }
+  document.getElementById('rtPrev').addEventListener('click',function(){go(ri-1);});
+  document.getElementById('rtNext').addEventListener('click',function(){go(ri+1);});
+  go(0);
+
+  /* ---------- Bottom bar ---------- */
+  var bbar=document.getElementById('bbar'), resv=document.getElementById('reserve');
+  function onScroll(){ var y=window.scrollY, r=resv.getBoundingClientRect(); bbar.classList.toggle('show', y>420 && !(r.top<innerHeight*.6 && r.bottom>0)); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  /* ---------- Demo form ---------- */
+  var form=document.getElementById('rform'), done=document.getElementById('done'), dl=document.getElementById('doneList');
+  var dEl=document.getElementById('fdate'); var td=new Date(); td.setMinutes(td.getMinutes()-td.getTimezoneOffset()); dEl.min=td.toISOString().slice(0,10);
+  function setBad(el,bad){ el.closest('.field').classList.toggle('bad',bad); return !bad; }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var use=form.querySelector('input[name=use]:checked'), ok=true;
+    ok=setBad(document.getElementById('fuse'),!use)&&ok;
+    ok=setBad(document.getElementById('fname'),!document.getElementById('fname').value.trim())&&ok;
+    ok=setBad(document.getElementById('ftel'),!/^[0-9０-９\-－ ]{10,14}$/.test(document.getElementById('ftel').value.trim()))&&ok;
+    ok=setBad(dEl,!dEl.value)&&ok;
+    if(!ok){ var f=form.querySelector('.field.bad'); if(f) f.scrollIntoView({block:'center',behavior:'smooth'}); return; }
+    var rows=[['ご来院',use.value],['お名前',document.getElementById('fname').value],['お電話',document.getElementById('ftel').value],['ご希望日',dEl.value.replace(/-/g,'/')],['時間帯',document.getElementById('ftime').value],['症状',document.getElementById('fsym').value||'未選択']];
+    dl.innerHTML=''; rows.forEach(function(r){var li=document.createElement('li');li.textContent=r[0]+'：'+r[1];dl.appendChild(li);});
+    done.classList.add('show');
+  });
+  form.querySelectorAll('input,select').forEach(function(el){el.addEventListener('input',function(){var f=el.closest('.field'); if(f) f.classList.remove('bad');}); el.addEventListener('change',function(){var f=el.closest('.field'); if(f) f.classList.remove('bad');});});
+  document.getElementById('doneClose').addEventListener('click',function(){done.classList.remove('show');form.reset();});
+  done.addEventListener('click',function(e){if(e.target===done){done.classList.remove('show');}});
+})();
+</script>
+</body>
+</html>
