@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>時游窯工房｜浜松の陶芸教室＆ギャラリー</title>
+<meta name="description" content="時游窯（じゆうがま）工房は、浜松市中央区半田町で陶芸教室＆ギャラリーを主宰する隠れ家のような工房です。陶芸体験（お一人様3,300円）・会員制陶芸教室・作品展示販売。">
+<meta name="theme-color" content="#ece7df">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22none%22 stroke=%22%233f5560%22 stroke-width=%222%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23a4553a%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script>document.documentElement.classList.add('js');</script>
+<meta property="og:title" content="Jiyuugama Koubou" />
+<meta property="og:description" content="浜松市にある陶芸教室とギャラリーを併設した隠れ家のような工房で、初心者向けの陶芸体験や会員制教室を提供しています。" />
+<meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/jiyuugama/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="./img/exterior-pine.jpg" />
+<meta name="twitter:image" content="./img/exterior-pine.jpg" />
+<meta name="twitter:card" content="summary_large_image" /></head>
+<body class="is-intro">
+
+<!-- ===== 最初の演出：ろくろ ===== -->
+<div id="intro" class="intro" role="dialog" aria-label="オープニング演出（タップでスキップ）">
+  <div class="intro__stage">
+    <div class="intro__wheel" aria-hidden="true">
+      <svg viewBox="0 0 240 240">
+        <g class="w-spin">
+          <circle cx="120" cy="120" r="112" class="w-c w-c1"/>
+          <circle cx="120" cy="120" r="100" class="w-c w-c2"/>
+          <circle cx="120" cy="120" r="88" class="w-c w-c3"/>
+          <circle cx="120" cy="120" r="76" class="w-c w-c4"/>
+          <circle cx="120" cy="120" r="64" class="w-c w-c5"/>
+          <circle cx="120" cy="120" r="112" class="w-tick"/>
+        </g>
+        <g class="w-spin2">
+          <circle cx="120" cy="120" r="94" class="w-c w-c6"/>
+          <circle cx="120" cy="120" r="70" class="w-c w-c7"/>
+        </g>
+        <path class="w-vessel" d="M96 70 C 96 82, 104 86, 104 94 C 104 104, 80 112, 80 136 C 80 160, 98 172, 120 172 C 142 172, 160 160, 160 136 C 160 112, 136 104, 136 94 C 136 86, 144 82, 144 70"/>
+        <path class="w-base" d="M100 172 L 140 172"/>
+        <circle cx="120" cy="120" r="2.4" class="w-dot"/>
+      </svg>
+    </div>
+    <div class="intro__text">
+      <p class="intro__kana">じゆうがま こうぼう</p>
+      <p class="intro__name">時游窯工房</p>
+      <p class="intro__sub">浜松の陶芸教室＆ギャラリー</p>
+    </div>
+  </div>
+  <button type="button" class="intro__skip" id="introSkip">スキップ</button>
+</div>
+
+<!-- ===== ヘッダー ===== -->
+<header class="hd" id="top">
+  <a href="#top" class="hd__logo" aria-label="時游窯工房 トップへ">
+    <span class="hd__mark" aria-hidden="true"></span>
+    <span class="hd__name">時游窯工房<small>じゆうがま こうぼう</small></span>
+  </a>
+  <nav class="hd__nav" aria-label="メインナビゲーション">
+    <a href="#about">工房</a><a href="#works">作品</a><a href="#taiken">体験・教室</a><a href="#artist">作家</a><a href="#access">アクセス</a>
+    <a href="#reserve" class="hd__cta">ご予約</a>
+  </nav>
+  <button class="hd__menu" id="menuBtn" aria-expanded="false" aria-controls="drawer"><span></span><span></span><em>MENU</em></button>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="スマホ用ナビゲーション">
+    <a href="#about"><i>01</i>工房について</a>
+    <a href="#works"><i>02</i>作品ギャラリー</a>
+    <a href="#taiken"><i>03</i>陶芸体験・教室</a>
+    <a href="#artist"><i>04</i>作家 大石 賢</a>
+    <a href="#access"><i>05</i>アクセス</a>
+    <a href="#reserve"><i>06</i>ご予約・お問い合わせ</a>
+  </nav>
+</div>
+
+<main>
+<!-- ===== ヒーロー：図録の扉 ===== -->
+<section class="hero">
+  <div class="hero__copy">
+    <p class="hero__eyebrow"><span>Pottery Studio &amp; Gallery</span><span>浜松市中央区半田町</span></p>
+    <h1 class="hero__title"><span>技法に捕われない、</span><span>自由な作陶を。</span></h1>
+    <p class="hero__lead">時游窯（じゆうがま）工房は、浜松市で陶芸教室＆ギャラリーを主宰する、隠れ家のような工房です。初めての方も、基本からしっかり学べます。</p>
+    <div class="hero__btns">
+      <a href="#taiken" class="btn btn--fill">陶芸体験のご案内</a>
+      <a href="#works" class="btn btn--line">作品を見る</a>
+    </div>
+  </div>
+  <figure class="hero__plate plate plate--main">
+    <div class="plate__mat"><img src="./img/gallery-03.jpg" alt="時游窯工房 2階ギャラリーの展示風景" width="295" height="199"></div>
+    <figcaption><b>Pl.01</b>二階ギャラリー 展示風景</figcaption>
+  </figure>
+  <figure class="hero__plate plate plate--sub">
+    <div class="plate__mat"><img src="./img/work-vase.jpg" alt="青磁色の釉薬の作品" width="319" height="427"></div>
+    <figcaption><b>Pl.02</b>作品</figcaption>
+  </figure>
+  <div class="hero__ring" aria-hidden="true"></div>
+</section>
+
+<!-- ===== お知らせ ===== -->
+<section class="news" aria-label="お知らせ">
+  <div class="news__inner reveal">
+    <p class="news__label">お知らせ<small>2026.12.10 更新</small></p>
+    <ul>
+      <li><em>12/12〜12/14</em>当ギャラリーにて『第9回 earthreee 作品展』開催</li>
+      <li><em>お支払い</em>キャッシュレス決済 PayPay がご利用いただけます</li>
+      <li><em>駐車場</em>工房北側に 10台分 完備</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 工房について ===== -->
+<section class="sec about" id="about">
+  <header class="sec__hd reveal"><span class="sec__no">01</span><h2>工房について<small>About the Studio</small></h2></header>
+  <div class="about__grid">
+    <div class="about__text reveal">
+      <p class="about__big">2000年、浜松市の当地に<br>時游窯工房を設立しました。</p>
+      <p>工房1階は作陶室、2階はギャラリー、工房の隣には窯場を併設しています。技法に捕われない自由な作陶をモットーに陶芸教室を開催していますが、初めての方は、基本からしっかり学べるようにカリキュラムを組んでいます。</p>
+    </div>
+    <ol class="floors">
+      <li class="floor reveal">
+        <figure class="plate"><div class="plate__mat"><img src="./img/studio-room.jpg" alt="工房1階の作陶室" width="320" height="426" loading="lazy"></div></figure>
+        <div><p class="floor__tag">1F</p><h3>作陶室</h3><p>手回しろくろ・電動ろくろのほか、作陶に必要な道具はほぼ揃えています。粘土は信楽土、釉薬は自前で調合しています。</p></div>
+      </li>
+      <li class="floor reveal">
+        <figure class="plate"><div class="plate__mat"><img src="./img/gallery-room.jpg" alt="工房2階のギャラリー" width="320" height="240" loading="lazy"></div></figure>
+        <div><p class="floor__tag">2F</p><h3>ギャラリー</h3><p>作品は常時200点ほど展示・販売しています。焼き締めやオリジナル釉薬による焼成など、さまざまな作品をご覧いただけます。</p></div>
+      </li>
+    </ol>
+  </div>
+  <ul class="nums" aria-label="工房のしつらえ">
+    <li class="reveal"><b data-count="8">8</b><span>台</span><p>手回しろくろ</p></li>
+    <li class="reveal"><b data-count="4">4</b><span>台</span><p>電動ろくろ</p></li>
+    <li class="reveal"><b data-count="3">3</b><span>種類</span><p>信楽土</p></li>
+    <li class="reveal"><small>約</small><b data-count="25">25</b><span>種類</span><p>自前調合の釉薬</p></li>
+    <li class="reveal"><small>常時約</small><b data-count="200">200</b><span>点</span><p>ギャラリー展示作品</p></li>
+  </ul>
+</section>
+
+<!-- ===== 作品ギャラリー ===== -->
+<section class="sec works" id="works">
+  <header class="sec__hd reveal"><span class="sec__no">02</span><h2>作品ギャラリー<small>Photo Gallery</small></h2></header>
+  <p class="sec__lead reveal">作品は数年前のものから最新作まで、ギャラリー展示品の中からピックアップ。焼き締めやオリジナル釉薬による焼成、色々やっています。</p>
+  <div class="tabs reveal" role="tablist" aria-label="ギャラリーの絞り込み">
+    <button role="tab" aria-selected="true" data-filter="all">すべて</button>
+    <button role="tab" aria-selected="false" data-filter="exhibit">展示風景</button>
+    <button role="tab" aria-selected="false" data-filter="work">作品</button>
+    <button role="tab" aria-selected="false" data-filter="studio">工房</button>
+  </div>
+  <ul class="gallery" id="gallery">
+    <li data-cat="exhibit"><button><img src="./img/gallery-01.jpg" alt="ギャラリー展示風景" width="295" height="199" loading="lazy"><span>展示風景</span></button></li>
+    <li data-cat="work"><button><img src="./img/shisa.jpg" alt="シーサー（ようこそ）" width="295" height="221" loading="lazy"><span>シーサー</span></button></li>
+    <li data-cat="exhibit"><button><img src="./img/gallery-02.jpg" alt="ギャラリー展示風景" width="295" height="199" loading="lazy"><span>展示風景</span></button></li>
+    <li data-cat="work"><button><img src="./img/work-vase.jpg" alt="青磁色の作品" width="319" height="427" loading="lazy"><span>作品</span></button></li>
+    <li data-cat="exhibit"><button><img src="./img/gallery-04.jpg" alt="ギャラリー展示風景" width="295" height="199" loading="lazy"><span>展示風景</span></button></li>
+    <li data-cat="work"><button><img src="./img/deizo.jpg" alt="泥象" width="295" height="221" loading="lazy"><span>泥象</span></button></li>
+    <li data-cat="exhibit"><button><img src="./img/gallery-05.jpg" alt="ギャラリー展示風景" width="295" height="199" loading="lazy"><span>展示風景</span></button></li>
+    <li data-cat="work"><button><img src="./img/todo-lamp.jpg" alt="陶灯" width="320" height="239" loading="lazy"><span>陶灯</span></button></li>
+    <li data-cat="exhibit"><button><img src="./img/gallery-06.jpg" alt="ギャラリー展示風景" width="295" height="199" loading="lazy"><span>展示風景</span></button></li>
+    <li data-cat="work"><button><img src="./img/work-cups.jpg" alt="器" width="280" height="372" loading="lazy"><span>器</span></button></li>
+    <li data-cat="exhibit"><button><img src="./img/gallery-07.jpg" alt="ギャラリー展示風景" width="295" height="199" loading="lazy"><span>展示風景</span></button></li>
+    <li data-cat="exhibit"><button><img src="./img/gallery-08.jpg" alt="ギャラリー展示風景" width="295" height="199" loading="lazy"><span>展示風景</span></button></li>
+    <li data-cat="studio"><button><img src="./img/exterior-pine.jpg" alt="時游窯工房の外観と陶芸教室の看板" width="320" height="426" loading="lazy"><span>工房外観</span></button></li>
+    <li data-cat="studio"><button><img src="./img/entrance.jpg" alt="工房の看板" width="320" height="240" loading="lazy"><span>工房の看板</span></button></li>
+    <li data-cat="studio"><button><img src="./img/studio-room.jpg" alt="1階 作陶室" width="320" height="426" loading="lazy"><span>1F 作陶室</span></button></li>
+    <li data-cat="studio"><button><img src="./img/gallery-room.jpg" alt="2階 ギャラリー" width="320" height="240" loading="lazy"><span>2F ギャラリー</span></button></li>
+    <li data-cat="exhibit"><button><img src="./img/gallery-03.jpg" alt="ギャラリー展示風景" width="295" height="199" loading="lazy"><span>展示風景</span></button></li>
+    <li data-cat="studio"><button><img src="./img/exterior.jpg" alt="工房外観" width="160" height="213" loading="lazy"><span>工房外観</span></button></li>
+  </ul>
+</section>
+
+<!-- ===== 陶芸体験・教室 ===== -->
+<section class="sec taiken" id="taiken">
+  <header class="sec__hd reveal"><span class="sec__no">03</span><h2>陶芸体験・教室<small>Experience &amp; Classes</small></h2></header>
+  <div class="cards">
+    <article class="card reveal">
+      <p class="card__kind">はじめての方へ</p>
+      <h3>陶芸体験</h3>
+      <p class="price"><span>お一人様</span><b>¥3,300</b></p>
+      <p>紐作りによる手びねり成形で、お湯呑みやお茶碗・鉢などの器を作っていただきます。成形道具はすべて揃っておりますので、お気軽にどうぞ。</p>
+      <dl class="spec">
+        <div><dt>料金</dt><dd>お一人様 ¥3,300（入会金不要・体験当日お支払い）<br>粘土1kg代、釉薬掛け、焼成費を含みます。粘土追加は別料金です。</dd></div>
+        <div><dt>作成時間</dt><dd>約1時間30分<br>午前は9時30分〜、午後は1時30分〜</dd></div>
+        <div><dt>ご予約</dt><dd>ご希望日の前々日までに、体験日時・人数をお知らせください。</dd></div>
+        <div><dt>受け取り</dt><dd>体験から1ヵ月半をめどに、焼き上がり次第ご連絡します。ご来店にてお受け取りください。体験時にお申し出いただければ、着払いでのお送りも可能です。</dd></div>
+        <div><dt>持ち物</dt><dd>汚れても良い服装またはエプロン、お手拭き用のタオル</dd></div>
+      </dl>
+      <figure class="card__ph"><img src="./img/taiken.jpg" alt="陶芸体験の様子" width="120" height="160" loading="lazy"><img src="./img/info-pots.jpg" alt="器" width="160" height="120" loading="lazy"></figure>
+    </article>
+    <article class="card card--class reveal">
+      <p class="card__kind">会員制・少人数制</p>
+      <h3>陶芸教室</h3>
+      <p>手びねりから電動ろくろを使用した成形まで。まずは色々な形の器を作る過程で、成形技法と道具の使い方をマスターしていただきます。少人数制なので、マンツーマンに近い形で受講できます。</p>
+      <p>初心者の方大歓迎。基礎から始められる方は、紐作り・刳り抜きなどの手びねり成形や、タタラ板を使ったタタラ成形など基本的な成形技法から。進捗に合わせて、下絵付けや釉薬掛けも行います。</p>
+      <table class="sched">
+        <caption>コース（各 約2時間）</caption>
+        <thead><tr><th scope="col">曜日</th><th scope="col">午前<small>9:30〜</small></th><th scope="col">午後<small>1:30〜</small></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">月</th><td class="ok">◎</td><td class="no">×</td></tr>
+          <tr><th scope="row">火</th><td class="ok">◎</td><td class="no">×</td></tr>
+          <tr><th scope="row">水</th><td class="ok">◎</td><td class="no">×</td></tr>
+          <tr><th scope="row">木</th><td class="ok">◎</td><td class="no">×</td></tr>
+          <tr><th scope="row">金</th><td class="ok">◎</td><td class="ok">◎</td></tr>
+          <tr><th scope="row">土</th><td class="ok">◎</td><td class="ok">◎</td></tr>
+          <tr><th scope="row">日</th><td class="ok">◎</td><td class="ok">◎</td></tr>
+        </tbody>
+      </table>
+      <p class="note">入会は随時受け付けています。受講の曜日・時間を決めていただきます（お休みの際は振り替え可能です）。</p>
+      <dl class="fees">
+        <div><dt>入会金</dt><dd>¥3,300<small>入会時</small></dd></div>
+        <div><dt>受講料</dt><dd>¥1,500<small>毎回</small></dd></div>
+        <div><dt>作品代</dt><dd>本焼き後の作品重量（g）× 3.5円<small>粘土・釉薬代、化粧土・下絵の具代、素焼き・本焼きの焼成費</small></dd></div>
+      </dl>
+    </article>
+  </div>
+  <p class="paypay reveal">体験・教室ともに、すべてのお支払いは PayPay でも決済可能です。</p>
+</section>
+
+<!-- ===== 作家 ===== -->
+<section class="sec artist" id="artist">
+  <header class="sec__hd reveal"><span class="sec__no">04</span><h2>作家紹介<small>Profile</small></h2></header>
+  <div class="artist__grid">
+    <figure class="plate artist__ph reveal"><div class="plate__mat"><img src="./img/work-cups.jpg" alt="大石賢の作品（器）" width="280" height="372" loading="lazy"></div><figcaption><b>Pl.03</b>器</figcaption></figure>
+    <div class="artist__body reveal">
+      <p class="artist__role">主宰</p>
+      <p class="artist__name">大石 賢<small>おおいし けん</small></p>
+      <p>1960年、浜松市に生まれる。京都芸術大学卒業。2000年5月、時游窯工房設立。</p>
+      <h3 class="mini">主な賞歴</h3>
+      <ul class="awards">
+        <li>第48回 労働美術展　市長賞受賞</li>
+        <li>第44回 県芸術祭　後援者賞（K-MIX賞）受賞</li>
+        <li>第17回 富嶽ビエンナーレ展　入選</li>
+        <li>第30回 長三賞常滑陶芸展　入選</li>
+        <li>浜名湖アート・クラフト大賞 2014　クラフト奨励賞受賞</li>
+        <li>ふじのくに芸術祭 2014　入選</li>
+      </ul>
+    </div>
+  </div>
+  <div class="timeline reveal">
+    <h3 class="mini">近年の主なイベント</h3>
+    <ol id="tl">
+      <li><time>2026.07</time>テレビ静岡【ただいま！テレビ】『リサーチ部』出演</li>
+      <li><time>2026.05</time>時游窯工房にて『第8回 earthreee 作品展』開催</li>
+      <li><time>2025.12</time>時游窯工房にて『第7回 earthreee 作品展』開催</li>
+      <li><time>2025.11</time>『ギャラリー自由が丘』にてグループ展 開催</li>
+      <li><time>2025.10</time>森のテーブル美術館主催『和ごころの森』出展</li>
+      <li><time>2025.06</time>時游窯工房にて『第6回 earthreee 作品展』開催</li>
+      <li class="more"><time>2024.12</time>時游窯工房にて『第5回 earthreee 作品展』開催</li>
+      <li class="more"><time>2024.05</time>時游窯工房にて『第4回 earthreee 作品展』開催</li>
+      <li class="more"><time>2023.11</time>『ギャラリー自由が丘』にてグループ展 開催</li>
+      <li class="more"><time>2023.11</time>時游窯工房にて「第3回 earthreee 作品展」開催</li>
+      <li class="more"><time>2023.05</time>時游窯工房にて「第2回 earthreee 作品展」開催</li>
+      <li class="more"><time>2022.11</time>『ギャラリーRound table』にてグループ展 開催</li>
+      <li class="more"><time>2021.11</time>『ギャラリー自由が丘』にてグループ展 開催</li>
+      <li class="more"><time>2019.11</time>第12回 時游窯工房作陶展 開催</li>
+      <li class="more"><time>2019.11</time>『ギャラリー自由が丘』にてグループ展 開催</li>
+      <li class="more"><time>2018.11</time>『ギャラリー自由が丘』にてグループ展 開催</li>
+      <li class="more"><time>2018.10</time>第11回 時游窯工房作陶展 開催</li>
+      <li class="more"><time>2017.11</time>第10回 時游窯工房作陶展 開催</li>
+      <li class="more"><time>2017.11</time>自由が丘『もみの木画廊』にてグループ展 開催</li>
+      <li class="more"><time>2017.07</time>『顔シーサー作り』子供体験 実施</li>
+      <li class="more"><time>2016.11</time>自由が丘『ギャラリーSize』にてグループ展 開催</li>
+      <li class="more"><time>2016.10</time>第9回 時游窯工房作陶展 開催</li>
+      <li class="more"><time>2016.10</time>秋の浜松ゆりの木通り手作り品バザール 出展</li>
+      <li class="more"><time>2016.04</time>春の浜松ゆりの木通り手作り品バザール 出展</li>
+    </ol>
+    <button class="btn btn--line tl__more" id="tlMore" aria-expanded="false">すべての履歴を見る</button>
+  </div>
+</section>
+
+<!-- ===== アクセス ===== -->
+<section class="sec access" id="access">
+  <header class="sec__hd reveal"><span class="sec__no">05</span><h2>アクセス<small>Access</small></h2></header>
+  <div class="access__grid">
+    <div class="access__info reveal">
+      <p class="addr"><small>〒431-3124</small>静岡県浜松市中央区半田町 1201-1</p>
+      <p class="park">工房北側に駐車場（10台分）完備</p>
+      <figure class="plate access__map"><div class="plate__mat"><button class="mapbtn" data-full="./img/map.jpg"><img src="./img/map.jpg" alt="時游窯工房 周辺地図" width="480" height="300" loading="lazy"></button></div><figcaption><b>Map</b>周辺地図（タップで拡大）</figcaption></figure>
+      <a class="btn btn--fill" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B5%9C%E6%9D%BE%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%8A%E7%94%B0%E7%94%BA1201-1" target="_blank" rel="noopener">地図アプリで開く</a>
+    </div>
+    <div class="routes reveal">
+      <details open><summary><span>電車</span>JR浜松駅から</summary><p>遠鉄西鹿島線・新浜松駅から乗車15分、積志駅下車。浜松医科大学方面へ徒歩約20分。</p></details>
+      <details><summary><span>バス</span>JR浜松駅から</summary><p>JR浜松駅北口バスターミナル 13番乗り場「50 市役所 山の手医大線」乗車29分、医科大学バス停下車、東へ徒歩13分。</p></details>
+      <details><summary><span>タクシー</span>JR浜松駅から</summary><p>浜松医科大学方面へ約20分。</p></details>
+      <details><summary><span>お車</span>新東名高速道ご利用の場合</summary><p>浜松浜北インターチェンジを出て、国道152号高林バイパスを浜松市街方面へ約9km。有玉北町交差点（角にガストさん）を浜松医科大学方面へ右折、約600m。</p></details>
+      <details><summary><span>お車</span>東名高速道ご利用の場合</summary><p>三方原スマートインターチェンジを出て、浜松市街・浜松医科大学方面へ約2.5km北進。半田町交差点（角にロコモコさん）を右折、約50m。</p></details>
+      <div class="routes__ph">
+        <figure><img src="./img/parking-sign.jpg" alt="駐車場への案内看板" width="160" height="100" loading="lazy"><figcaption>駐車場の案内看板</figcaption></figure>
+        <figure><img src="./img/parking.jpg" alt="工房北側の駐車場" width="160" height="93" loading="lazy"><figcaption>工房北側の駐車場</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ご予約 ===== -->
+<section class="sec reserve" id="reserve">
+  <header class="sec__hd reveal"><span class="sec__no">06</span><h2>ご予約・お問い合わせ<small>Reservation</small></h2></header>
+  <div class="reserve__grid">
+    <div class="rv reveal">
+      <h3>お電話・ショートメール</h3>
+      <a class="rv__big" href="tel:09056341749">090-5634-1749</a>
+      <p>ショートメール、または留守電にご用件をお入れください。</p>
+    </div>
+    <div class="rv reveal">
+      <h3>メールでのご予約</h3>
+      <a class="rv__mail" href="mailto:jiyuugama.2000@docomo.ne.jp">jiyuugama.2000@docomo.ne.jp</a>
+      <p>体験は日時・人数を、教室は受講希望の曜日・時間をお知らせください。</p>
+    </div>
+    <div class="rv rv--forms reveal">
+      <h3>メールフォーム</h3>
+      <p>項目入りのメールが立ち上がります（jiyuugama@hotmail.co.jp 宛）。</p>
+      <div class="rv__btns">
+        <a class="btn btn--fill" id="mailTaiken" href="mailto:jiyuugama@hotmail.co.jp">陶芸体験を予約する</a>
+        <a class="btn btn--line" id="mailClass" href="mailto:jiyuugama@hotmail.co.jp">陶芸教室に申し込む</a>
+      </div>
+    </div>
+  </div>
+  <p class="reserve__to reveal">浜松市中央区半田町1201-1　時游窯工房　大石 賢 まで</p>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="ft__inner">
+    <div>
+      <p class="ft__name">時游窯工房</p>
+      <p>主宰 大石 賢<br>〒431-3124 静岡県浜松市中央区半田町1201-1<br>TEL 090-5634-1749（ショートメール・留守電）</p>
+      <p class="ft__sns"><a href="https://www.instagram.com/juk.farm/" target="_blank" rel="noopener">Instagram ― 最新情報と日常風景</a></p>
+    </div>
+    <details class="ft__privacy">
+      <summary>プライバシーポリシー</summary>
+      <p>時游窯工房（以下当工房）では、個人情報に関する法令およびその他の規範を遵守し、お客様の大切な個人情報の保護に万全を尽くします。</p>
+      <p><b>収集について</b>　当工房への来訪、お問い合わせ、ご予約時、陶芸教室お申し込み時に、必要な範囲で個人情報を収集することがあります。</p>
+      <p><b>利用目的</b>　お客様への連絡、お問い合わせへの回答、サービス提供のため。</p>
+      <p><b>第三者提供</b>　ご本人の同意がある場合、警察など官公署からの要請の場合、法律の適用を受ける場合を除き、第三者に開示・提供することはありません。</p>
+      <p><b>開示・訂正等</b>　ご本人からの自己情報の開示、訂正、削除等のお求めには確実に応じます。</p>
+      <p><b>お問い合わせ先</b>　℡ 090-5634-1749（留守電）時游窯工房 主宰 大石</p>
+    </details>
+  </div>
+  <p class="ft__copy">© 2011 Jiyuugama Koubou</p>
+</footer>
+
+<nav class="bar" aria-label="クイックメニュー">
+  <a href="#taiken"><span class="bar__ic bar__ic--wheel"></span>体験・教室</a>
+  <a href="tel:09056341749"><span class="bar__ic bar__ic--tel"></span>電話する</a>
+  <a href="#access"><span class="bar__ic bar__ic--pin"></span>アクセス</a>
+  <a href="#reserve" class="bar__main">ご予約</a>
+</nav>
+
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-label="写真の拡大表示">
+  <button class="lb__close" id="lbClose" aria-label="閉じる">×</button>
+  <button class="lb__nav lb__prev" id="lbPrev" aria-label="前の写真">‹</button>
+  <figure class="lb__fig"><div class="plate__mat"><img id="lbImg" src="./img/gallery-01.jpg" alt=""></div><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb__nav lb__next" id="lbNext" aria-label="次の写真">›</button>
+</div>
+
+<script src="./main.js"></script>
+</body>
+</html>
