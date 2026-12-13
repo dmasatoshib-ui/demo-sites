@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>有馬療養温泉旅館｜白鳳の昔より金色に輝く霊光泉 ─ 川崎・宮前区の湯治宿</title>
+<meta name="description" content="川崎市宮前区の温泉宿『有馬療養温泉旅館』。首都圏唯一の単純炭酸鉄泉『霊光泉』。日帰り温泉・ご宿泊・湯治滞在のご案内。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%99%A8%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#1a1714">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@400;500;600&family=Zen+Old+Mincho:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bath-a.jpg">
+<style>
+:root{--sumi:#1a1714;--sumi2:#24201c;--washi:#f5f0e6;--washi2:#ebe3d3;--gold:#c59b5f;--gold2:#e2c48e;--rust:#8e4835;--ink:#2b2521;--mute:#6f645a;
+--min:"Shippori Mincho","Zen Old Mincho",serif;--old:"Zen Old Mincho","Shippori Mincho",serif;--sans:"Noto Sans JP",system-ui,sans-serif;--ease:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--washi);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.9;letter-spacing:.04em;overflow-x:hidden}
+body.lock{overflow:hidden;touch-action:none}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.washi-tex{background-color:var(--washi);background-image:radial-gradient(rgba(140,110,70,.07) 1px,transparent 1.2px),radial-gradient(rgba(140,110,70,.05) 1px,transparent 1.4px),linear-gradient(115deg,rgba(255,255,255,.35),rgba(0,0,0,0) 40%,rgba(197,155,95,.06));background-size:7px 7px,13px 11px,100% 100%;background-position:0 0,3px 5px,0 0}
+.sumi-tex{background-color:var(--sumi);background-image:radial-gradient(ellipse at 20% 0%,rgba(197,155,95,.12),transparent 55%),radial-gradient(ellipse at 90% 100%,rgba(142,72,53,.18),transparent 55%),radial-gradient(rgba(255,255,255,.025) 1px,transparent 1.3px);background-size:100% 100%,100% 100%,6px 6px;color:var(--washi)}
+/* ===== INTRO ===== */
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;cursor:pointer}
+#intro .bg{position:absolute;inset:0;transition:opacity .6s ease .1s}
+.shoji{position:absolute;top:0;bottom:0;width:50.5%;z-index:3;background-color:#f3ecdd;
+ background-image:linear-gradient(90deg,transparent calc(100% - 3px),rgba(90,60,30,.55) calc(100% - 3px)),linear-gradient(0deg,transparent calc(100% - 3px),rgba(90,60,30,.55) calc(100% - 3px)),radial-gradient(rgba(140,110,70,.08) 1px,transparent 1.3px);
+ background-size:min(19vw,96px) min(19vw,96px),min(19vw,96px) min(19vw,96px),7px 7px;box-shadow:inset 0 0 60px rgba(120,90,50,.18);transition:transform 1s var(--ease)}
+.shoji.l{left:0;border-right:6px solid #4a3324;animation:shojiL .85s var(--ease) 2.7s forwards}
+.shoji.r{right:0;border-left:6px solid #4a3324;animation:shojiR .85s var(--ease) 2.7s forwards}
+.shoji::after{content:"";position:absolute;top:50%;width:10px;height:56px;margin-top:-28px;border-radius:6px;background:#4a3324;opacity:.7}
+.shoji.l::after{right:14px}.shoji.r::after{left:14px}
+.shoji-seam{position:absolute;top:0;bottom:0;left:50%;width:12px;margin-left:-6px;z-index:3;background:#4a3324;box-shadow:0 0 0 1px rgba(40,25,12,.25);animation:seamOut .3s ease 2.6s forwards}
+@keyframes seamOut{to{opacity:0}}
+@keyframes shojiL{to{transform:translateX(-101%)}}@keyframes shojiR{to{transform:translateX(101%)}}
+#intro .intro-core{position:relative;z-index:4;display:flex;flex-direction:row-reverse;align-items:center;justify-content:center;gap:clamp(18px,5vw,34px);padding:clamp(26px,6vw,40px) clamp(22px,6vw,44px);background:linear-gradient(165deg,#faf6ec,#f1e9d8);border:1px solid rgba(142,72,53,.35);box-shadow:0 22px 60px rgba(60,40,20,.22),inset 0 0 0 5px rgba(255,252,245,.7),inset 0 0 0 6px rgba(197,155,95,.45);animation:coreIn .6s ease both,coreOut .45s ease 2.55s forwards;max-width:calc(100vw - 36px);max-height:calc(100svh - 120px)}
+#intro .intro-core::before{content:"";position:absolute;inset:9px;border:1px solid rgba(197,155,95,.4);pointer-events:none}
+@keyframes coreIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes coreOut{to{opacity:0;transform:scale(1.06);filter:blur(6px)}}
+.kamon{width:118px;height:118px}
+#intro .intro-core .kamon{width:clamp(84px,24vw,118px);height:auto;aspect-ratio:1;flex:0 0 auto}
+.kamon path,.kamon circle{fill:none;stroke:var(--rust);stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s var(--ease) forwards}
+.kamon .g{stroke:var(--gold)}
+.kamon .d2{animation-delay:.15s}.kamon .d3{animation-delay:.3s}.kamon .d4{animation-delay:.42s}.kamon .d5{animation-delay:.54s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.intro-title{writing-mode:vertical-rl;font-family:var(--old);font-size:clamp(28px,7.5vw,40px);letter-spacing:.22em;line-height:1.25;color:var(--sumi);font-weight:600;opacity:0;filter:blur(10px);animation:inkIn .9s ease .35s forwards}
+.intro-sub{writing-mode:vertical-rl;font-family:var(--min);font-size:13px;letter-spacing:.45em;color:var(--rust);opacity:0;animation:inkIn .8s ease .6s forwards;align-self:flex-end;padding-bottom:.2em}
+@keyframes inkIn{to{opacity:1;filter:blur(0)}}
+.intro-skip{position:absolute;bottom:max(22px,env(safe-area-inset-bottom));left:0;right:0;text-align:center;z-index:5;font-size:11px;letter-spacing:.3em;color:rgba(43,37,33,.55);animation:inkIn .5s ease .4s both,coreOut .3s ease 2.55s forwards}
+#intro.done{opacity:0;pointer-events:none;transition:opacity .45s ease}
+#intro.skip .shoji.l{animation:shojiL .45s var(--ease) forwards}#intro.skip .shoji.r{animation:shojiR .45s var(--ease) forwards}
+#intro.skip .intro-core,#intro.skip .intro-skip{animation:coreOut .25s ease forwards}
+#intro.skip .shoji-seam{animation:seamOut .2s ease forwards}
+@media(max-height:640px){#intro .intro-core .kamon{width:72px}#intro .intro-title{font-size:26px}}
+/* steam */
+.steam{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.steam i{position:absolute;bottom:-30%;width:60vmax;height:60vmax;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.55),rgba(255,255,255,0));filter:blur(18px);opacity:0;animation:rise 9s linear infinite;will-change:transform,opacity}
+.steam.dark i{background:radial-gradient(closest-side,rgba(245,240,230,.16),rgba(245,240,230,0))}
+.steam i:nth-child(1){left:-20%;animation-delay:-1s}.steam i:nth-child(2){left:25%;animation-delay:-4s;animation-duration:11s}.steam i:nth-child(3){left:55%;animation-delay:-7s}.steam i:nth-child(4){left:5%;animation-delay:-2.5s;animation-duration:13s;width:40vmax;height:40vmax}.steam i:nth-child(5){left:70%;animation-delay:-9s;animation-duration:12s;width:45vmax;height:45vmax}
+@keyframes rise{0%{transform:translate3d(0,0,0) scale(.6);opacity:0}20%{opacity:.9}100%{transform:translate3d(8vw,-110vh,0) scale(1.4);opacity:0}}
+#intro .steam i{background:radial-gradient(closest-side,rgba(197,155,95,.22),rgba(255,255,255,0))}
+/* ===== CHROME ===== */
+#progress{position:fixed;left:0;top:0;width:3px;height:100%;z-index:60;pointer-events:none}
+#progress::before{content:"";position:absolute;inset:0;background:rgba(197,155,95,.15)}
+#progress b{position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(var(--gold2),var(--gold) 60%,var(--rust));transform-origin:top;transform:scaleY(0);box-shadow:0 0 8px rgba(197,155,95,.6)}
+#progress em{position:absolute;left:-3px;width:9px;height:9px;border-radius:50% 50% 50% 0;background:var(--gold);transform:rotate(-45deg);top:0}
+#hanko{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:70;width:54px;height:54px;border-radius:6px;background:var(--rust);color:#fff6ea;font-family:var(--old);font-weight:700;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25),inset 0 0 0 3px rgba(255,240,220,.35),inset 0 0 0 5px var(--rust),inset 0 0 0 6px rgba(255,240,220,.6);transform:rotate(-4deg);transition:transform .4s var(--ease),background .3s}
+#hanko span{writing-mode:vertical-rl;font-size:15px;letter-spacing:.05em;line-height:1}
+#hanko:hover{transform:rotate(0) scale(1.05)}
+body.menu-open #hanko{background:var(--sumi)}
+#sidenav{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:55;display:none;flex-direction:column;gap:14px;align-items:center}
+#sidenav a{writing-mode:vertical-rl;text-decoration:none;font-family:var(--min);font-size:12px;letter-spacing:.3em;color:var(--mute);padding:6px 4px;position:relative;transition:color .3s}
+#sidenav a::before{content:"";position:absolute;right:-8px;top:50%;width:4px;height:4px;border-radius:50%;background:var(--gold);opacity:0;transition:opacity .3s}
+#sidenav a.on{color:var(--rust)}#sidenav a.on::before{opacity:1}
+#sidenav.dark a{color:rgba(245,240,230,.55)}#sidenav.dark a.on{color:var(--gold2)}
+@media(min-width:1000px){#sidenav{display:flex}}
+#drawer{position:fixed;inset:0;z-index:65;clip-path:circle(0 at calc(100% - 41px) 41px);transition:clip-path .8s var(--ease);visibility:hidden;overflow:auto}
+body.menu-open #drawer{clip-path:circle(150% at calc(100% - 41px) 41px);visibility:visible}
+#drawer .inner{min-height:100%;display:flex;flex-direction:row-reverse;justify-content:center;gap:clamp(14px,4vw,40px);padding:110px 24px 60px;flex-wrap:wrap}
+#drawer a.m{writing-mode:vertical-rl;text-decoration:none;font-family:var(--old);font-size:clamp(22px,6vw,32px);letter-spacing:.25em;color:var(--sumi);opacity:0;transform:translateY(-16px);transition:opacity .5s,transform .6s var(--ease),color .3s;position:relative}
+#drawer a.m small{font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--rust);margin-top:10px}
+#drawer a.m:hover{color:var(--rust)}
+body.menu-open #drawer a.m{opacity:1;transform:none}
+#drawer .foot{position:absolute;left:0;right:0;bottom:24px;text-align:center;font-size:12px;color:var(--mute)}
+/* ===== HERO ===== */
+#hero{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-items:center}
+#hero .blur{position:absolute;inset:-60px;background:url(img/bath-a.jpg) center/cover;filter:blur(26px) saturate(1.15) brightness(.55);transform:scale(1.1);animation:kb 26s ease-in-out infinite alternate}
+#hero .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(26,23,20,.15),rgba(26,23,20,.78) 75%),linear-gradient(180deg,rgba(26,23,20,.4),transparent 30%,transparent 70%,rgba(26,23,20,.9))}
+@keyframes kb{from{transform:scale(1.1) translate(0,0)}to{transform:scale(1.28) translate(-2%,-3%)}}
+.ripples{position:absolute;left:50%;top:58%;width:min(130vw,1100px);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;opacity:.55}
+.ripples circle{fill:none;stroke:rgba(226,196,142,.5);stroke-width:.6;transform-origin:50% 50%;transform-box:view-box;animation:ring 7s cubic-bezier(.2,.6,.3,1) infinite;opacity:0}
+.ripples circle:nth-child(2){animation-delay:-1.75s}.ripples circle:nth-child(3){animation-delay:-3.5s}.ripples circle:nth-child(4){animation-delay:-5.25s}
+@keyframes ring{0%{transform:scale(.05);opacity:0}15%{opacity:1}100%{transform:scale(1);opacity:0}}
+.paused *,.paused{animation-play-state:paused!important}
+.hero-wrap{position:relative;z-index:3;width:min(1120px,100%);padding:0 22px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:clamp(18px,5vw,70px);color:var(--washi)}
+.tagline{writing-mode:vertical-rl;font-family:var(--old);font-size:clamp(22px,6vw,40px);line-height:2;letter-spacing:.22em;font-weight:600;white-space:nowrap;text-shadow:0 2px 20px rgba(0,0,0,.5)}
+.tagline span{display:block;opacity:0;transform:translateY(-14px);filter:blur(6px);transition:opacity 1.2s ease,transform 1.4s var(--ease),filter 1.2s}
+.tagline span:nth-child(2){padding-top:2.4em;color:var(--gold2)}
+.hero-ready .tagline span{opacity:1;transform:none;filter:none}
+.hero-ready .tagline span:nth-child(2){transition-delay:.35s}
+.hero-right{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.frame{position:relative;padding:10px;background:linear-gradient(145deg,#3b2c20,#1d1712);box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 0 0 1px rgba(226,196,142,.4)}
+.frame::after{content:"";position:absolute;inset:4px;border:1px solid rgba(226,196,142,.35);pointer-events:none}
+.hero-photo{width:clamp(150px,40vw,236px);aspect-ratio:200/238;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;animation:kb2 14s ease-in-out infinite alternate}
+@keyframes kb2{from{transform:scale(1)}to{transform:scale(1.12) translate(-2%,2%)}}
+
+.hero-right .frame{opacity:0;transform:translateY(24px);transition:opacity 1.2s ease .5s,transform 1.4s var(--ease) .5s}.hero-ready .hero-right .frame{opacity:1;transform:none}
+.hero-name{font-family:var(--old);font-size:clamp(13px,3.4vw,16px);letter-spacing:.35em;color:var(--gold2)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;max-width:420px}
+.hero-meta span{font-size:11px;letter-spacing:.12em;border:1px solid rgba(226,196,142,.45);padding:3px 10px;border-radius:30px;color:rgba(245,240,230,.88);background:rgba(26,23,20,.35)}
+.scroll-cue{position:absolute;bottom:max(20px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:3;font-size:10px;letter-spacing:.4em;color:rgba(245,240,230,.7);display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-cue i{width:1px;height:46px;background:linear-gradient(var(--gold2),transparent);animation:drip 2.2s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;font-size:13px;letter-spacing:.18em;text-decoration:none;border-radius:2px;transition:background .3s,color .3s,transform .3s}
+.btn.gold{background:var(--gold);color:var(--sumi)}.btn.gold:hover{background:var(--gold2)}
+.btn.line{border:1px solid rgba(226,196,142,.6);color:var(--washi)}.btn.line:hover{background:rgba(226,196,142,.15)}
+.btn.rust{background:var(--rust);color:#fff6ea}.btn.rust:hover{background:#a4553f}
+/* ===== SECTIONS ===== */
+section{position:relative}
+.wrap{width:min(1080px,100%);margin:0 auto;padding:0 22px}
+.pad{padding:clamp(80px,12vw,150px) 0}
+.sec-head{display:flex;gap:18px;align-items:flex-start;margin-bottom:clamp(34px,6vw,60px)}
+.sec-head h2{writing-mode:vertical-rl;font-family:var(--old);font-size:clamp(26px,6vw,40px);letter-spacing:.22em;line-height:1.3;font-weight:600}
+.sec-head .en{font-size:10px;letter-spacing:.5em;color:var(--rust);writing-mode:vertical-rl;padding-top:4px}
+.sec-head p.lead{font-family:var(--min);font-size:clamp(15px,3.8vw,18px);line-height:2.1;max-width:30em;padding-top:6px}
+.sumi-tex .sec-head .en{color:var(--gold)}
+.gold-rule{width:64px;height:1px;background:var(--gold);margin:18px 0}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1.2s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
+.unmask{clip-path:inset(0 0 100% 0);transition:clip-path 1.4s var(--ease)}
+.unmask.in{clip-path:inset(0 0 0 0)}
+.unmask.side{clip-path:inset(0 100% 0 0)}.unmask.side.in{clip-path:inset(0 0 0 0)}
+.unmask img{transform:scale(1.15);transition:transform 1.8s var(--ease)}
+.unmask.in img{transform:scale(1)}
+/* story */
+.story-grid{display:grid;gap:40px}
+@media(min-width:860px){.story-grid{grid-template-columns:1.1fr .9fr;align-items:start}}
+.quote{font-family:var(--old);font-size:clamp(17px,4.4vw,22px);line-height:2.2;border-left:2px solid var(--gold);padding-left:18px}
+.quote small{display:block;font-family:var(--sans);font-size:11px;color:var(--mute);margin-top:8px}
+.photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pf{background:var(--sumi2);padding:8px;box-shadow:0 14px 30px rgba(26,23,20,.25)}
+.pf .ph{aspect-ratio:4/3;overflow:hidden;background:#120f0d;display:grid;place-items:center}
+.pf .ph img{width:100%;height:100%;object-fit:cover}
+.pf .ph.contain img{object-fit:contain;max-width:min(100%,var(--nw,250px)*1.3)}
+.pf figcaption{font-size:11px;letter-spacing:.08em;color:rgba(245,240,230,.75);padding:8px 2px 2px;line-height:1.6}
+.timeline{position:relative;margin-top:60px;padding-left:34px}
+.timeline .line{position:absolute;left:8px;top:0;width:2px;height:100%;background:rgba(197,155,95,.2)}
+.timeline .line b{position:absolute;inset:0;background:linear-gradient(var(--gold),var(--rust));transform-origin:top;transform:scaleY(var(--tl,0))}
+.tl-item{position:relative;padding:0 0 34px}
+.tl-item::before{content:"";position:absolute;left:-31px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--washi);border:2px solid var(--gold)}
+.tl-item h4{font-family:var(--old);font-size:18px;letter-spacing:.12em;color:var(--rust)}
+.tl-item p{font-size:14px;color:var(--ink);max-width:36em}
+/* spring */
+#spring{overflow:hidden}
+.spring-ripple{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.spring-ripple svg{position:absolute;right:-30%;top:-10%;width:min(160vw,1200px);opacity:.35}
+.tap-ripple{position:absolute;border-radius:50%;border:1px solid rgba(226,196,142,.8);transform:translate(-50%,-50%) scale(0);animation:tapr 1.4s ease-out forwards;pointer-events:none;width:300px;height:300px}
+@keyframes tapr{to{transform:translate(-50%,-50%) scale(1.6);opacity:0}}
+.spec{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(226,196,142,.25);border:1px solid rgba(226,196,142,.25);margin-bottom:40px}
+@media(min-width:760px){.spec{grid-template-columns:repeat(4,1fr)}}
+.spec div{background:rgba(26,23,20,.92);padding:18px 16px}
+.spec dt{font-size:10px;letter-spacing:.3em;color:var(--gold)}
+.spec dd{font-family:var(--old);font-size:clamp(17px,4.4vw,22px);line-height:1.5;margin-top:4px}
+.spec dd small{font-family:var(--sans);font-size:11px;color:rgba(245,240,230,.65);display:block;margin-top:4px}
+.nofx{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:44px}
+.nofx span{font-size:12px;padding:6px 14px;border:1px solid rgba(226,196,142,.5);border-radius:2px;letter-spacing:.12em}
+.nofx span b{color:var(--gold2);font-weight:500;margin-left:6px}
+.explorer{display:grid;gap:26px}
+@media(min-width:860px){.explorer{grid-template-columns:1.1fr .9fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip-group{margin-bottom:18px}
+.chip-group h5{font-family:var(--min);font-size:13px;letter-spacing:.25em;color:var(--gold2);margin-bottom:8px;font-weight:500}
+.chip{position:relative;font-size:13px;padding:8px 14px;border-radius:40px;border:1px solid rgba(245,240,230,.25);color:rgba(245,240,230,.85);transition:background .35s,color .35s,border-color .35s,transform .35s var(--ease);overflow:hidden}
+.chip:hover{border-color:var(--gold)}
+.chip.on{background:var(--gold);color:var(--sumi);border-color:var(--gold);transform:translateY(-2px)}
+.chip.dim{opacity:.45}
+.benefit-card{position:relative;background:linear-gradient(160deg,rgba(142,72,53,.35),rgba(26,23,20,.9));border:1px solid rgba(226,196,142,.35);padding:26px 24px;min-height:260px;overflow:hidden}
+.benefit-card .bc-in{transition:opacity .5s ease,transform .6s var(--ease)}
+.benefit-card.swap .bc-in{opacity:0;transform:translateY(12px)}
+.benefit-card h4{font-family:var(--old);font-size:22px;letter-spacing:.15em;color:var(--gold2)}
+.benefit-card p{font-family:var(--min);font-size:15px;line-height:2;margin-top:12px}
+.benefit-card small{display:block;margin-top:14px;font-size:11px;color:rgba(245,240,230,.6)}
+.benefit-card .orb{position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(197,155,95,.35),transparent 70%);animation:breath 6s ease-in-out infinite}
+@keyframes breath{50%{transform:scale(1.25);opacity:.6}}
+.color-lab{margin-top:60px;display:grid;gap:26px;align-items:center}
+@media(min-width:760px){.color-lab{grid-template-columns:auto 1fr}}
+.tub{width:min(70vw,260px);aspect-ratio:1;border-radius:50%;position:relative;margin:0 auto;background:var(--tub,#d9dcd5);box-shadow:inset 0 0 40px rgba(0,0,0,.45),0 0 0 10px #3b2c20,0 0 0 11px rgba(226,196,142,.5),0 20px 50px rgba(0,0,0,.5);transition:background 1.2s ease;overflow:hidden}
+.tub::before,.tub::after{content:"";position:absolute;inset:12%;border-radius:50%;border:1px solid rgba(255,255,255,.3);animation:tubr 4s ease-out infinite}
+.tub::after{animation-delay:-2s}
+@keyframes tubr{from{transform:scale(.2);opacity:1}to{transform:scale(1.3);opacity:0}}
+.tub .shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,236,190,.55) 45%,transparent 60%);background-size:250% 100%;animation:shine 5s linear infinite;opacity:var(--film,0);transition:opacity 1s}
+@keyframes shine{from{background-position:120% 0}to{background-position:-120% 0}}
+.stages{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.stages button{font-size:12px;padding:7px 14px;border:1px solid rgba(226,196,142,.45);letter-spacing:.1em;transition:background .3s,color .3s}
+.stages button.on{background:var(--gold2);color:var(--sumi)}
+.stage-text{font-family:var(--min);font-size:15px;min-height:4.4em;transition:opacity .4s}
+/* film */
+#film{overflow:hidden}
+.film-grid{display:grid;gap:18px;grid-template-columns:1fr 1fr}
+@media(min-width:860px){.film-grid{grid-template-columns:1.2fr .8fr .8fr;align-items:end}}
+.film-grid .big{grid-column:1/-1}
+@media(min-width:860px){.film-grid .big{grid-column:auto}}
+.goldfx{position:relative;overflow:hidden}
+.goldfx::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,226,160,.45) 50%,transparent 65%);background-size:260% 100%;mix-blend-mode:screen;animation:shine 6s linear infinite}
+.film-text{font-family:var(--old);font-size:clamp(18px,4.8vw,26px);line-height:2.2;letter-spacing:.1em}
+.film-text em{font-style:normal;background:linear-gradient(90deg,var(--gold),#f3dca8,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 5s linear infinite}
+/* switcher */
+.switch{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;background:var(--washi2);border-radius:60px;padding:5px;margin-bottom:34px;box-shadow:inset 0 1px 4px rgba(0,0,0,.12)}
+.switch button{position:relative;z-index:2;padding:12px clamp(18px,6vw,38px);font-family:var(--min);font-size:15px;letter-spacing:.2em;transition:color .5s;white-space:nowrap}
+.switch button[aria-selected=true]{color:var(--washi)}
+.switch .pill{position:absolute;z-index:1;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:60px;background:var(--sumi);transition:transform .65s var(--ease),background .5s}
+.switch.stay .pill{transform:translateX(100%);background:var(--rust)}
+.panels{display:grid}
+.panel{grid-area:1/1;transition:opacity .6s ease,transform .7s var(--ease),visibility 0s linear 0s}
+.panel[hidden]{display:block;visibility:hidden;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .4s ease,transform .5s ease,visibility 0s linear .5s}
+.cards{display:grid;gap:16px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fffdf8;border:1px solid rgba(197,155,95,.35);padding:22px 20px;position:relative}
+.card::before{content:"";position:absolute;top:0;left:20px;width:36px;height:3px;background:var(--gold)}
+.card h4{font-family:var(--old);font-size:18px;letter-spacing:.12em;margin-bottom:10px}
+.card .tag{font-size:10px;letter-spacing:.3em;color:var(--rust)}
+.price-row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted rgba(111,100,90,.35);padding:7px 0;font-size:13.5px}
+.price-row b{font-family:var(--old);font-size:17px;color:var(--rust);white-space:nowrap;font-weight:600}
+.note{font-size:11.5px;color:var(--mute);margin-top:10px;line-height:1.8}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.facts span{font-size:12px;background:var(--sumi);color:var(--washi);padding:5px 12px;letter-spacing:.1em}
+/* gallery */
+.gal-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px}
+.gal-bar .arrows{display:flex;gap:8px}
+.gal-bar .arrows button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(226,196,142,.6);color:var(--gold2);font-size:18px;transition:background .3s}
+.gal-bar .arrows button:hover{background:rgba(226,196,142,.15)}
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:22px;padding:6px 22px 26px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gallery::-webkit-scrollbar{display:none}
+.g-item{flex:0 0 auto;width:min(74vw,300px);scroll-snap-align:start;cursor:zoom-in;text-align:left}
+.g-item .ph{aspect-ratio:4/3;position:relative;overflow:hidden;background:#120f0d}
+.g-item .ph .bgb{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(14px) brightness(.5)}
+.g-item .ph img{position:relative;width:100%;height:100%;object-fit:contain;transition:transform .8s var(--ease)}
+.g-item:hover .ph img{transform:scale(1.04)}
+.g-item .cap{font-size:12px;color:rgba(245,240,230,.8);padding:10px 2px;letter-spacing:.08em}
+.g-item .cap b{display:block;font-family:var(--min);font-size:14px;color:var(--gold2);font-weight:500}
+.g-count{font-size:11px;letter-spacing:.3em;color:rgba(245,240,230,.6)}
+#lightbox{position:fixed;inset:0;z-index:90;background:rgba(14,12,10,.94);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s;padding:20px}
+#lightbox.open{opacity:1;visibility:visible;transition:opacity .4s}
+#lightbox figure{display:flex;flex-direction:column;align-items:center;gap:14px;transform:scale(.94);transition:transform .5s var(--ease)}
+#lightbox.open figure{transform:none}
+#lightbox img{width:min(88vw,var(--lw,500px));max-height:70svh;object-fit:contain;border:8px solid #2c231c;box-shadow:0 0 0 1px rgba(226,196,142,.4)}
+#lightbox figcaption{color:var(--washi);font-family:var(--min);text-align:center;font-size:14px;max-width:32em}
+#lightbox .lb-btn{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid rgba(226,196,142,.5);color:var(--gold2);font-size:20px;background:rgba(26,23,20,.6)}
+#lightbox .lb-close{top:max(16px,env(safe-area-inset-top));right:16px}
+#lightbox .lb-prev{left:12px;top:50%}#lightbox .lb-next{right:12px;top:50%}
+/* kind */
+.kind{display:grid;gap:30px;align-items:center}
+@media(min-width:860px){.kind{grid-template-columns:auto 1fr}}
+.seal{width:150px;height:150px;border-radius:50%;border:2px solid var(--rust);display:grid;place-items:center;text-align:center;font-family:var(--old);color:var(--rust);margin:0 auto;position:relative;animation:spin 40s linear infinite}
+.seal-in{animation:spin 40s linear infinite reverse;font-size:13px;letter-spacing:.15em;line-height:1.6}
+.seal-in b{display:block;font-size:30px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ticks{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:600px){.ticks{grid-template-columns:1fr 1fr}}
+.ticks li{list-style:none;padding:12px 16px;background:#fffdf8;border-left:3px solid var(--gold);font-size:14px}
+/* news */
+.news li{list-style:none;display:grid;grid-template-columns:auto 1fr;gap:16px;padding:18px 0;border-bottom:1px solid rgba(197,155,95,.3)}
+.news .lab{font-size:10px;letter-spacing:.2em;background:var(--rust);color:#fff6ea;padding:2px 10px;height:max-content;margin-top:4px}
+.news .lab.g{background:var(--gold);color:var(--sumi)}
+.news p{font-family:var(--min);font-size:15px}
+/* access */
+.access{display:grid;gap:30px}
+@media(min-width:860px){.access{grid-template-columns:1fr 1fr}}
+.route{border-left:1px solid var(--gold);padding-left:18px;margin-bottom:22px}
+.route h4{font-family:var(--old);font-size:17px;letter-spacing:.1em}
+.route p{font-size:13.5px}
+.map-frame{background:#fffdf8;border:1px solid rgba(197,155,95,.4);padding:12px}
+.map-frame .ph{display:grid;place-items:center;background:var(--washi2)}
+.map-frame img{width:100%;max-width:467px;height:auto}
+/* guestbook */
+#yado{overflow:hidden}
+.slip{position:relative;max-width:760px;margin:0 auto;background:#fbf7ee;color:var(--ink);padding:clamp(26px,6vw,50px) clamp(20px,6vw,50px);box-shadow:0 30px 60px rgba(0,0,0,.45);border:1px solid rgba(197,155,95,.5)}
+.slip::before{content:"";position:absolute;inset:10px;border:1px solid rgba(142,72,53,.35);pointer-events:none}
+.slip-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-bottom:2px solid var(--sumi);padding-bottom:14px;margin-bottom:24px}
+.slip-head h3{font-family:var(--old);font-size:clamp(24px,6vw,32px);letter-spacing:.3em}
+.slip-head .stamp{width:62px;height:62px;flex:0 0 auto;border:2px solid var(--rust);color:var(--rust);border-radius:50%;display:grid;place-items:center;font-family:var(--old);font-size:13px;line-height:1.2;text-align:center;transform:rotate(-12deg);opacity:.85}
+.plan-sel{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.plan-sel label{position:relative;cursor:pointer}
+.plan-sel input{position:absolute;opacity:0}
+.plan-sel span{display:block;text-align:center;padding:12px 4px;border:1px solid rgba(43,37,33,.3);font-family:var(--min);font-size:15px;letter-spacing:.1em;transition:all .35s var(--ease)}
+.plan-sel input:checked+span{background:var(--sumi);color:var(--washi);border-color:var(--sumi);box-shadow:0 8px 18px rgba(26,23,20,.25)}
+.plan-sel input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.field{display:grid;grid-template-columns:5.5em 1fr;align-items:center;border-bottom:1px solid rgba(43,37,33,.25);padding:6px 0}
+.field label{font-family:var(--min);font-size:13px;letter-spacing:.2em;color:var(--rust)}
+.field input,.field select,.field textarea{width:100%;border:0;background:transparent;font:inherit;font-size:16px;padding:10px 4px;color:var(--ink);font-family:var(--min);border-radius:0;-webkit-appearance:none;appearance:none}
+.field textarea{resize:vertical;min-height:90px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;background:rgba(197,155,95,.1)}
+.row2{display:grid;gap:0 20px}
+@media(min-width:600px){.row2{grid-template-columns:1fr 1fr}}
+.slip .submit{margin-top:26px;width:100%;justify-content:center;padding:15px;font-size:15px}
+.slip .fine{font-size:11.5px;color:var(--mute);margin-top:14px;line-height:1.8}
+.contact-row{display:grid;gap:12px;margin-top:40px;max-width:760px;margin-left:auto;margin-right:auto}
+@media(min-width:600px){.contact-row{grid-template-columns:1fr 1fr}}
+.contact-row a{display:block;text-decoration:none;border:1px solid rgba(226,196,142,.5);padding:18px 20px;transition:background .3s}
+.contact-row a:hover{background:rgba(226,196,142,.1)}
+.contact-row small{display:block;font-size:11px;letter-spacing:.2em;color:var(--gold)}
+.contact-row b{font-family:var(--old);font-size:22px;letter-spacing:.08em;font-weight:500;word-break:break-all}
+#modal{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:20px;background:rgba(14,12,10,.7);opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#modal.open{opacity:1;visibility:visible;transition:opacity .35s}
+#modal .box{width:min(440px,100%);background:#fbf7ee;padding:34px 26px 26px;text-align:center;position:relative;transform:translateY(20px);transition:transform .5s var(--ease);border-top:4px solid var(--rust)}
+#modal.open .box{transform:none}
+#modal h3{font-family:var(--old);font-size:22px;letter-spacing:.2em;margin:14px 0 10px}
+#modal p{font-size:13.5px;line-height:1.9}
+#modal dl{text-align:left;font-size:13px;margin:16px 0;background:var(--washi2);padding:12px 14px}
+#modal dl div{display:flex;gap:10px}#modal dt{color:var(--rust);min-width:5em}
+footer{padding:60px 22px calc(40px + env(safe-area-inset-bottom));text-align:center;font-size:12px;color:rgba(245,240,230,.7);line-height:2}
+footer .fname{font-family:var(--old);font-size:22px;letter-spacing:.3em;color:var(--washi);margin-bottom:10px}
+.demo-note{font-size:10.5px;opacity:.6;margin-top:16px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:600px){.hero-wrap{grid-template-columns:auto 1fr;gap:22px;padding-top:30px}.hero-meta{display:none}.hero-cta .btn{padding:10px 14px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.tagline span,.hero-right .frame{opacity:1!important;transform:none!important;filter:none!important}.unmask{clip-path:none!important}#intro{display:none!important}}
+
+/* keep text clear of the floating hanko menu button on phones/tablets */
+@media(max-width:999px){.wrap{padding-right:80px}.contact-row a b{font-size:20px}}
+@media(max-width:600px){.hero-name{font-size:12px;letter-spacing:.18em}}
+@media(max-width:999px){#gallery .wrap{padding-right:22px}}
+@media(min-width:1000px){#gallery .wrap{padding-right:96px}#gallery .g-item .cap{max-width:calc(100% - 0px)}}
+</style><meta property="og:title" content="Arima Ryoyo Onsen Ryokan" />
+<meta property="og:description" content="A historic hot spring inn in Miyamae-ku, Kawasaki, featuring the unique Reikosen spring known for its golden mineral film and healing properties." />
+<meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/arimaonsen/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+<div id="intro" role="button" tabindex="0" aria-label="オープニングをスキップ">
+ <div class="bg washi-tex"></div><div class="steam"><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="shoji l"></div><div class="shoji r"></div><div class="shoji-seam"></div>
+ <div class="intro-core"><svg class="kamon" viewBox="0 0 120 120" aria-hidden="true"><circle pathLength="1" cx="60" cy="60" r="54" stroke-width="3"/><circle class="g d2" pathLength="1" cx="60" cy="60" r="46" stroke-width="1.2"/><path class="d3" pathLength="1" d="M34 76 Q60 96 86 76" stroke-width="4"/><path class="d3" pathLength="1" d="M30 70 Q30 88 60 90 Q90 88 90 70" stroke-width="2.4"/><path class="g d4" pathLength="1" d="M46 66 C38 56 54 50 46 38 C42 32 48 28 48 26" stroke-width="3.2"/><path class="g d5" pathLength="1" d="M60 66 C52 56 68 50 60 38 C56 32 62 28 62 24" stroke-width="3.2"/><path class="g d4" pathLength="1" d="M74 66 C66 56 82 50 74 38 C70 32 76 28 76 26" stroke-width="3.2"/></svg><div class="intro-title">有馬療養温泉旅館</div><div class="intro-sub">霊光泉</div></div>
+ <div class="intro-skip">TAP TO ENTER</div>
+</div>
+
+<div id="progress" aria-hidden="true"><b></b><em></em></div>
+<button id="hanko" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><span>御品書</span></button>
+<nav id="sidenav" aria-label="セクション">
+ <a href="#hero">序</a><a href="#story">縁起</a><a href="#spring">霊光泉</a><a href="#plans">ご利用</a><a href="#gallery">館内</a><a href="#access">交通</a><a href="#yado">宿帳</a>
+</nav>
+<div id="drawer" class="washi-tex" aria-hidden="true">
+ <div class="inner">
+  <a class="m" href="#story">縁起<small>STORY</small></a>
+  <a class="m" href="#spring">霊光泉<small>SPRING</small></a>
+  <a class="m" href="#plans">日帰り・ご宿泊<small>PLANS</small></a>
+  <a class="m" href="#gallery">館内の眺め<small>GALLERY</small></a>
+  <a class="m" href="#kind">人に優しい宿<small>CARE</small></a>
+  <a class="m" href="#access">交通のご案内<small>ACCESS</small></a>
+  <a class="m" href="#yado">和紙の宿帳<small>CONTACT</small></a>
+ </div>
+ <div class="foot">TEL <a href="tel:0448775643">044-877-5643</a>（受付 8:00〜22:00）</div>
+</div>
+
+<main>
+<section id="hero" class="sumi-tex" data-dark>
+ <div class="blur"></div><div class="shade"></div>
+ <svg class="ripples" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/><circle cx="100" cy="100" r="98"/><circle cx="100" cy="100" r="98"/><circle cx="100" cy="100" r="98"/></svg>
+ <div class="steam dark"><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="hero-wrap">
+  <h1 class="tagline"><span>白鳳の昔より、</span><span>金色に輝く誠の泉。</span></h1>
+  <div class="hero-right">
+   <div class="frame"><div class="hero-photo"><img src="img/bath-b.jpg" alt="霊光泉の湯船" width="200" height="238"></div></div>
+   <div class="hero-name">川崎有馬温泉　有馬療養温泉旅館</div>
+   <div class="hero-meta"><span>首都圏唯一の単純炭酸鉄泉</span><span>東名川崎IC 6分</span><span>鷺沼駅からバス約5分</span></div>
+   <div class="hero-cta"><a class="btn gold" href="#plans">日帰り・ご宿泊</a><a class="btn line" href="tel:0448775643">電話で予約</a></div>
+  </div>
+ </div>
+ <div class="scroll-cue">SCROLL<i></i></div>
+</section>
+
+<section id="story" class="washi-tex pad">
+ <div class="wrap">
+  <div class="sec-head rv"><h2>縁起</h2><span class="en">STORY</span>
+   <p class="lead">かつて、武蔵国橘樹郷と呼ばれたこの川崎有馬の地。さまざまな病を悉く除くと伝わる有馬西明寺の霊泉として、千三百年以上にわたる由緒ある歴史を守り続けています。</p></div>
+  <div class="story-grid">
+   <div>
+    <p class="quote rv">『ここは病に苦しむ人の為に<br>与えられた場所である』<small>── 創業者の当時の日記より</small></p>
+    <p class="rv d1" style="margin-top:26px;font-family:var(--min);font-size:15px;line-height:2.1">湯治宿として変わらない湯使い。宿屋としても創業より半世紀が過ぎ、町並みや建物こそ大きく変わりましたが、今も変わらぬ家族的なおもてなしの小さな温泉宿です。お客様との心のふれあいを大切に、どうぞ当館を「いきつけの温泉」としてお育てください。</p>
+   </div>
+   <div class="photo-pair">
+    <figure class="pf rv"><div class="ph unmask"><img src="img/old-a.jpg" alt="創業当時の旅館外観" width="250" height="171" loading="lazy"></div><figcaption>創業当時の旅館外観</figcaption></figure>
+    <figure class="pf rv d1" style="margin-top:40px"><div class="ph unmask" style="aspect-ratio:250/286"><img src="img/exterior.jpg" alt="現在の旅館外観" width="250" height="286" loading="lazy"></div><figcaption>現在の旅館</figcaption></figure>
+   </div>
+  </div>
+  <div class="timeline" id="timeline"><div class="line"><b></b></div>
+   <div class="tl-item rv"><h4>大化三年十二月</h4><p>行者・役小角により、この有馬龍宿山に初めて霊泉源となる滝が発見される。</p></div>
+   <div class="tl-item rv"><h4>天平十年</h4><p>聖武天皇の御子・阿倍内親王のご病気をこの泉で治療。お礼として一ヶ寺「龍宿山不動院西明寺」が建てられる。</p></div>
+   <div class="tl-item rv"><h4>天安二年（858年）</h4><p>有馬西明寺は慈覚大師円仁により影向寺の末寺に。文安年間に小杉へ移るまで、旅館の場所は西明寺の境内でした。</p></div>
+   <div class="tl-item rv"><h4>正嘉元年八月</h4><p>大地震の時以来、金色に輝く霊泉は湧き出なくなったと伝わります。</p></div>
+   <div class="tl-item rv"><h4>昭和四十年</h4><p>八幡大神の神告により泉源が再び発見され、霊泉が不死鳥のごとく甦る。</p></div>
+   <div class="tl-item rv"><h4>「霊光泉」の命名</h4><p>時の厚生大臣・園田直氏がたびたび来浴し、その薬効を知り「霊光泉」と命名、皇后陛下に献上。旅館脇の八幡宮敷地に記念碑が建ちます。</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="spring" class="sumi-tex pad" data-dark>
+ <div class="spring-ripple" aria-hidden="true"><svg viewBox="0 0 200 200"><g fill="none" stroke="rgba(226,196,142,.5)" stroke-width=".4"><circle cx="100" cy="100" r="20"/><circle cx="100" cy="100" r="36"/><circle cx="100" cy="100" r="52"/><circle cx="100" cy="100" r="68"/><circle cx="100" cy="100" r="84"/><circle cx="100" cy="100" r="98"/></g></svg></div>
+ <div class="wrap" style="position:relative">
+  <div class="sec-head rv"><h2>霊光泉</h2><span class="en">SPRING</span>
+   <p class="lead">首都圏唯一の単純炭酸鉄泉。茶色く濁る湯は保温性が良く、温まりやすく冷めにくいのが特徴です。下の効能をタップしてみてください。</p></div>
+  <dl class="spec rv">
+   <div><dt>泉質</dt><dd>単純鉄冷鉱泉<small>旧泉質名 単純炭酸鉄泉／低張性・中性・冷鉱泉</small></dd></div>
+   <div><dt>源泉名</dt><dd>霊光泉<small>川崎温泉 安岡1号2号3号混合</small></dd></div>
+   <div><dt>pH ／ 泉温</dt><dd>6.5 ／ 20.9℃<small>無色透明・微鉄味・炭酸味・無臭</small></dd></div>
+   <div><dt>湯船の温度</dt><dd>40℃強<small>心臓や体に負担のかからぬよう少し温めに</small></dd></div>
+  </dl>
+  <div class="nofx rv"><span>加水<b>無</b></span><span>入浴剤<b>無</b></span><span>塩素注入等殺菌処理<b>無</b></span><span>循環ろ過<b>無</b></span><span>浴槽清掃・換水<b>毎日</b></span><span>加温<b>有</b></span></div>
+  <div class="explorer">
+   <div class="rv"><div class="chip-group"><h5>女性のお悩み</h5><div class="chips"><button class="chip" data-g="women">月経障害</button><button class="chip" data-g="women">不妊症</button><button class="chip" data-g="women">婦人病</button><button class="chip" data-g="women">冷え性</button></div></div><div class="chip-group"><h5>痛み・こわばり</h5><div class="chips"><button class="chip" data-g="pain">神経痛</button><button class="chip" data-g="pain">筋肉痛</button><button class="chip" data-g="pain">関節痛</button><button class="chip" data-g="pain">五十肩</button><button class="chip" data-g="pain">関節のこわばり</button><button class="chip" data-g="pain">リウマチ</button></div></div><div class="chip-group"><h5>運動・ケガ</h5><div class="chips"><button class="chip" data-g="move">運動麻痺</button><button class="chip" data-g="move">しびれ</button><button class="chip" data-g="move">うちみ</button><button class="chip" data-g="move">くじき</button></div></div><div class="chip-group"><h5>からだの内側</h5><div class="chips"><button class="chip" data-g="inner">慢性消化器病</button><button class="chip" data-g="inner">腸カタル</button><button class="chip" data-g="inner">痔</button><button class="chip" data-g="inner">心臓神経症</button></div></div><div class="chip-group"><h5>肌と回復</h5><div class="chips"><button class="chip" data-g="recover">慢性皮膚病</button><button class="chip" data-g="recover">病後回復期</button><button class="chip" data-g="recover">疲労回復</button><button class="chip" data-g="recover">健康増進</button></div></div></div>
+   <div class="benefit-card rv d1" id="bcard" aria-live="polite"><div class="orb"></div><div class="bc-in"><h4>適応症</h4><p>月経障害・不妊症・婦人病・心臓神経症・神経痛・筋肉痛・関節痛・五十肩・運動麻痺・関節のこわばり・しびれ・うちみ・くじき・慢性消化器病・冷え性・腸カタル・痔・リウマチ・慢性皮膚病・病後回復期・疲労回復・健康増進など</p><small>効能をタップすると、その説明が浮かびます。</small></div></div>
+  </div>
+  <div class="color-lab">
+   <div class="tub rv" id="tub" aria-hidden="true"><div class="shine"></div></div>
+   <div class="rv d1">
+    <h3 style="font-family:var(--old);font-size:22px;letter-spacing:.15em;color:var(--gold2)">湯の色の移ろい</h3>
+    <div class="stages" role="group" aria-label="湯の色">
+     <button class="on" data-s="0">湧出時</button><button data-s="1">注がれ、温められ</button><button data-s="2">茶色のにごり湯</button><button data-s="3">冬の朝一番</button>
+    </div>
+    <p class="stage-text" id="stageText">鉄分を主体とした鉱泉なので、湧出時には無色透明です。</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="film" class="washi-tex pad">
+ <div class="wrap">
+  <div class="sec-head rv"><h2>金色の膜</h2><span class="en">GOLDEN FILM</span></div>
+  <div class="film-grid">
+   <figure class="pf big rv"><div class="ph unmask side goldfx"><img src="img/film-hand.jpg" alt="成分膜を手ですくった様子" width="240" height="180" loading="lazy"></div><figcaption>成分膜を手ですくえば、このように。</figcaption></figure>
+   <figure class="pf rv d1"><div class="ph unmask goldfx" style="aspect-ratio:199/236"><img src="img/film-b.jpg" alt="湯船に広がる黄金色の膜" width="199" height="236" loading="lazy"></div><figcaption>黄金色の膜</figcaption></figure>
+   <figure class="pf rv d2"><div class="ph unmask goldfx"><img src="img/film-a.jpg" alt="冬の朝の湯船に広がる成分の膜" width="240" height="180" loading="lazy"></div><figcaption>冬の朝一番の湯船</figcaption></figure>
+  </div>
+  <p class="film-text rv" style="margin-top:44px">冬の朝一番には、成分の膜が湯船一面に広がります。<br>薄い雲のような日もあれば、まるで<em>金箔</em>のようになる日も。<br>雪でも降りそうな寒さの日は、<em>七色に光る膜</em>が出来上がります。</p>
+ </div>
+</section>
+
+<section id="plans" class="washi-tex pad" style="background-color:#efe8da">
+ <div class="wrap">
+  <div class="sec-head rv"><h2>ご利用</h2><span class="en">PLANS</span>
+   <p class="lead">立寄り湯から湯治滞在まで。切り替えてご覧ください。（料金はすべて税込）</p></div>
+  <div class="switch rv" id="switch" role="tablist"><span class="pill"></span>
+   <button role="tab" id="t-day" aria-selected="true" aria-controls="p-day">日帰り入浴</button>
+   <button role="tab" id="t-stay" aria-selected="false" aria-controls="p-stay">ご宿泊</button>
+  </div>
+  <div class="panels">
+   <div class="panel" id="p-day" role="tabpanel" aria-labelledby="t-day">
+    <div class="facts"><span>予約不要の立寄り湯</span><span>受付 11:00〜21:00</span><span>入浴は22:00まで</span><span>毎週水曜定休</span><span>手ぶらでOK</span></div>
+    <div class="cards">
+     <div class="card"><span class="tag">TACHIYORI-YU</span><h4>立寄り湯</h4>
+      <div class="price-row"><span>大人（バスタオル・小タオル付）</span><b>1,300円</b></div>
+      <div class="price-row"><span>小学生（小タオル付）</span><b>600円</b></div>
+      <div class="price-row"><span>乳幼児</span><b>300円</b></div>
+      <div class="price-row"><span>シニア平日優待（満65歳以上・月〜金）</span><b>1,100円</b></div>
+      <p class="note">2時間以内のご利用。延長 大人500円/1h・小学生以下300円/1h。川崎市国民健康保険の保健施設特別割引で大人200円引き。</p></div>
+     <div class="card"><span class="tag">NIGHT BATH</span><h4>夜の入浴（20時〜）</h4>
+      <div class="price-row"><span>大人（フェイスタオル付）</span><b>800円</b></div>
+      <div class="price-row"><span>小学生</span><b>350円</b></div>
+      <div class="price-row"><span>乳幼児</span><b>300円</b></div>
+      <p class="note">休前日を除く20時以降の受付分、1時間以内の館内利用。<br>お得な回数券（11枚綴り）：一般 13,000円／シニア優待 11,000円／夜の御入浴 8,000円（有効期限6ヶ月）</p></div>
+     <div class="card"><span class="tag">PRIVATE ROOM</span><h4>個室の日帰り温泉</h4>
+      <div class="price-row"><span>基本 12:00〜17:00　1名（平日）</span><b>4,400円〜</b></div>
+      <div class="price-row"><span>2名〜（1名あたり）</span><b>3,850円〜</b></div>
+      <div class="price-row"><span>小学生／乳幼児</span><b>2,500円／600円</b></div>
+      <div class="price-row"><span>一日利用 12:00〜20:00</span><b>＋1,100円/名</b></div>
+      <p class="note">一か月前からの予約制（土曜・連休など特定日は受付停止）。食事付 5,650円〜。入湯税150円別途（中学生以上）。</p></div>
+    </div>
+    <p class="note" style="margin-top:18px">お食事：昼 11:30〜14:00／夕 17:00〜21:30。煮魚・焼き魚定食など1,500円〜、ざる蕎麦等 麺類600円〜。※繁忙期のお昼食はご予約分のみ。　手ぶらセット：大小タオル・石鹸シャンプー類・髭剃り・歯ブラシ（浴衣は別途貸出）。</p>
+   </div>
+   <div class="panel" id="p-stay" role="tabpanel" aria-labelledby="t-stay" hidden>
+    <div class="facts"><span>チェックイン 15:00〜</span><span>チェックアウト 〜11:00</span><span>夕食 18:30頃・朝食 8:00頃</span><span>入浴 9:30〜22:00</span><span>門限 22:00</span></div>
+    <div class="cards">
+     <div class="card"><span class="tag">SINGLE</span><h4>1名1室（和室6畳）</h4>
+      <div class="price-row"><span>素泊り トイレ共同／洗面付</span><b>7,700円〜／8,800円〜</b></div>
+      <div class="price-row"><span>朝食付 トイレ共同／洗面付</span><b>9,020円〜／10,120円〜</b></div>
+      <div class="price-row"><span>2食付湯治食 トイレ共同／洗面付</span><b>11,550円〜／12,650円〜</b></div></div>
+     <div class="card"><span class="tag">2 GUESTS / GROUP</span><h4>2名〜でご一緒に</h4>
+      <div class="price-row"><span>2名1室 素泊り／朝食付</span><b>6,600円〜／7,920円〜</b></div>
+      <div class="price-row"><span>2名1室 2食付湯治食</span><b>10,450円〜</b></div>
+      <div class="price-row"><span>3〜6名・5〜10名1室 素泊り</span><b>6,050円〜</b></div>
+      <div class="price-row"><span>同 2食付湯治食</span><b>9,900円〜</b></div>
+      <div class="price-row"><span>2食付旅館食（5名様より）</span><b>13,200円〜</b></div></div>
+     <div class="card"><span class="tag">TOJI STAY</span><h4>湯治ぷらん（3泊〜）</h4>
+      <div class="price-row"><span>逗留食 朝夕2食付（一汁三菜）</span><b>8,030円〜</b></div>
+      <div class="price-row"><span>1名1室 6畳トイレ共同</span><b>9,130円〜</b></div>
+      <p class="note">初日の入館15:00〜・最終日退館〜11:00。お部屋食。短期の湯治ぷらんは2ヶ月前同日より受付。水曜日を初日とするご予約は不可。</p></div>
+    </div>
+    <p class="note" style="margin-top:18px">※各1名1泊あたりの料金。入湯税 大人1名泊150円別途。季節料金や特定日等＋300円〜1,000円程度変動する日程があります。毎週水曜日は源泉の管理日のため、水曜到着のご予約は不可（連泊・特別な事情を除く）。ビジネス・スポーツ団体の宿泊料金はお電話でご案内します。</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="gallery" class="sumi-tex pad" data-dark>
+ <div class="wrap"><div class="sec-head rv"><h2>館内の眺め</h2><span class="en">GALLERY</span><p class="lead">湯船、お部屋、お食事、そして創業当時の面影まで。タップで拡大できます。</p></div>
+  <div class="gal-bar"><span class="g-count" id="gcount">01 / 27</span><div class="arrows"><button id="gprev" aria-label="前の写真">←</button><button id="gnext" aria-label="次の写真">→</button></div></div></div>
+ <div class="gallery" id="gtrack"><button class="g-item" data-i="0" aria-label="茶色に濁る霊光泉の湯船を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/bath-a.jpg)"></div><img src="img/bath-a.jpg" alt="茶色に濁る霊光泉の湯船" width="250" height="187" loading="lazy" decoding="async"></div><div class="cap"><b>茶色に濁る霊光泉の湯船</b>加水・塩素注入・循環ろ過の無い源泉浴槽</div></button><button class="g-item" data-i="1" aria-label="冬の朝の湯船を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/bath-c.jpg)"></div><img src="img/bath-c.jpg" alt="冬の朝の湯船" width="240" height="180" loading="lazy" decoding="async"></div><div class="cap"><b>冬の朝の湯船</b>成分の膜が湯船一面に広がる日も</div></button><button class="g-item" data-i="2" aria-label="霊光泉を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/bath-b.jpg)"></div><img src="img/bath-b.jpg" alt="霊光泉" width="200" height="238" loading="lazy" decoding="async"></div><div class="cap"><b>霊光泉</b>温まりやすく冷めにくい単純鉄冷鉱泉</div></button><button class="g-item" data-i="3" aria-label="金色の膜を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/film-a.jpg)"></div><img src="img/film-a.jpg" alt="金色の膜" width="240" height="180" loading="lazy" decoding="async"></div><div class="cap"><b>金色の膜</b>冬の朝一番、湯船に広がる成分の膜</div></button><button class="g-item" data-i="4" aria-label="成分膜を手ですくうとを拡大"><div class="ph"><div class="bgb" style="background-image:url(img/film-hand.jpg)"></div><img src="img/film-hand.jpg" alt="成分膜を手ですくうと" width="240" height="180" loading="lazy" decoding="async"></div><div class="cap"><b>成分膜を手ですくうと</b>金色に輝く誠の泉と呼ばれる由縁</div></button><button class="g-item" data-i="5" aria-label="黄金色の膜を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/film-b.jpg)"></div><img src="img/film-b.jpg" alt="黄金色の膜" width="199" height="236" loading="lazy" decoding="async"></div><div class="cap"><b>黄金色の膜</b>今日なお黄金の膜が張る誠の泉</div></button><button class="g-item" data-i="6" aria-label="旅館外観を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/exterior.jpg)"></div><img src="img/exterior.jpg" alt="旅館外観" width="250" height="286" loading="lazy" decoding="async"></div><div class="cap"><b>旅館外観</b>3階建ての小さな温泉宿</div></button><button class="g-item" data-i="7" aria-label="療養温泉の看板を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/sign.jpg)"></div><img src="img/sign.jpg" alt="療養温泉の看板" width="200" height="267" loading="lazy" decoding="async"></div><div class="cap"><b>療養温泉の看板</b>川崎市宮前区東有馬</div></button><button class="g-item" data-i="8" aria-label="和室の客室を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/room-b.jpg)"></div><img src="img/room-b.jpg" alt="和室の客室" width="240" height="181" loading="lazy" decoding="async"></div><div class="cap"><b>和室の客室</b>客室 6畳・8畳・10畳・12畳</div></button><button class="g-item" data-i="9" aria-label="客室の例を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/room-c.jpg)"></div><img src="img/room-c.jpg" alt="客室の例" width="240" height="180" loading="lazy" decoding="async"></div><div class="cap"><b>客室の例</b>トイレ付客室もあります</div></button><button class="g-item" data-i="10" aria-label="和室を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/room-a.jpg)"></div><img src="img/room-a.jpg" alt="和室" width="250" height="188" loading="lazy" decoding="async"></div><div class="cap"><b>和室</b>お部屋は全て和室</div></button><button class="g-item" data-i="11" aria-label="1階談話室を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/lounge-a.jpg)"></div><img src="img/lounge-a.jpg" alt="1階談話室" width="250" height="187" loading="lazy" decoding="async"></div><div class="cap"><b>1階談話室</b>日帰り入浴の休憩に</div></button><button class="g-item" data-i="12" aria-label="2階休憩室を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/lounge-b.jpg)"></div><img src="img/lounge-b.jpg" alt="2階休憩室" width="250" height="187" loading="lazy" decoding="async"></div><div class="cap"><b>2階休憩室</b>空き日のみご利用いただけます</div></button><button class="g-item" data-i="13" aria-label="夕食の例を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/meal-a.jpg)"></div><img src="img/meal-a.jpg" alt="夕食の例" width="250" height="188" loading="lazy" decoding="async"></div><div class="cap"><b>夕食の例</b>和食の家庭料理が中心のお袋の味</div></button><button class="g-item" data-i="14" aria-label="夕食の例を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/meal-b.jpg)"></div><img src="img/meal-b.jpg" alt="夕食の例" width="250" height="188" loading="lazy" decoding="async"></div><div class="cap"><b>夕食の例</b>日替りメニューでお迎え</div></button><button class="g-item" data-i="15" aria-label="夕食の例を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/meal-c.jpg)"></div><img src="img/meal-c.jpg" alt="夕食の例" width="250" height="188" loading="lazy" decoding="async"></div><div class="cap"><b>夕食の例</b>ご飯・汁物のおかわり自由（ビジネス・団体）</div></button><button class="g-item" data-i="16" aria-label="朝食の例を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/breakfast-a.jpg)"></div><img src="img/breakfast-a.jpg" alt="朝食の例" width="250" height="188" loading="lazy" decoding="async"></div><div class="cap"><b>朝食の例</b>朝食 8:00頃</div></button><button class="g-item" data-i="17" aria-label="湯治滞在用 一汁三菜の例を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/touji-a.jpg)"></div><img src="img/touji-a.jpg" alt="湯治滞在用 一汁三菜の例" width="240" height="180" loading="lazy" decoding="async"></div><div class="cap"><b>湯治滞在用 一汁三菜の例</b>お体へ負担になりにくい素朴な家庭料理</div></button><button class="g-item" data-i="18" aria-label="湯治滞在用 朝食の例を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/touji-b.jpg)"></div><img src="img/touji-b.jpg" alt="湯治滞在用 朝食の例" width="240" height="180" loading="lazy" decoding="async"></div><div class="cap"><b>湯治滞在用 朝食の例</b>夕朝食共に日替りの献立</div></button><button class="g-item" data-i="19" aria-label="お弁当を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/bento.jpg)"></div><img src="img/bento.jpg" alt="お弁当" width="240" height="120" loading="lazy" decoding="async"></div><div class="cap"><b>お弁当</b>ご人数により別途お弁当も</div></button><button class="g-item" data-i="20" aria-label="宿備付の物を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/yukata.jpg)"></div><img src="img/yukata.jpg" alt="宿備付の物" width="240" height="180" loading="lazy" decoding="async"></div><div class="cap"><b>宿備付の物</b>浴衣・大小タオル・石鹸シャンプー類など</div></button><button class="g-item" data-i="21" aria-label="寝具と入浴セットを拡大"><div class="ph"><div class="bgb" style="background-image:url(img/futon.jpg)"></div><img src="img/futon.jpg" alt="寝具と入浴セット" width="240" height="180" loading="lazy" decoding="async"></div><div class="cap"><b>寝具と入浴セット</b>初日分の入浴セットは用意済</div></button><button class="g-item" data-i="22" aria-label="のれんを拡大"><div class="ph"><div class="bgb" style="background-image:url(img/noren.jpg)"></div><img src="img/noren.jpg" alt="のれん" width="200" height="150" loading="lazy" decoding="async"></div><div class="cap"><b>のれん</b>家族的なおもてなしの小さな温泉宿</div></button><button class="g-item" data-i="23" aria-label="創業当時の旅館外観を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/old-a.jpg)"></div><img src="img/old-a.jpg" alt="創業当時の旅館外観" width="250" height="171" loading="lazy" decoding="async"></div><div class="cap"><b>創業当時の旅館外観</b>今昔物語より</div></button><button class="g-item" data-i="24" aria-label="創業当時の旅館2階からの風景を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/old-b.jpg)"></div><img src="img/old-b.jpg" alt="創業当時の旅館2階からの風景" width="250" height="175" loading="lazy" decoding="async"></div><div class="cap"><b>創業当時の旅館2階からの風景</b>見渡す限りの田畑に囲まれた田園地帯</div></button><button class="g-item" data-i="25" aria-label="旅館脇の八幡宮を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/hachiman.jpg)"></div><img src="img/hachiman.jpg" alt="旅館脇の八幡宮" width="200" height="243" loading="lazy" decoding="async"></div><div class="cap"><b>旅館脇の八幡宮</b>霊光泉の記念碑が建つ</div></button><button class="g-item" data-i="26" aria-label="霊光泉の記念碑を拡大"><div class="ph"><div class="bgb" style="background-image:url(img/monument.jpg)"></div><img src="img/monument.jpg" alt="霊光泉の記念碑" width="198" height="235" loading="lazy" decoding="async"></div><div class="cap"><b>霊光泉の記念碑</b>厚生大臣 園田直氏が「霊光泉」と命名</div></button></div>
+</section>
+
+<section id="kind" class="washi-tex pad">
+ <div class="wrap">
+  <div class="sec-head rv"><h2>人に優しい宿</h2><span class="en">SILVER STAR</span>
+   <p class="lead">川崎市内唯一のシルバースター認可宿。高齢者・お子様連れ・女性一人旅も安心してお過ごしいただけます。</p></div>
+  <div class="kind">
+   <div class="seal rv"><div class="seal-in">シルバースター<b>第582号</b>登録</div></div>
+   <ul class="ticks">
+    <li class="rv">館内は階段を少なく配慮、エレベーターや各所に手すり</li>
+    <li class="rv d1">和室のお部屋はお子様連れにも安心・便利</li>
+    <li class="rv d2">夜間に部外者が入れぬよう門限を設けています</li>
+    <li class="rv">65歳以上の方への割引もあります</li>
+    <li class="rv d1">お車は宿入口に横付けでき、乗降時も安心</li>
+    <li class="rv d2">コインランドリー・コンビニ・スーパー・薬局が徒歩3分以内</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="news" class="washi-tex pad" style="background-color:#efe8da">
+ <div class="wrap">
+  <div class="sec-head rv"><h2>お知らせ</h2><span class="en">NEWS</span></div>
+  <ul class="news">
+   <li class="rv"><span class="lab">令和8年度</span><p>川崎市プレミアムデジタル商品券、6/29よりご利用いただけます。（物価高騰対応重点支援地方創生臨時交付金事業）</p></li>
+   <li class="rv"><span class="lab g">日帰り</span><p>立寄り湯は通常通り受付中です。毎週水曜定休・11:00〜22:00。</p></li>
+   <li class="rv"><span class="lab g">個室</span><p>日帰り個室利用も通常通り受付中。3,850円〜、食事付 5,650円〜（要予約）。</p></li>
+   <li class="rv"><span class="lab">ご宿泊</span><p>一部ぷらんはWEB予約でも受付中。湯治滞在や団体・法人利用はお電話ください。WEB予約画面で満室表示でも空室有の日程もあります。</p></li>
+  </ul>
+ </div>
+</section>
+
+<section id="access" class="washi-tex pad">
+ <div class="wrap">
+  <div class="sec-head rv"><h2>交通のご案内</h2><span class="en">ACCESS</span>
+   <p class="lead">〒216-0002 神奈川県川崎市宮前区東有馬3-5-31<br>東名川崎インター6分・都筑インター10分・鷺沼駅からバス約5分。</p></div>
+  <div class="access">
+   <div>
+    <div class="route rv"><h4>東急田園都市線「鷺沼駅」</h4><p>3番乗り場よりバス、4つ目およそ5分「中有馬」停留所下車、進行方向へ徒歩1分。</p></div>
+    <div class="route rv"><h4>横浜市営地下鉄「センター北駅」</h4><p>「鷺沼駅行バス」でおよそ10分「中有馬」停留所下車、徒歩1分。（グリーンライン「北山田駅」からもバスで5〜10分程度）</p></div>
+    <div class="route rv"><h4>JR南武線・東急東横線「武蔵小杉駅」</h4><p>「鷺沼駅行バス」でおよそ30分「中有馬」停留所下車、徒歩1分。</p></div>
+    <div class="route rv"><h4>お車</h4><p>東名高速 東名川崎IC 6分／横浜青葉IC 15分・第三京浜 都筑IC 10分・中央道 調布IC 30分。</p></div>
+    <div class="route rv"><h4>駐車場</h4><p>普通車16台。午後5時以降は宿泊のお客様優先。マイクロバス・中大型車用スペースも別途ございます（全長5m超は予約時要相談）。</p></div>
+   </div>
+   <div class="rv d1">
+    <div class="map-frame"><div class="ph"><img src="img/map.jpg" alt="有馬療養温泉旅館 周辺地図" width="467" height="348" loading="lazy"></div></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><a class="btn rust" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%AE%AE%E5%89%8D%E5%8C%BA%E6%9D%B1%E6%9C%89%E9%A6%AC3-5-31" target="_blank" rel="noopener">Googleマップで開く</a><a class="btn rust" href="tel:0448775643" style="background:var(--sumi)">044-877-5643</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="yado" class="sumi-tex pad" data-dark>
+ <div class="steam dark"><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="wrap" style="position:relative">
+  <div class="sec-head rv"><h2>和紙の宿帳</h2><span class="en">CONTACT</span><p class="lead">ご予約・お問い合わせはお電話でお気軽に（受付 8:00〜22:00）。下記はお問い合わせ内容を整理するための宿帳です。</p></div>
+  <form class="slip rv" id="slip" novalidate>
+   <div class="slip-head"><h3>宿帳</h3><div class="stamp">有馬<br>療養</div></div>
+   <div class="plan-sel" role="radiogroup" aria-label="ご用件">
+    <label><input type="radio" name="plan" value="日帰り" checked><span>日帰り</span></label>
+    <label><input type="radio" name="plan" value="ご宿泊"><span>ご宿泊</span></label>
+    <label><input type="radio" name="plan" value="その他"><span>その他</span></label>
+   </div>
+   <div class="row2">
+    <div class="field"><label for="f-name">お名前</label><input id="f-name" name="name" autocomplete="name" placeholder="有馬 太郎"></div>
+    <div class="field"><label for="f-tel">お電話</label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="090-0000-0000"></div>
+    <div class="field"><label for="f-date">ご希望日</label><input id="f-date" name="date" type="date"></div>
+    <div class="field"><label for="f-num">ご人数</label><select id="f-num" name="num"><option>1名</option><option>2名</option><option>3名</option><option>4名</option><option>5名以上</option></select></div>
+   </div>
+   <div class="field"><label for="f-msg">ご用件</label><textarea id="f-msg" name="msg" placeholder="ご質問・ご要望などをお書きください"></textarea></div>
+   <button class="btn rust submit" type="submit">宿帳に記す</button>
+   <p class="fine">※こちらは見本フォームのため送信はされません。メールやFAXによる宿泊予約は、一部特別な事情を除き承っておりません。</p>
+  </form>
+  <div class="contact-row">
+   <a class="rv" href="tel:0448775643"><small>TEL（8:00〜22:00）</small><b>044-877-5643</b></a>
+   <a class="rv d1" href="mailto:toiawase@arimaonsen.jp"><small>MAIL</small><b style="font-size:18px">toiawase@arimaonsen.jp</b></a>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="sumi-tex"><div class="fname">有馬療養温泉旅館</div>〒216-0002 神奈川県川崎市宮前区東有馬3-5-31<br>TEL 044-877-5643　FAX 044-855-1271<p class="demo-note">※本ページはリニューアルご提案用の見本サイトです。</p></footer>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="写真の拡大表示"><button class="lb-btn lb-close" aria-label="閉じる">✕</button><button class="lb-btn lb-prev" aria-label="前へ">←</button><button class="lb-btn lb-next" aria-label="次へ">→</button><figure><img alt="" id="lbimg" src="img/bath-a.jpg"><figcaption id="lbcap"></figcaption></figure></div>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle"><div class="box"><svg class="kamon" style="width:64px;height:64px;margin:0 auto" viewBox="0 0 120 120" aria-hidden="true"><circle pathLength="1" cx="60" cy="60" r="54" stroke-width="3"/><circle class="g d2" pathLength="1" cx="60" cy="60" r="46" stroke-width="1.2"/><path class="d3" pathLength="1" d="M34 76 Q60 96 86 76" stroke-width="4"/><path class="d3" pathLength="1" d="M30 70 Q30 88 60 90 Q90 88 90 70" stroke-width="2.4"/><path class="g d4" pathLength="1" d="M46 66 C38 56 54 50 46 38 C42 32 48 28 48 26" stroke-width="3.2"/><path class="g d5" pathLength="1" d="M60 66 C52 56 68 50 60 38 C56 32 62 28 62 24" stroke-width="3.2"/><path class="g d4" pathLength="1" d="M74 66 C66 56 82 50 74 38 C70 32 76 28 76 26" stroke-width="3.2"/></svg><h3 id="mtitle">宿帳に記しました</h3><p>ご記入ありがとうございます。<br>こちらは見本のため送信はされません。<br>実際のご予約はお電話でどうぞ。</p><dl id="msum"></dl><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn rust" href="tel:0448775643">電話をかける</a><button class="btn" id="mclose" type="button" style="border:1px solid rgba(43,37,33,.3)">閉じる</button></div></div></div>
+<script>
+const GAL=[{"s":"img/bath-a.jpg","t":"茶色に濁る霊光泉の湯船","c":"加水・塩素注入・循環ろ過の無い源泉浴槽","w":250},{"s":"img/bath-c.jpg","t":"冬の朝の湯船","c":"成分の膜が湯船一面に広がる日も","w":240},{"s":"img/bath-b.jpg","t":"霊光泉","c":"温まりやすく冷めにくい単純鉄冷鉱泉","w":200},{"s":"img/film-a.jpg","t":"金色の膜","c":"冬の朝一番、湯船に広がる成分の膜","w":240},{"s":"img/film-hand.jpg","t":"成分膜を手ですくうと","c":"金色に輝く誠の泉と呼ばれる由縁","w":240},{"s":"img/film-b.jpg","t":"黄金色の膜","c":"今日なお黄金の膜が張る誠の泉","w":199},{"s":"img/exterior.jpg","t":"旅館外観","c":"3階建ての小さな温泉宿","w":250},{"s":"img/sign.jpg","t":"療養温泉の看板","c":"川崎市宮前区東有馬","w":200},{"s":"img/room-b.jpg","t":"和室の客室","c":"客室 6畳・8畳・10畳・12畳","w":240},{"s":"img/room-c.jpg","t":"客室の例","c":"トイレ付客室もあります","w":240},{"s":"img/room-a.jpg","t":"和室","c":"お部屋は全て和室","w":250},{"s":"img/lounge-a.jpg","t":"1階談話室","c":"日帰り入浴の休憩に","w":250},{"s":"img/lounge-b.jpg","t":"2階休憩室","c":"空き日のみご利用いただけます","w":250},{"s":"img/meal-a.jpg","t":"夕食の例","c":"和食の家庭料理が中心のお袋の味","w":250},{"s":"img/meal-b.jpg","t":"夕食の例","c":"日替りメニューでお迎え","w":250},{"s":"img/meal-c.jpg","t":"夕食の例","c":"ご飯・汁物のおかわり自由（ビジネス・団体）","w":250},{"s":"img/breakfast-a.jpg","t":"朝食の例","c":"朝食 8:00頃","w":250},{"s":"img/touji-a.jpg","t":"湯治滞在用 一汁三菜の例","c":"お体へ負担になりにくい素朴な家庭料理","w":240},{"s":"img/touji-b.jpg","t":"湯治滞在用 朝食の例","c":"夕朝食共に日替りの献立","w":240},{"s":"img/bento.jpg","t":"お弁当","c":"ご人数により別途お弁当も","w":240},{"s":"img/yukata.jpg","t":"宿備付の物","c":"浴衣・大小タオル・石鹸シャンプー類など","w":240},{"s":"img/futon.jpg","t":"寝具と入浴セット","c":"初日分の入浴セットは用意済","w":240},{"s":"img/noren.jpg","t":"のれん","c":"家族的なおもてなしの小さな温泉宿","w":200},{"s":"img/old-a.jpg","t":"創業当時の旅館外観","c":"今昔物語より","w":250},{"s":"img/old-b.jpg","t":"創業当時の旅館2階からの風景","c":"見渡す限りの田畑に囲まれた田園地帯","w":250},{"s":"img/hachiman.jpg","t":"旅館脇の八幡宮","c":"霊光泉の記念碑が建つ","w":200},{"s":"img/monument.jpg","t":"霊光泉の記念碑","c":"厚生大臣 園田直氏が「霊光泉」と命名","w":198}];
+const GROUPS={"women":{"t":"子宝の湯","p":"鉄分を含んだ温泉は一般に『子宝の湯』と呼ばれ、月経異常・不妊症・慢性婦人病・冷え性などでお困りの女性には特にお勧めしたい泉質です。"},"pain":{"t":"温泉療養","p":"温泉療養とは、一般に神経痛や痛みなどの医学治療が難しいとされる疾患に対しての効果が高いと言われております。"},"move":{"t":"お客様の声","p":"良く眠れる！筋肉痛が良くなった！体が楽に動く！大会で良い結果出たよ！──など、嬉しいお言葉を沢山頂いています。"},"inner":{"t":"温まりやすく冷めにくい","p":"『温まりやすく冷めにくい』のが特徴で、長時間血行を促進し、新陳代謝を高め、自己回復能力を助けてくれます。"},"recover":{"t":"湯上がりの過ごし方","p":"浴後は心地よい疲労感が出ます。しっかり水分補給をして、当日は少し長めに睡眠を取られる事をお勧めします。"}};
+
+(()=>{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const body=document.body,intro=$('#intro'),hero=$('#hero');
+let introDone=false;
+function finishIntro(){if(introDone)return;introDone=true;intro.classList.add('done');body.classList.remove('lock');hero.classList.add('hero-ready');setTimeout(()=>{intro.style.display='none'},500);document.removeEventListener('keydown',keySkip)}
+function skip(){if(introDone)return;intro.classList.add('skip');setTimeout(finishIntro,380)}
+function keySkip(e){if(['Enter',' ','Escape','Spacebar'].includes(e.key)){e.preventDefault();skip()}}
+if(RM){intro.style.display='none';introDone=true;body.classList.remove('lock');hero.classList.add('hero-ready')}
+else{const t=setTimeout(finishIntro,3600);intro.addEventListener('click',skip);intro.addEventListener('touchstart',skip,{passive:true});document.addEventListener('keydown',keySkip)}
+window.__introDone=()=>introDone;
+/* progress */
+const pb=$('#progress b'),pe=$('#progress em');let tick=false;
+function onScroll(){if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const de=document.documentElement;const m=de.scrollHeight-innerHeight;const f=m>0?Math.min(1,scrollY/m):0;pb.style.transform='scaleY('+f+')';pe.style.top='calc('+(f*100)+'% - 5px)';tl()})}
+addEventListener('scroll',onScroll,{passive:true});
+/* timeline line */
+const tlEl=$('#timeline');function tl(){const r=tlEl.getBoundingClientRect();const v=Math.min(1,Math.max(0,(innerHeight*.75-r.top)/r.height));tlEl.style.setProperty('--tl',v)}
+onScroll();
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll(':scope > .unmask').forEach(u=>u.classList.add('in'));io2.unobserve(e.target)}}),{threshold:.15});
+$$('.unmask').forEach(u=>io2.observe(u.parentElement));
+/* pause hero/ambient anims offscreen */
+const po=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('paused',!e.isIntersecting)),{threshold:0});
+[hero,$('#spring'),$('#yado'),$('#film')].forEach(s=>s&&po.observe(s));
+/* side nav active + dark */
+const nav=$('#sidenav'),links=$$('#sidenav a');
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));nav.classList.toggle('dark',e.target.hasAttribute('data-dark'))}}),{rootMargin:'-45% 0px -50% 0px'});
+$$('main section').forEach(s=>so.observe(s));
+/* menu */
+const hk=$('#hanko'),dr=$('#drawer');
+function setMenu(o){body.classList.toggle('menu-open',o);hk.setAttribute('aria-expanded',o);hk.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');dr.setAttribute('aria-hidden',!o);hk.querySelector('span').textContent=o?'閉':'御品書';$$('a.m',dr).forEach((a,i)=>a.style.transitionDelay=o?(0.25+i*0.06)+'s':'0s')}
+hk.addEventListener('click',()=>setMenu(!body.classList.contains('menu-open')));
+$$('#drawer a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+/* switcher */
+const sw=$('#switch'),tabs=$$('[role=tab]',sw);
+function setTab(i){tabs.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);$('#'+t.getAttribute('aria-controls')).hidden=i!==j});sw.classList.toggle('stay',i===1)}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>setTab(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=(i+1)%2;setTab(n);tabs[n].focus()}})});
+/* explorer */
+const card=$('#bcard'),chips=$$('.chip');const spring=$('#spring');
+function ripple(x,y,host){const r=document.createElement('span');r.className='tap-ripple';const b=host.getBoundingClientRect();r.style.left=(x-b.left)+'px';r.style.top=(y-b.top)+'px';host.appendChild(r);setTimeout(()=>r.remove(),1500)}
+chips.forEach(c=>c.addEventListener('click',e=>{const g=c.dataset.g;const was=c.classList.contains('on');chips.forEach(x=>{x.classList.remove('on');x.classList.toggle('dim',!was&&x.dataset.g!==g)});
+ const pt=e.clientX?{x:e.clientX,y:e.clientY}:(()=>{const b=c.getBoundingClientRect();return{x:b.left+b.width/2,y:b.top+b.height/2}})();ripple(pt.x,pt.y,spring);
+ card.classList.add('swap');setTimeout(()=>{const inn=$('.bc-in',card);if(was){inn.innerHTML='<h4>適応症</h4><p>'+chips.map(x=>x.textContent).join('・')+'など</p><small>効能をタップすると、その説明が浮かびます。</small>'}else{c.classList.add('on');$$('.chip[data-g="'+g+'"]').forEach(x=>x.classList.add('on'));const d=GROUPS[g];inn.innerHTML='<h4>'+d.t+'</h4><p>'+d.p+'</p><small>適応症：'+$$('.chip[data-g="'+g+'"]').map(x=>x.textContent).join('・')+'</small>'}card.classList.remove('swap')},280)}));
+/* color lab */
+const tub=$('#tub'),st=$('#stageText');
+const S=[['#dfe3dc',0,'鉄分を主体とした鉱泉なので、湧出時には無色透明です。'],['radial-gradient(circle at 40% 35%,#8fa07a,#5d6e4c)',0,'浴槽に注がれ温められると、次第に緑銅色へと色を変えていきます。'],['radial-gradient(circle at 40% 35%,#b0703f,#6e3a22)',0,'やがて茶色のにごり湯に。源泉の注入量・外気温・加温の頻度・入浴による攪拌で、時間帯や季節ごとに色や浴感が変わります。'],['radial-gradient(circle at 40% 35%,#c99a52,#7a4a22)',1,'冬の朝一番には、成分の膜が湯船一面に。まるで金箔のようになる日も。']];
+$$('.stages button').forEach(b=>b.addEventListener('click',()=>{const s=S[+b.dataset.s];$$('.stages button').forEach(x=>x.classList.toggle('on',x===b));tub.style.setProperty('--tub',s[0]);tub.style.setProperty('--film',s[1]);st.style.opacity=0;setTimeout(()=>{st.textContent=s[2];st.style.opacity=1},250)}));
+tub.style.setProperty('--tub',S[0][0]);
+/* gallery */
+const tr=$('#gtrack'),items=$$('.g-item',tr),gc=$('#gcount'),N=items.length,pad=n=>String(n).padStart(2,'0');
+function cur(){const x=tr.scrollLeft;let best=0,bd=1e9;items.forEach((it,i)=>{const d=Math.abs(it.offsetLeft-tr.offsetLeft-22-x);if(d<bd){bd=d;best=i}});return best}
+function go(i){i=Math.max(0,Math.min(N-1,i));tr.scrollTo({left:items[i].offsetLeft-tr.offsetLeft-22,behavior:RM?'auto':'smooth'})}
+$('#gprev').addEventListener('click',()=>go(cur()-1));$('#gnext').addEventListener('click',()=>go(cur()+1));
+tr.addEventListener('scroll',()=>{gc.textContent=pad(cur()+1)+' / '+pad(N)},{passive:true});
+/* lightbox */
+const lb=$('#lightbox'),li=$('#lbimg'),lc=$('#lbcap');let li_i=0,lastFocus=null;
+function show(i){li_i=(i+N)%N;const g=GAL[li_i];li.src=g.s;li.alt=g.t;li.style.setProperty('--lw',Math.round(g.w*2)+'px');lc.innerHTML='<b style="color:var(--gold2)">'+g.t+'</b><br>'+g.c+'<br><small style="opacity:.6">'+pad(li_i+1)+' / '+pad(N)+'</small>'}
+function openLB(i){lastFocus=document.activeElement;show(i);lb.classList.add('open');body.classList.add('lock');$('.lb-close',lb).focus()}
+function closeLB(){lb.classList.remove('open');body.classList.remove('lock');lastFocus&&lastFocus.focus()}
+items.forEach((it,i)=>it.addEventListener('click',()=>openLB(i)));
+$('.lb-close',lb).addEventListener('click',closeLB);$('.lb-prev',lb).addEventListener('click',()=>show(li_i-1));$('.lb-next',lb).addEventListener('click',()=>show(li_i+1));
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
+let sx=null;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(li_i+(dx<0?1:-1));sx=null});
+/* form modal */
+const md=$('#modal'),f=$('#slip');
+f.addEventListener('submit',e=>{e.preventDefault();const fd=new FormData(f);const esc=s=>String(s||'—').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ $('#msum').innerHTML=[['ご用件',fd.get('plan')],['お名前',fd.get('name')],['ご希望日',fd.get('date')],['ご人数',fd.get('num')]].map(r=>'<div><dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd></div>').join('');
+ md.classList.add('open');body.classList.add('lock');$('#mclose').focus()});
+function closeM(){md.classList.remove('open');body.classList.remove('lock')}
+$('#mclose').addEventListener('click',closeM);md.addEventListener('click',e=>{if(e.target===md)closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(lb.classList.contains('open'))closeLB();else if(md.classList.contains('open'))closeM();else if(body.classList.contains('menu-open'))setMenu(false)}if(lb.classList.contains('open')){if(e.key==='ArrowRight')show(li_i+1);if(e.key==='ArrowLeft')show(li_i-1)}});
+})();
+
+</script>
+</body></html>
