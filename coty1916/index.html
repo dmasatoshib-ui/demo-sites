@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>コテイベーカリー｜横浜・桜木町 大正5年創業 シベリアのパン屋（リニューアル見本）</title>
+<meta name="description" content="1916年（大正5年）創業。横浜・桜木町、音楽通りの小さなパン屋コテイベーカリー。名物シベリア、甘食、超・ぶどう食パン。JR桜木町駅より徒歩3分。">
+<meta name="theme-color" content="#3b2015">
+<style>
+:root{
+  --cocoa:#3b2015; --azuki:#6e2a20; --azuki2:#8b3a2c; --castella:#f2c75c; --castella2:#f8dc8e; --crust:#b8742e;
+  --paper:#fbf4e4; --paper2:#f3e7cc; --ink:#2d1a10; --sea:#264f66; --muted:#7a6250;
+  --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif CJK JP","Noto Serif JP",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans CJK JP","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.85;overflow-x:hidden}
+@supports (overflow:clip){body{overflow-x:clip}}
+img{max-width:100%;display:block}
+.about-grid>*,.story-lead>*,.ama-grid>*,.acc-grid>*,.menu-grid>*,.fgrid>*,.tl,.ev{min-width:0}
+a{color:inherit}
+body.lock{overflow:hidden}
+/* ---------- OPENING ---------- */
+#intro{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#intro .strata{position:absolute;inset:0;display:flex;flex-direction:column;pointer-events:none}
+#intro .strata i{flex:1;display:block;transition:transform .7s cubic-bezier(.7,0,.25,1)}
+#intro .strata i{background:radial-gradient(ellipse at 50% 50%,#fdf5e1 0%,#f8eacb 100%);background-attachment:fixed}
+#intro.out .strata i{box-shadow:0 0 24px rgba(59,32,21,.18)}
+#intro.out .strata i:nth-child(odd){transform:translateX(-102%)}
+#intro.out .strata i:nth-child(even){transform:translateX(102%)}
+#intro.gone{display:none}
+.intro-inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:clamp(22px,4.5vh,40px);padding:0 24px;transition:opacity .35s ease}
+#intro.out .intro-inner{opacity:0}
+.stage{position:relative;width:min(64vw,250px);height:min(30vh,200px);flex:none}
+.cake{position:absolute;left:50%;bottom:8%;width:86%;transform:translateX(-50%);display:flex;flex-direction:column;filter:drop-shadow(0 10px 12px rgba(59,32,21,.25))}
+.layer{height:0;border-radius:6px;opacity:0}
+.l-top,.l-bot{height:clamp(30px,5.4vh,44px);background:linear-gradient(#e9a94b 0 14%,var(--castella) 14% 100%)}
+.l-bot{background:linear-gradient(var(--castella) 0 86%,#d99a42 86% 100%)}
+.l-mid{height:clamp(20px,3.6vh,30px);background:linear-gradient(#5a1f18,#3a120d);margin:2px 0}
+.l-bot{animation:slideL .5s .15s cubic-bezier(.2,.9,.3,1.2) forwards}
+.l-mid{animation:slideR .5s .55s cubic-bezier(.2,.9,.3,1.2) forwards}
+.l-top{animation:dropIn .55s .95s cubic-bezier(.2,.9,.3,1.25) forwards}
+@keyframes slideL{from{opacity:0;transform:translateX(-120%)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(120%)}to{opacity:1;transform:none}}
+@keyframes dropIn{from{opacity:0;transform:translateY(-140%)}to{opacity:1;transform:none}}
+.steam{position:absolute;bottom:62%;width:14px;height:40%;opacity:0;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,0));animation:steam 1.6s 1.45s ease-out forwards}
+.steam.s1{left:30%}.steam.s2{left:48%;animation-delay:1.6s}.steam.s3{left:66%;animation-delay:1.75s}
+@keyframes steam{0%{opacity:0;transform:translateY(20%) scaleX(.6)}35%{opacity:.9}100%{opacity:0;transform:translateY(-60%) scaleX(1.5)}}
+.glow{position:absolute;inset:-6% -14%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,199,92,.55),rgba(242,199,92,0));opacity:0;animation:glow 1s 1.35s ease-out forwards}
+@keyframes glow{to{opacity:1}}
+.crumb{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--crust);opacity:0;top:40%;left:50%;animation:crumb 1s 1.45s ease-out forwards}
+@keyframes crumb{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y))}}
+.intro-txt{text-align:center;color:var(--cocoa);font-family:var(--serif)}
+.intro-txt .yr{font-size:clamp(12px,3.4vw,15px);letter-spacing:.35em;color:var(--azuki2);margin:0 0 6px;opacity:0;animation:up .6s 1.5s ease forwards}
+.intro-txt h1{margin:0;font-size:clamp(28px,8.4vw,46px);letter-spacing:.12em;line-height:1.3;font-weight:700;opacity:0;animation:up .7s 1.7s ease forwards;white-space:nowrap}
+.intro-txt .sub{margin:8px 0 0;font-size:clamp(12px,3.4vw,15px);letter-spacing:.2em;color:var(--muted);opacity:0;animation:up .6s 1.95s ease forwards}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#skip{position:fixed;z-index:101;top:calc(12px + env(safe-area-inset-top));right:12px;font:600 12px/1 var(--sans);letter-spacing:.1em;background:rgba(59,32,21,.85);color:#fff;border:0;border-radius:99px;padding:9px 14px;cursor:pointer}
+#skip.gone{display:none}
+/* ---------- HEADER ---------- */
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,244,228,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(59,32,21,.12);transition:box-shadow .3s}
+header.top.scrolled{box-shadow:0 4px 18px rgba(59,32,21,.12)}
+.hwrap{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#fff}
+.brand b{font-family:var(--serif);font-size:17px;letter-spacing:.08em;color:var(--cocoa);white-space:nowrap}
+.brand small{display:block;font-size:10px;letter-spacing:.18em;color:var(--muted);line-height:1.2}
+nav.gnav{display:flex;gap:4px}
+nav.gnav a{text-decoration:none;font-size:13px;padding:6px 10px;border-radius:6px;color:var(--cocoa)}
+nav.gnav a:hover{background:var(--paper2)}
+#menuBtn{display:none;width:44px;height:44px;border:0;background:transparent;cursor:pointer;position:relative}
+#menuBtn span{position:absolute;left:11px;right:11px;height:2px;background:var(--cocoa);transition:.3s}
+#menuBtn span:nth-child(1){top:15px}#menuBtn span:nth-child(2){top:21px}#menuBtn span:nth-child(3){top:27px}
+body.nav-open #menuBtn span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+body.nav-open #menuBtn span:nth-child(2){opacity:0}
+body.nav-open #menuBtn span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:860px){
+  #menuBtn{display:block}
+  nav.gnav{position:fixed;left:0;right:0;top:57px;flex-direction:column;background:var(--paper);padding:8px 16px 18px;border-bottom:1px solid rgba(59,32,21,.15);transform:translateY(-130%);transition:transform .35s ease;visibility:hidden}
+  body.nav-open nav.gnav{transform:none;visibility:visible}
+  nav.gnav a{font-size:15px;padding:12px 8px;border-bottom:1px dashed rgba(59,32,21,.15)}
+}
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:calc(100svh - 57px);display:grid;grid-template-columns:1fr;overflow:hidden;background:var(--cocoa)}
+.hero-photo{position:absolute;inset:0}
+.hero-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:kb 14s ease-out forwards;filter:saturate(1.05)}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,22,12,.15) 0%,rgba(43,22,12,.35) 45%,rgba(43,22,12,.88) 100%)}
+.hero-body{position:relative;z-index:2;align-self:end;padding:28px 20px calc(96px + env(safe-area-inset-bottom));color:#fff;max-width:1120px;width:100%;margin:0 auto}
+.ticket{display:inline-flex;align-items:center;gap:8px;background:var(--castella);color:var(--cocoa);font:700 12px/1 var(--sans);letter-spacing:.15em;padding:8px 12px;border-radius:4px}
+.hero h2{font-family:var(--serif);font-size:clamp(30px,8.6vw,60px);line-height:1.35;margin:14px 0 10px;letter-spacing:.06em;text-shadow:0 2px 16px rgba(0,0,0,.35)}
+.hero h2 em{font-style:normal;color:var(--castella2)}
+.hero p.lead{font-family:var(--serif);font-size:clamp(14px,3.9vw,18px);margin:0 0 18px;max-width:34em}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px}
+.hero .chips span{font-size:12px;border:1px solid rgba(255,255,255,.6);border-radius:99px;padding:4px 12px;background:rgba(0,0,0,.18)}
+.scrollcue{position:absolute;z-index:2;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);width:2px;height:26px;background:rgba(255,255,255,.35);overflow:hidden}
+.scrollcue::after{content:"";position:absolute;left:0;top:-50%;width:100%;height:50%;background:#fff;animation:cue 1.8s infinite}
+@keyframes cue{to{top:100%}}
+@media (min-width:861px){.hero-body{padding-bottom:70px}.scrollcue{bottom:28px}}
+/* ---------- SECTIONS ---------- */
+section{padding:72px 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.shead{display:flex;align-items:flex-end;gap:14px;margin-bottom:30px}
+.shead .num{font-family:var(--serif);font-size:46px;line-height:1;color:var(--castella);-webkit-text-stroke:1px var(--crust);flex:none}
+.shead h3{margin:0;font-family:var(--serif);font-size:clamp(22px,6vw,32px);letter-spacing:.08em;color:var(--cocoa);line-height:1.35}
+.shead h3 small{display:block;font:600 11px/1.6 var(--sans);letter-spacing:.3em;color:var(--azuki2)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
+.serif{font-family:var(--serif)}
+/* about */
+.about{background:linear-gradient(var(--paper),var(--paper2))}
+.about-grid{display:grid;gap:28px;align-items:center}
+@media (min-width:861px){.about-grid{grid-template-columns:1.05fr .95fr;gap:48px}}
+.about-copy p{margin:0 0 1em;font-family:var(--serif);font-size:16px}
+.about-copy .big{font-size:clamp(20px,5.6vw,28px);line-height:1.6;color:var(--azuki);margin-bottom:.8em}
+.stack{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stack figure{margin:0;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(59,32,21,.15)}
+.stack figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.stack figure.wide{grid-column:1/-1}
+.stack figcaption{font-size:12px;color:var(--muted);padding:6px 10px}
+.note-box{margin-top:18px;border-left:4px solid var(--castella);background:#fff;padding:12px 16px;border-radius:0 8px 8px 0;font-size:14px}
+/* menu */
+.menu{background:var(--cocoa);color:#f6ead2;position:relative}
+.menu .shead h3{color:#fff}.menu .shead h3 small{color:var(--castella)}
+.menu-grid{display:grid;gap:20px}
+@media (min-width:861px){.menu-grid{grid-template-columns:1.1fr 1fr 1fr}}
+.card{background:var(--paper);color:var(--ink);border-radius:14px;overflow:hidden;position:relative;box-shadow:0 16px 40px rgba(0,0,0,.25);transition:transform .35s}
+.card:hover{transform:translateY(-4px)}
+.card .ph{position:relative;overflow:hidden}
+.card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .body{padding:18px 18px 20px}
+.card .tag{display:inline-block;font-size:11px;letter-spacing:.15em;background:var(--azuki);color:#fff;padding:3px 10px;border-radius:99px}
+.card h4{font-family:var(--serif);font-size:22px;margin:8px 0 4px;letter-spacing:.06em}
+.price{font-family:var(--serif);font-size:26px;color:var(--azuki);font-weight:700}
+.price small{font-size:13px;color:var(--muted);font-weight:400;margin-left:4px}
+.card p{margin:8px 0 0;font-size:14px}
+.kashi{list-style:none;margin:10px 0 0;padding:0;font-size:14px;display:grid;grid-template-columns:1fr 1fr;gap:2px 12px}
+.kashi li{border-bottom:1px dotted rgba(59,32,21,.3);padding:4px 0}
+.menu-foot{margin-top:18px;font-size:13px;color:#e6d4b4;display:flex;flex-wrap:wrap;gap:6px 18px}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:22px}
+.thumbs button{padding:0;border:0;border-radius:8px;overflow:hidden;cursor:zoom-in;background:#000}
+.thumbs img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .5s,opacity .3s}
+.thumbs button:hover img{transform:scale(1.06);opacity:.9}
+/* siberia story */
+.story{background:var(--paper)}
+.story-lead{display:grid;gap:24px;align-items:start}
+@media (min-width:861px){.story-lead{grid-template-columns:.9fr 1.1fr;gap:44px}}
+.story-lead img{border-radius:12px;width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:0 12px 30px rgba(59,32,21,.18)}
+.story-lead p{margin:0 0 1em;font-size:15px}
+.pull{font-family:var(--serif);font-size:15px;background:var(--paper2);border-radius:10px;padding:14px 16px}
+.theory-head{margin:44px 0 12px;font-family:var(--serif);font-size:20px;color:var(--azuki)}
+.theories{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.theory{flex:0 0 min(80%,320px);scroll-snap-align:start;background:#fff;border-radius:14px;padding:18px 18px 20px;box-shadow:0 8px 22px rgba(59,32,21,.1);position:relative}
+.theory .no{font-family:var(--serif);font-size:30px;color:var(--castella);-webkit-text-stroke:1px var(--crust);line-height:1}
+.theory h5{font-family:var(--serif);font-size:17px;margin:8px 0 6px;color:var(--cocoa)}
+.theory p{margin:0;font-size:14px}
+.tdots{display:flex;justify-content:center;gap:8px}
+.tdots button{width:9px;height:9px;border-radius:50%;border:0;background:#d8c7a6;padding:0;cursor:pointer;transition:.3s}
+.tdots button.on{background:var(--azuki);width:22px;border-radius:99px}
+/* amashoku */
+.ama{background:linear-gradient(var(--paper2),var(--paper))}
+.ama-grid{display:grid;gap:24px}
+@media (min-width:861px){.ama-grid{grid-template-columns:1fr 1fr;gap:44px}}
+.ama-grid p{font-size:15px;margin:0 0 1em}
+.steps{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;counter-reset:st}
+.step{flex:0 0 min(62%,230px);scroll-snap-align:start;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(59,32,21,.1)}
+.step img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.step p{font-size:13px;margin:0;padding:10px 12px 12px}
+.step b{color:var(--azuki);font-family:var(--serif)}
+/* history timeline */
+.history{background:var(--sea);color:#eef3f5;position:relative}
+.history .shead h3{color:#fff}.history .shead h3 small{color:var(--castella2)}
+.history .shead .num{-webkit-text-stroke:1px #f2c75c;color:transparent}
+.tl{position:relative;padding-left:30px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:rgba(255,255,255,.22)}
+.tl .bar{position:absolute;left:9px;top:6px;width:2px;height:0;background:var(--castella);transition:height .2s linear}
+.ev{position:relative;margin-bottom:38px}
+.ev::before{content:"";position:absolute;left:-27px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--sea);border:3px solid var(--castella)}
+.ev .era{font-family:var(--serif);font-size:13px;letter-spacing:.2em;color:var(--castella2)}
+.ev h4{margin:2px 0 8px;font-family:var(--serif);font-size:20px;color:#fff}
+.ev p{margin:0 0 10px;font-size:14.5px;color:#dfe9ee}
+.ev .pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;max-width:640px}
+.ev .pics button{padding:0;border:0;background:#0c2a39;border-radius:8px;overflow:hidden;cursor:zoom-in;text-align:left;color:#cfe0e7}
+.ev .pics img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:sepia(.25)}
+.ev .pics span{display:block;font-size:11px;padding:5px 7px;line-height:1.5}
+.namebox{margin-top:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:16px;display:grid;gap:14px;align-items:center}
+@media (min-width:700px){.namebox{grid-template-columns:140px 1fr}}
+.namebox img{width:140px;border-radius:8px}
+.namebox p{margin:0;font-size:14px}
+/* street */
+.street{background:var(--paper)}
+.compare{position:relative;max-width:720px;margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 12px 30px rgba(59,32,21,.18);aspect-ratio:4/3;background:#222;touch-action:pan-y}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.compare .after{clip-path:inset(0 0 0 50%)}
+.compare .handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.compare .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#fff;color:var(--cocoa);display:grid;place-items:center;font-size:18px;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.compare .lab{position:absolute;bottom:10px;font-size:12px;background:rgba(0,0,0,.55);color:#fff;padding:3px 9px;border-radius:99px;pointer-events:none}
+.compare .lab.l{left:10px}.compare .lab.r{right:10px}
+.street-txt{max-width:720px;margin:22px auto 0;font-size:15px}
+.street-txt p{margin:0 0 1em}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:720px;margin:20px auto 0}
+.duo button{padding:0;border:0;background:#fff;border-radius:10px;overflow:hidden;cursor:zoom-in;text-align:left;box-shadow:0 6px 16px rgba(59,32,21,.1)}
+.duo img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.duo span{display:block;font-size:12px;color:var(--muted);padding:6px 9px}
+/* media */
+.media{background:var(--paper2)}
+.mlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:861px){.mlist{grid-template-columns:1fr 1fr}}
+.mlist li{background:#fff;border-radius:10px;padding:12px 14px;display:flex;gap:12px;align-items:baseline;font-size:14px}
+.mlist time{flex:none;font-family:var(--serif);color:var(--azuki);font-size:13px;min-width:7.2em}
+.manga{margin-top:20px;font-size:14px;background:#fff;border-radius:12px;padding:16px;border:2px dashed var(--castella)}
+/* gallery */
+.gallery{background:var(--paper)}
+.ggrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:700px){.ggrid{grid-template-columns:repeat(4,1fr)}}
+.ggrid button{padding:0;border:0;border-radius:10px;overflow:hidden;cursor:zoom-in;background:#ddd;position:relative}
+.ggrid img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .6s}
+.ggrid button:hover img{transform:scale(1.06)}
+.ggrid button.tall{grid-row:span 2}.ggrid button.tall img{aspect-ratio:auto;height:100%}
+/* access */
+.access{background:var(--cocoa);color:#f4e8d2}
+.access .shead h3{color:#fff}.access .shead h3 small{color:var(--castella)}
+.acc-grid{display:grid;gap:22px}
+@media (min-width:861px){.acc-grid{grid-template-columns:1fr 1fr;gap:40px}}
+.info{background:var(--paper);color:var(--ink);border-radius:14px;padding:20px}
+.info dl{margin:0;display:grid;grid-template-columns:5.5em 1fr;gap:10px 12px;font-size:15px}
+.info dt{font-weight:700;color:var(--azuki)}
+.info dd{margin:0}
+.info .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;font-weight:700;font-size:14px;padding:12px 18px;border-radius:99px;border:0;cursor:pointer}
+.btn.pri{background:var(--azuki);color:#fff}.btn.sec{background:var(--castella);color:var(--cocoa)}
+.route{position:relative}
+.route-view{overflow:hidden;border-radius:14px;background:#000}
+.route-track{display:flex;transition:transform .45s cubic-bezier(.4,0,.2,1)}
+.route-slide{flex:0 0 100%;position:relative}
+.route-slide img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.route-slide p{position:absolute;left:0;right:0;bottom:0;margin:0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-size:14px}
+.route-ctrl{display:flex;align-items:center;justify-content:space-between;margin-top:10px;gap:10px}
+.route-ctrl button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:18px;cursor:pointer}
+.route-ctrl .cnt{font-family:var(--serif);font-size:14px}
+/* reserve */
+.reserve{background:linear-gradient(var(--paper2),var(--paper))}
+.form-card{max-width:720px;margin:0 auto;background:#fff;border-radius:16px;padding:22px 18px;box-shadow:0 12px 34px rgba(59,32,21,.12)}
+.demo-note{font-size:13px;background:var(--paper2);border-radius:8px;padding:10px 12px;margin:0 0 18px}
+.fgrid{display:grid;gap:14px}
+@media (min-width:640px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .full{grid-column:1/-1}}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px;color:var(--cocoa)}
+.field label .req{color:#fff;background:var(--azuki);font-size:10px;padding:1px 6px;border-radius:4px;margin-left:6px;vertical-align:2px}
+.field input,.field select,.field textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;font:16px/1.4 var(--sans);color:var(--ink);background:#fffdf8;border:1.5px solid #dccbab;border-radius:10px;padding:12px 12px;min-height:48px;transition:border-color .2s,box-shadow .2s}
+.field input[type="date"]{width:100%;max-width:100%;min-width:0;-webkit-appearance:none;appearance:none;text-align:left}
+.field input[type="date"]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--cocoa) 50%),linear-gradient(135deg,var(--cocoa) 50%,transparent 50%);background-position:calc(100% - 18px) 21px,calc(100% - 13px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--azuki2);box-shadow:0 0 0 3px rgba(139,58,44,.15)}
+.field .err{display:none;color:#b3261e;font-size:12px;margin-top:4px}
+.field.bad .err{display:block}.field.bad input,.field.bad select{border-color:#b3261e}
+.radios{display:flex;gap:8px;flex-wrap:wrap}
+.radios label{font-weight:400;display:flex;align-items:center;gap:6px;border:1.5px solid #dccbab;border-radius:99px;padding:8px 14px;cursor:pointer;font-size:14px;margin:0}
+.radios input{width:auto;min-height:0;-webkit-appearance:auto;appearance:auto;margin:0}
+.submit{margin-top:18px;width:100%;font-size:16px;padding:15px}
+#done{display:none;text-align:center;padding:10px 4px}
+#done.show{display:block;animation:up .5s ease}
+#done .mark{width:64px;height:64px;margin:0 auto 10px;border-radius:50%;background:var(--castella);display:grid;place-items:center;font-size:30px;color:var(--cocoa)}
+#done dl{text-align:left;display:grid;grid-template-columns:6.5em 1fr;gap:6px 10px;font-size:14px;background:var(--paper);border-radius:10px;padding:14px;margin:14px 0}
+#done dt{color:var(--muted)}#done dd{margin:0;word-break:break-all}
+/* footer */
+footer{background:#24130b;color:#cdb99a;padding:40px 20px calc(100px + env(safe-area-inset-bottom));text-align:center;font-size:13px}
+footer .fl{display:flex;justify-content:center;gap:12px;align-items:center;margin-bottom:14px}
+footer .fl img{width:54px;border-radius:50%;background:#fff}
+footer .fl b{font-family:var(--serif);font-size:18px;color:#fff;letter-spacing:.1em}
+footer .sns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+footer .sns a{text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 14px;color:#fff}
+@media (min-width:861px){footer{padding-bottom:40px}}
+/* bottom bar */
+.bbar{position:fixed;z-index:60;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--cocoa);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 20px rgba(0,0,0,.2);transform:translateY(110%);transition:transform .4s ease}
+.bbar.show{transform:none}
+.bbar a{color:#fff;text-decoration:none;text-align:center;padding:9px 4px 10px;font-size:12px;font-weight:700;letter-spacing:.05em;border-right:1px solid rgba(255,255,255,.12)}
+.bbar a:last-child{border-right:0}
+.bbar a i{display:block;font-style:normal;font-size:18px;line-height:1.3}
+.bbar a.res{background:var(--castella);color:var(--cocoa)}
+@media (min-width:861px){.bbar{display:none}}
+#totop{position:fixed;right:16px;bottom:24px;z-index:55;width:46px;height:46px;border-radius:50%;border:0;background:var(--azuki);color:#fff;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;display:none}
+@media (min-width:861px){#totop{display:block}#totop.show{opacity:1;pointer-events:auto}}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:200;background:rgba(20,10,5,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 12px 20px}
+#lb.show{display:flex;animation:fade .25s}
+@keyframes fade{from{opacity:0}}
+#lb img{max-width:100%;max-height:calc(100svh - 150px);border-radius:8px;object-fit:contain}
+#lb p{color:#f3e7cc;font-size:14px;margin:12px 0 0;text-align:center}
+#lb .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:22px;cursor:pointer}
+#lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:20px;cursor:pointer}
+#lb .pv{left:8px}#lb .nx{right:8px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<meta property="og:title" content="コテイベーカリー" />
+<meta property="og:description" content="1916年創業、横浜桜木町の音楽通りにある名物シベリアや甘食で知られる老舗パン屋の公式サイト。" />
+<meta property="og:url" content="https://hearty-fossil-2m8h.here.now/index.html" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+<div id="intro" role="presentation" aria-label="オープニング（タップでスキップ）">
+  <div class="strata" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="intro-inner">
+    <div class="stage intro-deco" aria-hidden="true">
+      <div class="glow"></div>
+      <span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span>
+      <span class="crumb" style="--x:-90px;--y:-40px"></span><span class="crumb" style="--x:80px;--y:-55px"></span><span class="crumb" style="--x:-60px;--y:-80px"></span><span class="crumb" style="--x:100px;--y:-15px"></span><span class="crumb" style="--x:-105px;--y:5px"></span>
+      <div class="cake"><div class="layer l-top"></div><div class="layer l-mid"></div><div class="layer l-bot"></div></div>
+    </div>
+    <div class="intro-txt">
+      <p class="yr">1916 ・ 大正五年創業</p>
+      <h1>コテイベーカリー</h1>
+      <p class="sub">横浜・桜木町　シベリアのパン屋</p>
+    </div>
+  </div>
+</div>
+<button id="skip" type="button">スキップ ›</button>
+
+<header class="top" id="hdr">
+  <div class="hwrap">
+    <a class="brand" href="#top"><img src="img/logo-round.jpg" alt="コテイベーカリー ロゴ" width="40" height="40"><span><small>SINCE 1916 / YOKOHAMA</small><b>コテイベーカリー</b></span></a>
+    <nav class="gnav" id="gnav">
+      <a href="#about">お店のこと</a><a href="#menu">商品・価格</a><a href="#story">シベリア物語</a><a href="#history">当店の歴史</a><a href="#access">アクセス</a><a href="#reserve">ご予約</a>
+    </nav>
+    <button id="menuBtn" type="button" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-photo"><img src="img/hero-siberia-shelf.jpg" alt="店頭に並ぶ名物シベリア"></div>
+  <div class="hero-body">
+    <span class="ticket">創業 1916年（大正5年）</span>
+    <h2>横浜桜木町<br><em>シベリア</em>の<br>コテイベーカリー</h2>
+    <p class="lead">港町の小さな小さなパン屋です。<br>昔と変わらぬ製法で、じっくり時間をかけてパンを作っております。</p>
+    <div class="chips"><span>JR桜木町駅より徒歩3分</span><span>音楽通り</span><span>定休日・日曜日</span></div>
+  </div>
+  <div class="scrollcue" aria-hidden="true"></div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <div class="shead rv"><span class="num">壱</span><h3><small>ABOUT</small>港町・桜木町の、<br>小さな小さなパン屋</h3></div>
+      <p class="big rv">1916年（大正5年）創業以来、<br>毎日ていねいにパンを<br>作り続けてまいりました。</p>
+      <p class="rv">横浜港にほど近い町・桜木町。町の様子は移り変わりましたが、当店は今日も昔と変わらぬ製法で、じっくり時間をかけてパンを作っております。</p>
+      <p class="rv">お客様3名様で満員になってしまうほど、横浜で一番小さなパン屋です。店の前の細い一方通行の道には「音楽通り」という素敵な名前がついています。</p>
+      <div class="note-box rv">店の目印は、店頭の「シベリアぐるみ」です。</div>
+    </div>
+    <div class="stack rv d1">
+      <figure class="wide"><img src="img/shop-siberia-case.jpg" alt="ショーケースに並ぶシベリア" loading="lazy"><figcaption>ずらりと並ぶ名物シベリア</figcaption></figure>
+      <figure><img src="img/shop-front.jpg" alt="コテイベーカリーの外観" loading="lazy"><figcaption>店の外観</figcaption></figure>
+      <figure><img src="img/siberia-gurumi.jpg" alt="目印のシベリアぐるみ"><figcaption>目印の「シベリアぐるみ」</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">弐</span><h3><small>MENU &amp; PRICE</small>商品・価格</h3></div>
+    <div class="menu-grid">
+      <article class="card rv">
+        <div class="ph"><img src="img/siberia-cut.jpg" alt="名物シベリア" loading="lazy"></div>
+        <div class="body"><span class="tag">当店の名物</span><h4>シベリア</h4><div class="price">450円</div>
+        <p>カステラとあんを合わせた、明治後半〜大正初期生まれのお菓子。大正5年の創業当時から製法もそのままに作り続けています。</p></div>
+      </article>
+      <article class="card rv d1">
+        <div class="ph"><img src="img/kashipan-1.jpg" alt="菓子パン" loading="lazy"></div>
+        <div class="body"><span class="tag">菓子パン</span><h4>菓子パン各種</h4><div class="price">240円<small>各</small></div>
+        <ul class="kashi"><li>こしあんパン</li><li>しろあんパン</li><li>つぶしあんパン</li><li>ジャムパン</li><li>クリームパン</li><li>くるみパン</li><li>レーズンロール</li><li>チーズパン</li><li>マヨネーズパン</li></ul></div>
+      </article>
+      <article class="card rv d2">
+        <div class="ph"><img src="img/budou-shokupan.jpg" alt="超・ぶどう食パン" loading="lazy"></div>
+        <div class="body"><span class="tag">食パン類</span><h4>超・ぶどう食パン</h4><div class="price">900円</div>
+        <p>※お一人様一日一回 2斤まで</p></div>
+      </article>
+    </div>
+    <div class="menu-foot rv"><span>※価格は2026年4月1日改定のものです。</span><span>※甘食（しぼり甘食）は下の「甘食伝説」でご紹介しています。</span></div>
+    <div class="thumbs rv">
+      <button type="button" data-lb="img/kashipan-2.jpg" data-cap="菓子パン"><img src="img/kashipan-2.jpg" alt="菓子パン" loading="lazy"></button>
+      <button type="button" data-lb="img/kashipan-3.jpg" data-cap="菓子パン"><img src="img/kashipan-3.jpg" alt="菓子パン" loading="lazy"></button>
+      <button type="button" data-lb="img/kashipan-4.jpg" data-cap="菓子パン"><img src="img/kashipan-4.jpg" alt="菓子パン" loading="lazy"></button>
+      <button type="button" data-lb="img/amashoku.jpg" data-cap="甘食"><img src="img/amashoku.jpg" alt="甘食" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">参</span><h3><small>STORY OF SIBERIA</small>シベリア物語</h3></div>
+    <div class="story-lead">
+      <img class="rv" src="img/siberia-cut2.jpg" alt="シベリアの断面" loading="lazy">
+      <div class="rv d1">
+        <p>『シベリア』というお菓子が生まれたのは明治後半から大正初期頃。当時のパン屋では、どの店でもこのお菓子が作られていました。パン焼きがまの余熱を利用して焼いたカステラと、あんぱんに使うあんを使って作られたのです。</p>
+        <p>和菓子のような製品ですが、パン屋で作られたのにはこの様ないきさつがありました。シベリアパン、シベリアケーキと呼ばれることもあります。製造に手間と時間がかかることから、いつの間にかパン屋の店先から姿を消していきましたが、当店のシベリアはお客様に愛され続け、創業以来、製法も当時のまま今日に至っております。</p>
+        <p class="pull">★当店は「シベリア発祥の店」ではありませんが、大正5年創業当時、どのパン屋でも作っていたシベリアに当店独自の工夫を加えて、今日まで製造販売を続けております。</p>
+      </div>
+    </div>
+    <h4 class="theory-head rv">名前の由来☆諸説紛々 ― あなたはどの説がピッタリ？</h4>
+    <div class="theories" id="theories">
+      <div class="theory"><div class="no">①</div><h5>夢のシベリア鉄道説</h5><p>ようかん部分が、大雪原を走るシベリア鉄道に見えるから。</p></div>
+      <div class="theory"><div class="no">②</div><h5>掘ってびっくり地層説</h5><p>カステラとようかんが、シベリアのツンドラ（永久凍土）の地層に見えるから。</p></div>
+      <div class="theory"><div class="no">③</div><h5>心あたたかオーバー説</h5><p>シベリアは極寒の地、ようかんが寒くて可哀想。カステラのオーバーを着せたから。</p></div>
+      <div class="theory"><div class="no">④</div><h5>ドッテテ ドッテテ シベリア出兵説</h5><p>大正7年（1918年）のシベリア出兵の頃、シベリアは身近な外国の地名でした。洋風な印象のお菓子だったので、そのまま名前になったという説。</p></div>
+      <div class="theory"><div class="no">⑤</div><h5>思ひ出の喫茶店名説</h5><p>小樽に「シベリア」という名の喫茶店があり、そこでこのお菓子が売られていた――というお客様からの情報です。</p></div>
+      <div class="theory"><div class="no">⑥</div><h5>闘うお菓子屋さん説</h5><p>日露戦争（1904年）に従軍した菓子職人が考案したから。</p></div>
+      <div class="theory"><div class="no">⑦</div><h5>恋するお姫様説</h5><p>神戸に亡命した貴族の姫君が、恋人の眠るシベリアの凍土を想いながら作ったから。</p></div>
+    </div>
+    <div class="tdots" id="tdots"></div>
+  </div>
+</section>
+
+<section class="ama" id="amashoku">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">四</span><h3><small>AMASHOKU</small>甘食伝説</h3></div>
+    <div class="ama-grid">
+      <div class="rv">
+        <p>甘食が生まれたのは明治時代の中ごろといわれています。天板の上に生地を絞り、中心に十文字の印をつけて焼くことで、形の良い山型になり、風味もより良いものになります。</p>
+        <p>ルーツをたどると、安土桃山時代に伝わった南蛮菓子「ボーロ」。明治維新後にバターが加わり、甘食が完成しました。大正・昭和の時代にはおやつの定番になっていきます。</p>
+        <p><b class="serif">当店ではハチミツを加え、素朴ながらも味わいのある甘食を、大正5年の創業以来、変わらぬ製法で作り続けております。</b></p>
+      </div>
+      <div class="rv d1">
+        <p class="serif" style="margin:0 0 10px;color:var(--azuki)">― 甘食の製造工程 ―</p>
+        <div class="steps">
+          <div class="step"><img src="img/ama-step1.jpg" alt="生地を天板に絞り出す"><p><b>①</b> 生地を絞り袋に入れ、天板に搾り出します。</p></div>
+          <div class="step"><img src="img/ama-step2a.jpg" alt="十文字の切れ目を入れる"><p><b>②</b> バターやマーガリンで十文字の切れ目を入れます。</p></div>
+          <div class="step"><img src="img/ama-step2b.jpg" alt="十文字の切れ目を入れる様子"><p><b>②</b> ひとつひとつ、ていねいに。</p></div>
+          <div class="step"><img src="img/ama-step3.jpg" alt="オーブンへ"><p><b>③</b> オーブンの中にいれて…</p></div>
+          <div class="step"><img src="img/ama-step4.jpg" alt="ふっくら焼きあがった甘食"><p><b>④</b> 焼きあがると、ふっくらと膨らみます。</p></div>
+          <div class="step"><img src="img/ama-step5.jpg" alt="焼きあがった甘食"><p><b>⑤</b> これで『甘食』が焼きあがりました。</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="history" id="history">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">五</span><h3><small>HISTORY</small>当店の歴史</h3></div>
+    <div class="tl" id="tl"><div class="bar" id="tlbar"></div>
+      <div class="ev rv"><div class="era">大正5年（1916年）</div><h4>『日本堂』として開業</h4>
+        <p>市電の仕事を退職した初代が、当地にパン屋『日本堂』を開業。隣町・吉田町のパン屋『日本堂』で修行したため、その屋号を名乗りました。</p>
+        <div class="pics"><button type="button" data-lb="img/hist-shiden-nogeyama.jpg" data-cap="野毛山動物園に保存されている市電車両"><img src="img/hist-shiden-nogeyama.jpg" alt="保存されている市電車両" loading="lazy"><span>野毛山動物園に保存されている市電車両</span></button><button type="button" data-lb="img/hist-shiden.jpg" data-cap="戦後復興期に撮影された横浜市電（写真提供＝横浜市O様）"><img src="img/hist-shiden.jpg" alt="戦後の横浜市電" loading="lazy"><span>戦後復興期の横浜市電</span></button></div></div>
+      <div class="ev rv"><div class="era">戦後〜昭和20年代</div><h4>『喫茶・コテイ』として営業</h4>
+        <p>太平洋戦争から復員した2代目は、小麦粉が統制されパン屋ができなかったため、しばらくの間、喫茶店として営業。空き缶で作った看板には「おしるこコテイ」の文字も。</p>
+        <div class="pics"><button type="button" data-lb="img/hist-kissa-barrack.jpg" data-cap="木造バラックの喫茶コテイ"><img src="img/hist-kissa-barrack.jpg" alt="木造バラックの喫茶コテイ" loading="lazy"><span>木造バラックの喫茶コテイ</span></button><button type="button" data-lb="img/hist-oshiruko.jpg" data-cap="空き缶を利用して作った看板「おしるこコテイ」（昭和20年代前半）"><img src="img/hist-oshiruko.jpg" alt="おしるこコテイの看板" loading="lazy"><span>看板「おしるこコテイ」</span></button></div></div>
+      <div class="ev rv"><div class="era">昭和30年代</div><h4>木造モルタル造りに</h4>
+        <p>横浜の復興とともに店も木造モルタル造りに。パン屋も再開しつつ喫茶店との併業が続き、店のテレビで流れる力道山のプロレス中継に沢山の人が集まりました。</p>
+        <div class="pics"><button type="button" data-lb="img/hist-kissa-mortar.jpg" data-cap="木造モルタル造りの『喫茶・コテイ』"><img src="img/hist-kissa-mortar.jpg" alt="木造モルタル造りの喫茶コテイ" loading="lazy"><span>木造モルタル造りの喫茶・コテイ</span></button><button type="button" data-lb="img/hist-church-cake.jpg" data-cap="野毛地区にあった聖アンデレ教会をモデルにしたクリスマス装飾用ケーキ"><img src="img/hist-church-cake.jpg" alt="聖アンデレ教会をモデルにしたケーキ" loading="lazy"><span>聖アンデレ教会がモデルのケーキ</span></button><button type="button" data-lb="img/hist-old-sign.jpg" data-cap="当時の看板と、小学生の頃の店主"><img src="img/hist-old-sign.jpg" alt="当時の看板と小学生の頃の店主" loading="lazy"><span>当時の看板と小学生の頃の店主</span></button></div></div>
+      <div class="ev rv"><div class="era">昭和40年代</div><h4>パン屋『コテイベーカリー』スタート</h4>
+        <p>店を改装し、いよいよパン屋『コテイベーカリー』が始まりました。当時は仕入れの菓子類も多く、早朝から夜遅くまで店を開け、コンビニのような役割も果たしていました。</p>
+        <div class="pics"><button type="button" data-lb="img/hist-showa40.jpg" data-cap="昭和40年代の店構え"><img src="img/hist-showa40.jpg" alt="昭和40年代の店構え" loading="lazy"><span>昭和40年代の店構え</span></button></div></div>
+      <div class="ev rv"><div class="era">昭和54年（1979年）10月</div><h4>現在の店に建て替え・自家製造品のみに</h4>
+        <p>仕入れの菓子類を一切置かず、自家製造品のみの販売に移行。街のパン屋としては、当時画期的で斬新な試みでした。</p>
+        <div class="pics"><button type="button" data-lb="img/shop-front.jpg" data-cap="現在の店の外観"><img src="img/shop-front.jpg" alt="現在の店の外観" loading="lazy"><span>現在の外観</span></button></div></div>
+      <div class="namebox rv"><img src="img/coty-ad.jpg" alt="COTYの宣伝イラスト" loading="lazy"><p><b class="serif" style="color:var(--castella2);font-size:16px">店名の由来</b><br>ＣＯＴＹ・コテイは、香水王フランソワ・コテイ（François Coty 1874年〜1934年）から。覚えやすく親しみやすい点を先代が気に入り、戦後の自由な雰囲気の中で再開したパン屋に『コテイベーカリー』と名付けました。<br><small style="opacity:.75">※画像はアメリカの雑誌に掲載されたCOTYの宣伝イラスト（松林堂様ご提供）</small></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="street" id="street">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">六</span><h3><small>ONGAKU-DORI</small>音楽通り今昔</h3></div>
+    <div class="compare rv" id="cmp">
+      <img src="img/street-now.jpg" alt="現在の音楽通り">
+      <img class="after" src="img/street-showa30.jpg" alt="昭和30年代の音楽通り">
+      <div class="handle" id="cmpH"></div>
+      <span class="lab l">現在</span><span class="lab r">昭和30年代</span>
+      <input type="range" min="0" max="100" value="50" id="cmpR" aria-label="今と昔を見比べる">
+    </div>
+    <p style="text-align:center;font-size:12px;color:var(--muted);margin:8px 0 0">◀ 左右にスライドして今と昔を見比べる ▶</p>
+    <div class="street-txt rv">
+      <p>音楽通りという名は、昭和29年（1954年）に建てられた紅葉坂の「県立音楽堂」に由来しています。音楽堂に至る通りなので、だれ言うともなく、いつの間にかこの素敵な名前がつきました。</p>
+    </div>
+    <div class="duo rv">
+      <button type="button" data-lb="img/street-showa20.jpg" data-cap="昭和20年代の音楽通りと店主"><img src="img/street-showa20.jpg" alt="昭和20年代の音楽通りと店主" loading="lazy"><span>昭和20年代の音楽通りと店主</span></button>
+      <button type="button" data-lb="img/street-now-owner.jpg" data-cap="50年後、同じ場所で撮影した店主と町の様子"><img src="img/street-now-owner.jpg" alt="50年後の同じ場所" loading="lazy"><span>50年後、同じ場所で</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="media" id="media">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">七</span><h3><small>MEDIA</small>紹介されたメディア（近年の一部）</h3></div>
+    <ul class="mlist rv">
+      <li><time>2025年11月10日</time><span>株式会社翔泳社『暮らしの図鑑　パン』</span></li>
+      <li><time>2025年6月7日</time><span>テレビ東京『出没！アド街ック天国』横浜野毛</span></li>
+      <li><time>2024年11月5日</time><span>日本テレビ『news every.』</span></li>
+      <li><time>2024年6月3日</time><span>成美堂出版『歩く地図・鎌倉散歩横浜2025』</span></li>
+      <li><time>2024年5月15日</time><span>講談社『おとなの週末』6月号</span></li>
+      <li><time>2024年4月28日</time><span>THE JAPAN NEWS『Let's go retro』</span></li>
+      <li><time>2024年4月1日</time><span>読売新聞夕刊『レトロを探そう』</span></li>
+      <li><time>2023年9月28日</time><span>旅行読売出版社『旅行読売』</span></li>
+      <li><time>2023年9月16日</time><span>(株)マガジンハウス『Hanako』</span></li>
+      <li><time>2023年5月16日</time><span>TVKテレビ『猫のひたいほどワイド』</span></li>
+      <li><time>2022年11月2日</time><span>NHK総合テレビ『ロコだけが知っている』</span></li>
+      <li><time>2021年7月5日</time><span>NHK Eテレ『グレーテルのかまど』（当店のシベリアが紹介されました）</span></li>
+    </ul>
+    <div class="manga rv">当店のシベリアは、集英社『週刊ヤングジャンプ』の人気連載漫画、おおひなたごう先生の「犬のジュース屋さんZ」にも登場（2009年7月、3週連続）。単行本5巻の表紙にも当店のシベリアが使われました。</div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">八</span><h3><small>GALLERY</small>コテイ写真帖</h3></div>
+    <div class="ggrid rv" id="ggrid">
+      <button type="button" class="tall" data-lb="img/owner-siberia.jpg" data-cap="シベリアを手にする店主"><img src="img/owner-siberia.jpg" alt="シベリアを手にする店主" loading="lazy"></button>
+      <button type="button" data-lb="img/hero-siberia-shelf.jpg" data-cap="店頭に並ぶシベリア"><img src="img/hero-siberia-shelf.jpg" alt="店頭に並ぶシベリア" loading="lazy"></button>
+      <button type="button" data-lb="img/siberia-cut.jpg" data-cap="名物シベリア"><img src="img/siberia-cut.jpg" alt="名物シベリア" loading="lazy"></button>
+      <button type="button" data-lb="img/amashoku-roll.jpg" data-cap="ロールパンの「甘食」"><img src="img/amashoku-roll.jpg" alt="ロールパンの甘食" loading="lazy"></button>
+      <button type="button" data-lb="img/budou-shokupan.jpg" data-cap="超・ぶどう食パン"><img src="img/budou-shokupan.jpg" alt="超・ぶどう食パン" loading="lazy"></button>
+      <button type="button" data-lb="img/ama-step4.jpg" data-cap="ふっくら焼きあがった甘食"><img src="img/ama-step4.jpg" alt="焼きあがった甘食"></button>
+      <button type="button" data-lb="img/kashipan-3.jpg" data-cap="菓子パン"><img src="img/kashipan-3.jpg" alt="菓子パン" loading="lazy"></button>
+      <button type="button" class="tall" data-lb="img/street-now-owner.jpg" data-cap="音楽通りに立つ店主"><img src="img/street-now-owner.jpg" alt="音楽通りに立つ店主" loading="lazy"></button>
+      <button type="button" data-lb="img/hist-showa40.jpg" data-cap="昭和40年代の店構え"><img src="img/hist-showa40.jpg" alt="昭和40年代の店構え" loading="lazy"></button>
+      <button type="button" data-lb="img/shop-siberia-case.jpg" data-cap="ショーケースのシベリア"><img src="img/shop-siberia-case.jpg" alt="ショーケースのシベリア" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="access" id="access">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">九</span><h3><small>ACCESS</small>地図＆アクセス</h3></div>
+    <div class="acc-grid">
+      <div class="info rv">
+        <dl>
+          <dt>店名</dt><dd>コテイベーカリー</dd>
+          <dt>所在地</dt><dd>〒231-0063<br>神奈川県横浜市中区花咲町2-63</dd>
+          <dt>電話</dt><dd><a href="tel:0452312944">045（231）2944</a></dd>
+          <dt>営業時間</dt><dd>平日　午前9時〜午後6時<br>祝日　午前10時〜午後6時</dd>
+          <dt>定休日</dt><dd>日曜日（臨時休業あり）</dd>
+          <dt>交通</dt><dd>JR桜木町駅より徒歩3分<br>（のげちかみち 南1番出口・音楽通り）</dd>
+          <dt>メール</dt><dd><a href="mailto:coty1916t5@yahoo.co.jp">coty1916t5@yahoo.co.jp</a></dd>
+        </dl>
+        <div class="btns"><a class="btn pri" href="tel:0452312944">☎ 電話をかける</a><a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E4%B8%AD%E5%8C%BA%E8%8A%B1%E5%92%B2%E7%94%BA2-63" target="_blank" rel="noopener">地図アプリで開く</a></div>
+      </div>
+      <div class="route rv d1">
+        <p class="serif" style="margin:0 0 10px;color:var(--castella)">桜木町駅から当店への道案内</p>
+        <div class="route-view"><div class="route-track" id="rtrack">
+          <div class="route-slide"><img src="img/route-1.jpg" alt="道案内1"><p>① JR桜木町駅の改札を出ると、右側に『野毛ちかみち』という地下道の入り口があります。</p></div>
+          <div class="route-slide"><img src="img/route-2.jpg" alt="道案内2"><p>② 『野毛ちかみち』のエスカレーターを降り、直進します。</p></div>
+          <div class="route-slide"><img src="img/route-3.jpg" alt="道案内3"><p>③ 突き当たりに『南1番出口』があります。</p></div>
+          <div class="route-slide"><img src="img/route-4.jpg" alt="道案内4"><p>④ 『南1番出口』のエスカレーターをあがります。</p></div>
+          <div class="route-slide"><img src="img/route-5.jpg" alt="道案内5"><p>⑤ 地下道を出るとコンビニ。その先の2軒の居酒屋の前を通過すると『横浜銀行ATM』があります。</p></div>
+          <div class="route-slide"><img src="img/route-6.jpg" alt="道案内6"><p>⑥ 『横浜銀行ATM』の角を右に曲がります。</p></div>
+          <div class="route-slide"><img src="img/siberia-gurumi.jpg" alt="道案内7"><p>⑦ 当店の目印は「シベリアぐるみ」です。（向かいはラーメン店です）</p></div>
+          <div class="route-slide"><img src="img/route-8.jpg" alt="道案内8"><p>⑧ 当店の外観です。ご来店をお待ちしております。</p></div>
+        </div></div>
+        <div class="route-ctrl"><button type="button" id="rprev" aria-label="前へ">‹</button><span class="cnt" id="rcnt">1 / 8</span><button type="button" id="rnext" aria-label="次へ">›</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reserve" id="reserve">
+  <div class="wrap">
+    <div class="shead rv"><span class="num">十</span><h3><small>RESERVATION</small>ご予約・お問い合わせ</h3></div>
+    <div class="form-card rv">
+      <form id="rform" novalidate>
+        <p class="demo-note">※こちらは見本サイト用の<b>デモフォーム</b>です。入力内容はどこにも送信されません。シベリアは品切れになることもございますので、お電話（045-231-2944）でのご予約もご利用ください。</p>
+        <div class="fgrid">
+          <div class="field full"><label>ご用件<span class="req">必須</span></label>
+            <div class="radios"><label><input type="radio" name="kind" value="お取り置きのご予約" checked> お取り置きのご予約</label><label><input type="radio" name="kind" value="お問い合わせ"> お問い合わせ</label></div></div>
+          <div class="field"><label for="fname">お名前<span class="req">必須</span></label><input id="fname" name="name" type="text" autocomplete="name" placeholder="例）横浜 花子"><div class="err">お名前を入力してください</div></div>
+          <div class="field"><label for="ftel">お電話番号<span class="req">必須</span></label><input id="ftel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）090-1234-5678"><div class="err">電話番号を正しく入力してください</div></div>
+          <div class="field"><label for="fdate">ご来店希望日</label><input id="fdate" name="date" type="date"><div class="err">日曜日は定休日です。別の日をお選びください</div></div>
+          <div class="field"><label for="ftime">ご来店時間の目安</label><select id="ftime" name="time"><option value="">選択してください</option><option>9時〜11時</option><option>11時〜13時</option><option>13時〜15時</option><option>15時〜18時</option></select></div>
+          <div class="field"><label for="fitem">ご希望の商品</label><select id="fitem" name="item"><option value="">選択してください</option><option>シベリア（450円）</option><option>超・ぶどう食パン（900円・お一人様一日一回2斤まで）</option><option>菓子パン（各240円）</option><option>甘食</option><option>その他・相談したい</option></select></div>
+          <div class="field"><label for="fqty">数量</label><input id="fqty" name="qty" type="number" inputmode="numeric" min="1" max="99" placeholder="例）3"></div>
+          <div class="field full"><label for="fmsg">ご要望・お問い合わせ内容</label><textarea id="fmsg" name="msg" placeholder="ご質問などがあればご記入ください"></textarea></div>
+        </div>
+        <button class="btn pri submit" type="submit">内容を確認して送信（デモ）</button>
+      </form>
+      <div id="done" aria-live="polite">
+        <div class="mark">✓</div>
+        <h4 class="serif" style="margin:0;font-size:20px">ありがとうございます（デモ）</h4>
+        <p style="font-size:14px;margin:6px 0 0">以下の内容で受け付けました。※見本サイトのため実際には送信されていません。</p>
+        <dl id="doneList"></dl>
+        <button class="btn sec" type="button" id="again">もう一度入力する</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="fl"><img src="img/logo-round.jpg" alt="コテイベーカリー" width="54" height="54"><b>コテイベーカリー</b></div>
+  <p style="margin:0">〒231-0063 神奈川県横浜市中区花咲町2-63　TEL 045（231）2944</p>
+  <div class="sns"><a href="https://www.instagram.com/coty1916/" target="_blank" rel="noopener">Instagram @coty1916</a><a href="https://twitter.com/coty1916" target="_blank" rel="noopener">X（Twitter）@coty1916</a></div>
+  <p style="margin:0;opacity:.7">© コテイベーカリー　since 1916 ／ リニューアル見本サイト</p>
+</footer>
+
+<nav class="bbar" id="bbar" aria-label="クイックメニュー"><a href="tel:0452312944"><i>☎</i>電話する</a><a href="#access"><i>⌖</i>アクセス</a><a class="res" href="#reserve"><i>✎</i>ご予約</a></nav>
+<button id="totop" type="button" aria-label="ページ上部へ">↑</button>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="写真の拡大表示"><button class="x" type="button" aria-label="閉じる">×</button><button class="nv pv" type="button" aria-label="前の写真">‹</button><img alt=""><p></p><button class="nv nx" type="button" aria-label="次の写真">›</button></div>
+
+<script>
+(function(){
+  var intro=document.getElementById('intro'),skip=document.getElementById('skip'),done=false,t1,t2;
+  function finish(){ if(done) return; done=true; clearTimeout(t1); clearTimeout(t2);
+    intro.classList.add('out'); skip.classList.add('gone');
+    setTimeout(function(){intro.classList.add('gone');document.body.classList.remove('lock');},720);
+  }
+  window.__finishIntro=function(){done=false;finish();intro.classList.add('gone');document.body.classList.remove('lock');};
+  t1=setTimeout(finish,2850);
+  intro.addEventListener('click',finish); skip.addEventListener('click',finish);
+  document.addEventListener('keydown',function(e){ if(!done&&(e.key==='Escape'||e.key==='Enter')) finish(); else if(e.key==='Escape') closeLb(); });
+  // header & nav
+  var hdr=document.getElementById('hdr'),bbar=document.getElementById('bbar'),totop=document.getElementById('totop');
+  var menuBtn=document.getElementById('menuBtn');
+  menuBtn.addEventListener('click',function(){var o=document.body.classList.toggle('nav-open');menuBtn.setAttribute('aria-expanded',o);});
+  document.querySelectorAll('#gnav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');menuBtn.setAttribute('aria-expanded','false');});});
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  var tl=document.getElementById('tl'),bar=document.getElementById('tlbar');
+  function onScroll(){var y=window.scrollY;hdr.classList.toggle('scrolled',y>10);bbar.classList.toggle('show',y>window.innerHeight*.5);totop.classList.toggle('show',y>600);
+    var r=tl.getBoundingClientRect(),vh=window.innerHeight;var p=Math.min(1,Math.max(0,(vh*.7-r.top)/r.height));bar.style.height=(p*(r.height-12))+'px';}
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  // theories dots
+  var th=document.getElementById('theories'),dots=document.getElementById('tdots'),cards=th.querySelectorAll('.theory');
+  cards.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','説'+(i+1));b.addEventListener('click',function(){th.scrollTo({left:c.offsetLeft-th.offsetLeft,behavior:'smooth'});});dots.appendChild(b);});
+  function upd(){var best=0,bd=1e9;cards.forEach(function(c,i){var d=Math.abs(c.offsetLeft-th.offsetLeft-th.scrollLeft);if(d<bd){bd=d;best=i;}});dots.querySelectorAll('button').forEach(function(b,i){b.classList.toggle('on',i===best);});}
+  th.addEventListener('scroll',upd,{passive:true}); upd();
+  // compare
+  var cr=document.getElementById('cmpR'),ca=document.querySelector('#cmp .after'),ch=document.getElementById('cmpH');
+  function cmp(){ca.style.clipPath='inset(0 0 0 '+cr.value+'%)';ch.style.left=cr.value+'%';} cr.addEventListener('input',cmp); cmp();
+  // route slider
+  var rt=document.getElementById('rtrack'),rn=rt.children.length,ri=0,rc=document.getElementById('rcnt');
+  function rgo(i){ri=(i+rn)%rn;rt.style.transform='translateX('+(-100*ri)+'%)';rc.textContent=(ri+1)+' / '+rn;}
+  document.getElementById('rprev').onclick=function(){rgo(ri-1)};document.getElementById('rnext').onclick=function(){rgo(ri+1)};
+  var sx=null;rt.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});rt.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)rgo(ri+(dx<0?1:-1));sx=null;});
+  // lightbox
+  var lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbp=lb.querySelector('p'),items=[],li=0;
+  document.querySelectorAll('[data-lb]').forEach(function(b,i){items.push({src:b.getAttribute('data-lb'),cap:b.getAttribute('data-cap')||''});b.addEventListener('click',function(){openLb(i)});});
+  function openLb(i){li=(i+items.length)%items.length;lbi.src=items[li].src;lbi.alt=items[li].cap;lbp.textContent=items[li].cap+'（'+(li+1)+' / '+items.length+'）';lb.classList.add('show');document.body.classList.add('lock');}
+  function closeLb(){if(!lb.classList.contains('show'))return;lb.classList.remove('show');document.body.classList.remove('lock');}
+  window.closeLb=closeLb;
+  lb.querySelector('.x').onclick=closeLb;lb.querySelector('.pv').onclick=function(e){e.stopPropagation();openLb(li-1)};lb.querySelector('.nx').onclick=function(e){e.stopPropagation();openLb(li+1)};
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='ArrowLeft')openLb(li-1);if(e.key==='ArrowRight')openLb(li+1);});
+  var lx=null;lb.addEventListener('touchstart',function(e){lx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(lx===null)return;var dx=e.changedTouches[0].clientX-lx;if(Math.abs(dx)>50)openLb(li+(dx<0?1:-1));lx=null;});
+  // form
+  var f=document.getElementById('rform'),dn=document.getElementById('done'),dl=document.getElementById('doneList'),fd=document.getElementById('fdate');
+  var tm=new Date();tm.setDate(tm.getDate()+1);fd.min=tm.toISOString().slice(0,10);
+  function fld(id){return document.getElementById(id).closest('.field');}
+  f.addEventListener('submit',function(e){e.preventDefault();var ok=true;
+    var n=document.getElementById('fname'),t=document.getElementById('ftel');
+    fld('fname').classList.toggle('bad',!n.value.trim()); if(!n.value.trim())ok=false;
+    var tv=t.value.replace(/[^0-9]/g,''); var tb=tv.length<10||tv.length>11; fld('ftel').classList.toggle('bad',tb); if(tb)ok=false;
+    var sun=false; if(fd.value){sun=new Date(fd.value+'T00:00:00').getDay()===0;} fld('fdate').classList.toggle('bad',sun); if(sun)ok=false;
+    if(!ok){var b=f.querySelector('.bad');if(b)b.scrollIntoView({behavior:'smooth',block:'center'});return;}
+    var fdx=new FormData(f),rows=[['ご用件',fdx.get('kind')],['お名前',fdx.get('name')],['お電話番号',fdx.get('tel')],['ご来店希望日',fdx.get('date')||'未指定'],['お時間',fdx.get('time')||'未指定'],['商品',fdx.get('item')||'未指定'],['数量',fdx.get('qty')||'未指定'],['ご要望',fdx.get('msg')||'なし']];
+    dl.innerHTML='';rows.forEach(function(r){var dt=document.createElement('dt');dt.textContent=r[0];var dd=document.createElement('dd');dd.textContent=r[1];dl.appendChild(dt);dl.appendChild(dd);});
+    f.style.display='none';dn.classList.add('show');dn.scrollIntoView({behavior:'smooth',block:'center'});});
+  document.getElementById('again').onclick=function(){f.reset();dn.classList.remove('show');f.style.display='';};
+})();
+</script>
+</body>
+</html>
