@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>生菓子の平野屋｜金沢・石引 明治35年創業の生菓子・餅菓子</title>
+<meta name="description" content="金沢の暮らしを彩る生菓子の平野屋。明治35年創業、朝生菓子を中心に季節の生菓子、ご注文で生菓子・赤飯・饅頭・各種餅をお造りしています。">
+<meta name="theme-color" content="#43355a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23fffdf8' stroke='%23cfa85a' stroke-width='2'/%3E%3Ccircle cx='16' cy='15' r='5' fill='%23d8505a'/%3E%3C/svg%3E">
+<style>
+:root{--mochi:#fbf7ee;--mochi2:#f4eee0;--ink:#3a332f;--ink2:#6b625b;--murasaki:#5d4a73;--murasaki-d:#43355a;--kodai:#7a6491;--oudo:#b8893a;--kin:#cfa85a;--enji:#a5433f;--kusa:#6c7a45;--kinako:#e8d4a6;--line:rgba(93,74,115,.18);--r:22px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mochi);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif CJK JP","Noto Serif JP",serif;line-height:1.85;overflow-x:hidden;letter-spacing:.03em}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:var(--murasaki)}
+.sans{font-family:"Hiragino Sans","Noto Sans CJK JP","Noto Sans JP",system-ui,sans-serif}
+/* ===== intro ===== */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(120% 80% at 50% 30%,#6a5683 0%,#4a3b60 55%,#382c4a 100%);display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .32s ease,visibility .32s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+.intro-inner{display:flex;flex-direction:column;align-items:center;width:100%;padding:0 4vw}
+.stage{position:relative;width:min(86vw,440px);display:flex;flex-direction:column;align-items:center}
+.steam{height:46px;width:100%;display:flex;justify-content:space-around;align-items:flex-end;padding:0 8%}
+.steam i{display:block;width:8px;height:34px;border-radius:50%;background:linear-gradient(to top,rgba(255,255,255,.45),rgba(255,255,255,0));filter:blur(3px);opacity:0;animation:steam 1.6s ease-out infinite}
+.steam i:nth-child(2){animation-delay:.45s}.steam i:nth-child(3){animation-delay:.9s}
+@keyframes steam{0%{opacity:0;transform:translateY(14px) scaleX(.6)}35%{opacity:.9}100%{opacity:0;transform:translateY(-14px) scaleX(1.4)}}
+.tray{--s:calc(min(86vw,440px) / 5 * .66);position:relative;width:100%;height:calc(var(--s) * 1.62);border-radius:14px;background:repeating-linear-gradient(90deg,rgba(150,110,60,.09) 0 2px,transparent 2px 11px),linear-gradient(#f1e2bf,#e2cb98);box-shadow:0 10px 26px rgba(0,0,0,.28),inset 0 0 0 3px rgba(255,255,255,.35),inset 0 -6px 0 rgba(150,110,60,.22);display:flex;justify-content:space-around;align-items:center;padding:0 2%}
+.cell{width:20%;display:flex;justify-content:center;align-items:center;height:100%}
+.sw{width:var(--s);height:var(--s);opacity:0;transform:translateY(-70px) scale(.9);animation:drop .55s cubic-bezier(.3,1.5,.55,1) forwards}
+.cell:nth-child(1) .sw{animation-delay:.15s}.cell:nth-child(2) .sw{animation-delay:.33s}.cell:nth-child(3) .sw{animation-delay:.51s}.cell:nth-child(4) .sw{animation-delay:.69s}.cell:nth-child(5) .sw{animation-delay:.87s}
+@keyframes drop{0%{opacity:0;transform:translateY(-70px) scale(.9)}60%{opacity:1}100%{opacity:1;transform:translateY(0) scale(1)}}
+.sw b{display:block;width:100%;height:100%}
+.hi b{border-radius:50%;background:radial-gradient(circle at 50% 45%,#d8505a 0 17%,#f0a7a6 18% 24%,#fffdf8 26%);box-shadow:0 4px 0 rgba(120,80,40,.18)}
+.tsuki b{border-radius:50% 50% 46% 46%/58% 58% 42% 42%;background:radial-gradient(circle at 38% 32%,#fff 0 30%,#f6f1e6 70%,#e8dfcd 100%);box-shadow:0 4px 0 rgba(120,80,40,.18)}
+.yama b{border-radius:50%;background:radial-gradient(circle,#f3c23e 0 2.2px,transparent 2.6px) 0 0/7px 7px,radial-gradient(circle,#e8ad25 0 2px,transparent 2.4px) 3.5px 3.5px/7px 7px,#fbf3d8;box-shadow:0 4px 0 rgba(120,80,40,.18)}
+.umi b{width:76%;height:76%;margin:12%;transform:rotate(45deg);border-radius:6px;background:linear-gradient(135deg,#fffdf7,#efe9dc);box-shadow:3px 3px 0 rgba(120,80,40,.18)}
+.sato b{width:84%;height:62%;margin:19% 8%;border-radius:4px;background:linear-gradient(#8a5636,#6b3f26);box-shadow:0 4px 0 rgba(80,50,30,.25),inset 0 2px 0 rgba(255,255,255,.18)}
+.labels{display:flex;justify-content:space-around;width:100%;padding:0 2%;margin-top:12px}
+.labels span{width:20%;text-align:center;color:#f2e6c8;font-size:15px;letter-spacing:.2em;opacity:0;animation:fadeUp .5s ease forwards}
+.labels span:nth-child(1){animation-delay:.75s}.labels span:nth-child(2){animation-delay:.87s}.labels span:nth-child(3){animation-delay:.99s}.labels span:nth-child(4){animation-delay:1.11s}.labels span:nth-child(5){animation-delay:1.23s}
+.intro-txt{margin-top:30px;text-align:center;color:#fbf6ea}
+.intro-txt .yr{font-size:13px;letter-spacing:.35em;color:var(--kin);opacity:0;animation:fadeUp .6s 1.1s ease forwards;margin:0}
+.intro-txt h1{font-size:clamp(30px,8.6vw,50px);letter-spacing:.16em;margin:8px 0 6px;font-weight:600;opacity:0;animation:fadeUp .7s 1.3s ease forwards;line-height:1.35}
+.intro-txt .sub{font-size:clamp(14px,3.9vw,18px);letter-spacing:.14em;margin:0;opacity:0;animation:fadeUp .7s 1.55s ease forwards;color:#efe4cc}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#intro.out .labels span,#intro.out .intro-txt>*{animation:none;opacity:0;transition:opacity .22s}
+#intro.out .cell:not(.c-tsuki) .sw,#intro.out .steam{opacity:0 !important;transition:opacity .22s}
+#intro.out .tray{background:transparent;box-shadow:none;transition:background .25s,box-shadow .25s}
+#intro.swell .c-tsuki .sw{opacity:1;animation:swell .62s cubic-bezier(.6,0,.8,.45) forwards}
+@keyframes swell{0%{transform:scale(1)}18%{transform:scale(1.35)}30%{transform:scale(1.2)}100%{transform:scale(64)}}
+#intro.swell .c-tsuki b{background:#fbf7ee;box-shadow:none}
+#skip{position:absolute;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:3;background:rgba(255,255,255,.14);color:#fbf6ea;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 18px;font:inherit;font-size:13px;letter-spacing:.15em;cursor:pointer}
+#intro.out #skip{opacity:0;transition:opacity .2s}
+/* ===== header ===== */
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,247,238,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-width:0}
+.brand .mark{width:34px;height:34px;flex:none;border-radius:50%;background:radial-gradient(circle at 50% 45%,#d8505a 0 16%,#fffdf8 18%);box-shadow:inset 0 0 0 2px var(--kin)}
+.brand b{font-size:18px;letter-spacing:.12em;white-space:nowrap}
+.brand small{display:block;font-size:10px;color:var(--ink2);letter-spacing:.18em;line-height:1.2}
+#gnav{display:flex;gap:4px}
+#gnav a{text-decoration:none;color:var(--ink);font-size:14px;padding:8px 10px;border-radius:999px;transition:background .2s}
+#gnav a:hover{background:var(--mochi2)}
+#gnav a.cta{background:var(--murasaki);color:#fff}
+#menuBtn{display:none;width:44px;height:44px;border:none;background:none;cursor:pointer;position:relative}
+#menuBtn span{position:absolute;left:11px;width:22px;height:2px;background:var(--murasaki);border-radius:2px;transition:.3s}
+#menuBtn span:nth-child(1){top:15px}#menuBtn span:nth-child(2){top:21px}#menuBtn span:nth-child(3){top:27px}
+body.nav-open #menuBtn span:nth-child(1){top:21px;transform:rotate(45deg)}body.nav-open #menuBtn span:nth-child(2){opacity:0}body.nav-open #menuBtn span:nth-child(3){top:21px;transform:rotate(-45deg)}
+@media (max-width:880px){#menuBtn{display:block}#gnav{position:fixed;top:57px;left:0;right:0;flex-direction:column;background:rgba(251,247,238,.98);padding:10px 18px 22px;border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.28s}body.nav-open #gnav{transform:none;opacity:1;visibility:visible}#gnav a{font-size:16px;padding:12px 8px;border-bottom:1px dashed var(--line);border-radius:0}#gnav a.cta{text-align:center;border-radius:999px;margin-top:10px;border:none}}
+/* ===== common ===== */
+section{padding:84px 20px}
+.wrap{max-width:1080px;margin:0 auto}
+.sh{text-align:center;margin-bottom:38px}
+.sh .en{display:inline-block;font-size:12px;letter-spacing:.4em;color:var(--oudo)}
+.sh h2{font-size:clamp(24px,6vw,34px);margin:4px 0 0;letter-spacing:.16em;font-weight:600}
+.sh p{margin:14px auto 0;max-width:640px;color:var(--ink2);font-size:15px}
+.dots{display:flex;justify-content:center;gap:7px;margin:12px 0 0}
+.dots i{width:9px;height:9px;border-radius:50%}
+.dots i:nth-child(1){background:var(--enji)}.dots i:nth-child(2){background:#f6f1e6;box-shadow:inset 0 0 0 1px #d8cdb8}.dots i:nth-child(3){background:#e9b935}.dots i:nth-child(4){background:var(--kusa)}.dots i:nth-child(5){background:#7a4a2e}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:15px;letter-spacing:.1em;border:none;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--murasaki);color:#fff;box-shadow:0 6px 16px rgba(93,74,115,.3)}
+.btn.g{background:#fff;color:var(--murasaki);box-shadow:inset 0 0 0 1.5px var(--murasaki)}
+/* ===== hero ===== */
+.hero{padding:34px 20px 70px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+.hero-copy .est{display:inline-block;font-size:12px;letter-spacing:.3em;color:#fff;background:var(--enji);padding:3px 12px;border-radius:999px}
+.hero-copy h2{font-size:clamp(30px,8.4vw,52px);line-height:1.45;margin:14px 0 10px;letter-spacing:.1em;font-weight:600}
+.hero-copy h2 em{font-style:normal;color:var(--murasaki);background:linear-gradient(transparent 68%,rgba(207,168,90,.38) 68%)}
+.hero-copy p{margin:0 0 20px;color:var(--ink2);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.chips li{font-size:13px;padding:5px 12px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px}
+.hero-pic{position:relative;max-width:520px;width:100%;margin:0 auto}
+.mochi-frame{position:relative;border-radius:47% 53% 50% 50%/54% 50% 50% 46%;overflow:hidden;aspect-ratio:1/1;box-shadow:0 22px 40px rgba(93,74,115,.18),0 0 0 8px #fff,0 0 0 9px var(--line);animation:purun 6s ease-in-out infinite}
+.mochi-frame img{width:100%;height:100%;object-fit:cover}
+@keyframes purun{0%,100%{border-radius:47% 53% 50% 50%/54% 50% 50% 46%}50%{border-radius:53% 47% 48% 52%/48% 54% 46% 52%}}
+.hero-pic .badge{position:absolute;left:-4px;bottom:8%;background:#fff;border-radius:16px;padding:10px 14px;box-shadow:0 8px 20px rgba(0,0,0,.1);font-size:13px;line-height:1.5}
+.hero-pic .badge b{display:block;color:var(--enji);font-size:15px}
+.notice{max-width:1080px;margin:26px auto 0;background:#fff;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);padding:14px 18px;display:flex;gap:14px;align-items:center}
+.notice .tag{flex:none;background:var(--enji);color:#fff;font-size:12px;padding:3px 10px;border-radius:6px;letter-spacing:.1em}
+.notice p{margin:0;font-size:14px}
+@media (min-width:900px){.hero{padding:60px 28px 90px}.hero .wrap{grid-template-columns:1.05fr 1fr;gap:56px}}
+/* ===== omoi ===== */
+.omoi{background:linear-gradient(var(--mochi2),var(--mochi))}
+.omoi .grid{display:grid;gap:30px;align-items:center}
+.omoi .pic{border-radius:var(--r);overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.omoi .txt p{margin:0 0 16px;font-size:16px}
+.omoi .member{display:flex;gap:12px;margin-top:18px}
+.omoi .member button{flex:1;border:none;background:#fff;border-radius:14px;padding:8px;box-shadow:inset 0 0 0 1px var(--line);cursor:zoom-in;font:inherit;font-size:12px;color:var(--ink2)}
+.omoi .member img{height:90px;width:100%;object-fit:cover;border-radius:10px;margin-bottom:6px}
+@media (min-width:860px){.omoi .grid{grid-template-columns:1fr 1fr;gap:56px}}
+/* ===== asanama ===== */
+.lead-q{text-align:center;font-size:clamp(20px,5.4vw,28px);letter-spacing:.14em;margin:0 0 30px;color:var(--murasaki)}
+.agrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (min-width:760px){.agrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}
+.acard{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 6px 18px rgba(93,74,115,.08);border:none;padding:0;text-align:left;font:inherit;color:inherit;cursor:zoom-in;transition:transform .35s cubic-bezier(.3,1.4,.5,1),box-shadow .3s}
+.acard:hover{transform:translateY(-5px) scale(1.01);box-shadow:0 14px 26px rgba(93,74,115,.14)}
+.acard .im{aspect-ratio:4/3;overflow:hidden}
+.acard img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.acard:hover img{transform:scale(1.06)}
+.acard .bd{padding:10px 12px 14px}
+.acard h3{margin:0;font-size:16px;letter-spacing:.08em}
+.acard p{margin:2px 0 0;font-size:12px;color:var(--ink2);line-height:1.6}
+.acard .pr{display:inline-block;margin-top:6px;font-size:13px;color:var(--enji)}
+.anote{margin:26px auto 0;max-width:760px;text-align:center;font-size:14px;color:var(--ink2)}
+.owner{margin:40px auto 0;max-width:860px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:center;background:#fff;border-radius:20px;padding:16px;box-shadow:inset 0 0 0 1px var(--line)}
+.owner button{border:none;padding:0;background:none;cursor:zoom-in}
+.owner img{width:120px;height:150px;object-fit:cover;border-radius:14px}
+.owner p{margin:0;font-size:14px}
+.owner b{display:block;font-size:16px;margin-bottom:4px;color:var(--murasaki)}
+/* ===== goshiki ===== */
+.goshiki{background:var(--murasaki-d);color:#fbf6ea;position:relative;overflow:hidden}
+.goshiki .sh h2{color:#fff}.goshiki .sh p{color:#e6dbef}.goshiki .sh .en{color:var(--kin)}
+.gwrap{display:grid;gap:28px;align-items:start}
+@media (min-width:880px){.gwrap{grid-template-columns:1fr 1fr;gap:48px}}
+#gbtns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+#gbtns button{width:58px;border:none;background:none;color:#fbf6ea;font:inherit;font-size:14px;cursor:pointer;padding:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+#gbtns .sw{--s:46px;opacity:1;transform:none;animation:none;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+#gbtns button.on .sw{transform:translateY(-6px) scale(1.12)}
+#gbtns button span{padding:1px 10px;border-radius:999px}
+#gbtns button.on span{background:var(--kin);color:var(--murasaki-d)}
+.gpanel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:20px 20px 16px;min-height:150px}
+.gpanel h3{margin:0 0 6px;font-size:20px;letter-spacing:.12em;color:var(--kin)}
+.gpanel p{margin:0;font-size:15px}
+.gpanel.flash{animation:gfl .45s ease}
+@keyframes gfl{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:none}}
+.gstory{font-size:14px;color:#e6dbef;margin-top:16px}
+.gphotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gphotos button{border:none;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;aspect-ratio:1/1;background:#000}
+.gphotos img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gphotos button:hover img{transform:scale(1.07)}
+.gprice{margin-top:14px;font-size:14px;color:#efe4cc}
+.gprice b{color:var(--kin);font-size:16px}
+/* ===== koyomi ===== */
+.koyomi{background:var(--mochi)}
+.months{display:flex;gap:8px;overflow-x:auto;padding:6px 4px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.months button{flex:none;scroll-snap-align:center;width:58px;height:58px;border-radius:50%;border:none;cursor:pointer;font:inherit;font-size:15px;background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);transition:transform .3s cubic-bezier(.3,1.5,.5,1),background .3s,color .3s}
+.months button small{display:block;font-size:9px;letter-spacing:.1em;color:var(--ink2);line-height:1}
+.months button.on{background:var(--season,var(--murasaki));color:#fff;transform:scale(1.1)}
+.months button.on small{color:rgba(255,255,255,.85)}
+.kpanel{margin-top:12px;background:#fff;border-radius:24px;box-shadow:0 10px 26px rgba(93,74,115,.08);display:grid;overflow:hidden;border-top:6px solid var(--season,var(--murasaki));transition:border-color .4s}
+@media (min-width:820px){.kpanel{grid-template-columns:1fr 1.1fr}}
+.kpanel .kimg{aspect-ratio:4/3;overflow:hidden;cursor:zoom-in;border:none;padding:0;background:var(--mochi2)}
+.kpanel .kimg img{width:100%;height:100%;object-fit:cover}
+@media (min-width:820px){.kpanel .kimg{aspect-ratio:auto;min-height:320px}}
+.kpanel .kbody{padding:22px 22px 24px}
+.kpanel .kseason{font-size:12px;letter-spacing:.3em;color:var(--season,var(--murasaki))}
+.kpanel h3{margin:2px 0 12px;font-size:22px;letter-spacing:.1em}
+.kpanel ul{margin:0;padding:0;list-style:none}
+.kpanel li{position:relative;padding:8px 0 8px 22px;border-bottom:1px dashed var(--line);font-size:15px}
+.kpanel li:last-child{border-bottom:none}
+.kpanel li::before{content:"";position:absolute;left:2px;top:17px;width:10px;height:10px;border-radius:50%;background:var(--season,var(--murasaki));opacity:.8}
+.kpanel.swap .kbody,.kpanel.swap .kimg img{animation:kswap .5s ease}
+@keyframes kswap{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.knote{font-size:12px;color:var(--ink2);margin-top:14px}
+/* ===== fushime ===== */
+.fushime{background:linear-gradient(var(--mochi2),var(--mochi))}
+.flist{display:grid;gap:14px}
+@media (min-width:900px){.flist{grid-template-columns:1fr 1fr}}
+details.fd{background:#fff;border-radius:20px;box-shadow:0 4px 14px rgba(93,74,115,.07);overflow:hidden}
+details.fd summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px minmax(0,1fr) 28px;gap:14px;align-items:center;padding:12px 16px 12px 12px}
+details.fd summary::-webkit-details-marker{display:none}
+details.fd summary img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+details.fd summary h3{margin:0;font-size:17px;letter-spacing:.08em}
+details.fd summary p{margin:0;font-size:12px;color:var(--ink2);line-height:1.5}
+details.fd summary .pm{width:28px;height:28px;border-radius:50%;background:var(--mochi2);position:relative}
+details.fd summary .pm::before,details.fd summary .pm::after{content:"";position:absolute;left:8px;top:13px;width:12px;height:2px;background:var(--murasaki);transition:transform .3s}
+details.fd summary .pm::after{transform:rotate(90deg)}
+details.fd[open] summary .pm::after{transform:rotate(0)}
+.fbody{padding:4px 18px 20px;font-size:15px}
+.fbody p{margin:0 0 10px}
+.ptable{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+.ptable th,.ptable td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+.ptable td.n{text-align:right;white-space:nowrap;color:var(--enji)}
+.ptable th{font-weight:600;color:var(--ink2);font-size:12px}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.thumbs button{border:none;padding:0;width:84px;height:64px;border-radius:10px;overflow:hidden;cursor:zoom-in}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+/* ===== shogatsu ===== */
+.shogatsu{background:#fff;position:relative}
+.sgrid{display:grid;gap:26px}
+@media (min-width:900px){.sgrid{grid-template-columns:1.3fr 1fr;align-items:start}}
+.stable{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;background:var(--mochi);border-radius:18px;overflow:hidden}
+.stable th,.stable td{padding:10px 10px;border-bottom:1px solid var(--line)}
+.stable thead th{background:var(--murasaki);color:#fff;font-weight:500;font-size:13px}
+.stable td.n{text-align:right;white-space:nowrap}
+.stable td small{display:block;color:var(--ink2);font-size:11px;line-height:1.5}
+.stable tr:last-child td{border-bottom:none}
+.sside{display:grid;gap:12px}
+.sside .box{background:var(--mochi);border-radius:18px;padding:16px 18px;font-size:14px}
+.sside .box b{color:var(--enji)}
+.sphotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sphotos button{border:none;padding:0;border-radius:12px;overflow:hidden;aspect-ratio:1/1;cursor:zoom-in}
+.sphotos img{width:100%;height:100%;object-fit:cover}
+/* ===== okami ===== */
+.okami{background:var(--mochi2)}
+.letter{max-width:820px;margin:0 auto;background:#fffdf8;border-radius:6px;padding:30px 24px 26px;box-shadow:0 18px 40px rgba(93,74,115,.12);position:relative;background-image:repeating-linear-gradient(transparent 0 33px,rgba(93,74,115,.09) 33px 34px)}
+.letter::before{content:"";position:absolute;top:-10px;left:50%;width:120px;margin-left:-60px;height:20px;background:rgba(207,168,90,.45);transform:rotate(-2deg)}
+.letter .meta{font-size:12px;color:var(--ink2);letter-spacing:.2em}
+.letter h3{margin:4px 0 12px;font-size:22px;letter-spacing:.2em;color:var(--murasaki)}
+.letter p{margin:0 0 10px;font-size:15px;line-height:2.1}
+.letter .sig{text-align:right;color:var(--ink2);font-size:14px;margin-top:14px}
+.recent{max-width:820px;margin:26px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0;list-style:none}
+.recent li{background:#fff;border-radius:999px;padding:5px 14px;font-size:13px;box-shadow:inset 0 0 0 1px var(--line)}
+.recent li time{color:var(--oudo);margin-right:6px}
+/* ===== gallery ===== */
+#ggrid{columns:2;column-gap:10px}
+@media (min-width:760px){#ggrid{columns:4;column-gap:14px}}
+#ggrid button{display:block;width:100%;border:none;padding:0;margin:0 0 10px;border-radius:14px;overflow:hidden;cursor:zoom-in;break-inside:avoid;background:#eee}
+#ggrid img{width:100%;height:auto;transition:transform .6s}
+#ggrid button:hover img{transform:scale(1.05)}
+/* ===== access ===== */
+.access{background:#fff}
+.agrid2{display:grid;gap:26px}
+@media (min-width:880px){.agrid2{grid-template-columns:1fr 1fr;align-items:start}}
+.info{width:100%;border-collapse:collapse;font-size:15px}
+.info th,.info td{padding:13px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.info th{width:6.5em;color:var(--murasaki);font-weight:600;white-space:nowrap}
+.info td{word-break:break-word}
+.apic{border-radius:var(--r);overflow:hidden;position:relative}
+.apic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.alinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.qr{display:flex;gap:14px;align-items:center;margin-top:16px;background:var(--mochi);border-radius:16px;padding:12px}
+.qr img{width:86px;height:auto;border-radius:8px;background:#fff}
+.qr p{margin:0;font-size:13px}
+.member2{display:flex;gap:10px;margin-top:12px}
+.member2 button{flex:1;border:none;padding:0;border-radius:12px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3}
+.member2 img{width:100%;height:100%;object-fit:cover}
+/* ===== form ===== */
+.order{background:linear-gradient(var(--mochi),var(--mochi2))}
+#rform{max-width:720px;margin:0 auto;background:#fff;border-radius:24px;padding:26px 20px;box-shadow:0 14px 36px rgba(93,74,115,.1)}
+.demo{font-size:12px;background:var(--mochi2);border-radius:10px;padding:8px 12px;color:var(--ink2);margin:0 0 16px}
+.frow{display:grid;gap:14px}
+@media (min-width:640px){.frow.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.field{margin-bottom:14px;min-width:0}
+.field label{display:block;font-size:14px;margin-bottom:5px}
+.field label .rq{font-size:11px;color:#fff;background:var(--enji);border-radius:4px;padding:1px 6px;margin-left:6px}
+.field input,.field select,.field textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1px solid #d9d0c2;border-radius:12px;padding:12px 14px;font-size:16px;font-family:"Hiragino Sans","Noto Sans CJK JP",system-ui,sans-serif;background:#fffdf9;color:var(--ink);min-height:48px;transition:border-color .2s,box-shadow .2s}
+.field input[type=date]{line-height:1.3;text-align:left}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--murasaki) 50%),linear-gradient(135deg,var(--murasaki) 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--murasaki);box-shadow:0 0 0 3px rgba(93,74,115,.15)}
+.field.bad input,.field.bad select{border-color:var(--enji);background:#fff6f5}
+.field .err{display:none;font-size:12px;color:var(--enji);margin-top:4px}
+.field.bad .err{display:block}
+.chk{display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:inline-flex;align-items:center;gap:6px;font-size:14px;background:var(--mochi);border-radius:999px;padding:6px 12px;cursor:pointer;margin:0}
+.chk input{width:auto;min-height:0;accent-color:var(--murasaki);-webkit-appearance:auto;appearance:auto}
+.fsubmit{text-align:center;margin-top:8px}
+#done{display:none;max-width:720px;margin:0 auto;background:#fff;border-radius:24px;padding:30px 22px;text-align:center;box-shadow:0 14px 36px rgba(93,74,115,.1)}
+#done.show{display:block;animation:fadeUp .6s ease}
+#done .ok{width:70px;height:70px;margin:0 auto 10px;border-radius:50%;background:radial-gradient(circle at 50% 45%,#d8505a 0 16%,#fffdf8 18%);box-shadow:inset 0 0 0 3px var(--kin);animation:pop .6s cubic-bezier(.3,1.7,.5,1)}
+@keyframes pop{from{transform:scale(.3)}to{transform:scale(1)}}
+#doneList{text-align:left;max-width:460px;margin:14px auto;padding:0;list-style:none;font-size:14px}
+#doneList li{border-bottom:1px dashed var(--line);padding:6px 0;word-break:break-word}
+/* ===== footer / bar ===== */
+footer{background:var(--murasaki-d);color:#e9e0f0;text-align:center;padding:40px 20px 110px;font-size:13px}
+footer b{display:block;font-size:20px;letter-spacing:.2em;color:#fff;margin-bottom:6px}
+footer .dots{margin:14px 0}
+#bbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:rgba(67,53,90,.94);backdrop-filter:blur(8px);border-radius:18px;padding:6px;transform:translateY(130%);transition:transform .4s cubic-bezier(.2,.8,.2,1);box-shadow:0 10px 26px rgba(0,0,0,.22)}
+#bbar.show{transform:none}
+#bbar a{color:#fff;text-decoration:none;text-align:center;font-size:12px;padding:7px 2px;border-radius:12px;line-height:1.3}
+#bbar a i{display:block;font-style:normal;font-size:17px}
+#bbar a.main{background:var(--kin);color:var(--murasaki-d);font-weight:600}
+@media (min-width:881px){#bbar{left:auto;right:22px;width:360px}}
+/* ===== lightbox ===== */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(36,28,46,.93);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 12px 20px;opacity:0;visibility:hidden;transition:.3s}
+#lb.show{opacity:1;visibility:visible}
+#lb img{max-width:min(94vw,1100px);max-height:72vh;object-fit:contain;border-radius:10px;transform:scale(.94);transition:transform .35s}
+#lb.show img{transform:none}
+#lb p{color:#f3ead8;margin:14px 0 0;font-size:14px;text-align:center;max-width:90vw}
+#lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:none;width:46px;height:46px;border-radius:50%;font-size:22px;cursor:pointer}
+#lb .cl{top:12px;right:12px}
+#lb .pv{left:10px;top:50%;margin-top:-23px}
+#lb .nx{right:10px;top:50%;margin-top:-23px}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mochi-frame{animation:none}}
+</style>
+<meta property="og:title" content="生菓子の平野屋" />
+<meta property="og:description" content="明治35年創業の金沢の和菓子店。朝搗きの餅や季節の生菓子、赤飯、饅頭など、暮らしの節目を彩る伝統の味をお届けしています。" />
+<meta property="og:url" content="https://ember-island-p4h3.here.now/index.html" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body>
+
+<div id="intro" role="dialog" aria-label="オープニング">
+ <div class="intro-inner">
+  <div class="stage" aria-hidden="true">
+   <div class="steam"><i></i><i></i><i></i></div>
+   <div class="tray"><div class="cell c-hi"><div class="sw hi"><b></b></div></div><div class="cell c-tsuki"><div class="sw tsuki"><b></b></div></div><div class="cell c-yama"><div class="sw yama"><b></b></div></div><div class="cell c-umi"><div class="sw umi"><b></b></div></div><div class="cell c-sato"><div class="sw sato"><b></b></div></div></div>
+  </div>
+  <div class="labels" aria-hidden="true" style="width:min(86vw,440px)"><span>日</span><span>月</span><span>山</span><span>海</span><span>里</span></div>
+  <div class="intro-txt">
+   <p class="yr">明治三十五年創業・金沢</p>
+   <h1>生菓子の平野屋</h1>
+   <p class="sub">ハッとするより、ホッとする味。</p>
+  </div>
+ </div>
+ <button id="skip" type="button">スキップ</button>
+</div>
+
+<header class="top">
+ <div class="hwrap">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><small>金沢・石引　明治35年創業</small><b>生菓子の平野屋</b></span></a>
+  <nav id="gnav" aria-label="メニュー">
+   <a href="#asanama">朝生菓子</a><a href="#goshiki">五色生菓子</a><a href="#koyomi">季節の暦</a><a href="#fushime">暮らしの節目</a><a href="#shogatsu">正月餅</a><a href="#okami">おかみのぼやき</a><a href="#access">お店のご案内</a><a class="cta" href="#order">ご注文・お問い合わせ</a>
+  </nav>
+  <button id="menuBtn" type="button" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+ <div class="wrap">
+  <div class="hero-copy rv">
+   <span class="est">明治三十五年創業</span>
+   <h2>ハッとするより、<br><em>ホッとする味</em>を。</h2>
+   <p>金沢の暮らしを彩る生菓子の平野屋。朝搗いた餅で造る朝生菓子を中心に、店頭には季節の生菓子を。ご注文では生菓子・赤飯・饅頭・各種餅をお造りしています。</p>
+   <ul class="chips sans"><li>朝搗きの餅</li><li>朝生菓子 各190円</li><li>赤飯・饅頭・各種餅のご注文</li><li>金沢生菓子専門店会 加盟</li></ul>
+   <div class="hero-btns"><a class="btn p" href="#order">ご注文・お問い合わせ</a><a class="btn g" href="tel:0762310874">076-231-0874</a></div>
+  </div>
+  <div class="hero-pic rv d1">
+   <div class="mochi-frame"><img src="img/shop-front.jpg" alt="平野屋の店構え" data-lb="img/shop-front.jpg" data-cap="金沢・石引の平野屋 店構え"></div>
+   <div class="badge sans"><b>金沢市石引</b>石引商店街（小立野）</div>
+  </div>
+ </div>
+ <div class="notice rv d2"><span class="tag sans">ただいま</span><p>正月餅のご注文を承り中です。押餅・小餅・とぼ餅・鏡餅など。<a href="#shogatsu">価格表を見る</a></p></div>
+</section>
+
+<section class="omoi" id="omoi">
+ <div class="wrap grid">
+  <div class="pic rv"><img src="img/mamekiri-mochi.jpg" alt="豆入りの切り餅" loading="lazy"></div>
+  <div class="txt rv d1">
+   <div class="sh" style="text-align:left;margin-bottom:20px"><span class="en">OUR STORY</span><h2>暮らしを彩る、生菓子と餅</h2></div>
+   <p>金沢は藩政の頃より、人生と四季の折々に、喜びや悲しみを重ねるごとに菓子を頂いてきました。暮らしを彩る生菓子や餅は、今も日々の中に息づいています。</p>
+   <p>明治35年の創業以来、昔の味にこだわり、金沢生菓子専門店会加盟の一員として、朝生菓子を中心に製造販売しております。</p>
+   <div class="member sans">
+    <button type="button" data-lb="img/seikoukai-sign.jpg" data-cap="金沢生菓子専門店会の看板"><img src="img/seikoukai-sign.jpg" alt="金沢生菓子専門店会の看板" loading="lazy">金沢生菓子専門店会</button>
+    <button type="button" data-lb="img/kenkaren-sign.jpg" data-cap="石川県菓子工業組合員之証"><img src="img/kenkaren-sign.jpg" alt="石川県菓子工業組合員之証" loading="lazy">石川県菓子工業組合</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="asanama">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">ASANAMA-GASHI</span><h2>朝生菓子</h2><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><p>和菓子には上生菓子・焼菓子・朝生菓子などがあり、当店では朝生菓子を製造販売しています。</p></div>
+  <p class="lead-q rv">ハッとするより　ホッとする味</p>
+  <div class="agrid">
+   <button class="acard rv" type="button" data-lb="img/endo-mochi.jpg" data-cap="えんどう餅（漉し餡入）1個190円"><div class="im"><img src="img/endo-mochi.jpg" alt="えんどう餅" loading="lazy"></div><div class="bd"><h3>えんどう餅</h3><p>漉し餡入</p><span class="pr sans">1個 190円</span></div></button>
+   <button class="acard rv d1" type="button" data-lb="img/kusa-mochi.jpg" data-cap="草餅（小豆餡入）1個190円"><div class="im"><img src="img/kusa-mochi.jpg" alt="草餅" loading="lazy"></div><div class="bd"><h3>草餅</h3><p>小豆餡入</p><span class="pr sans">1個 190円</span></div></button>
+   <button class="acard rv d2" type="button" data-lb="img/manju.jpg" data-cap="万頭（漉し餡入）1個190円"><div class="im"><img src="img/manju.jpg" alt="万頭" loading="lazy"></div><div class="bd"><h3>万頭</h3><p>漉し餡入</p><span class="pr sans">1個 190円</span></div></button>
+   <button class="acard rv d3" type="button" data-lb="img/ohagi.jpg" data-cap="おはぎ（半潰し餅を小豆餡で包む）1個190円"><div class="im"><img src="img/ohagi.jpg" alt="おはぎ" loading="lazy"></div><div class="bd"><h3>おはぎ</h3><p>半潰し餅を小豆餡で包む</p><span class="pr sans">1個 190円</span></div></button>
+   <button class="acard rv" type="button" data-lb="img/maru-mochi.jpg" data-cap="丸餅（丸めた餅）1個190円"><div class="im"><img src="img/maru-mochi.jpg" alt="丸餅" loading="lazy"></div><div class="bd"><h3>丸餅</h3><p>丸めた餅</p><span class="pr sans">1個 190円</span></div></button>
+   <button class="acard rv d1" type="button" data-lb="img/sasa-mochi.jpg" data-cap="笹餅（黒豆入りの塩味餅）1個190円"><div class="im"><img src="img/sasa-mochi.jpg" alt="笹餅" loading="lazy"></div><div class="bd"><h3>笹餅</h3><p>黒豆入りの塩味餅</p><span class="pr sans">1個 190円</span></div></button>
+   <button class="acard rv d2" type="button" data-lb="img/sasage-mochi.jpg" data-cap="ささげ餅（ささげ豆付き塩味餅）1個190円"><div class="im"><img src="img/sasage-mochi.jpg" alt="ささげ餅" loading="lazy"></div><div class="bd"><h3>ささげ餅</h3><p>ささげ豆付き塩味餅</p><span class="pr sans">1個 190円</span></div></button>
+   <button class="acard rv d3" type="button" data-lb="img/kuzu-mochi.jpg" data-cap="くず餅（漉し餡をくずで包む）1個190円"><div class="im"><img src="img/kuzu-mochi.jpg" alt="くず餅" loading="lazy"></div><div class="bd"><h3>くず餅</h3><p>漉し餡をくずで包む</p><span class="pr sans">1個 190円</span></div></button>
+  </div>
+  <p class="anote rv">餅加工品は本来、その日一日限りで硬くなるもの。朝造って、その日の内に賞味して頂く商品です。<br>※店頭に並ぶ品は季節により替わります。</p>
+  <div class="owner rv">
+   <button type="button" data-lb="img/owner-mochituki.jpg" data-cap="餅を搗く店主"><img src="img/owner-mochituki.jpg" alt="餅を搗く店主" loading="lazy"></button>
+   <p><b>朝、餅を搗くことから一日が始まります</b>注文による各種餅・赤飯・饅頭、店頭に出す月並みの品を朝に造り、その日の内に賞味して頂く事を一番大切と考えています。</p>
+  </div>
+ </div>
+</section>
+
+<section class="goshiki" id="goshiki">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">GOSHIKI NAMAGASHI</span><h2>五色生菓子</h2><p>金沢の祝い事に欠かせぬもの。日・月・山・海・里に因んだ五種で、大自然の恵みへの感謝を表します。</p></div>
+  <div class="gwrap">
+   <div class="rv">
+    <div id="gbtns" role="tablist">
+     <button type="button" class="on" data-g="0"><div class="sw hi"><b></b></div><span>日</span></button>
+     <button type="button" data-g="1"><div class="sw tsuki"><b></b></div><span>月</span></button>
+     <button type="button" data-g="2"><div class="sw yama"><b></b></div><span>山</span></button>
+     <button type="button" data-g="3"><div class="sw umi"><b></b></div><span>海</span></button>
+     <button type="button" data-g="4"><div class="sw sato"><b></b></div><span>里</span></button>
+    </div>
+    <div class="gpanel" id="gpanel" aria-live="polite"><h3>日</h3><p>太陽をかたどり、円形の餅に紅色粉を付け日の出を表します。</p></div>
+    <p class="gstory">昔、茶人が自分の耕作米の初物で「日・月・山・海・里」に因んだ菓子を調製し、藩主前田侯に献納したところ非常に喜ばれたのが始まりと伝わります。婚礼・初産帰り・建前・開店祝いなど、金沢の多くの祝い事で使われてきました。</p>
+   </div>
+   <div class="rv d1">
+    <div class="gphotos">
+     <button type="button" data-lb="img/goshiki.jpg" data-cap="五色生菓子"><img src="img/goshiki.jpg" alt="五色生菓子" loading="lazy"></button>
+     <button type="button" data-lb="img/goshiki-box.jpg" data-cap="五色生菓子"><img src="img/goshiki-box.jpg" alt="五色生菓子" loading="lazy"></button>
+     <button type="button" data-lb="img/goshiki-shiori.jpg" data-cap="五色生菓子の栞"><img src="img/goshiki-shiori.jpg" alt="五色生菓子の栞" loading="lazy"></button>
+    </div>
+    <p class="gprice sans">五色生菓子 1個 <b>190円</b>　／　紅白饅頭 1個 <b>190円</b>から</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="koyomi" id="koyomi">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">SEASONS</span><h2>季節の暦</h2><p>金沢の暮らしの中、暦のうえでのさまざまな行事に赤飯・餅が用いられています。月を選ぶと、その頃の店先とご注文の品をご覧いただけます。</p></div>
+  <div class="months rv" id="months" role="tablist"></div>
+  <div class="kpanel rv" id="kpanel">
+   <button class="kimg" type="button" id="kimgBtn"><img id="kimg" src="img/kagami-mochi.jpg" alt=""></button>
+   <div class="kbody"><div class="kseason" id="kseason"></div><h3 id="ktitle"></h3><ul id="klist"></ul></div>
+  </div>
+  <p class="knote rv">※元のホームページ・店主家族の記録に掲載の内容をもとにしています。並ぶ時期は年により前後します。</p>
+ </div>
+</section>
+
+<section class="fushime" id="fushime">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">LIFE EVENTS</span><h2>暮らしの節目に</h2><p>日本古来から暮らしの中で大切に受け継いできたものにも、餅・赤飯・生菓子が数多く使われています。</p></div>
+  <div class="flist">
+   <details class="fd rv"><summary><img src="img/sekihan-5go.jpg" alt="" loading="lazy"><div><h3>成人式・卒業・入学</h3><p>赤飯・饅頭でお祝いのおしるしを</p></div><span class="pm"></span></summary>
+    <div class="fbody"><p>慈しみ育てて下さった方々へ、お世話になった方々へ。新しい旅立ちと成長を祝い、赤飯・饅頭を贈りませんか。</p>
+     <table class="ptable sans"><tr><td>赤飯 3合入</td><td class="n">1,800円</td></tr><tr><td>赤飯 5合入</td><td class="n">2,600円</td></tr><tr><td>赤飯 1升</td><td class="n">4,400円</td></tr><tr><td>赤飯 パック入</td><td class="n">400円</td></tr><tr><td>万頭 10個入1箱</td><td class="n">2,100円</td></tr><tr><td>万頭 1個</td><td class="n">190円</td></tr><tr><td>饅頭包（紅白2ヶ入）</td><td class="n">450円から</td></tr></table>
+     <p class="sans" style="font-size:12px;color:var(--ink2)">万頭の大きさはご相談に応じます。</p>
+     <div class="thumbs"><button type="button" data-lb="img/sekihan-5go.jpg" data-cap="赤飯 5合入"><img src="img/sekihan-5go.jpg" alt="赤飯5合入" loading="lazy"></button><button type="button" data-lb="img/sekihan-3go.jpg" data-cap="赤飯 3合入"><img src="img/sekihan-3go.jpg" alt="赤飯3合入" loading="lazy"></button><button type="button" data-lb="img/sekihan-pack.jpg" data-cap="赤飯 パック入"><img src="img/sekihan-pack.jpg" alt="赤飯パック入" loading="lazy"></button><button type="button" data-lb="img/manju-10box.jpg" data-cap="万頭 10個入"><img src="img/manju-10box.jpg" alt="万頭10個入" loading="lazy"></button></div></div></details>
+   <details class="fd rv d1"><summary><img src="img/kouhaku-manju.jpg" alt="" loading="lazy"><div><h3>建前・地鎮祭</h3><p>赤飯・五色生菓子・紅白饅頭</p></div><span class="pm"></span></summary>
+    <div class="fbody"><p>地鎮祭から始まり、建前・完成時と節目の時には赤飯・五色生菓子・紅白饅頭が用いられて来ました。お祝い下さる方々への御礼と、無事の建ちあがりを祈って。</p>
+     <table class="ptable sans"><tr><td>赤飯 3合入</td><td class="n">1,800円</td></tr><tr><td>赤飯 1升</td><td class="n">4,400円より</td></tr><tr><td>五色生菓子 1個</td><td class="n">190円</td></tr><tr><td>紅白饅頭 1個</td><td class="n">190円から</td></tr></table>
+     <p class="sans" style="font-size:12px;color:var(--ink2)">赤飯の代わりに“みたま”をご注文下さる方もいらっしゃいます。</p>
+     <div class="thumbs"><button type="button" data-lb="img/kouhaku-manju.jpg" data-cap="紅白饅頭"><img src="img/kouhaku-manju.jpg" alt="紅白饅頭" loading="lazy"></button><button type="button" data-lb="img/goshiki.jpg" data-cap="五色生菓子"><img src="img/goshiki.jpg" alt="五色生菓子" loading="lazy"></button></div></div></details>
+   <details class="fd rv"><summary><img src="img/yaku-kagami.jpg" alt="" loading="lazy"><div><h3>厄祓い</h3><p>11月中旬〜翌年の節分（2月3日）まで</p></div><span class="pm"></span></summary>
+    <div class="fbody"><p>人生の節目の年に。厄祓いを終えつつがなく過ごせる様、餅を供え神様にお祈りし、縁ある方々にも祈って頂きましょう。</p>
+     <table class="ptable sans"><tr><th colspan="2">厄祓い鏡餅（重箱入り）</th></tr><tr><td>1升重</td><td class="n">4,000円</td></tr><tr><td>1升5合重</td><td class="n">6,000円</td></tr><tr><td>2升重</td><td class="n">8,000円</td></tr><tr><td>1升箱入り</td><td class="n">4,300円</td></tr></table>
+     <table class="ptable sans"><tr><th>厄年（数え年）男子</th><th>女子</th></tr><tr><td>25才 平成15年生まれ</td><td>19才 平成21年生まれ</td></tr><tr><td>42才 昭和61年生まれ</td><td>33才 平成7年生まれ</td></tr><tr><td>61才（還暦）昭和42年生まれ</td><td>37才 平成3年生まれ</td></tr></table>
+     <div class="thumbs"><button type="button" data-lb="img/yaku-kagami.jpg" data-cap="厄祓い鏡餅（1升重箱入り）"><img src="img/yaku-kagami.jpg" alt="厄祓い鏡餅" loading="lazy"></button></div></div></details>
+   <details class="fd rv d1"><summary><img src="img/korokoro-mochi.jpg" alt="" loading="lazy"><div><h3>ころころ餅（出産）</h3><p>出産1ヵ月前の最初の戌の日に</p></div><span class="pm"></span></summary>
+    <div class="fbody"><p>ころころ団子とは、出産1ヵ月前の最初の戌の日に配るお餅のこと。犬は丈夫な子犬をコロコロと産む動物であることから、安産を願い親戚・知人の方々に9・11・13個の奇数で配ります（最近は5・7個の方も）。</p>
+     <table class="ptable sans"><tr><td>ころころ餅（団子）11個入・1箱</td><td class="n">3,000円</td></tr><tr><td>1個</td><td class="n">250円</td></tr></table>
+     <p class="sans" style="font-size:12px;color:var(--ink2)">金沢では初産の時、嫁の里と嫁ぎ先が相互にころころ餅を贈り、それぞれの親戚・知人・ご近所に配ります。</p>
+     <div class="thumbs"><button type="button" data-lb="img/korokoro-mochi.jpg" data-cap="ころころ餅（11個入）"><img src="img/korokoro-mochi.jpg" alt="ころころ餅" loading="lazy"></button></div></div></details>
+   <details class="fd rv"><summary><img src="img/hishi-mochi.jpg" alt="" loading="lazy"><div><h3>桃の節句</h3><p>ひし餅 一重 950円</p></div><span class="pm"></span></summary>
+    <div class="fbody"><p>ひし餅は搗いた餅を菱形の折りに入れて造ります。折りは一升・一升五合・二升とあり、嫁して初めての節句には嫁の実家より婚家先に、女児が生まれてからも同じく贈ります。金沢では新暦3月3日・旧暦4月3日と云われますが、最近は新暦の方が多いです。</p>
+     <table class="ptable sans"><tr><td>ひし餅 一重</td><td class="n">950円</td></tr></table>
+     <div class="thumbs"><button type="button" data-lb="img/hishi-mochi.jpg" data-cap="ひし餅"><img src="img/hishi-mochi.jpg" alt="ひし餅" loading="lazy"></button><button type="button" data-lb="img/hishi-case.jpg" data-cap="店頭に並ぶひし餅"><img src="img/hishi-case.jpg" alt="店頭のひし餅" loading="lazy"></button><button type="button" data-lb="img/hishi-making.jpg" data-cap="ひし餅づくり"><img src="img/hishi-making.jpg" alt="ひし餅づくり" loading="lazy"></button><button type="button" data-lb="img/hishi-frame.jpg" data-cap="菱形の折りで造るひし餅"><img src="img/hishi-frame.jpg" alt="ひし餅の折り" loading="lazy"></button></div></div></details>
+   <details class="fd rv d1"><summary><img src="img/kashiwa-mochi.jpg" alt="" loading="lazy"><div><h3>端午の節句</h3><p>柏餅・まきだんご</p></div><span class="pm"></span></summary>
+    <div class="fbody"><p>今は草だんご（餅に団子を少し混ぜ草を入れ搗いたもの）に小豆餡ときな粉を付けた滴形の「まきだんご」と柏餅を、節句餅として並べています。粽の代わりに作っているのがまきだんごです。</p>
+     <div class="thumbs"><button type="button" data-lb="img/kashiwa-mochi.jpg" data-cap="柏餅"><img src="img/kashiwa-mochi.jpg" alt="柏餅" loading="lazy"></button><button type="button" data-lb="img/kashiwa-mochi2.jpg" data-cap="柏餅"><img src="img/kashiwa-mochi2.jpg" alt="柏餅" loading="lazy"></button><button type="button" data-lb="img/maki-dango.jpg" data-cap="まきだんご（小豆・きな粉）"><img src="img/maki-dango.jpg" alt="まきだんご" loading="lazy"></button></div></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="shogatsu" id="shogatsu">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">NEW YEAR MOCHI</span><h2>正月餅のご注文</h2><p>新しい年を清々しく。12月に入って正月用各種餅のご注文をお受けしています。</p></div>
+  <div class="sgrid">
+   <div class="rv">
+    <table class="stable sans">
+     <thead><tr><th>餅名</th><th>2升</th><th>1升</th></tr></thead>
+     <tbody>
+      <tr><td>押餅<small>2升で角餅40切ぐらい</small></td><td class="n">8,000円</td><td class="n">4,000円</td></tr>
+      <tr><td>小餅<small>2升で丸餅50ヶぐらい</small></td><td class="n">8,000円</td><td class="n">4,000円</td></tr>
+      <tr><td>豆とぼ餅<small>1本は1升で20切ぐらい</small></td><td class="n">8,800円</td><td class="n">4,400円</td></tr>
+      <tr><td>昆布とぼ餅<small>1本は1升で18切ぐらい</small></td><td class="n">8,800円</td><td class="n">4,400円</td></tr>
+      <tr><td>草とぼ餅・ゴマとぼ餅<small>1本は1升で18切ぐらい</small></td><td class="n">8,600円</td><td class="n">4,300円</td></tr>
+      <tr><td>黒砂糖とぼ餅<small>1本は1升で20切ぐらい</small></td><td class="n">9,800円</td><td class="n">4,900円</td></tr>
+      <tr><td>鏡餅<small>小重は400円・中重は800円</small></td><td class="n">8,000円</td><td class="n">4,000円</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="sside rv d1">
+    <div class="box"><b>餅を切るご依頼</b><br>1臼（2升）400円で切ることもいたします。29日までのご注文とさせていただきます。</div>
+    <div class="box">上記以外にもいろいろ出来ますので、ご相談ください。</div>
+    <div class="box"><b>寒餅・かき餅にも</b><br>とぼ餅を搗いて、かき餅用に薄く切って1ヵ月半近く干して下されば、美味しいかき餅になります。</div>
+    <div class="sphotos">
+     <button type="button" data-lb="img/shogatsu-poster.jpg" data-cap="店頭の「正月餅承り中」ポスター（2026年12月）"><img src="img/shogatsu-poster.jpg" alt="正月餅承り中のポスター" loading="lazy"></button>
+     <button type="button" data-lb="img/kagami-mochi.jpg" data-cap="鏡餅"><img src="img/kagami-mochi.jpg" alt="鏡餅" loading="lazy"></button>
+     <button type="button" data-lb="img/kaki-mochi.jpg" data-cap="かき餅を干す"><img src="img/kaki-mochi.jpg" alt="かき餅" loading="lazy"></button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="okami" id="okami">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">OKAMI'S DIARY</span><h2>おかみのぼやき</h2><p>三代目の饅頭屋に嫁いで50年。結ばせて頂いた数々のご縁の中、「これは？」と云う思いがぼやきとなる――2007年から続く、お店の便りです。</p></div>
+  <article class="letter rv">
+   <div class="meta sans">2026年12月8日</div>
+   <h3>正月餅</h3>
+   <p>今日は事納めや針供養など伝統行事や、お釈迦様が悟りを開いた日の成道会と記念の日です。記念日にあやかり、当店では「正月餅承り中」とのポスターを貼りました。</p>
+   <p>帰省中の娘が筆を執り、「書道」が無形文化遺産登録と決定したのにもあやかってのポスター。和菓子店の店先で見た書の文字は上品だったが、生菓子店の文字は餅搗きの力強さがあって良いかとも。</p>
+   <p>毎年の事だが、暮れの餅搗きは家族総出。老兵は消え去るのみでも、餅屋は残さなねぇ～</p>
+   <p class="sig">高鼾の店主の寝顔を見ながら私はぼやく・・・</p>
+  </article>
+  <ul class="recent sans rv">
+   <li><time>11/27</time>厄を払って</li><li><time>11/8</time>七五三詣り</li><li><time>10/28</time>文化祭</li><li><time>9/27</time>シルバーウイークとお彼岸</li><li><time>9/7</time>秋の生菓子</li><li><time>6/27</time>氷室</li><li><time>5/26</time>夏の生菓子</li>
+  </ul>
+ </div>
+</section>
+
+<section id="photos">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">ALBUM</span><h2>店先の写真帖</h2><p>写真をタップすると大きく表示します。</p></div>
+  <div id="ggrid" class="rv">
+   <button type="button" data-lb="img/endo-mochi-row.jpg" data-cap="えんどう餅"><img src="img/endo-mochi-row.jpg" alt="えんどう餅" loading="lazy"></button>
+   <button type="button" data-lb="img/sakura-mochi.jpg" data-cap="さくら餅"><img src="img/sakura-mochi.jpg" alt="さくら餅" loading="lazy"></button>
+   <button type="button" data-lb="img/hishi-stack.jpg" data-cap="ひし餅"><img src="img/hishi-stack.jpg" alt="ひし餅" loading="lazy"></button>
+   <button type="button" data-lb="img/himuro-manju.jpg" data-cap="氷室万頭（7月1日 氷室）"><img src="img/himuro-manju.jpg" alt="氷室万頭" loading="lazy"></button>
+   <button type="button" data-lb="img/ohagi-tray.jpg" data-cap="お彼岸のおはぎ"><img src="img/ohagi-tray.jpg" alt="おはぎ" loading="lazy"></button>
+   <button type="button" data-lb="img/himuro-poster.jpg" data-cap="氷室万頭のポスター"><img src="img/himuro-poster.jpg" alt="氷室万頭のポスター" loading="lazy"></button>
+   <button type="button" data-lb="img/tsukinaoshi.jpg" data-cap="鏡餅などの搗き直し"><img src="img/tsukinaoshi.jpg" alt="搗き直し" loading="lazy"></button>
+   <button type="button" data-lb="img/kusa-mochi-old.jpg" data-cap="草餅"><img src="img/kusa-mochi-old.jpg" alt="草餅" loading="lazy"></button>
+  </div>
+ </div>
+</section>
+
+<section class="access" id="access">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">SHOP INFO</span><h2>お店のご案内</h2></div>
+  <div class="agrid2">
+   <div class="rv">
+    <table class="info">
+     <tr><th>店名</th><td>生菓子の平野屋</td></tr>
+     <tr><th>創業</th><td>明治35年</td></tr>
+     <tr><th>所在地</th><td>石川県金沢市石引1丁目13-31</td></tr>
+     <tr><th>お電話</th><td><a href="tel:0762310874">076-231-0874</a></td></tr>
+     <tr><th>メール</th><td><a href="mailto:taririn@jade.plala.or.jp">taririn@jade.plala.or.jp</a><br><small class="sans" style="color:var(--ink2)">電子メールで頂けると嬉しいです。</small></td></tr>
+     <tr><th>取扱い</th><td>朝生菓子・季節の生菓子（店頭）／生菓子・赤飯・饅頭・各種餅（ご注文）</td></tr>
+     <tr><th>営業時間</th><td>営業時間・定休日はお電話でご確認ください。</td></tr>
+     <tr><th>加盟</th><td>金沢生菓子専門店会／石川県菓子工業組合</td></tr>
+    </table>
+    <div class="alinks"><a class="btn p" href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E5%B8%82%E7%9F%B3%E5%BC%951%E4%B8%81%E7%9B%AE13-31" target="_blank" rel="noopener">地図アプリで開く</a><a class="btn g" href="https://www.instagram.com/kanazawa_hiranoya" target="_blank" rel="noopener">Instagram</a></div>
+   </div>
+   <div class="rv d1">
+    <div class="apic"><img src="img/shop-front.jpg" alt="平野屋の店構え" loading="lazy" data-lb="img/shop-front.jpg" data-cap="平野屋の店構え"></div>
+    <div class="qr"><img src="img/instagram-qr.png" alt="InstagramのQRコード" loading="lazy"><p>Instagram「kanazawa_hiranoya」でも店先の様子をお届けしています。</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <div class="wrap">
+  <div class="sh rv"><span class="en">ORDER</span><h2>ご注文・お問い合わせ</h2><p>赤飯・饅頭・各種餅・正月餅など、ご注文・ご相談をお気軽にどうぞ。</p></div>
+  <form id="rform" novalidate class="rv">
+   <p class="demo sans">※このフォームは見本サイト用のデモです。送信してもお店には届きません（画面上で確認表示のみ）。</p>
+   <div class="frow two">
+    <div class="field"><label for="fname">お名前<span class="rq">必須</span></label><input id="fname" name="name" autocomplete="name" placeholder="例）金沢 花子"><div class="err">お名前を入力してください</div></div>
+    <div class="field"><label for="ftel">お電話番号<span class="rq">必須</span></label><input id="ftel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）076-000-0000"><div class="err">お電話番号を入力してください</div></div>
+   </div>
+   <div class="field"><label for="fmail">メールアドレス</label><input id="fmail" name="mail" type="email" autocomplete="email" placeholder="例）example@mail.jp"><div class="err">メールアドレスの形式をご確認ください</div></div>
+   <div class="frow two">
+    <div class="field"><label for="fitem">ご注文の品<span class="rq">必須</span></label><select id="fitem" name="item"><option value="">お選びください</option><option>朝生菓子</option><option>赤飯</option><option>万頭・紅白饅頭</option><option>五色生菓子</option><option>正月餅</option><option>厄祓い鏡餅</option><option>ころころ餅</option><option>ひし餅</option><option>その他・ご相談</option></select><div class="err">ご注文の品をお選びください</div></div>
+    <div class="field"><label for="fqty">数量・量</label><input id="fqty" name="qty" placeholder="例）5合入を2つ"></div>
+   </div>
+   <div class="frow two">
+    <div class="field"><label for="fdate">お受け取り希望日<span class="rq">必須</span></label><input id="fdate" name="date" type="date"><div class="err">ご希望日を選んでください</div></div>
+    <div class="field"><label for="fuse">ご用途</label><select id="fuse" name="use"><option value="">お選びください</option><option>お祝い</option><option>法事・報恩講</option><option>厄祓い</option><option>節句</option><option>正月</option><option>ご自宅用</option><option>その他</option></select></div>
+   </div>
+   <div class="field"><label>ご連絡方法</label><div class="chk"><label><input type="radio" name="how" value="お電話" checked>お電話</label><label><input type="radio" name="how" value="メール">メール</label></div></div>
+   <div class="field"><label for="fmsg">ご要望・ご質問</label><textarea id="fmsg" name="msg" rows="4" placeholder="お届け先やご相談内容などをご記入ください"></textarea></div>
+   <div class="fsubmit"><button class="btn p" type="submit">内容を確認して送信（デモ）</button></div>
+  </form>
+  <div id="done" role="status">
+   <div class="ok"></div>
+   <h3 style="margin:0;letter-spacing:.12em">ご注文内容を受け付けました（デモ）</h3>
+   <p class="sans" style="font-size:13px;color:var(--ink2)">実際のお店では、内容を確認のうえご連絡を差し上げる流れを想定しています。</p>
+   <ul id="doneList" class="sans"></ul>
+   <button class="btn g" type="button" id="again">フォームに戻る</button>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <b>生菓子の平野屋</b>
+ 金沢の暮らしを彩る生菓子の平野屋<br>石川県金沢市石引1丁目13-31　TEL 076-231-0874
+ <div class="dots"><i></i><i></i><i></i><i></i><i></i></div>
+ <small>※本ページはリニューアル提案用の見本サイトです。</small>
+</footer>
+
+<nav id="bbar" aria-label="お問い合わせ">
+ <a href="tel:0762310874"><i>☎</i>電話する</a>
+ <a href="mailto:taririn@jade.plala.or.jp"><i>✉</i>メール</a>
+ <a class="main" href="#order"><i>✎</i>ご注文</a>
+</nav>
+
+<div id="lb" aria-hidden="true"><button class="cl" type="button" aria-label="閉じる">×</button><button class="pv" type="button" aria-label="前へ">‹</button><img alt=""><p></p><button class="nx" type="button" aria-label="次へ">›</button></div>
+
+<script>
+(function(){
+var intro=document.getElementById('intro'),body=document.body,done=false,timers=[];
+body.classList.add('lock');
+function finish(){if(done)return;done=true;timers.forEach(clearTimeout);intro.classList.add('gone');body.classList.remove('lock');setTimeout(function(){intro.style.display='none'},400);}
+var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm){timers.push(setTimeout(finish,900));}else{
+timers.push(setTimeout(function(){intro.classList.add('out')},2450));
+timers.push(setTimeout(function(){intro.classList.add('swell')},2620));
+timers.push(setTimeout(finish,3250));}
+intro.addEventListener('click',finish);
+intro.addEventListener('touchstart',finish,{passive:true});
+document.addEventListener('keydown',function(e){if(!done&&(e.key==='Escape'||e.key==='Enter'||e.key===' ')){e.preventDefault();finish();}});
+// menu
+var mb=document.getElementById('menuBtn');
+mb.addEventListener('click',function(){body.classList.toggle('nav-open');mb.setAttribute('aria-label',body.classList.contains('nav-open')?'メニューを閉じる':'メニューを開く')});
+document.querySelectorAll('#gnav a').forEach(function(a){a.addEventListener('click',function(){body.classList.remove('nav-open')})});
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+// bottom bar
+var bb=document.getElementById('bbar');
+function onScroll(){var y=window.scrollY;bb.classList.toggle('show',y>420&&(window.innerHeight+y)<document.body.scrollHeight-60)}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+// goshiki
+var G=[['日','太陽をかたどり、円形の餅に紅色粉を付け日の出を表します。'],['月','白い饅頭は月を表します。'],['山','黄色く染めた餅米粒を付け山を象徴する“いがら餅（エガラ餅）”とも云います。'],['海','菱形の餅は海頭の波を表し“ササラ”とも云います。'],['里','蒸し羊羹は村里を表します。〔山を蒸し羊羹（茶色い山）・里をいがら餅（黄色い稲穂）とする説もあります〕']];
+var gp=document.getElementById('gpanel');
+document.querySelectorAll('#gbtns button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#gbtns button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var g=G[+b.dataset.g];gp.innerHTML='<h3>'+g[0]+'</h3><p>'+g[1]+'</p>';gp.classList.remove('flash');void gp.offsetWidth;gp.classList.add('flash');})});
+// koyomi
+var SP='#c46a7a',SU='#5f8a5a',AU='#b8762f',WI='#5d6f93';
+var K=[
+ [1,'冬','寒の入り・成人式',WI,'manju-10box.jpg',['成人式のお祝いに赤飯・万頭（赤飯3合入1,800円〜／万頭10個入1箱2,100円）','寒餅のご注文：とぼ餅を薄く切って1ヵ月半近く干すと美味しいかき餅に','七草・小正月で下した鏡餅などの搗き直し']],
+ [2,'冬','節分・寒餅',WI,'kaki-mochi.jpg',['厄祓いの鏡餅は節分の日（2月3日）まで','寒明けまでの寒餅・かき餅のご注文','月末にはひし餅の支度が始まります']],
+ [3,'春','桃の節句・春の彼岸',SP,'hishi-mochi.jpg',['桃の節句のひし餅 一重950円（紅・白・草の三枚重ね）','店頭にさくら餅','春のお彼岸には店頭におはぎ']],
+ [4,'春','卒業・入学・春祭り',SP,'sakura-mochi.jpg',['卒業・入学祝いの赤飯・紅白饅頭','さくら餅','地域の神社の春祭りに赤飯']],
+ [5,'初夏','端午の節句・春祭り',SU,'kashiwa-mochi.jpg',['端午の節句に柏餅と「まきだんご」（小豆餡・きな粉）','春祭りの赤飯','5月下旬からは夏の生菓子']],
+ [6,'夏','夏の生菓子',SU,'kuzu-mochi.jpg',['くず餅・笹餅など夏の生菓子（店主が採る生笹を使って）','月末には店頭に氷室万頭が並びます']],
+ [7,'夏','氷室・土用',SU,'himuro-manju.jpg',['7月1日は氷室。夏負け防止の縁起を祝う氷室万頭','夏の土用には“ささげ餅”などの土用餅']],
+ [8,'夏','旧盆',SU,'sasa-mochi.jpg',['夏の生菓子（笹餅・くず餅など）','旧盆の赤飯のご注文']],
+ [9,'秋','秋の生菓子・お彼岸',AU,'kusa-mochi.jpg',['小豆餡を炊き始め、草餅がえんどう餅と並びます','秋のお彼岸に店頭におはぎ','量り売りの餡子も']],
+ [10,'秋','秋祭り・報恩講',AU,'ohagi-tray.jpg',['秋祭りの赤飯','報恩講（ほんこさん）の丸餅のご注文が始まります']],
+ [11,'晩秋','七五三・報恩講・厄祓い',AU,'yaku-kagami.jpg',['七五三詣りの赤飯','報恩講の丸餅・お供えの白餅や紅白の餅','11月中旬から厄祓いの鏡餅（1升重4,000円〜）']],
+ [12,'冬','正月餅',WI,'kagami-mochi.jpg',['正月餅のご注文承り中（押餅・小餅・とぼ餅・鏡餅）','1臼（2升）400円で切ることも。29日までのご注文','暮れの餅搗きは家族総出で']]
+];
+var ms=document.getElementById('months'),kp=document.getElementById('kpanel');
+K.forEach(function(k,i){var b=document.createElement('button');b.type='button';b.innerHTML='<small>'+k[1]+'</small>'+k[0]+'月';b.style.setProperty('--season',k[3]);b.addEventListener('click',function(){setK(i,true)});ms.appendChild(b)});
+function setK(i,anim){var k=K[i];ms.querySelectorAll('button').forEach(function(b,j){b.classList.toggle('on',j===i)});kp.style.setProperty('--season',k[3]);
+ document.getElementById('kseason').textContent=k[1]+'　'+k[0]+'月';document.getElementById('ktitle').textContent=k[2];
+ var im=document.getElementById('kimg');im.src='img/'+k[4];im.alt=k[2];var kb=document.getElementById('kimgBtn');kb.setAttribute('data-lb','img/'+k[4]);kb.setAttribute('data-cap',k[0]+'月　'+k[2]);
+ document.getElementById('klist').innerHTML=k[5].map(function(t){return '<li>'+t+'</li>'}).join('');
+ if(anim){kp.classList.remove('swap');void kp.offsetWidth;kp.classList.add('swap');var bt=ms.children[i];ms.scrollTo({left:bt.offsetLeft-ms.clientWidth/2+bt.clientWidth/2,behavior:'smooth'})}}
+var cm=new Date().getMonth();setK(cm,false);setTimeout(function(){var bt=ms.children[cm];ms.scrollLeft=bt.offsetLeft-ms.clientWidth/2+bt.clientWidth/2},50);
+// lightbox
+var lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p'),items=[],idx=0;
+function collect(){items=Array.prototype.slice.call(document.querySelectorAll('[data-lb]')).filter(function(el){return el.offsetParent!==null||el.closest('.mochi-frame')});}
+function show(i){idx=(i+items.length)%items.length;var el=items[idx];li.src=el.getAttribute('data-lb');lp.textContent=el.getAttribute('data-cap')||'';}
+document.addEventListener('click',function(e){var t=e.target.closest('[data-lb]');if(!t||t.closest('#intro'))return;e.preventDefault();collect();show(items.indexOf(t));lb.classList.add('show');lb.setAttribute('aria-hidden','false');});
+function closeLb(){lb.classList.remove('show');lb.setAttribute('aria-hidden','true')}
+lb.querySelector('.cl').addEventListener('click',closeLb);lb.querySelector('.nx').addEventListener('click',function(e){e.stopPropagation();show(idx+1)});lb.querySelector('.pv').addEventListener('click',function(e){e.stopPropagation();show(idx-1)});
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(idx+(dx<0?1:-1));sx=null});
+// form
+var f=document.getElementById('rform'),dn=document.getElementById('done'),fd=document.getElementById('fdate');
+var t=new Date();t.setDate(t.getDate()+1);fd.min=t.toISOString().slice(0,10);
+function chk(id,ok){var el=document.getElementById(id).closest('.field');el.classList.toggle('bad',!ok);return ok}
+f.addEventListener('submit',function(e){e.preventDefault();
+ var v=function(id){return document.getElementById(id).value.trim()};
+ var ok=[chk('fname',!!v('fname')),chk('ftel',/^[0-9\-\s（）()]{9,}$/.test(v('ftel'))),chk('fmail',!v('fmail')||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('fmail'))),chk('fitem',!!v('fitem')),chk('fdate',!!v('fdate'))].every(Boolean);
+ if(!ok){var b=f.querySelector('.field.bad input,.field.bad select');if(b)b.focus();return}
+ var how=f.querySelector('input[name=how]:checked').value;
+ var rows=[['お名前',v('fname')],['お電話',v('ftel')],['メール',v('fmail')||'—'],['ご注文の品',v('fitem')],['数量・量',v('fqty')||'—'],['お受け取り希望日',v('fdate')],['ご用途',v('fuse')||'—'],['ご連絡方法',how],['ご要望',v('fmsg')||'—']];
+ var ul=document.getElementById('doneList');ul.innerHTML='';rows.forEach(function(r){var l=document.createElement('li');l.textContent=r[0]+'：'+r[1];ul.appendChild(l)});
+ f.style.display='none';dn.classList.add('show');dn.scrollIntoView({behavior:'smooth',block:'center'});});
+document.getElementById('again').addEventListener('click',function(){dn.classList.remove('show');f.reset();f.style.display='';f.scrollIntoView({behavior:'smooth'})});
+f.querySelectorAll('input,select').forEach(function(el){el.addEventListener('input',function(){var fl=el.closest('.field');if(fl)fl.classList.remove('bad')})});
+})();
+</script>
+</body>
+</html>
