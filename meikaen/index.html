@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>お花屋さん 明花園｜徳島市秋田町のお花屋さん（リニューアル見本）</title>
+<meta name="description" content="徳島市秋田町のお花屋さん明花園。御祝スタンド・胡蝶蘭・花束・フラワーケーキ・生花アレンジ・御供花など、御祝からお供えまで作成・お届けします。">
+<meta name="theme-color" content="#f8dbe8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2730%27 fill=%27%23f3a2c3%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2710%27 fill=%27%23f7d36b%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fffaf3; --paper:#ffffff; --pink:#f8dbe8; --pink2:#f3b6cf; --rose:#e0679a; --rose-d:#c24c80;
+  --leaf:#eaf7d6; --leaf2:#cfeaa9; --green:#2f8f3a; --green-d:#1f6b2a; --ink:#3b3a36; --mute:#6f6b63;
+  --line:#efe3d6; --shadow:0 10px 30px rgba(120,80,60,.10); --r:22px;
+  --font:"Zen Maru Gothic","Hiragino Maru Gothic ProN","ヒラギノ丸ゴ ProN","BIZ UDPGothic","Meiryo",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--cream);line-height:1.8;font-size:16px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font-family:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+body.lock{overflow:hidden}
+
+/* ===== Opening ===== */
+#intro{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer;
+  background:radial-gradient(circle at 50% 45%,#fff 0,#fff6f0 45%,#fbe3ee 100%);transition:opacity .5s ease}
+#intro.leave{opacity:0}
+#intro.gone{display:none}
+#intro .cur{position:absolute;top:0;bottom:0;width:50.5%;z-index:2;
+  background-color:#f6cfe0;
+  background-image:
+    radial-gradient(circle at 20px 20px,rgba(255,255,255,.75) 0 5px,transparent 6px),
+    radial-gradient(circle at 20px 6px,rgba(255,255,255,.55) 0 4px,transparent 5px),
+    radial-gradient(circle at 34px 20px,rgba(255,255,255,.55) 0 4px,transparent 5px),
+    radial-gradient(circle at 20px 34px,rgba(255,255,255,.55) 0 4px,transparent 5px),
+    radial-gradient(circle at 6px 20px,rgba(255,255,255,.55) 0 4px,transparent 5px),
+    radial-gradient(ellipse at 50px 52px,rgba(87,170,80,.45) 0 6px,transparent 7px);
+  background-size:64px 64px;
+  transition:transform .95s cubic-bezier(.3,0,.2,1)}
+#intro .cur-l{left:0;box-shadow:inset -18px 0 30px -18px rgba(150,60,100,.35)}
+#intro .cur-r{right:0;box-shadow:inset 18px 0 30px -18px rgba(150,60,100,.35)}
+#intro .cur::after{content:"";position:absolute;top:0;bottom:0;width:6px;background:linear-gradient(180deg,#b9e29a,#6fbf62)}
+#intro .cur-l::after{right:0}
+#intro .cur-r::after{left:0}
+#intro.open .cur-l{transform:translateX(-102%)}
+#intro.open .cur-r{transform:translateX(102%)}
+#intro .petals{position:absolute;inset:0;z-index:3;pointer-events:none}
+.petal{position:absolute;left:50%;top:50%;width:16px;height:21px;border-radius:70% 0 70% 0;opacity:0;
+  background:linear-gradient(135deg,#ffd1e2,#f190b7);will-change:transform,opacity}
+.petal.g{background:linear-gradient(135deg,#d7f0b8,#7cc36a);border-radius:0 80% 0 80%}
+#intro.burst .petal{animation:fly 1.5s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes fly{0%{opacity:0;transform:translate(-50%,-50%) rotate(0) scale(.4)}
+  15%{opacity:1}
+  100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--r)) scale(1.1)}}
+#intro .core{position:relative;z-index:4;width:min(340px,100vw - 56px);padding:30px 22px 26px;border-radius:28px;text-align:center;
+  background:rgba(255,252,248,.96);box-shadow:0 18px 50px rgba(160,70,110,.22);
+  opacity:0;transform:scale(.86);animation:coreIn .75s .12s cubic-bezier(.2,.8,.2,1) forwards}
+#intro .core-in{border:1.5px dashed #9ccf86;border-radius:20px;padding:22px 12px 20px}
+@keyframes coreIn{to{opacity:1;transform:scale(1)}}
+#intro.leave .core{transition:opacity .45s,transform .45s;opacity:0!important;transform:scale(1.06)!important;animation:none}
+#intro .bloom{width:64px;height:64px;margin:0 auto 12px;display:block}
+#intro .bloom .pt{transform-box:view-box;transform-origin:32px 32px;transform:scale(0) rotate(-40deg);animation:bloom .7s cubic-bezier(.3,1.5,.5,1) forwards}
+@keyframes bloom{to{transform:scale(1) rotate(0)}}
+#intro .i-sub{margin:0 0 6px;font-family:"Courier New",Courier,monospace;font-size:12px;letter-spacing:.12em;color:#8d7a6e;line-height:1.4}
+#intro .i-title{margin:0;font-weight:900;color:var(--green);line-height:1.25;font-size:clamp(26px,8vw,34px);letter-spacing:.06em}
+#intro .i-title span{display:block;font-size:1.45em;letter-spacing:.14em;color:var(--green-d)}
+#intro .i-line{display:block;width:72px;height:2px;margin:14px auto 12px;border-radius:2px;background:linear-gradient(90deg,var(--pink2),var(--rose))}
+#intro .i-place{margin:0;font-size:13px;color:var(--mute);line-height:1.5}
+#intro .skip{position:absolute;z-index:5;right:max(16px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));
+  border:0;background:rgba(255,255,255,.92);color:var(--rose-d);font-weight:700;font-size:13px;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.12);cursor:pointer}
+#intro .tap{position:absolute;z-index:5;left:max(16px,env(safe-area-inset-left));bottom:max(26px,env(safe-area-inset-bottom));font-size:11px;color:#8d6b7a;letter-spacing:.06em}
+@media (prefers-reduced-motion:reduce){#intro .cur,#intro .petal{transition:none;animation:none!important}}
+
+/* ===== Header ===== */
+.hd{position:sticky;top:0;z-index:50;background:rgba(255,250,243,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1.1}
+.logo small{font-family:"Courier New",monospace;font-size:10px;color:#8d7a6e;letter-spacing:.1em}
+.logo b{font-size:21px;color:var(--green);font-weight:900;letter-spacing:.06em}
+.logo b em{font-style:normal;color:var(--green-d);font-size:1.12em}
+.gnav{display:flex;gap:4px;align-items:center}
+.gnav a{text-decoration:none;font-size:14px;font-weight:700;padding:8px 12px;border-radius:999px;color:var(--ink);transition:background .2s}
+.gnav a:hover{background:var(--pink)}
+.gnav a.cta{background:var(--rose);color:#fff}
+.gnav a.cta:hover{background:var(--rose-d)}
+.burger{display:none;width:44px;height:44px;border:0;border-radius:14px;background:var(--pink);cursor:pointer;position:relative}
+.burger i{position:absolute;left:12px;right:12px;height:2px;background:var(--rose-d);border-radius:2px;transition:.25s}
+.burger i:nth-child(1){top:15px}.burger i:nth-child(2){top:21px}.burger i:nth-child(3){top:27px}
+.burger[aria-expanded="true"] i:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){top:21px;transform:rotate(-45deg)}
+@media (max-width:900px){
+  .burger{display:block}
+  .gnav{position:fixed;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:12px 20px 22px;background:var(--cream);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(0,0,0,.08);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.25s}
+  .gnav.on{transform:none;opacity:1;visibility:visible}
+  .gnav a{padding:12px 14px;font-size:15px}
+  .gnav a.cta{text-align:center;margin-top:6px}
+}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;padding:42px 0 54px;background:
+  radial-gradient(900px 420px at 85% 0%,#fde3ee 0,transparent 60%),
+  radial-gradient(700px 380px at 0% 100%,#eaf7d6 0,transparent 60%),var(--cream)}
+.hero .bgpetals{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero .bgpetals span{position:absolute;top:-30px;width:12px;height:15px;border-radius:70% 0 70% 0;background:linear-gradient(135deg,#ffd6e5,#f3a2c3);opacity:.7;animation:fall linear infinite}
+@keyframes fall{0%{transform:translateY(-20px) rotate(0) translateX(0)}50%{transform:translateY(300px) rotate(160deg) translateX(30px)}100%{transform:translateY(640px) rotate(320deg) translateX(-10px);opacity:0}}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero .tag{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:13px;color:var(--green-d);font-weight:700}
+.hero h1{font-size:clamp(28px,4.2vw,44px);line-height:1.45;margin:16px 0 14px;font-weight:900;letter-spacing:.02em}
+.hero h1 .hl{background:linear-gradient(transparent 62%,#fbd3e3 62%);padding:0 2px}
+.hero p.lead{margin:0 0 22px;color:var(--mute);font-size:15px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;border-radius:999px;padding:13px 24px;border:0;cursor:pointer;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--rose);color:#fff;box-shadow:0 8px 18px rgba(224,103,154,.32)}
+.btn.p:hover{background:var(--rose-d)}
+.btn.g{background:#fff;color:var(--green-d);border:2px solid var(--leaf2)}
+.collage{position:relative;height:440px}
+.collage figure{position:absolute;margin:0;border-radius:24px;overflow:hidden;background:#fff;padding:6px;box-shadow:var(--shadow);animation:float 6s ease-in-out infinite}
+.collage figure img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.collage .c1{left:4%;top:0;width:52%;height:58%;animation-delay:-1s}
+.collage .c2{right:0;top:6%;width:42%;height:44%;animation-delay:-3s}
+.collage .c3{left:0;bottom:0;width:38%;height:38%;animation-delay:-2s}
+.collage .c4{left:40%;bottom:2%;width:34%;height:40%;animation-delay:-4s}
+.collage .c5{right:2%;bottom:6%;width:22%;height:30%;animation-delay:-5s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(var(--rt,0deg))}50%{transform:translateY(-10px) rotate(var(--rt,0deg))}}
+.infobar{position:relative;z-index:2;margin-top:-26px}
+.infobar .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.info{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.info .ic{flex:none;width:40px;height:40px;border-radius:14px;display:grid;place-items:center;background:var(--pink);font-size:20px}
+.info:nth-child(2) .ic{background:var(--leaf)}
+.info b{display:block;font-size:14px;color:var(--green-d)}
+.info span{font-size:13.5px;color:var(--mute);line-height:1.6;display:block}
+.info a{font-weight:700;color:var(--rose-d);text-decoration:none;font-size:17px}
+@media (max-width:900px){
+  .hero{padding:26px 0 48px}
+  .hero .wrap{grid-template-columns:1fr;gap:26px}
+  .collage{height:min(92vw,400px)}
+  .infobar .wrap{grid-template-columns:1fr}
+}
+
+/* ===== Sections ===== */
+section.sec{padding:76px 0}
+.sec-h{text-align:center;margin-bottom:34px}
+.sec-h .en{display:block;font-family:"Courier New",monospace;font-size:12px;letter-spacing:.2em;color:var(--rose);margin-bottom:4px}
+.sec-h h2{margin:0;font-size:clamp(24px,3.2vw,32px);font-weight:900;letter-spacing:.04em}
+.sec-h h2::before,.sec-h h2::after{content:"✿";color:var(--pink2);font-size:.6em;vertical-align:middle;margin:0 .5em}
+.sec-h p{margin:10px auto 0;color:var(--mute);font-size:14.5px;max-width:640px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.alt{background:linear-gradient(180deg,#fff 0,#fff7fa 100%)}
+.greenbg{background:linear-gradient(180deg,#f6fbec,#fffaf3)}
+
+/* purpose */
+.purpose{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pcard{display:flex;gap:14px;align-items:center;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:var(--r);padding:12px;cursor:pointer;transition:transform .25s,box-shadow .25s,border-color .25s;color:var(--ink)}
+.pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--pink2)}
+.pcard img{width:76px;height:76px;object-fit:cover;border-radius:16px;flex:none}
+.pcard b{display:block;font-size:15.5px}
+.pcard small{display:block;color:var(--mute);font-size:12.5px;line-height:1.55}
+@media (max-width:900px){.purpose{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.purpose{grid-template-columns:1fr 1fr;gap:10px}.pcard{flex-direction:column;align-items:stretch;gap:8px;padding:8px}.pcard img{width:100%;height:auto;aspect-ratio:4/3}.pcard b{font-size:14px;line-height:1.45}.pcard small{font-size:11.5px}.pcard span{padding:0 4px 4px}}
+
+/* tabs */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.tab{flex:none;scroll-snap-align:start;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink);transition:.2s;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--rose);border-color:var(--rose);color:#fff;box-shadow:0 6px 14px rgba(224,103,154,.28)}
+.panel{background:#fff;border-radius:28px;box-shadow:var(--shadow);padding:28px;margin-top:8px;animation:pin .5s ease}
+@keyframes pin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.panel-top{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+.panel h3{margin:0 0 6px;font-size:23px;color:var(--green-d)}
+.panel .use{display:inline-block;font-size:12.5px;background:var(--leaf);color:var(--green-d);border-radius:999px;padding:2px 12px;margin-bottom:10px}
+.panel p{margin:0 0 10px;font-size:14.5px}
+.notes{margin:10px 0 0;padding:0;list-style:none}
+.notes li{position:relative;padding-left:1.2em;font-size:13px;color:var(--mute);line-height:1.65;margin:3px 0}
+.notes li::before{content:"＊";position:absolute;left:0;color:var(--rose)}
+table.price{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
+table.price caption{text-align:left;font-weight:700;font-size:13px;color:var(--mute);padding:0 0 6px}
+table.price th,table.price td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.price tr:last-child th,table.price tr:last-child td{border-bottom:0}
+table.price th{font-weight:500;background:#fffaf6;width:56%}
+table.price td{font-weight:700;color:var(--rose-d);white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.gal button{padding:0;border:0;background:#f6f1ec;border-radius:16px;overflow:hidden;aspect-ratio:1/1;cursor:zoom-in;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal button:hover img{transform:scale(1.06)}
+.gal button.new{animation:pin .5s ease}
+.more{display:flex;justify-content:center;margin-top:18px}
+@media (max-width:900px){.panel{padding:20px 16px}.panel-top{grid-template-columns:1fr;gap:18px}.gal{grid-template-columns:repeat(3,1fr);gap:8px}}
+@media (max-width:420px){.gal{grid-template-columns:repeat(2,1fr)}table.price td{white-space:normal}}
+
+/* venues marquee */
+.marquee{overflow:hidden;border-radius:999px;background:#fff;border:1.5px solid var(--line);padding:10px 0;margin-top:24px}
+.marquee .tr{display:flex;gap:10px;width:max-content;animation:mq 38s linear infinite}
+.marquee span{flex:none;font-size:13px;background:var(--leaf);color:var(--green-d);border-radius:999px;padding:4px 14px;font-weight:700}
+.marquee span:nth-child(3n+2){background:var(--pink);color:var(--rose-d)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.about .ph{position:relative}
+.about .ph img{border-radius:26px;width:100%;box-shadow:var(--shadow);background:#fff;padding:8px}
+.about .ph .badge{position:absolute;right:-6px;bottom:-14px;background:var(--rose);color:#fff;border-radius:50%;width:104px;height:104px;display:grid;place-items:center;text-align:center;font-weight:900;font-size:13px;line-height:1.35;box-shadow:0 10px 20px rgba(224,103,154,.35);animation:float 5s ease-in-out infinite}
+.about h3{font-size:22px;margin:0 0 10px;color:var(--green-d)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.fact{background:#fff;border-radius:18px;padding:12px;text-align:center;border:1.5px solid var(--line)}
+.fact b{display:block;color:var(--rose-d);font-size:18px}
+.fact small{font-size:12px;color:var(--mute)}
+.eco{background:var(--leaf);border-radius:18px;padding:14px 16px;font-size:13.5px;color:#35602e}
+.banner-old{margin-top:16px;border-radius:14px;overflow:hidden;border:1.5px solid var(--line)}
+.banner-old figcaption{font-size:11.5px;color:var(--mute);padding:6px 10px;background:#fff}
+@media (max-width:900px){.about{grid-template-columns:1fr}.about .ph .badge{right:8px}}
+
+/* flow */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.step{background:#fff;border-radius:var(--r);padding:20px 16px;box-shadow:var(--shadow);position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-12px;left:16px;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-weight:900;display:grid;place-items:center;font-size:14px}
+.step b{display:block;margin:6px 0 4px;color:var(--green-d)}
+.step p{margin:0;font-size:13.5px;color:var(--mute)}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px}
+.card{background:#fff;border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:18px;color:var(--green-d)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.chips span{font-size:12.5px;background:var(--pink);color:var(--rose-d);border-radius:999px;padding:3px 12px;font-weight:700}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}.cols2{grid-template-columns:1fr}}
+
+/* access */
+.access{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.shopcard{display:flex;gap:16px;align-items:flex-start}
+.shopcard img{width:120px;height:90px;object-fit:cover;border-radius:14px;flex:none}
+dl.dl{margin:0;display:grid;grid-template-columns:7em 1fr;gap:8px 12px;font-size:14px}
+dl.dl dt{color:var(--green-d);font-weight:700}
+dl.dl dd{margin:0}
+@media (max-width:900px){.access{grid-template-columns:1fr}}
+@media (max-width:420px){dl.dl{grid-template-columns:1fr;gap:2px}dl.dl dd{margin-bottom:8px}.shopcard{flex-direction:column}}
+
+/* form */
+.formwrap{max-width:760px;margin:0 auto;background:#fff;border-radius:28px;box-shadow:var(--shadow);padding:30px}
+.demo-note{background:#fff4d9;border-radius:14px;padding:10px 14px;font-size:13px;color:#7a5a12;margin-bottom:18px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.f.full{grid-column:1/-1}
+.f label{font-size:13.5px;font-weight:700}
+.f label .req{color:#fff;background:var(--rose);font-size:10.5px;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.f input,.f select,.f textarea{font-family:inherit;font-size:16px;color:var(--ink);background:#fffdfb;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--pink2);box-shadow:0 0 0 4px rgba(243,182,207,.35)}
+.f input[type="date"]{-webkit-appearance:none;appearance:none;width:100%;max-width:100%;min-width:0;box-sizing:border-box;display:block;min-height:50px;line-height:1.3;text-align:left}
+.f input[type="date"]::-webkit-date-and-time-value{text-align:left}
+.f input[type="date"]::-webkit-calendar-picker-indicator{opacity:.6}
+.f textarea{min-height:120px;resize:vertical}
+.f .err{display:none;color:#c0392b;font-size:12px}
+.f.bad .err{display:block}
+.f.bad input,.f.bad select{border-color:#e88}
+.form-actions{text-align:center;margin-top:20px}
+.done{display:none;text-align:center;padding:10px 0}
+.done.on{display:block;animation:pin .5s ease}
+.done .big{font-size:46px;line-height:1}
+.done h3{margin:8px 0;color:var(--green-d)}
+.done dl{display:grid;grid-template-columns:8em 1fr;gap:6px 10px;text-align:left;font-size:14px;background:#fffaf6;border-radius:16px;padding:14px 16px;max-width:520px;margin:14px auto}
+.done dt{color:var(--mute)}
+.done dd{margin:0;word-break:break-word}
+@media (max-width:640px){.formwrap{padding:22px 16px}.fg{grid-template-columns:1fr}.done dl{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:#3f5a36;color:#eef6e6;padding:40px 0 110px;margin-top:40px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font-size:13.5px}
+footer b{font-size:18px}
+footer small{opacity:.75}
+
+/* mobile cta */
+.mcta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,250,243,.95);border-top:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.mcta a{flex:1;text-align:center;text-decoration:none;font-weight:700;border-radius:999px;padding:11px 8px;font-size:14px}
+.mcta .t{background:#fff;border:2px solid var(--leaf2);color:var(--green-d)}
+.mcta .c{background:var(--rose);color:#fff}
+@media (max-width:900px){.mcta{display:flex}}
+@media (min-width:901px){footer{padding-bottom:40px}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:900;background:rgba(40,28,32,.82);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex;animation:fade .25s}
+@keyframes fade{from{opacity:0}}
+.lb figure{margin:0;max-width:min(900px,100%);width:100%;text-align:center}
+.lb img{max-height:72vh;width:auto;max-width:100%;margin:0 auto;border-radius:16px;background:#fff;padding:6px;animation:zin .3s ease}
+@keyframes zin{from{transform:scale(.94);opacity:.4}}
+.lb figcaption{color:#fff;margin-top:12px;font-size:14px}
+.lb figcaption small{display:block;opacity:.75;font-size:12px}
+.lb .x,.lb .nv{position:absolute;border:0;background:rgba(255,255,255,.92);color:var(--rose-d);width:46px;height:46px;border-radius:50%;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb .x{top:max(14px,env(safe-area-inset-top));right:14px}
+.lb .pv{left:10px;top:50%;transform:translateY(-50%)}
+.lb .nx{right:10px;top:50%;transform:translateY(-50%)}
+@media (max-width:640px){.lb .nv{top:auto;bottom:max(18px,env(safe-area-inset-bottom));transform:none}}
+</style>
+<meta property="og:title" content="お花屋さん 明花園" />
+<meta property="og:description" content="徳島市秋田町にある生花店。御祝スタンドや胡蝶蘭、花束、アレンジメントなど、御祝からお供えまで幅広く対応し、地域への配達も行っています。" />
+<meta property="og:url" content="https://rustic-denim-77ne.here.now/index.html" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+
+<div id="intro" aria-label="オープニング（タップでスキップ）">
+  <div class="cur cur-l"></div><div class="cur cur-r"></div>
+  <div class="petals" id="petals"></div>
+  <div class="core"><div class="core-in">
+    <svg class="bloom" viewBox="0 0 64 64" aria-hidden="true">
+      <g fill="#f3a2c3"><g transform="rotate(0 32 32)"><ellipse class="pt" cx="32" cy="15" rx="9" ry="13" style="animation-delay:0.25s"/></g><g transform="rotate(72 32 32)"><ellipse class="pt" cx="32" cy="15" rx="9" ry="13" style="animation-delay:0.33s"/></g><g transform="rotate(144 32 32)"><ellipse class="pt" cx="32" cy="15" rx="9" ry="13" style="animation-delay:0.41s"/></g><g transform="rotate(216 32 32)"><ellipse class="pt" cx="32" cy="15" rx="9" ry="13" style="animation-delay:0.49s"/></g><g transform="rotate(288 32 32)"><ellipse class="pt" cx="32" cy="15" rx="9" ry="13" style="animation-delay:0.57s"/></g></g>
+      <circle class="pt" cx="32" cy="32" r="7" fill="#f7d36b" style="animation-delay:.65s"/>
+    </svg>
+    <p class="i-sub">-ohanayasan meikaen-</p>
+    <p class="i-title">お花屋さん<span>明花園</span></p>
+    <span class="i-line" aria-hidden="true"></span>
+    <p class="i-place">徳島市秋田町 ・ 1982年開業</p>
+  </div></div>
+  <span class="tap" aria-hidden="true">画面タップでもスキップ</span>
+  <button class="skip" type="button" id="skip">スキップ ›</button>
+</div>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="お花屋さん 明花園 トップへ"><small>-ohanayasan meikaen-</small><b>お花屋さん <em>明花園</em></b></a>
+    <button class="burger" id="burger" aria-label="メニュー" aria-expanded="false" aria-controls="gnav"><i></i><i></i><i></i></button>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <a href="#purpose">目的から選ぶ</a>
+      <a href="#items">お花の種類</a>
+      <a href="#flow">ご注文・お支払い</a>
+      <a href="#delivery">配達・送料</a>
+      <a href="#about">お店のこと</a>
+      <a href="#access">アクセス</a>
+      <a href="#contact" class="cta">ご予約・お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="bgpetals" id="bgpetals" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="rv">
+      <span class="tag">✿ 徳島市秋田町の生花店</span>
+      <h1>御祝からお供えまで、<br><span class="hl">作成お届けする</span><br>お花屋さんです。</h1>
+      <p class="lead">生花（花束・アレンジ花）・鉢植（胡蝶蘭・観葉植物）・御祝スタンド（生花バルーンスタンド）を販売しています。ページに無い品種・大きさなどもお気軽にお問い合わせください。</p>
+      <div class="btns">
+        <a class="btn p" href="#contact">ご予約・お問い合わせ</a>
+        <a class="btn g" href="tel:0886538780">☎ 088-653-8780</a>
+      </div>
+    </div>
+    <div class="collage rv" aria-hidden="true">
+      <figure class="c1" style="--rt:-2deg"><img src="img/cake-001.jpg" alt=""></figure>
+      <figure class="c2" style="--rt:3deg"><img src="img/ran-001.jpg" alt=""></figure>
+      <figure class="c3" style="--rt:2deg"><img src="img/bridal-001.jpg" alt=""></figure>
+      <figure class="c4" style="--rt:-3deg"><img src="img/arrange-001.jpg" alt=""></figure>
+      <figure class="c5" style="--rt:4deg"><img src="img/stand-001.jpg" alt=""></figure>
+    </div>
+  </div>
+</section>
+
+<div class="infobar">
+  <div class="wrap">
+    <div class="info rv"><div class="ic">🕙</div><div><b>営業時間</b><span>平日 10:00〜21:00 ／ 祭日 10:00〜19:00<br>日曜日は休みの場合があります（お問い合わせください）</span></div></div>
+    <div class="info rv"><div class="ic">🚚</div><div><b>お届け</b><span>徳島市全域ほか近隣地域へ配達。<br>平日 秋田町周辺なら24時までお届け可能</span></div></div>
+    <div class="info rv"><div class="ic">📞</div><div><b>お電話・FAX</b><a href="tel:0886538780">088-653-8780</a><span>ネットでのご注文は24時間受付</span></div></div>
+  </div>
+</div>
+
+<section class="sec" id="purpose">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="en">FIND BY OCCASION</span><h2>目的から選ぶ</h2><p>贈るシーンをタップすると、ぴったりのお花の種類と価格の目安が表示されます。</p></div>
+    <div class="purpose" id="purposeList"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="items">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="en">FLOWERS &amp; GIFTS</span><h2>お花の種類と価格の目安</h2><p>写真はこれまでに当店でお作りした作例です。季節・花の入荷状況により、全く同じものはできません。</p></div>
+    <div class="tabs" role="tablist" id="tabs" aria-label="お花の種類"></div>
+    <div id="panel"></div>
+    <div class="marquee rv" aria-label="これまでのお届け先の一例"><div class="tr" id="venues"></div></div>
+  </div>
+</section>
+
+<section class="sec greenbg" id="about">
+  <div class="wrap about">
+    <div class="ph rv">
+      <img src="img/shop-owner.jpg" alt="店頭で赤いバラの花束を作る店主">
+      <div class="badge">1982年<br>9月<br>開業</div>
+    </div>
+    <div class="rv">
+      <div class="sec-h" style="text-align:left;margin-bottom:14px"><span class="en">CONCEPT</span><h2 style="font-size:26px">丁寧な商品作りと販売を<br>心がけております</h2></div>
+      <p>お花屋さん明花園は、徳島市秋田町に実店舗があるお花屋さんです。1982年9月にフラワーショップ明花園として開業し、現在は「お花屋さん明花園」として営業しています。</p>
+      <div class="facts">
+        <div class="fact"><b>1982</b><small>開業年</small></div>
+        <div class="fact"><b>一級</b><small>フラワー装飾</small></div>
+        <div class="fact"><b>一級</b><small>造園管理</small></div>
+      </div>
+      <div class="eco">🌱 持続可能な生き方に世界は変わってきております。バルーン・プラスチック製品は出来る範囲で徐々に減らす方向にしており、バルーンは出来るだけ天然ゴム製の風船を使用しています。</div>
+      <figure class="banner-old"><img src="img/shop-banner.jpg" alt="お花屋さん明花園 これまでのホームページの看板バナー"><figcaption>これまでのホームページで親しまれてきた看板バナー</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="flow">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="en">HOW TO ORDER</span><h2>ご注文・お支払い</h2><p>メール・お電話でご注文いただけます。ネットでのご注文は24時間受け付けております。</p></div>
+    <div class="steps">
+      <div class="step rv"><b>ご相談・ご注文</b><p>商品・ご予算・用途・お届け日時・お支払い方法をお知らせください。</p></div>
+      <div class="step rv"><b>お支払い</b><p>銀行振込・電子決済・代金引換。クレジットはYahooショッピング店でのお支払いとなります。</p></div>
+      <div class="step rv"><b>お作り</b><p>ご注文を受けてから仕入れ・制作します。本数の多い花束などはお早めにご予約ください。</p></div>
+      <div class="step rv"><b>お届け・発送</b><p>ご注文確認（前払いはご入金確認）の翌日発送を心がけております。</p></div>
+    </div>
+    <div class="cols2">
+      <div class="card rv">
+        <h3>お支払い方法</h3>
+        <div class="chips"><span>銀行振込</span><span>代金引換</span><span>PayPay</span><span>au PAY</span><span>楽天Pay</span><span>d払い</span></div>
+        <ul class="notes">
+          <li>電子決済の場合は、支払い時間と金額をお知らせください。支払い店が「明花園」であることを確認してからお支払いください。</li>
+          <li>当店サイトではクレジット決済を行っておりません。クレジットの場合はYahooショッピング店でお支払いください。</li>
+          <li>振込手数料はお客様負担でお願いいたします。ご入金は基本5日以内にお願いいたします。</li>
+          <li>商品はご入金確認後に配達・発送となります（代引きは除く）。</li>
+        </ul>
+      </div>
+      <div class="card rv">
+        <h3>発送について</h3>
+        <ul class="notes">
+          <li>配送はゆうパック、大きなサイズは佐川便でお届けいたします。</li>
+          <li>時間指定：午前中／13:00-15:00／15:00-17:00／17:00-19:00／19:00-21:00</li>
+          <li>万が一ご出荷が遅れる場合はメールでご連絡いたします。</li>
+        </ul>
+        <table class="price" style="margin-top:12px"><caption>代引手数料（税込）</caption>
+          <tr><th>商品価格合計 〜10,000円</th><td>330円</td></tr>
+          <tr><th>10,001〜30,000円</th><td>440円</td></tr>
+          <tr><th>30,001〜100,000円</th><td>660円</td></tr>
+        </table>
+        <ul class="notes"><li>宅配Boxの縦・横・高さの合計が170cm以上は代引きができません。</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="delivery">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="en">DELIVERY AREA</span><h2>配達区域と送料</h2></div>
+    <div class="cols2" style="margin-top:0">
+      <div class="card rv">
+        <h3>🌷 生花・アレンジなどの配達</h3>
+        <p style="font-size:14px;margin:0 0 10px">徳島市全域・小松島市北部・板野郡東部・鳴門市南部・石井町・鴨島町</p>
+        <table class="price"><caption>配達料（商品価格3,000円以上から配達をお受けいたします）</caption>
+          <tr><th>当店より5km以内</th><td>200円</td></tr>
+          <tr><th>5〜10km</th><td>300円</td></tr>
+          <tr><th>10〜15km</th><td>500円</td></tr>
+        </table>
+        <ul class="notes"><li>15km以上は宅配発送となる場合がございます。</li><li>配達可能地域外と県外への場合、宅配便の発送もご対応可能です。不明な場合はお問い合わせください。</li></ul>
+      </div>
+      <div class="card rv">
+        <h3>💐 御祝スタンドのお届け料</h3>
+        <table class="price">
+          <tr><th>徳島市全域</th><td>無料</td></tr>
+          <tr><th>石井町・小松島市中北部・板野郡北島町、松茂町、藍住町</th><td>500円</td></tr>
+          <tr><th>鳴門市中南部・小松島市南部・鴨島町・板野郡板野町</th><td>1,000円</td></tr>
+          <tr><th>その他（阿南市・川島町・鳴門市北部・板野郡など）</th><td>お問い合わせ</td></tr>
+        </table>
+        <ul class="notes"><li>スタンドの県外へのお届けは出来ません。</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="access">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="en">ACCESS</span><h2>店舗・アクセス</h2></div>
+    <div class="access">
+      <div class="card rv">
+        <div class="shopcard">
+          <img src="img/shop-front.jpg" alt="お花屋さん明花園 秋田町の店頭">
+          <div><b style="font-size:18px;color:var(--green-d)">お花屋さん明花園</b><br><span style="font-size:14px">〒770-0934 徳島県徳島市秋田町2丁目19 平成ビル1F</span></div>
+        </div>
+        <dl class="dl" style="margin-top:16px">
+          <dt>TEL / FAX</dt><dd><a href="tel:0886538780" style="font-weight:700;color:var(--rose-d)">088-653-8780</a></dd>
+          <dt>メール</dt><dd>meikaen08783@ybb.ne.jp</dd>
+          <dt>営業時間</dt><dd>平日 10:00〜21:00 ／ 祭日 10:00〜19:00<br><small>日曜日は休みの場合があります。都合により営業時間内でも閉店している場合があります。</small></dd>
+        </dl>
+      </div>
+      <div class="card rv">
+        <h3>道順</h3>
+        <dl class="dl">
+          <dt>電車の場合</dt><dd>徳島駅から南へ約13分。<br>秋田町1丁目アクティー21から南に3分。</dd>
+          <dt>お車の場合</dt><dd>10〜16時まで、店の前駐OKです。</dd>
+        </dl>
+        <div class="btns" style="margin-top:16px">
+          <a class="btn g" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BE%B3%E5%B3%B6%E5%B8%82%E7%A7%8B%E7%94%B0%E7%94%BA2%E4%B8%81%E7%9B%AE19+%E5%B9%B3%E6%88%90%E3%83%93%E3%83%AB" target="_blank" rel="noopener">📍 Googleマップで見る</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec greenbg" id="contact">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="en">RESERVATION &amp; CONTACT</span><h2>ご予約・お問い合わせ</h2><p>御祝い・贈り物のご注文やご相談をこちらから。用途・ご予算・お届け日時をお知らせください。</p></div>
+    <div class="formwrap rv">
+      <div class="demo-note">※ こちらは見本サイトのデモフォームです。送信しても実際には送られません。</div>
+      <form id="form" novalidate>
+        <div class="fg">
+          <div class="f"><label for="fn">お名前<span class="req">必須</span></label><input id="fn" name="お名前" autocomplete="name" required><span class="err">お名前を入力してください</span></div>
+          <div class="f"><label for="ft">お電話番号<span class="req">必須</span></label><input id="ft" name="お電話番号" type="tel" inputmode="tel" autocomplete="tel" required><span class="err">お電話番号を入力してください</span></div>
+          <div class="f full"><label for="fm">メールアドレス</label><input id="fm" name="メールアドレス" type="email" autocomplete="email"></div>
+          <div class="f"><label for="fk">ご注文の種類<span class="req">必須</span></label>
+            <select id="fk" name="ご注文の種類" required><option value="">選択してください</option></select><span class="err">選択してください</span></div>
+          <div class="f"><label for="fu">ご用途</label>
+            <select id="fu" name="ご用途"><option value="">選択してください</option><option>開店・開院・周年の御祝</option><option>お誕生日・記念日</option><option>ライブ・コンサート・発表会</option><option>プロポーズ・結婚御祝</option><option>結婚式（ブライダル）</option><option>送別・退職・卒業</option><option>御供・法事・初盆・御彼岸</option><option>新築・引越しの御祝</option><option>その他</option></select></div>
+          <div class="f"><label for="fb">ご予算</label><input id="fb" name="ご予算" placeholder="例：10,000円くらい"></div>
+          <div class="f"><label for="fd">お届け希望日<span class="req">必須</span></label><input id="fd" name="お届け希望日" type="date" required><span class="err">日付を選択してください</span></div>
+          <div class="f"><label for="fh">お届け時間帯</label>
+            <select id="fh" name="お届け時間帯"><option value="">指定なし</option><option>午前中</option><option>13:00-15:00</option><option>15:00-17:00</option><option>17:00-19:00</option><option>19:00-21:00</option></select></div>
+          <div class="f"><label for="fr">受け取り方法</label>
+            <select id="fr" name="受け取り方法"><option>配達を希望</option><option>宅配便での発送を希望</option><option>店頭で受け取り</option><option>未定・相談したい</option></select></div>
+          <div class="f full"><label for="fx">ご要望・備考（お届け先・色合い・メッセージなど）</label><textarea id="fx" name="ご要望・備考"></textarea></div>
+        </div>
+        <div class="form-actions"><button class="btn p" type="submit">内容を確認して送信（デモ）</button></div>
+      </form>
+      <div class="done" id="done" aria-live="polite">
+        <div class="big">💐</div>
+        <h3>デモ送信が完了しました</h3>
+        <p style="font-size:14px;color:var(--mute);margin:0">見本サイトのため、実際には送信されていません。<br>本番サイトでは、この内容がお店に届く仕組みになります。</p>
+        <dl id="doneList"></dl>
+        <button class="btn g" type="button" id="again">フォームに戻る</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>お花屋さん 明花園</b><br>徳島県徳島市秋田町2丁目19 平成ビル1F<br>TEL / FAX 088-653-8780</div>
+    <div style="align-self:flex-end"><small>© お花屋さん明花園　※本ページはリニューアル見本（デモ）です</small></div>
+  </div>
+</footer>
+
+<div class="mcta"><a class="t" href="tel:0886538780">☎ 電話する</a><a class="c" href="#contact">ご予約・お問い合わせ</a></div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="写真の拡大表示">
+  <button class="x" id="lbx" aria-label="閉じる">✕</button>
+  <button class="nv pv" id="lbp" aria-label="前の写真">‹</button>
+  <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+  <button class="nv nx" id="lbn" aria-label="次の写真">›</button>
+</div>
+
+<script>
+var GALLERY = {"stand":[{"s":"img/stand-001.jpg","w":540,"h":960,"c":""},{"s":"img/stand-002.jpg","w":480,"h":857,"c":""},{"s":"img/stand-003.jpg","w":480,"h":855,"c":""},{"s":"img/stand-004.jpg","w":480,"h":714,"c":""},{"s":"img/stand-005.jpg","w":320,"h":772,"c":""},{"s":"img/stand-006.jpg","w":320,"h":718,"c":""},{"s":"img/stand-007.jpg","w":320,"h":679,"c":""},{"s":"img/stand-008.jpg","w":319,"h":666,"c":""},{"s":"img/stand-009.jpg","w":320,"h":646,"c":""},{"s":"img/stand-010.jpg","w":320,"h":592,"c":""},{"s":"img/stand-011.jpg","w":320,"h":571,"c":""},{"s":"img/stand-012.jpg","w":320,"h":571,"c":""},{"s":"img/stand-013.jpg","w":320,"h":571,"c":""},{"s":"img/stand-014.jpg","w":320,"h":570,"c":""},{"s":"img/stand-015.jpg","w":320,"h":570,"c":""},{"s":"img/stand-016.jpg","w":320,"h":570,"c":""},{"s":"img/stand-017.jpg","w":320,"h":569,"c":""},{"s":"img/stand-018.jpg","w":320,"h":569,"c":""},{"s":"img/stand-019.jpg","w":320,"h":569,"c":""},{"s":"img/stand-020.jpg","w":320,"h":569,"c":""},{"s":"img/stand-021.jpg","w":320,"h":569,"c":""},{"s":"img/stand-022.jpg","w":320,"h":569,"c":""},{"s":"img/stand-023.jpg","w":320,"h":569,"c":""},{"s":"img/stand-024.jpg","w":320,"h":569,"c":""},{"s":"img/stand-025.jpg","w":320,"h":569,"c":""},{"s":"img/stand-026.jpg","w":320,"h":569,"c":""},{"s":"img/stand-027.jpg","w":320,"h":569,"c":""},{"s":"img/stand-028.jpg","w":320,"h":569,"c":""},{"s":"img/stand-029.jpg","w":320,"h":569,"c":""},{"s":"img/stand-030.jpg","w":320,"h":569,"c":""},{"s":"img/stand-031.jpg","w":320,"h":569,"c":""},{"s":"img/stand-032.jpg","w":320,"h":569,"c":""},{"s":"img/stand-033.jpg","w":319,"h":570,"c":""},{"s":"img/stand-034.jpg","w":320,"h":568,"c":""},{"s":"img/stand-035.jpg","w":320,"h":568,"c":""},{"s":"img/stand-036.jpg","w":320,"h":568,"c":""},{"s":"img/stand-037.jpg","w":320,"h":568,"c":""},{"s":"img/stand-038.jpg","w":320,"h":568,"c":""},{"s":"img/stand-039.jpg","w":320,"h":568,"c":""},{"s":"img/stand-040.jpg","w":320,"h":568,"c":""},{"s":"img/stand-041.jpg","w":320,"h":568,"c":""},{"s":"img/stand-042.jpg","w":320,"h":568,"c":""},{"s":"img/stand-043.jpg","w":320,"h":568,"c":""},{"s":"img/stand-044.jpg","w":320,"h":568,"c":""},{"s":"img/stand-045.jpg","w":319,"h":569,"c":""},{"s":"img/stand-046.jpg","w":319,"h":568,"c":""},{"s":"img/stand-047.jpg","w":320,"h":562,"c":""},{"s":"img/stand-048.jpg","w":320,"h":558,"c":""},{"s":"img/stand-049.jpg","w":320,"h":546,"c":""},{"s":"img/stand-050.jpg","w":320,"h":537,"c":""},{"s":"img/stand-051.jpg","w":320,"h":534,"c":""},{"s":"img/stand-052.jpg","w":320,"h":514,"c":""},{"s":"img/stand-053.jpg","w":320,"h":506,"c":""},{"s":"img/stand-054.jpg","w":320,"h":490,"c":""},{"s":"img/stand-055.jpg","w":319,"h":485,"c":""},{"s":"img/stand-056.jpg","w":320,"h":476,"c":""},{"s":"img/stand-057.jpg","w":320,"h":475,"c":""},{"s":"img/stand-058.jpg","w":319,"h":468,"c":""},{"s":"img/stand-059.jpg","w":320,"h":465,"c":""},{"s":"img/stand-060.jpg","w":320,"h":463,"c":""},{"s":"img/stand-061.jpg","w":320,"h":451,"c":""},{"s":"img/stand-062.jpg","w":320,"h":449,"c":""},{"s":"img/stand-063.jpg","w":320,"h":440,"c":""},{"s":"img/stand-064.jpg","w":320,"h":440,"c":""},{"s":"img/stand-065.jpg","w":320,"h":427,"c":""},{"s":"img/stand-066.jpg","w":320,"h":427,"c":""},{"s":"img/stand-067.jpg","w":320,"h":427,"c":""},{"s":"img/stand-068.jpg","w":320,"h":427,"c":""},{"s":"img/stand-069.jpg","w":320,"h":427,"c":""},{"s":"img/stand-070.jpg","w":320,"h":426,"c":""},{"s":"img/stand-071.jpg","w":320,"h":426,"c":""},{"s":"img/stand-072.jpg","w":320,"h":426,"c":""},{"s":"img/stand-073.jpg","w":320,"h":426,"c":""},{"s":"img/stand-074.jpg","w":320,"h":426,"c":""},{"s":"img/stand-075.jpg","w":320,"h":426,"c":""},{"s":"img/stand-076.jpg","w":320,"h":426,"c":""},{"s":"img/stand-077.jpg","w":320,"h":426,"c":""},{"s":"img/stand-078.jpg","w":319,"h":427,"c":""},{"s":"img/stand-079.jpg","w":319,"h":426,"c":""},{"s":"img/stand-080.jpg","w":320,"h":421,"c":""},{"s":"img/stand-081.jpg","w":320,"h":393,"c":""},{"s":"img/stand-082.jpg","w":320,"h":338,"c":""},{"s":"img/stand-083.jpg","w":900,"h":118,"c":""},{"s":"img/stand-084.jpg","w":320,"h":327,"c":""},{"s":"img/stand-085.jpg","w":800,"h":120,"c":""},{"s":"img/stand-086.jpg","w":320,"h":240,"c":""},{"s":"img/stand-087.jpg","w":197,"h":350,"c":""},{"s":"img/stand-088.jpg","w":196,"h":350,"c":""},{"s":"img/stand-089.jpg","w":196,"h":350,"c":""},{"s":"img/stand-090.jpg","w":196,"h":350,"c":""},{"s":"img/stand-091.jpg","w":196,"h":350,"c":""},{"s":"img/stand-092.jpg","w":196,"h":350,"c":""},{"s":"img/stand-093.jpg","w":320,"h":179,"c":""},{"s":"img/stand-094.jpg","w":160,"h":304,"c":""},{"s":"img/stand-095.jpg","w":160,"h":285,"c":""},{"s":"img/stand-096.jpg","w":160,"h":285,"c":""},{"s":"img/stand-097.jpg","w":160,"h":285,"c":""},{"s":"img/stand-098.jpg","w":160,"h":285,"c":""},{"s":"img/stand-099.jpg","w":160,"h":285,"c":""},{"s":"img/stand-100.jpg","w":160,"h":284,"c":""},{"s":"img/stand-101.jpg","w":160,"h":284,"c":""},{"s":"img/stand-102.jpg","w":160,"h":284,"c":""},{"s":"img/stand-103.jpg","w":160,"h":284,"c":""},{"s":"img/stand-104.jpg","w":160,"h":284,"c":""},{"s":"img/stand-105.jpg","w":160,"h":284,"c":""},{"s":"img/stand-106.jpg","w":160,"h":284,"c":""},{"s":"img/stand-107.jpg","w":160,"h":284,"c":""},{"s":"img/stand-108.jpg","w":160,"h":284,"c":""},{"s":"img/stand-109.jpg","w":160,"h":284,"c":""},{"s":"img/stand-110.jpg","w":160,"h":284,"c":""},{"s":"img/stand-111.jpg","w":160,"h":284,"c":""},{"s":"img/stand-112.jpg","w":160,"h":284,"c":""},{"s":"img/stand-113.jpg","w":160,"h":284,"c":""},{"s":"img/stand-114.jpg","w":160,"h":284,"c":""},{"s":"img/stand-115.jpg","w":160,"h":284,"c":""},{"s":"img/stand-116.jpg","w":160,"h":284,"c":""},{"s":"img/stand-117.jpg","w":160,"h":284,"c":""},{"s":"img/stand-118.jpg","w":160,"h":284,"c":""},{"s":"img/stand-119.jpg","w":160,"h":272,"c":""},{"s":"img/stand-120.jpg","w":160,"h":256,"c":""},{"s":"img/stand-121.jpg","w":160,"h":249,"c":""},{"s":"img/stand-122.jpg","w":160,"h":238,"c":""},{"s":"img/stand-123.jpg","w":160,"h":225,"c":""},{"s":"img/stand-124.jpg","w":160,"h":213,"c":""},{"s":"img/stand-125.jpg","w":160,"h":213,"c":""},{"s":"img/stand-126.jpg","w":160,"h":213,"c":""},{"s":"img/stand-127.jpg","w":160,"h":213,"c":""},{"s":"img/stand-128.jpg","w":160,"h":213,"c":""},{"s":"img/stand-129.jpg","w":160,"h":213,"c":""},{"s":"img/stand-130.jpg","w":160,"h":213,"c":""},{"s":"img/stand-131.jpg","w":160,"h":213,"c":""},{"s":"img/stand-132.jpg","w":160,"h":213,"c":""},{"s":"img/stand-133.jpg","w":160,"h":213,"c":""},{"s":"img/stand-134.jpg","w":160,"h":213,"c":""},{"s":"img/stand-135.jpg","w":160,"h":213,"c":""},{"s":"img/stand-136.jpg","w":160,"h":213,"c":""},{"s":"img/stand-137.jpg","w":160,"h":213,"c":""},{"s":"img/stand-138.jpg","w":160,"h":213,"c":""},{"s":"img/stand-139.jpg","w":160,"h":213,"c":""},{"s":"img/stand-140.jpg","w":160,"h":213,"c":""},{"s":"img/stand-141.jpg","w":160,"h":213,"c":""},{"s":"img/stand-142.jpg","w":160,"h":213,"c":""}],"ran":[{"s":"img/ran-001.jpg","w":720,"h":960,"c":""},{"s":"img/ran-002.jpg","w":720,"h":887,"c":""},{"s":"img/ran-003.jpg","w":518,"h":681,"c":""},{"s":"img/ran-004.jpg","w":320,"h":569,"c":""},{"s":"img/ran-005.jpg","w":320,"h":569,"c":""},{"s":"img/ran-006.jpg","w":320,"h":569,"c":""},{"s":"img/ran-007.jpg","w":320,"h":569,"c":""},{"s":"img/ran-008.jpg","w":320,"h":569,"c":""},{"s":"img/ran-009.jpg","w":320,"h":568,"c":""},{"s":"img/ran-010.jpg","w":320,"h":568,"c":""},{"s":"img/ran-011.jpg","w":320,"h":495,"c":""},{"s":"img/ran-012.jpg","w":320,"h":459,"c":""},{"s":"img/ran-013.jpg","w":320,"h":453,"c":""},{"s":"img/ran-014.jpg","w":320,"h":428,"c":""},{"s":"img/ran-015.jpg","w":320,"h":427,"c":""},{"s":"img/ran-016.jpg","w":320,"h":427,"c":""},{"s":"img/ran-017.jpg","w":320,"h":426,"c":""},{"s":"img/ran-018.jpg","w":320,"h":426,"c":""},{"s":"img/ran-019.jpg","w":320,"h":426,"c":""},{"s":"img/ran-020.jpg","w":320,"h":426,"c":""},{"s":"img/ran-021.jpg","w":320,"h":426,"c":""},{"s":"img/ran-022.jpg","w":320,"h":426,"c":""},{"s":"img/ran-023.jpg","w":319,"h":426,"c":""},{"s":"img/ran-024.jpg","w":320,"h":424,"c":""},{"s":"img/ran-025.jpg","w":319,"h":425,"c":""},{"s":"img/ran-026.jpg","w":319,"h":425,"c":""},{"s":"img/ran-027.jpg","w":319,"h":425,"c":""},{"s":"img/ran-028.jpg","w":319,"h":425,"c":""},{"s":"img/ran-029.jpg","w":320,"h":242,"c":""},{"s":"img/ran-030.jpg","w":320,"h":242,"c":""},{"s":"img/ran-031.jpg","w":214,"h":273,"c":""},{"s":"img/ran-032.jpg","w":214,"h":273,"c":""},{"s":"img/ran-033.jpg","w":214,"h":273,"c":""},{"s":"img/ran-034.jpg","w":160,"h":284,"c":""},{"s":"img/ran-035.jpg","w":160,"h":213,"c":""}],"bouquet":[{"s":"img/bouquet-001.jpg","w":1378,"h":1062,"c":""},{"s":"img/bouquet-002.jpg","w":1119,"h":629,"c":""},{"s":"img/bouquet-003.jpg","w":1039,"h":584,"c":""},{"s":"img/bouquet-004.jpg","w":714,"h":536,"c":""},{"s":"img/bouquet-005.jpg","w":640,"h":480,"c":""},{"s":"img/bouquet-006.jpg","w":640,"h":480,"c":""},{"s":"img/bouquet-007.jpg","w":480,"h":640,"c":""},{"s":"img/bouquet-008.jpg","w":640,"h":480,"c":""},{"s":"img/bouquet-009.jpg","w":402,"h":536,"c":""},{"s":"img/bouquet-010.jpg","w":320,"h":427,"c":""},{"s":"img/bouquet-011.jpg","w":320,"h":427,"c":""},{"s":"img/bouquet-012.jpg","w":320,"h":426,"c":""},{"s":"img/bouquet-013.jpg","w":320,"h":426,"c":""},{"s":"img/bouquet-014.jpg","w":320,"h":426,"c":""},{"s":"img/bouquet-015.jpg","w":320,"h":426,"c":""},{"s":"img/bouquet-016.jpg","w":320,"h":426,"c":""},{"s":"img/bouquet-017.jpg","w":320,"h":426,"c":""},{"s":"img/bouquet-018.jpg","w":320,"h":426,"c":""},{"s":"img/bouquet-019.jpg","w":320,"h":240,"c":""},{"s":"img/bouquet-020.jpg","w":320,"h":240,"c":""},{"s":"img/bouquet-021.jpg","w":320,"h":240,"c":""},{"s":"img/bouquet-022.jpg","w":320,"h":240,"c":""},{"s":"img/bouquet-023.jpg","w":320,"h":240,"c":""},{"s":"img/bouquet-024.jpg","w":320,"h":182,"c":""},{"s":"img/bouquet-025.jpg","w":230,"h":225,"c":""},{"s":"img/bouquet-026.jpg","w":160,"h":229,"c":""},{"s":"img/bouquet-027.jpg","w":160,"h":219,"c":""},{"s":"img/bouquet-028.jpg","w":160,"h":219,"c":""},{"s":"img/bouquet-029.jpg","w":160,"h":213,"c":""},{"s":"img/bouquet-030.jpg","w":160,"h":213,"c":""},{"s":"img/bouquet-031.jpg","w":160,"h":213,"c":""},{"s":"img/bouquet-032.jpg","w":160,"h":213,"c":""}],"cake":[{"s":"img/cake-001.jpg","w":1400,"h":1050,"c":""},{"s":"img/cake-002.jpg","w":1400,"h":1050,"c":""},{"s":"img/cake-003.jpg","w":1400,"h":1050,"c":""},{"s":"img/cake-004.jpg","w":1280,"h":850,"c":""},{"s":"img/cake-005.jpg","w":640,"h":480,"c":""},{"s":"img/cake-006.jpg","w":640,"h":480,"c":""},{"s":"img/cake-007.jpg","w":638,"h":419,"c":""},{"s":"img/cake-008.jpg","w":500,"h":516,"c":""},{"s":"img/cake-009.jpg","w":500,"h":480,"c":""},{"s":"img/cake-010.jpg","w":320,"h":427,"c":""},{"s":"img/cake-011.jpg","w":320,"h":427,"c":""},{"s":"img/cake-012.jpg","w":320,"h":427,"c":""},{"s":"img/cake-013.jpg","w":320,"h":427,"c":""},{"s":"img/cake-014.jpg","w":320,"h":426,"c":""},{"s":"img/cake-015.jpg","w":320,"h":426,"c":""},{"s":"img/cake-016.jpg","w":320,"h":426,"c":""},{"s":"img/cake-017.jpg","w":320,"h":426,"c":""},{"s":"img/cake-018.jpg","w":320,"h":426,"c":""},{"s":"img/cake-019.jpg","w":319,"h":426,"c":""},{"s":"img/cake-020.jpg","w":320,"h":242,"c":""},{"s":"img/cake-021.jpg","w":320,"h":240,"c":""},{"s":"img/cake-022.jpg","w":320,"h":240,"c":""},{"s":"img/cake-023.jpg","w":320,"h":240,"c":""},{"s":"img/cake-024.jpg","w":320,"h":240,"c":""},{"s":"img/cake-025.jpg","w":320,"h":239,"c":""},{"s":"img/cake-026.jpg","w":320,"h":239,"c":""},{"s":"img/cake-027.jpg","w":319,"h":239,"c":""},{"s":"img/cake-028.jpg","w":319,"h":239,"c":""},{"s":"img/cake-029.jpg","w":319,"h":239,"c":""},{"s":"img/cake-030.jpg","w":319,"h":239,"c":""},{"s":"img/cake-031.jpg","w":319,"h":239,"c":""},{"s":"img/cake-032.jpg","w":319,"h":239,"c":""},{"s":"img/cake-033.jpg","w":319,"h":239,"c":""},{"s":"img/cake-034.jpg","w":319,"h":239,"c":""}],"arrange":[{"s":"img/arrange-001.jpg","w":1400,"h":1050,"c":""},{"s":"img/arrange-002.jpg","w":714,"h":536,"c":""},{"s":"img/arrange-003.jpg","w":714,"h":536,"c":""},{"s":"img/arrange-004.jpg","w":720,"h":405,"c":""},{"s":"img/arrange-005.jpg","w":374,"h":500,"c":""},{"s":"img/arrange-006.jpg","w":320,"h":571,"c":""},{"s":"img/arrange-007.jpg","w":320,"h":569,"c":""},{"s":"img/arrange-008.jpg","w":320,"h":568,"c":""},{"s":"img/arrange-009.jpg","w":320,"h":524,"c":""},{"s":"img/arrange-010.jpg","w":320,"h":473,"c":""},{"s":"img/arrange-011.jpg","w":320,"h":470,"c":""},{"s":"img/arrange-012.jpg","w":320,"h":428,"c":""},{"s":"img/arrange-013.jpg","w":320,"h":427,"c":""},{"s":"img/arrange-014.jpg","w":320,"h":427,"c":""},{"s":"img/arrange-015.jpg","w":320,"h":427,"c":""},{"s":"img/arrange-016.jpg","w":320,"h":427,"c":""},{"s":"img/arrange-017.jpg","w":320,"h":427,"c":""},{"s":"img/arrange-018.jpg","w":320,"h":426,"c":""},{"s":"img/arrange-019.jpg","w":320,"h":426,"c":""},{"s":"img/arrange-020.jpg","w":320,"h":426,"c":""},{"s":"img/arrange-021.jpg","w":320,"h":426,"c":""},{"s":"img/arrange-022.jpg","w":320,"h":426,"c":""},{"s":"img/arrange-023.jpg","w":319,"h":427,"c":""},{"s":"img/arrange-024.jpg","w":319,"h":426,"c":""},{"s":"img/arrange-025.jpg","w":320,"h":423,"c":""},{"s":"img/arrange-026.jpg","w":320,"h":416,"c":""},{"s":"img/arrange-027.jpg","w":320,"h":416,"c":""},{"s":"img/arrange-028.jpg","w":320,"h":416,"c":""},{"s":"img/arrange-029.jpg","w":320,"h":416,"c":""},{"s":"img/arrange-030.jpg","w":320,"h":414,"c":""},{"s":"img/arrange-031.jpg","w":480,"h":270,"c":""},{"s":"img/arrange-032.jpg","w":320,"h":397,"c":""},{"s":"img/arrange-033.jpg","w":320,"h":396,"c":""},{"s":"img/arrange-034.jpg","w":320,"h":384,"c":""},{"s":"img/arrange-035.jpg","w":320,"h":383,"c":""},{"s":"img/arrange-036.jpg","w":320,"h":367,"c":""},{"s":"img/arrange-037.jpg","w":320,"h":355,"c":""},{"s":"img/arrange-038.jpg","w":320,"h":346,"c":""},{"s":"img/arrange-039.jpg","w":320,"h":344,"c":""},{"s":"img/arrange-040.jpg","w":320,"h":240,"c":""},{"s":"img/arrange-041.jpg","w":320,"h":240,"c":""},{"s":"img/arrange-042.jpg","w":320,"h":239,"c":""},{"s":"img/arrange-043.jpg","w":320,"h":239,"c":""},{"s":"img/arrange-044.jpg","w":320,"h":224,"c":""},{"s":"img/arrange-045.jpg","w":319,"h":221,"c":""},{"s":"img/arrange-046.jpg","w":224,"h":300,"c":""},{"s":"img/arrange-047.jpg","w":224,"h":300,"c":""},{"s":"img/arrange-048.jpg","w":224,"h":300,"c":""},{"s":"img/arrange-049.jpg","w":224,"h":300,"c":""},{"s":"img/arrange-050.jpg","w":224,"h":300,"c":""},{"s":"img/arrange-051.jpg","w":160,"h":213,"c":""},{"s":"img/arrange-052.jpg","w":160,"h":213,"c":""},{"s":"img/arrange-053.jpg","w":200,"h":50,"c":""}],"heart":[{"s":"img/heart-001.jpg","w":320,"h":569,"c":""},{"s":"img/heart-002.jpg","w":319,"h":569,"c":""},{"s":"img/heart-003.jpg","w":319,"h":569,"c":""},{"s":"img/heart-004.jpg","w":320,"h":524,"c":""},{"s":"img/heart-005.jpg","w":365,"h":400,"c":""},{"s":"img/heart-006.jpg","w":320,"h":426,"c":""},{"s":"img/heart-007.jpg","w":319,"h":400,"c":""},{"s":"img/heart-008.jpg","w":320,"h":393,"c":""},{"s":"img/heart-009.jpg","w":319,"h":391,"c":""},{"s":"img/heart-010.jpg","w":320,"h":373,"c":""},{"s":"img/heart-011.jpg","w":319,"h":341,"c":""},{"s":"img/heart-012.jpg","w":320,"h":244,"c":""},{"s":"img/heart-013.jpg","w":320,"h":239,"c":""}],"puri":[{"s":"img/puri-001.jpg","w":320,"h":426,"c":""},{"s":"img/puri-002.jpg","w":320,"h":426,"c":""},{"s":"img/puri-003.jpg","w":448,"h":298,"c":""},{"s":"img/puri-004.jpg","w":300,"h":400,"c":""},{"s":"img/puri-005.jpg","w":448,"h":249,"c":""},{"s":"img/puri-006.jpg","w":300,"h":354,"c":""},{"s":"img/puri-007.jpg","w":300,"h":346,"c":""},{"s":"img/puri-008.jpg","w":320,"h":213,"c":""},{"s":"img/puri-009.jpg","w":300,"h":225,"c":""},{"s":"img/puri-010.jpg","w":300,"h":225,"c":""}],"bridal":[{"s":"img/bridal-001.jpg","w":1280,"h":960,"c":""},{"s":"img/bridal-002.jpg","w":1280,"h":960,"c":""},{"s":"img/bridal-003.jpg","w":954,"h":878,"c":""},{"s":"img/bridal-004.jpg","w":480,"h":640,"c":""},{"s":"img/bridal-005.jpg","w":480,"h":640,"c":""},{"s":"img/bridal-006.jpg","w":480,"h":640,"c":""},{"s":"img/bridal-007.jpg","w":478,"h":588,"c":""},{"s":"img/bridal-008.jpg","w":640,"h":360,"c":""},{"s":"img/bridal-009.jpg","w":360,"h":586,"c":""},{"s":"img/bridal-010.jpg","w":448,"h":360,"c":""},{"s":"img/bridal-011.jpg","w":455,"h":338,"c":""},{"s":"img/bridal-012.jpg","w":320,"h":336,"c":""},{"s":"img/bridal-013.jpg","w":320,"h":179,"c":""},{"s":"img/bridal-014.jpg","w":160,"h":284,"c":""},{"s":"img/bridal-015.jpg","w":160,"h":284,"c":""},{"s":"img/bridal-016.jpg","w":160,"h":284,"c":""},{"s":"img/bridal-017.jpg","w":160,"h":284,"c":""},{"s":"img/bridal-018.jpg","w":160,"h":236,"c":""},{"s":"img/bridal-019.jpg","w":160,"h":213,"c":""},{"s":"img/bridal-020.jpg","w":160,"h":213,"c":""},{"s":"img/bridal-021.jpg","w":160,"h":213,"c":""},{"s":"img/bridal-022.jpg","w":160,"h":213,"c":""},{"s":"img/bridal-023.jpg","w":160,"h":213,"c":""}],"osonae":[{"s":"img/osonae-001.jpg","w":1117,"h":960,"c":""},{"s":"img/osonae-002.jpg","w":453,"h":917,"c":""},{"s":"img/osonae-003.jpg","w":320,"h":571,"c":""},{"s":"img/osonae-004.jpg","w":320,"h":570,"c":""},{"s":"img/osonae-005.jpg","w":320,"h":569,"c":""},{"s":"img/osonae-006.jpg","w":320,"h":569,"c":""},{"s":"img/osonae-007.jpg","w":320,"h":569,"c":""},{"s":"img/osonae-008.jpg","w":320,"h":569,"c":""},{"s":"img/osonae-009.jpg","w":320,"h":569,"c":""},{"s":"img/osonae-010.jpg","w":320,"h":569,"c":""},{"s":"img/osonae-011.jpg","w":320,"h":427,"c":""},{"s":"img/osonae-012.jpg","w":320,"h":426,"c":""},{"s":"img/osonae-013.jpg","w":320,"h":426,"c":""},{"s":"img/osonae-014.jpg","w":320,"h":426,"c":""},{"s":"img/osonae-015.jpg","w":320,"h":426,"c":""},{"s":"img/osonae-016.jpg","w":320,"h":426,"c":""},{"s":"img/osonae-017.jpg","w":320,"h":426,"c":""},{"s":"img/osonae-018.jpg","w":320,"h":426,"c":""},{"s":"img/osonae-019.jpg","w":319,"h":426,"c":""},{"s":"img/osonae-020.jpg","w":320,"h":242,"c":""},{"s":"img/osonae-021.jpg","w":320,"h":240,"c":""},{"s":"img/osonae-022.jpg","w":320,"h":240,"c":""},{"s":"img/osonae-023.jpg","w":319,"h":179,"c":""},{"s":"img/osonae-024.jpg","w":160,"h":208,"c":""},{"s":"img/osonae-025.jpg","w":160,"h":208,"c":""}],"olive":[{"s":"img/olive-001.jpg","w":320,"h":569,"c":""},{"s":"img/olive-002.jpg","w":320,"h":320,"c":""},{"s":"img/olive-003.jpg","w":320,"h":246,"c":""},{"s":"img/olive-004.jpg","w":320,"h":242,"c":""},{"s":"img/olive-005.jpg","w":320,"h":242,"c":""},{"s":"img/olive-006.jpg","w":320,"h":239,"c":""},{"s":"img/olive-007.jpg","w":160,"h":284,"c":""},{"s":"img/olive-008.jpg","w":170,"h":227,"c":""}]};
+var CATS = [
+ {id:"stand",name:"御祝スタンド",use:"開店・開院・祝賀会・展示会・発表会・演奏会・コンサート・ダンスパーティーなどに",
+  lead:"開店・記念日・ライブやコンサートの会場へ、生花の御祝スタンド（フラスタ）をお作りしてお届けします。ハート・ドレス風・バルーンなど特殊なスタンドもご相談ください。",
+  prices:[["パイプ一段スタンド","12,000〜18,000円"],["パイプ2段スタンド（最低 税込15,000円から受付）","15,000〜20,000円"],["真鍮風スタンド 一段（税込12,000円から受付）","12,000〜18,000円"],["真鍮風スタンド 2段","税込20,000〜30,000円"]],
+  notes:["ドレススタンド・ハートスタンド・バルーンスタンドもお作りします。","スタンドの県外へのお届けは出来ません。","バルーンは出来るだけ天然ゴム製の風船を使用しています。お持ち帰りの際は適正な廃棄をお願いいたします。"]},
+ {id:"ran",name:"胡蝶蘭・洋ラン",use:"開店御祝・開店記念日・当選御祝・祈願・お誕生日・社長就任御祝・退職祝いに",
+  lead:"御祝の定番、胡蝶蘭。祝い札・ラッピング込みの価格です（税込）。用途やメッセージをお知らせください。",
+  prices:[["ミニ胡蝶蘭 2本立","4,000円前後"],["中輪胡蝶蘭 3本立","7,000〜10,000円"],["胡蝶蘭 3本立 M3（高さ85〜95cm・30〜38輪）","12,000〜14,000円"],["胡蝶蘭 3本立 L3（39〜45輪）","15,000〜18,000円"],["胡蝶蘭 3本立 LL3（46輪以上）","18,000〜22,000円"],["胡蝶蘭 5本立 M5","25,000〜28,000円"],["胡蝶蘭 5本立 L5","28,000〜33,000円"],["胡蝶蘭 5本立 LL5","30,000〜38,000円"],["カラー（吹付）","18,000円以上"],["ブルー3本（吸い上げ）※10日以上前に要予約","26,000〜28,000円"]],
+  notes:["時期によっては在庫が無い場合がございます。お早めにご予約ください。","胡蝶蘭は花付き・姿が個々多少異なります。花の輪数は蕾を含めて表示しています。","M5は前もってご予約が必要で、季節によりご用意できない場合がございます。"]},
+ {id:"bouquet",name:"花束・ブーケ",use:"お誕生日・送別・退職・発表会・ご結婚の御祝い・プロポーズに",
+  lead:"ご予算に合わせてお作りいたします。希望の色合いなどございましたらご相談ください。プロポーズには赤いバラの花束を。",
+  prices:[["赤バラ（大きさ・季節・品種により）","1本 200〜400円"],["短い赤バラの花束（ブーケタイプ・20本）","7,000〜8,000円"],["薔薇50本の花束（50cm）","12,000〜15,000円"],["薔薇50本の花束（60cm）","15,000〜20,000円"],["青バラ（時期と大きさにより）","1本 300〜400円位"],["ミニブーケ・トスブーケ","税別4,000円以上"]],
+  notes:["バラ50本・100本の花束は仕入れの都合により3日以上前にご予約をお願いいたします。","カスミソウの花束は5日以前にご予約をお願いいたします。","青バラはご予約となります。時期により入荷が無い場合がございます。","卒園・卒業式用の花束のご注文も承っております。"]},
+ {id:"cake",name:"フラワーケーキ",use:"お誕生日・記念日・送別・退職・発表会・ご結婚の御祝いに",
+  lead:"ホールケーキのような生花アレンジメント。季節の小花を使用し、ケーキボックスにお入れします。",
+  prices:[["Sサイズ（直径18〜19cm）","4,400〜5,000円"],["Mサイズ（直径20〜21cm）","6,000〜6,500円"],["Lサイズ（直径23〜24cm）","8,000円〜"],["2Lサイズ（直径27〜28cm）","10,000円〜"],["28cm以上","12,000円〜"]],
+  notes:["価格は税込です。28cm以上はケーキBoxに入りませんのでラッピングとなります。","ご予算・色合いなどお問い合わせください。サンプル写真は作成例で、全く同じものはできません。","ローソクの追加は、在庫が無い場合別途となる場合があります。"]},
+ {id:"arrange",name:"生花アレンジ",use:"お誕生日・各種御祝・お見舞い・開店・周年祝いに",
+  lead:"生花を使用したアレンジメント。小さなアレンジから、薔薇をたっぷり使った大きなアレンジ、少し和風なアレンジまでお作りします。",
+  prices:[["小さなアレンジ","3,500〜5,000円"],["アレンジ","5,000〜10,000円"],["アレンジ","10,000〜15,000円"],["青いアレンジ","8,000円〜"],["薔薇50〜100本アレンジ（写真例：80本）","15,000円"]],
+  notes:["バルーンを使用したアレンジもお作りします。","おしゃれなインテリア向け・ショールーム向けのアレンジもご相談ください。"]},
+ {id:"heart",name:"ハートのお花",use:"ライブ・コンサート・開店・お誕生日に",
+  lead:"ハート形の生花アレンジとスタンド。お誕生日の贈り物から、ライブ会場へのハートスタンドまで。",
+  prices:[["ハートのアレンジ","10,800円〜"]],
+  notes:["ハートスタンドは「御祝スタンド」もあわせてご覧ください。"]},
+ {id:"puri",name:"プリザーブドフラワー",use:"お誕生日・各種記念日・送別・結婚祝・新築や引越しのお祝いに",
+  lead:"お花がとっても長持ち。小さなぬいぐるみと合わせたアレンジや、写真立て・壁掛けタイプもございます。",
+  prices:[["薔薇と小さなぬいぐるみ（ミニのベアプリザ）","5,500〜6,500円"],["ミニベアのペアプリザ","7,000〜8,000円"],["プリザーブドフラワー フォトスタンド（写真盾）","12,000円〜"]],
+  notes:["商品のデザインは日々入れ替わりますので、同じデザインの商品が無い場合がございます。","製作には2日以上必要です。色合い・形状などはご予約でお願いします。","ラッピングは可愛いキャンディーラッピングです。"]},
+ {id:"bridal",name:"ブライダルブーケ",use:"結婚式のウエディングブーケ・カクテルブーケ・トスブーケ・和風ブーケに",
+  lead:"ウエディングブーケ、カクテル用ブーケ、和風の扇子ブーケ・手毬ブーケ、花冠（シルク）などをお作りします。",
+  prices:[["トスブーケ・クラッチブーケ（税別）","5,000〜10,000円"],["カクテルブーケ・ブートニア・ヘッドの3点セット（税別）","15,000円〜"]],
+  notes:["ドレスの色に合わせた色合いもご相談ください。"]},
+ {id:"osonae",name:"御供花",use:"御供・法事・お通夜・初盆・御彼岸に",
+  lead:"お供えのアレンジ・花束・枕花・御供スタンドをお作りします。御供の胡蝶蘭は白で、ラッピングとリボンは白・グリーン・黒っぽい色を使用します。",
+  prices:[["花束（法事・お盆・御彼岸など）","3,000円から"],["洋風なお供え生花アレンジ","4,000〜5,000円"],["御供え・枕花","5,000円〜"],["生花アレンジ","6,000〜8,000円"],["青竹台 1段（税込12,000〜13,000円がお勧め）","10,000円から"],["竹台箱入り生花 1段","15,000円〜"],["竹かご生花","15,000〜20,000円"]],
+  notes:["パイプスタンドは1段・2段ともお問い合わせください。","写真は一例で、季節・花の入荷状態により異なります。"]},
+ {id:"olive",name:"オリーブ・観葉植物",use:"家庭や会社のシンボルツリーに・新築・開院・開店の御祝いに",
+  lead:"幸せを呼ぶとされるオリーブの木（花言葉は平和と知恵）。葉の色合いも綺麗で樹形も良く、シンボルツリーに大変適した人気の植木です。観葉植物・サボテンも販売しています。",
+  prices:[],
+  notes:["小さな苗木（5号・60cm以下のオリーブ苗）から、50〜120cm位のオリーブ鉢植木までございます。","ページに無い品種・大きさなどはお問い合わせください。"]}
+];
+var PURPOSES = [
+ {t:"開店・開院・周年の御祝",s:"御祝スタンド・胡蝶蘭が人気",c:"stand"},
+ {t:"ライブ・コンサート・発表会",s:"会場へフラスタをお届け",c:"stand",i:2},
+ {t:"当選・就任などの御祝",s:"祝い札・ラッピング込みの胡蝶蘭",c:"ran"},
+ {t:"お誕生日・記念日",s:"ケーキボックス入りのフラワーケーキ",c:"cake"},
+ {t:"プロポーズ・結婚御祝",s:"赤いバラの花束・ブーケ",c:"bouquet"},
+ {t:"結婚式",s:"ウエディング・カクテル・和風ブーケ",c:"bridal"},
+ {t:"長く飾れる贈り物",s:"プリザーブドフラワー",c:"puri"},
+ {t:"新築・引越し・シンボルツリー",s:"オリーブの木・観葉植物",c:"olive"},
+ {t:"御供・法事・初盆",s:"枕花・御供アレンジ・竹かご生花",c:"osonae"}
+];
+var VENUES = ["徳島市 あわぎんホール","アスティとくしま","鳴門市文化会館","徳島グランヴィリオホテル","クレメントホテル徳島","阿南市 夢ホール","秋田町 club GRINDHOUSE","徳島市銀座 CROWBAR","徳島市民体育館","徳島駅前 シビックセンター","万代クレエール"];
+
+(function(){
+  var intro=document.getElementById('intro');
+  var ended=false;
+  // petals
+  var pw=document.getElementById('petals'), n=window.innerWidth<600?32:44, R=Math.max(window.innerWidth,window.innerHeight)*0.62;
+  for(var i=0;i<n;i++){var p=document.createElement('span');p.className='petal'+(i%4===0?' g':'');
+    var a=Math.random()*Math.PI*2, d=R*(0.55+Math.random()*0.5);
+    p.style.setProperty('--x',Math.round(Math.cos(a)*d)+'px');p.style.setProperty('--y',Math.round(Math.sin(a)*d)+'px');
+    p.style.setProperty('--r',Math.round(Math.random()*540-270)+'deg');p.style.animationDelay=(Math.random()*0.2).toFixed(2)+'s';pw.appendChild(p);}
+  var t1=setTimeout(function(){intro.classList.add('open','burst');},1150);
+  var t2=setTimeout(function(){intro.classList.add('leave');},2450);
+  var t3=setTimeout(finish,3000);
+  function finish(){ if(ended)return; ended=true; clearTimeout(t1);clearTimeout(t2);clearTimeout(t3);
+    intro.classList.add('gone'); document.body.classList.remove('lock'); window.__introDone=true; revealCheck(); }
+  window.__introDone=false; window.__finishIntro=finish;
+  intro.addEventListener('click',finish);
+  document.getElementById('skip').addEventListener('click',function(e){e.stopPropagation();finish();});
+  document.addEventListener('keydown',function(e){ if(!ended && (e.key==='Escape'||e.key==='Enter'||e.key===' ')) finish(); });
+
+  // hero falling petals
+  var bg=document.getElementById('bgpetals');
+  for(var j=0;j<10;j++){var s=document.createElement('span');s.style.left=(5+Math.random()*90)+'%';s.style.animationDuration=(9+Math.random()*7)+'s';s.style.animationDelay=(-Math.random()*12)+'s';s.style.transform='scale('+(0.6+Math.random()*0.7)+')';bg.appendChild(s);}
+
+  // nav
+  var bur=document.getElementById('burger'), nav=document.getElementById('gnav');
+  bur.addEventListener('click',function(){var on=nav.classList.toggle('on');bur.setAttribute('aria-expanded',on);});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('on');bur.setAttribute('aria-expanded','false');}});
+
+  // reveal
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12,rootMargin:'0px 0px -30px 0px'}):null;
+  function revealCheck(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){ if(io) io.observe(el); else el.classList.add('in'); });}
+  revealCheck();
+
+  // purposes
+  var pl=document.getElementById('purposeList');
+  PURPOSES.forEach(function(p){var g=GALLERY[p.c]||[];var b=document.createElement('button');b.type='button';b.className='pcard rv';
+    var img=g.length?'<img src="'+g[p.i||0].s+'" alt="" loading="lazy">':'';
+    b.innerHTML=img+'<span><b>'+p.t+'</b><small>'+p.s+'</small></span>';
+    b.addEventListener('click',function(){select(p.c);document.getElementById('items').scrollIntoView({behavior:'smooth'});});pl.appendChild(b);});
+  // venues
+  var vh=VENUES.concat(VENUES).map(function(v){return '<span>'+v+'</span>';}).join('');document.getElementById('venues').innerHTML=vh;
+  // kind select
+  var fk=document.getElementById('fk');CATS.forEach(function(c){var o=document.createElement('option');o.textContent=c.name;fk.appendChild(o);});var o2=document.createElement('option');o2.textContent='その他・相談したい';fk.appendChild(o2);
+
+  // tabs
+  var tabs=document.getElementById('tabs'), panel=document.getElementById('panel'), cur=null, shown=0, list=[];
+  CATS.forEach(function(c){var t=document.createElement('button');t.type='button';t.className='tab';t.setAttribute('role','tab');t.id='tab-'+c.id;t.textContent=c.name;t.addEventListener('click',function(){select(c.id);});tabs.appendChild(t);});
+  function esc(s){return String(s).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m];});}
+  function select(id){
+    var c=CATS.filter(function(x){return x.id===id;})[0]; cur=c; list=GALLERY[id]||[];
+    tabs.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected',t.id==='tab-'+id?'true':'false');});
+    var at=document.getElementById('tab-'+id); if(at&&at.scrollIntoView){ var r=at.getBoundingClientRect(), tr=tabs.getBoundingClientRect(); if(r.left<tr.left||r.right>tr.right) tabs.scrollLeft+= (r.left-tr.left)-20; }
+    var pr=c.prices.length?'<table class="price"><caption>価格の目安（元サイト掲載）</caption>'+c.prices.map(function(p){return '<tr><th>'+esc(p[0])+'</th><td>'+esc(p[1])+'</td></tr>';}).join('')+'</table>':'<p style="font-size:14px;color:var(--mute)">価格は品種・大きさによりますので、お気軽にお問い合わせください。</p>';
+    panel.innerHTML='<div class="panel" role="tabpanel" aria-labelledby="tab-'+id+'"><div class="panel-top"><div><h3>'+esc(c.name)+'</h3><span class="use">'+esc(c.use)+'</span><p>'+esc(c.lead)+'</p><ul class="notes">'+c.notes.map(function(n){return '<li>'+esc(n)+'</li>';}).join('')+'</ul></div><div>'+pr+'</div></div><div class="gal" id="gal"></div><div class="more" id="more"></div></div>';
+    shown=0; addMore(window.innerWidth<600?8:12);
+  }
+  function addMore(k){
+    var gal=document.getElementById('gal'), end=Math.min(list.length,shown+k);
+    for(var i=shown;i<end;i++){(function(i){var it=list[i];var b=document.createElement('button');b.type='button';b.className='new';b.setAttribute('aria-label',cur.name+'の作例写真 '+(i+1)+'を拡大');
+      b.innerHTML='<img src="'+it.s+'" alt="'+esc(cur.name+'の作例'+(it.c?'（'+it.c+'）':''))+'" loading="lazy" width="'+it.w+'" height="'+it.h+'">';
+      b.addEventListener('click',function(){openLb(i);});gal.appendChild(b);})(i);}
+    shown=end; var m=document.getElementById('more');
+    m.innerHTML= shown<list.length?'<button class="btn g" type="button">もっと見る（残り'+(list.length-shown)+'枚）</button>':'';
+    if(shown<list.length) m.firstChild.addEventListener('click',function(){addMore(12);});
+  }
+  select('stand');
+
+  // lightbox
+  var lb=document.getElementById('lb'),li=document.getElementById('lbimg'),lc=document.getElementById('lbcap'),idx=0;
+  function openLb(i){idx=i;show();lb.classList.add('on');document.body.style.overflow='hidden';}
+  function show(){var it=list[idx];li.style.animation='none';li.offsetHeight;li.style.animation='';li.src=it.s;li.alt=cur.name+'の作例';lc.innerHTML=esc(cur.name)+(it.c?'｜'+esc(it.c):'')+'<small>'+(idx+1)+' / '+list.length+'</small>';}
+  function close(){lb.classList.remove('on');document.body.style.overflow='';}
+  function step(d){idx=(idx+d+list.length)%list.length;show();}
+  document.getElementById('lbx').onclick=close;document.getElementById('lbp').onclick=function(e){e.stopPropagation();step(-1);};document.getElementById('lbn').onclick=function(e){e.stopPropagation();step(1);};
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
+  var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx<0?1:-1);sx=null;});
+
+  // form
+  var form=document.getElementById('form'),done=document.getElementById('done');
+  var fd=document.getElementById('fd'); var td=new Date(); fd.min=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');
+  form.addEventListener('submit',function(e){e.preventDefault();var ok=true;
+    form.querySelectorAll('[required]').forEach(function(el){var f=el.closest('.f');if(!el.value.trim()){f.classList.add('bad');ok=false;}else f.classList.remove('bad');});
+    if(!ok){var b=form.querySelector('.bad input,.bad select');if(b)b.focus();return;}
+    var dl='';new FormData(form).forEach(function(v,k){if(String(v).trim())dl+='<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>';});
+    document.getElementById('doneList').innerHTML=dl;form.style.display='none';done.classList.add('on');done.scrollIntoView({behavior:'smooth',block:'center'});});
+  form.addEventListener('input',function(e){var f=e.target.closest('.f');if(f&&e.target.value.trim())f.classList.remove('bad');});
+  document.getElementById('again').addEventListener('click',function(){form.reset();form.style.display='';done.classList.remove('on');});
+})();
+</script>
+</body>
+</html>
