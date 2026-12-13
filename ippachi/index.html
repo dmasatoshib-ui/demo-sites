@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>民宿いっぱち｜世界自然遺産 屋久島・安房 バリアフリーと魚料理が美味しい宿</title>
+<meta name="description" content="屋久島・安房地区の民宿いっぱち。早朝登山に便利な立地、屋久島近海の地魚料理をお部屋でゆっくり。和室10室・Wi-Fi無料・駐車場無料。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2730%27 fill=%27%231d3528%27/%3E%3Crect x=%2716%27 y=%2730%27 width=%2732%27 height=%274%27 fill=%27%23f7f2e7%27/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1d3528">
+<style>
+:root{
+  --forest:#1d3528; --forest2:#2b4a39; --moss:#5d7a55; --leaf:#8fae7c;
+  --washi:#f7f2e7; --washi2:#efe6d3; --wood:#8a6a45; --wood2:#5c4630;
+  --sea:#2f6f7a; --hibiscus:#c2553d; --ink:#2a2620; --sub:#5f574b;
+  --mincho:"BIZ UDPMincho","Noto Serif JP","Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif;
+  --gothic:"Noto Sans CJK JP","Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  --r:14px; --hdr:60px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 8px);-webkit-text-size-adjust:100%}
+body{font-family:var(--gothic);color:var(--ink);background:var(--washi);line-height:1.85;font-size:15.5px;overflow-x:hidden;
+  background-image:radial-gradient(rgba(138,106,69,.06) 1px,transparent 1px),radial-gradient(rgba(93,122,85,.05) 1px,transparent 1px);
+  background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.mincho{font-family:var(--mincho)}
+.nw{white-space:nowrap}
+
+/* ===== intro ===== */
+#intro{position:fixed;inset:0;z-index:100;overflow:hidden;cursor:pointer;
+  background:radial-gradient(120% 80% at 50% 110%,#3e5f45 0%,#1d3528 45%,#0f1f17 100%);
+  transition:opacity .6s ease,visibility .6s;}
+#intro.hide{opacity:0;visibility:hidden;pointer-events:none}
+#intro .mist{position:absolute;width:160%;height:45%;left:-30%;border-radius:50%;filter:blur(34px);opacity:0;
+  background:radial-gradient(closest-side,rgba(240,244,236,.55),rgba(240,244,236,0));}
+#intro .m1{top:-12%;animation:mistIn 3.2s ease-out forwards,drift1 6s ease-in-out infinite alternate}
+#intro .m2{bottom:-16%;animation:mistIn 3.2s .2s ease-out forwards,drift2 7s ease-in-out infinite alternate}
+#intro .m3{top:30%;height:40%;opacity:0;animation:mistMid 3.2s ease-out forwards}
+@keyframes mistIn{0%{opacity:0}35%{opacity:.85}100%{opacity:.55}}
+@keyframes mistMid{0%{opacity:.75;transform:scale(1.1)}60%{opacity:.15}100%{opacity:0;transform:scale(1.3)}}
+@keyframes drift1{to{transform:translateX(12%)}}
+@keyframes drift2{to{transform:translateX(-12%)}}
+#intro .rays{position:absolute;inset:-20%;opacity:0;
+  background:repeating-conic-gradient(from 200deg at 15% 0%,rgba(255,246,210,.0) 0deg,rgba(255,246,210,.13) 3deg,rgba(255,246,210,0) 7deg,rgba(255,246,210,0) 12deg);
+  -webkit-mask-image:radial-gradient(70% 60% at 15% 0%,#000 20%,transparent 75%);mask-image:radial-gradient(70% 60% at 15% 0%,#000 20%,transparent 75%);
+  animation:rays 3.2s ease-out forwards}
+@keyframes rays{0%{opacity:0;transform:rotate(-3deg)}40%{opacity:1}100%{opacity:.7;transform:rotate(3deg)}}
+#intro .hills{position:absolute;left:0;right:0;bottom:0;width:100%;height:20%;opacity:0;animation:hills 1.6s .1s ease-out forwards}
+@keyframes hills{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+#intro .dot{position:absolute;width:6px;height:6px;border-radius:50%;background:radial-gradient(circle,rgba(255,250,225,.95),rgba(255,250,225,0) 70%);
+  opacity:0;animation:float 3.2s ease-in-out forwards}
+@keyframes float{0%{opacity:0;transform:translateY(16px) scale(.6)}40%{opacity:1}100%{opacity:0;transform:translateY(-40px) scale(1.4)}}
+#intro .frame{position:absolute;inset:16px;border:1px solid rgba(239,230,211,.28);border-radius:18px;pointer-events:none;opacity:0;animation:fadeIn 1s .1s forwards}
+#intro .core{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:calc(100% - 96px);max-width:640px;text-align:center;color:#f7f2e7}
+#intro .kicker{font-size:clamp(12px,3.4vw,15px);letter-spacing:.28em;opacity:0;animation:rise 1s .15s ease-out forwards;padding-left:.28em}
+#intro .name{font-family:var(--mincho);font-weight:700;font-size:clamp(38px,10.6vw,88px);letter-spacing:.1em;padding-left:.1em;line-height:1.25;margin:22px 0 20px;white-space:nowrap;
+  text-shadow:0 0 28px rgba(255,248,220,.35)}
+#intro .name span{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(14px);animation:ink .7s ease-out forwards}
+@keyframes ink{to{opacity:1;filter:blur(0);transform:none}}
+#intro .sub{font-family:var(--mincho);font-size:clamp(13px,3.6vw,18px);letter-spacing:.14em;line-height:1.9;opacity:0;animation:rise .7s .75s ease-out forwards}
+#intro .leaf{display:block;width:40px;height:2px;margin:0 auto;background:var(--leaf);border-radius:2px;opacity:0;animation:fadeIn .6s .7s forwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{to{opacity:1}}
+#intro .skip{position:absolute;right:36px;bottom:calc(36px + env(safe-area-inset-bottom));z-index:2;background:rgba(247,242,231,.12);color:#f7f2e7;border:1px solid rgba(247,242,231,.45);
+  border-radius:999px;padding:9px 18px;font-size:13px;letter-spacing:.12em;backdrop-filter:blur(4px)}
+#intro .skip:hover{background:rgba(247,242,231,.25)}
+@media (prefers-reduced-motion:reduce){
+  #intro *{animation-duration:.01s!important;animation-delay:0s!important}
+  #intro .name span,#intro .kicker,#intro .sub,#intro .leaf,#intro .frame{opacity:1;filter:none;transform:none}
+}
+
+/* ===== header ===== */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--hdr);display:flex;align-items:center;
+  background:rgba(247,242,231,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(138,106,69,.15);transition:box-shadow .3s}
+.hdr.scrolled{box-shadow:0 6px 20px rgba(29,53,40,.1)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo .mk{width:36px;height:36px;border-radius:50%;background:var(--forest);color:var(--washi);display:grid;place-items:center;font-family:var(--mincho);font-weight:700;font-size:17px;flex:none}
+.logo b{font-family:var(--mincho);font-size:18px;letter-spacing:.08em;display:block;line-height:1.2;white-space:nowrap}
+.logo small{display:block;font-size:10.5px;color:var(--sub);letter-spacing:.12em;line-height:1.3;white-space:nowrap}
+.gnav{display:none}
+.gnav a{text-decoration:none;font-size:14px;padding:6px 2px;position:relative;white-space:nowrap}
+.gnav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--moss);transform:scaleX(0);transition:transform .3s}
+.gnav a:hover::after{transform:scaleX(1)}
+.gnav .tel{background:var(--forest);color:var(--washi);padding:8px 16px;border-radius:999px}
+.gnav .tel::after{display:none}
+.burger{width:44px;height:44px;border:0;background:transparent;display:grid;place-items:center;flex:none}
+.burger i{display:block;width:22px;height:2px;background:var(--forest);position:relative;transition:.3s}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:22px;height:2px;background:var(--forest);transition:.3s}
+.burger i::before{top:-7px}.burger i::after{top:7px}
+.menu-open .burger i{background:transparent}
+.menu-open .burger i::before{top:0;transform:rotate(45deg)}
+.menu-open .burger i::after{top:0;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:var(--hdr) 0 0 0;z-index:49;background:rgba(29,53,40,.97);color:var(--washi);padding:28px 28px 120px;
+  opacity:0;visibility:hidden;transform:translateY(-8px);transition:.35s;overflow:auto}
+.menu-open .drawer{opacity:1;visibility:visible;transform:none}
+.drawer a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-family:var(--mincho);font-size:19px;padding:15px 4px;border-bottom:1px solid rgba(247,242,231,.14);letter-spacing:.08em}
+.drawer a small{font-family:var(--gothic);font-size:11px;opacity:.6;letter-spacing:.12em}
+.drawer .dcontact{margin-top:26px;font-size:14px;line-height:2;opacity:.9}
+@media (min-width:1000px){.gnav{display:flex;gap:22px;align-items:center}.burger,.drawer{display:none}}
+
+/* ===== hero ===== */
+.hero{position:relative;padding:calc(var(--hdr) + 28px) 0 56px;overflow:hidden;
+  background:linear-gradient(180deg,#e9efe2 0%,var(--washi) 70%)}
+.hero::before{content:"";position:absolute;inset:auto -20% 40% -20%;height:260px;background:radial-gradient(closest-side,rgba(255,255,255,.85),rgba(255,255,255,0));filter:blur(10px);animation:heroMist 14s ease-in-out infinite alternate;pointer-events:none}
+@keyframes heroMist{from{transform:translateX(-8%)}to{transform:translateX(8%)}}
+.hero .wrap{position:relative;display:grid;gap:28px}
+.hero .kick{display:inline-block;font-size:12.5px;letter-spacing:.18em;color:var(--moss);border:1px solid rgba(93,122,85,.4);border-radius:999px;padding:4px 14px;background:rgba(255,255,255,.5)}
+.hero h1{font-family:var(--mincho);font-size:clamp(28px,7.6vw,50px);line-height:1.5;letter-spacing:.06em;margin:16px 0 14px;color:var(--forest)}
+.hero p.lead{color:var(--sub);font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:999px;padding:13px 22px;font-size:15px;font-weight:600;letter-spacing:.05em;border:1px solid transparent;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(29,53,40,.16)}
+.btn.main{background:var(--forest);color:var(--washi)}
+.btn.line{border-color:var(--forest);color:var(--forest);background:rgba(255,255,255,.6)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-size:12.5px;background:#fff;border:1px solid rgba(138,106,69,.22);border-radius:8px;padding:4px 10px;color:var(--wood2)}
+.visual{position:relative;padding-bottom:42px}
+.photo{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 18px 40px rgba(29,53,40,.22);background:#cfd8c6}
+.photo img{width:100%;height:100%;object-fit:cover}
+.visual .p1{aspect-ratio:16/10}
+.visual .p1 img{object-position:18% 50%;animation:zoom 18s ease-in-out infinite alternate}
+@keyframes zoom{from{transform:scale(1.02)}to{transform:scale(1.12) translateX(-2%)}}
+.visual .p1::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,250,230,.35) 45%,transparent 60%);transform:translateX(-100%);animation:sheen 7s 1s ease-in-out infinite}
+@keyframes sheen{0%{transform:translateX(-100%)}45%,100%{transform:translateX(100%)}}
+.visual .p2{position:absolute;right:-6px;bottom:0;width:44%;aspect-ratio:4/3;border:5px solid #fff}
+.visual .p2 img{object-position:30% 50%}
+.visual .cap{position:absolute;left:12px;bottom:0;font-size:11.5px;color:var(--sub);width:50%;line-height:1.6}
+@media (min-width:900px){.hero{min-height:min(100vh,900px);display:flex;align-items:center;padding-top:calc(var(--hdr) + 40px);padding-bottom:60px}.hero .wrap{width:min(1120px,100% - 40px)}.hero .wrap{grid-template-columns:1fr 1.08fr;align-items:center;gap:56px}}
+
+/* ===== sections ===== */
+section{padding:72px 0}
+.sec-h{text-align:center;margin-bottom:34px}
+.sec-h .en{display:block;font-size:11.5px;letter-spacing:.32em;color:var(--moss);margin-bottom:8px}
+.sec-h h2{font-family:var(--mincho);font-size:clamp(24px,6.2vw,34px);letter-spacing:.1em;color:var(--forest);line-height:1.45}
+.sec-h h2::after{content:"";display:block;width:36px;height:2px;margin:14px auto 0;background:var(--wood);border-radius:2px}
+.sec-h p{margin-top:14px;color:var(--sub);font-size:14.5px}
+.dark{background:linear-gradient(180deg,var(--forest) 0%,#16281e 100%);color:var(--washi)}
+.dark .sec-h h2{color:var(--washi)}
+.dark .sec-h .en{color:var(--leaf)}
+.dark .sec-h p{color:rgba(247,242,231,.8)}
+.paper{background:var(--washi2)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.visual .p1 img,.hero::before,.visual .p1::after{animation:none}}
+
+/* about */
+.about-grid{display:grid;gap:30px}
+.about-text p{margin-bottom:14px}
+.pano{margin-top:6px}
+.pano .photo{aspect-ratio:600/142}
+.pano figcaption,.figcap{font-size:12.5px;color:var(--sub);margin-top:8px;line-height:1.7}
+.feats{display:grid;gap:14px;margin-top:34px}
+.feat{background:#fff;border-radius:var(--r);padding:22px 20px 20px;border:1px solid rgba(138,106,69,.16);position:relative;overflow:hidden}
+.feat .no{font-family:var(--mincho);font-size:13px;color:var(--wood);letter-spacing:.2em}
+.feat h3{font-family:var(--mincho);font-size:18.5px;color:var(--forest);margin:6px 0 8px;line-height:1.5}
+.feat p{font-size:14px;color:var(--sub)}
+@media (min-width:700px){.feats{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.feats{grid-template-columns:repeat(4,1fr)}.about-grid{grid-template-columns:1.1fr 1fr;gap:50px;align-items:start}}
+
+/* tabs */
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;margin-bottom:18px}
+.tabs::-webkit-scrollbar{display:none}
+@media (min-width:900px){.tabs{max-width:620px;margin-inline:auto}}
+@media (min-width:1000px){.about-grid .pano{max-width:400px;justify-self:center}}
+.tab{flex:1 0 auto;min-width:0;border:1px solid rgba(29,53,40,.25);background:#fff;color:var(--forest);border-radius:999px;padding:10px 16px;font-size:14px;white-space:nowrap;transition:.25s}
+.tab[aria-selected="true"]{background:var(--forest);color:var(--washi);border-color:var(--forest)}
+.dark .tab{background:rgba(247,242,231,.08);color:var(--washi);border-color:rgba(247,242,231,.3)}
+.dark .tab[aria-selected="true"]{background:var(--washi);color:var(--forest)}
+.panel{display:none;animation:panelIn .5s ease}
+.panel.on{display:block}
+@keyframes panelIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.plan{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(29,53,40,.08);border:1px solid rgba(138,106,69,.14)}
+.plan .pimg{aspect-ratio:16/7;background:#d9e0d0}
+.plan .pimg img{width:100%;height:100%;object-fit:cover}
+.plan .pbody{padding:24px 20px 26px}
+.plan h3{font-family:var(--mincho);font-size:clamp(19px,5vw,24px);color:var(--forest);line-height:1.5}
+.plan .tag{display:inline-block;font-size:12px;background:var(--washi2);color:var(--wood2);border-radius:6px;padding:2px 10px;margin:10px 0 12px}
+.plan p{font-size:14.5px;margin-bottom:10px}
+.plist{list-style:none;margin:14px 0 0;display:grid;gap:8px}
+.plist li{font-size:14px;padding-left:20px;position:relative}
+.plist li::before{content:"";position:absolute;left:4px;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--leaf)}
+.price{margin-top:18px;border-radius:12px;background:var(--washi);padding:16px;display:grid;gap:12px}
+.price .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;border-bottom:1px dashed rgba(138,106,69,.3);padding-bottom:10px}
+.price .row:last-child{border:0;padding-bottom:0}
+.price .row b{font-family:var(--mincho);font-size:15.5px;color:var(--forest)}
+.price .row .yen{font-weight:700;color:var(--hibiscus);font-size:16px}
+.price .row small{flex-basis:100%;color:var(--sub);font-size:12.5px;line-height:1.7}
+.notice{margin-top:20px;border-left:3px solid var(--hibiscus);background:#fff7f2;padding:12px 14px;border-radius:0 10px 10px 0;font-size:13.5px;line-height:1.8}
+.compare{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:13.5px;margin-top:10px;align-items:center}
+.compare s{color:var(--sub)}
+@media (min-width:900px){.plan{display:grid;grid-template-columns:1fr 1.15fr}.plan .pimg{aspect-ratio:auto;min-height:100%}.plan .pbody{padding:34px 36px}}
+
+/* dish */
+.dish-lead{display:grid;gap:26px;margin-bottom:30px}
+.dish-lead p{margin-bottom:12px}
+.pills{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pill{background:rgba(247,242,231,.07);border:1px solid rgba(247,242,231,.2);border-radius:12px;padding:12px 14px}
+.pill small{display:block;font-size:11.5px;color:var(--leaf);letter-spacing:.12em}
+.pill b{font-family:var(--mincho);font-size:16.5px;font-weight:700;line-height:1.5}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gal button{border:0;padding:0;background:#223;border-radius:12px;overflow:hidden;aspect-ratio:4/3;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal button:hover img{transform:scale(1.06)}
+.gal button::after{content:"＋";position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;background:rgba(247,242,231,.85);color:var(--forest);font-size:15px;line-height:26px;text-align:center}
+.dark .note{font-size:13px;color:rgba(247,242,231,.78);margin-top:16px}
+@media (min-width:900px){.gal{grid-template-columns:repeat(4,1fr)}.dish-lead{grid-template-columns:1.2fr 1fr;align-items:center}}
+
+/* rooms gallery */
+.rooms{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.rcard{background:#fff;border-radius:12px;overflow:hidden;border:1px solid rgba(138,106,69,.14);display:flex;flex-direction:column}
+.rcard button{border:0;padding:0;background:#ccc;aspect-ratio:300/222;overflow:hidden}
+.rcard img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.rcard button:hover img{transform:scale(1.06)}
+.rcard p{font-size:12.5px;line-height:1.65;padding:9px 11px 11px;color:var(--sub)}
+.rcard p b{display:block;color:var(--forest);font-size:13.5px;font-family:var(--mincho)}
+@media (min-width:700px){.rooms{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1000px){.rooms{grid-template-columns:repeat(4,1fr);gap:16px}.rcard p{font-size:13px}}
+.spec{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 28px}
+.spec div{background:#fff;border-radius:12px;padding:14px;text-align:center;border:1px solid rgba(138,106,69,.14)}
+.spec small{display:block;font-size:11.5px;color:var(--wood);letter-spacing:.1em}
+.spec b{font-family:var(--mincho);font-size:17px;color:var(--forest);line-height:1.5}
+@media (min-width:900px){.spec{grid-template-columns:repeat(4,1fr)}}
+
+/* accordion */
+.acc{margin-top:30px;display:grid;gap:10px}
+.acc details{background:#fff;border-radius:12px;border:1px solid rgba(138,106,69,.16);overflow:hidden}
+.acc summary{list-style:none;cursor:pointer;padding:16px 48px 16px 18px;font-family:var(--mincho);font-weight:700;color:var(--forest);position:relative;font-size:16px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border-right:2px solid var(--moss);border-bottom:2px solid var(--moss);transform:translateY(-70%) rotate(45deg);transition:.3s}
+.acc details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.acc .ab{padding:0 18px 18px;font-size:14px}
+.acc .ab dl{display:grid;grid-template-columns:7.5em 1fr;gap:8px 12px}
+.acc .ab dt{color:var(--wood2);font-weight:700}
+.acc .ab ul{padding-left:1.2em;display:grid;gap:6px}
+.plan-img{max-width:640px;margin:0 auto;background:#fff;border-radius:8px}
+
+/* walk */
+.walks{display:grid;gap:18px}
+.walk{background:#fff;border-radius:16px;overflow:hidden;border:1px solid rgba(138,106,69,.14)}
+.walk .wimgs{display:grid;grid-template-columns:repeat(2,1fr);gap:3px;background:#fff}
+.walk .wimgs button{border:0;padding:0;aspect-ratio:250/170;overflow:hidden;background:#ccc}
+.walk .wimgs img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.walk .wimgs button:hover img{transform:scale(1.06)}
+.walk .wb{padding:18px 18px 20px}
+.walk h3{font-family:var(--mincho);font-size:19px;color:var(--forest)}
+.walk .dist{display:inline-block;font-size:12px;color:#fff;background:var(--sea);border-radius:6px;padding:1px 9px;margin:6px 0 10px}
+.walk p{font-size:14px;color:var(--sub)}
+@media (min-width:1000px){.walks{grid-template-columns:repeat(3,1fr)}}
+
+/* access */
+.acc-grid{display:grid;gap:22px}
+.addr{background:#fff;border-radius:16px;padding:22px 20px;border:1px solid rgba(138,106,69,.14)}
+.addr h3{font-family:var(--mincho);font-size:19px;color:var(--forest);margin-bottom:6px}
+.route{display:grid;gap:12px;margin-top:16px}
+.route div{display:grid;grid-template-columns:4.2em 1fr;gap:10px;align-items:start;font-size:14px}
+.route b{background:var(--forest);color:var(--washi);border-radius:8px;text-align:center;font-size:12.5px;padding:3px 0;font-weight:600}
+.maps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.maps button{border:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;border:1px solid rgba(138,106,69,.18);aspect-ratio:4/3}
+.maps img{width:100%;height:100%;object-fit:contain;background:#fff}
+.maps .wide{grid-column:1/-1;aspect-ratio:1610/1016}
+@media (min-width:900px){.acc-grid{grid-template-columns:1fr 1.1fr;align-items:start}}
+
+/* reserve */
+.reserve{background:linear-gradient(160deg,#2b4a39,#1d3528);color:var(--washi);border-radius:22px;padding:34px 22px;text-align:center;position:relative;overflow:hidden}
+.reserve::before{content:"";position:absolute;inset:-30% -10% auto;height:70%;background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent);animation:heroMist 12s ease-in-out infinite alternate}
+.reserve>*{position:relative}
+.reserve h3{font-family:var(--mincho);font-size:clamp(20px,5.4vw,26px);letter-spacing:.08em;line-height:1.5}
+.reserve p{font-size:14px;opacity:.88;margin-top:10px}
+.rbtns{display:grid;gap:10px;margin:22px auto 0;max-width:520px}
+.rbtns a{display:block;text-decoration:none;background:var(--washi);color:var(--forest);border-radius:12px;padding:14px;font-weight:700;letter-spacing:.06em}
+.contact{display:grid;gap:10px;margin:26px auto 0;max-width:520px;text-align:left}
+.contact a,.contact div{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid rgba(247,242,231,.28);border-radius:12px;padding:12px 16px;text-decoration:none;font-size:14px}
+.contact b{font-size:17px;letter-spacing:.04em;word-break:break-all}
+.contact small{opacity:.75;font-size:12px}
+@media (min-width:700px){.rbtns{grid-template-columns:1fr 1fr}}
+
+footer{padding:40px 0 calc(100px + env(safe-area-inset-bottom));text-align:center;font-size:12.5px;color:var(--sub)}
+footer b{font-family:var(--mincho);font-size:18px;color:var(--forest);display:block;margin-bottom:6px;letter-spacing:.1em}
+@media (min-width:1000px){footer{padding-bottom:40px}}
+
+/* bottom bar */
+.bbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(29,53,40,.96);backdrop-filter:blur(6px);padding:6px 6px calc(6px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .4s}
+.bbar.show{transform:none}
+.bbar a{display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--washi);font-size:11.5px;padding:6px 2px;border-radius:10px;letter-spacing:.04em}
+.bbar a svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7}
+.bbar a.hl{background:var(--hibiscus)}
+@media (min-width:1000px){.bbar{display:none}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:90;background:rgba(10,18,13,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 14px 40px;opacity:0;visibility:hidden;transition:.3s}
+.lb.open{opacity:1;visibility:visible}
+.lb img{max-width:min(100%,960px);max-height:72vh;border-radius:8px;object-fit:contain;background:#fff;transform:scale(.96);transition:transform .35s}
+.lb.open img{transform:none}
+.lb p{color:var(--washi);font-size:13.5px;margin-top:14px;max-width:640px;text-align:center;line-height:1.7}
+.lb .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(247,242,231,.4);background:transparent;color:var(--washi);font-size:22px}
+.lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(247,242,231,.15);color:var(--washi);font-size:20px}
+.lb .pv{left:8px}.lb .nx{right:8px}
+@media (max-width:899px){.lb{padding-bottom:96px}.lb .nv{top:auto;bottom:calc(28px + env(safe-area-inset-bottom));transform:none;width:48px;height:48px}.lb .pv{left:calc(50% - 64px)}.lb .nx{right:calc(50% - 64px);left:auto}}
+</style>
+<meta property="og:title" content="民宿いっぱち" />
+<meta property="og:description" content="世界自然遺産屋久島の安房地区にある、地魚料理とバリアフリー対応が自慢の静かな宿です。" />
+<meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/ippachi/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+
+<div id="intro" aria-label="オープニング演出（タップでスキップ）">
+  <div class="mist m1"></div><div class="mist m3"></div><div class="mist m2"></div>
+  <div class="rays"></div>
+  <svg class="hills" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200 L110 120 L210 165 L320 80 L430 150 L540 110 L650 190 L740 250 L1200 262 L1200 300 L0 300Z" fill="rgba(12,26,18,.55)"/><path d="M0 235 Q150 185 300 225 T600 240 Q760 268 1200 272 L1200 300 L0 300Z" fill="rgba(8,18,12,.7)"/></svg>
+  <div class="dots"></div>
+  <div class="frame"></div>
+  <div class="core">
+    <div class="kicker">世界自然遺産　屋久島・安房</div>
+    <div class="name" aria-label="民宿いっぱち"><span style="animation-delay:.2s">民</span><span style="animation-delay:.28s">宿</span><span style="animation-delay:.36s">い</span><span style="animation-delay:.44s">っ</span><span style="animation-delay:.52s">ぱ</span><span style="animation-delay:.6s">ち</span></div>
+    <i class="leaf"></i>
+    <div class="sub" style="margin-top:18px">バリアフリーと<br>魚料理が美味しい宿</div>
+  </div>
+  <button class="skip" type="button">スキップ</button>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="民宿いっぱち トップへ"><span class="mk">一</span><span><b>民宿いっぱち</b><small>世界自然遺産 屋久島・安房</small></span></a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="#about">いっぱちのこと</a><a href="#plan">宿泊プラン</a><a href="#dish">お食事</a><a href="#room">館内・お部屋</a><a href="#walk">お散歩</a><a href="#access">アクセス</a><a href="#reserve">ご予約</a>
+      <a class="tel" href="tel:0997497118">☎ 0997-49-7118</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false"><i></i></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="スマホメニュー">
+  <a href="#about">いっぱちのこと<small>宿について</small></a>
+  <a href="#plan">宿泊プラン<small>プラン・ガイド料金</small></a>
+  <a href="#dish">お食事<small>地魚料理・部屋食</small></a>
+  <a href="#room">館内・お部屋<small>施設案内・詳細</small></a>
+  <a href="#walk">お散歩コース<small>松峰大橋・春田浜</small></a>
+  <a href="#access">アクセス<small>船・飛行機・バス</small></a>
+  <a href="#reserve">ご予約・お問い合わせ<small>電話・FAX・メール</small></a>
+  <div class="dcontact">TEL・FAX　0997-49-7118<br>〒891-4311 鹿児島県熊毛郡屋久島町安房1444-15</div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kick">世界自然遺産 屋久島・安房地区</span>
+      <h1>野鳥のさえずりと、<br>満天の星空の宿。</h1>
+      <p class="lead">朝夕は野鳥のさえずりと、夜は満天の星空をお楽しみいただけます。四季折々の屋久島の食材を使った地魚中心のお料理を、夕・朝食ともお部屋でゆっくりと。</p>
+      <div class="cta"><a class="btn main" href="#reserve">ご予約・お問い合わせ</a><a class="btn line" href="#plan">宿泊プランを見る</a></div>
+      <div class="chips"><span>お部屋食</span><span>地魚料理 全11品</span><span>安房港から車で3分</span><span>Wi-Fi無料</span><span>駐車場無料</span></div>
+    </div>
+    <div class="visual reveal">
+      <div class="photo p1"><img src="./img/ippati98.jpg" alt="雲海に浮かぶ屋久島の山々" width="949" height="331"></div>
+      <div class="photo p2"><img src="./img/ippati94.jpg" alt="安房川に架かる赤い橋と山並み" width="950" height="320"></div>
+      <p class="cap">安房は、縄文杉・宮之浦岳への早朝登山にも便利な地区です。</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">ABOUT</span><h2>いっぱちのこと</h2></div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>民宿いっぱちは、早朝登山（縄文杉・宮之浦岳）や屋久島周辺観光においても大変便利な安房地区に位置しております。早朝出発の場合、尾之間、宮之浦地区よりも20〜30分は時間短縮になり、早朝の時間に余裕ができます。</p>
+        <p>県道から少し入った日当たりのいい静かな場所にあり、歩いて10分以内にスーパー、食堂、おみやげ屋さんなどがあります。</p>
+        <p>お部屋は完全個室。お食事もお部屋食ですので、周りを気にせずゆっくりお食事と会話をお楽しみいただけます。</p>
+      </div>
+      <figure class="pano reveal">
+        <div class="photo" style="aspect-ratio:300/222"><img src="./img/ippati21.jpg" alt="縄文杉の大きなパネルが張られた外観" width="300" height="222" loading="lazy"></div>
+        <figcaption>いっぱちの目印「縄文杉」の大きなパネルが壁一面に張っています。</figcaption>
+      </figure>
+    </div>
+    <div class="feats">
+      <div class="feat reveal"><span class="no">其の一</span><h3>早朝登山に便利な安房</h3><p>宮之浦岳、ヤクスギランドの出発地。早朝の時間にゆとりが生まれます。</p></div>
+      <div class="feat reveal"><span class="no">其の二</span><h3>屋久島では珍しいお部屋食</h3><p>屋久島近海の地魚を中心に、日替わりの献立をお部屋へお出しします。</p></div>
+      <div class="feat reveal"><span class="no">其の三</span><h3>バリアフリーのスロープ</h3><p>玄関までバリアフリーのスロープが付いた、木造平屋建ての宿です。</p></div>
+      <div class="feat reveal"><span class="no">其の四</span><h3>あえてテレビを置かない</h3><p>屋久島の自然を感じてほしいから。館内全室でWi-Fiは無料でご利用いただけます。</p></div>
+    </div>
+    <figure class="pano reveal" style="margin-top:34px">
+      <div class="photo"><img src="./img/ippati86.jpg" alt="いっぱち駐車場からのパノラマ風景" width="600" height="142" loading="lazy"></div>
+      <figcaption>いっぱち駐車場からのパノラマ風景。手前の山が明星岳で、一番奥に見える山が太忠岳です。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="plan" class="paper">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">PLAN</span><h2>宿泊プラン</h2><p>すべて1泊2食付のプランです。</p></div>
+    <div class="tabs reveal" role="tablist" data-tabs="plan">
+      <button class="tab" role="tab" aria-selected="true" data-t="p1">地魚料理</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p2">トレッキング</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p3">学生割引</button>
+    </div>
+    <div class="reveal">
+      <div class="panel on" id="p1" role="tabpanel">
+        <article class="plan">
+          <div class="pimg"><img src="./img/ippati68.jpg" alt="地魚料理の夕食例" width="501" height="375" loading="lazy"></div>
+          <div class="pbody">
+            <h3>屋久島地魚料理プラン</h3><span class="tag">1泊2食付　期間：通年</span>
+            <p>屋久島では珍しいお部屋食。周りを気にせずゆっくりお食事と会話をお楽しみください。決まったメニューはなく、連泊の方も飽きないよう日替わりでご提供しております。</p>
+            <p>屋久島近海で捕れたいきのいいお魚を、季節に沿って「地元魚料理」としてお出ししております。お刺身、揚げ物、焼き物、煮物とさまざまに工夫を凝らした全11品です。</p>
+            <ul class="plist"><li>旬のものをご用意しておりますので、日によって献立が違います</li><li>お部屋は6畳または8畳の和室</li><li>トイレ・お風呂は共同（お風呂は男女別・入浴時間あり）</li></ul>
+          </div>
+        </article>
+      </div>
+      <div class="panel" id="p2" role="tabpanel">
+        <article class="plan">
+          <div class="pimg"><img src="./img/osanpo7.jpg" alt="緑深い屋久島の渓谷" width="250" height="170"></div>
+          <div class="pbody">
+            <h3>屋久島トレッキングプラン</h3><span class="tag">1泊2食付　ガイド料金別途</span>
+            <p>地元ガイドさんと歩く屋久島の森。世界自然遺産屋久島を地元のガイドさんに案内してもらい、ひとあじ違った屋久島を堪能できます。</p>
+            <p>実績と信頼のあるエコツアーガイド会社との提携で、いっぱち価格でガイドさんをご紹介しております。ガイドさんによる当館出発・当館帰館で、大変便利です。</p>
+            <div class="price">
+              <div class="row"><b>縄文杉トレッキング</b><span class="yen">14,000円</span><small>ガイド料金11,000円＋登山バス代（往復）2,000円＋協力金（中学生以上）1,000円（税込・1人分）</small></div>
+              <div class="row"><b>白谷雲水峡 1日（太鼓岩）</b><span class="yen">10,000円</span><small>税込・1人分。別途、高校生以上は白谷雲水峡協力金が必要です。</small></div>
+            </div>
+            <div class="compare"><span>屋久島のガイドさんの平均的な料金（縄文杉）</span><s>12,000円〜15,000円</s><span>屋久島のガイドさんの平均的な料金（白谷雲水峡）</span><s>10,000円〜12,000円</s></div>
+            <ul class="plist"><li>登山バス代（往復）は、事前に屋久島空港観光案内所・安房観光案内所で購入すると便利です</li><li>大雨等、ガイドの判断でトレッキングが中止となる場合がございます</li><li>予約完了後にガイドを手配します。手配が出来なかった場合は宿よりご連絡いたします</li><li>”じゃらん”、”楽天トラベル”からのご予約のお客様限定です（オリオンツアーからのご宿泊は対象外）</li></ul>
+          </div>
+        </article>
+      </div>
+      <div class="panel" id="p3" role="tabpanel">
+        <article class="plan">
+          <div class="pimg"><img src="./img/osanpo11.jpg" alt="春田浜の海と山並み" width="250" height="170"></div>
+          <div class="pbody">
+            <h3>大学生様＆専門学生様限定割引</h3><span class="tag">学生証提示で1,000円引き</span>
+            <p>世界自然遺産屋久島を満喫したい学生様へ、お得な宿泊プランです。屋久島の大自然に触れて、思い出の1ページに。</p>
+            <ul class="plist"><li>チェックイン時に学生証の提示をお願いいたします</li><li>学生証の提示がない場合は、スタンダードの料金を適用させていただきます</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="notice reveal">民宿いっぱちは、ホームページからの直接予約は行っておりません。”じゃらん”、”楽天トラベル”、及び”（株）オリオンツアー”からのご予約承りとなります。<br>チェックイン時間を過ぎる場合は、必ずご連絡ください。大自然屋久島ですので、ご連絡がない場合は心配します。</div>
+  </div>
+</section>
+
+<section id="dish" class="dark">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">DINING</span><h2>季節のお料理でおもてなし</h2><p>屋久島近海の地魚を、お部屋でゆっくりと。</p></div>
+    <div class="dish-lead">
+      <div class="reveal">
+        <p>屋久島近海で捕れたいきのいいお魚を、季節に沿って「地元魚料理」としてお出ししております。献立内容も、お刺身、揚げ物、焼き物、煮物とさまざまに工夫を凝らしております（全11品）。</p>
+        <p>お食事は部屋出しです。お部屋でゆっくり召し上がってください。お飲み物（アルコール、ソフトドリンク類）は宿に常備しておりませんので、持ち込みOKです。宿の近くにお店もあります。</p>
+      </div>
+      <div class="pills reveal">
+        <div class="pill"><small>朝食</small><b>7:00〜8:00</b></div>
+        <div class="pill"><small>夕食</small><b>18:30〜19:00</b></div>
+        <div class="pill"><small>早朝登山の日</small><b>朝食はお弁当に</b></div>
+        <div class="pill"><small>昼のお弁当</small><b>別途600円</b></div>
+      </div>
+    </div>
+    <div class="tabs reveal" role="tablist" data-tabs="dish">
+      <button class="tab" role="tab" aria-selected="true" data-t="d1">夕食例</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="d2">朝食例</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="d3">団体のお食事</button>
+    </div>
+    <div class="reveal">
+      <div class="panel on" id="d1"><div class="gal" data-g="dish1">
+        <button data-cap="夕食例"><img src="./img/ippati65.jpg" alt="夕食例" loading="lazy" width="500" height="375"></button>
+        <button data-cap="夕食例"><img src="./img/ippati66.jpg" alt="夕食例" loading="lazy" width="500" height="375"></button>
+        <button data-cap="夕食例"><img src="./img/ippati67.jpg" alt="夕食例" loading="lazy" width="500" height="375"></button>
+        <button data-cap="夕食例"><img src="./img/ippati68.jpg" alt="夕食例" loading="lazy" width="501" height="375"></button>
+      </div></div>
+      <div class="panel" id="d2"><div class="gal" data-g="dish2">
+        <button data-cap="朝食例"><img src="./img/ippati69.jpg" alt="朝食例" width="500" height="375"></button>
+        <button data-cap="朝食例"><img src="./img/ippati70.jpg" alt="朝食例" width="500" height="375"></button>
+        <button data-cap="朝食例"><img src="./img/ippati71.jpg" alt="朝食例" width="500" height="375"></button>
+        <button data-cap="朝食例"><img src="./img/ippati72.jpg" alt="朝食例" width="500" height="375"></button>
+      </div></div>
+      <div class="panel" id="d3"><div class="gal" data-g="dish3" style="grid-template-columns:1fr;max-width:560px;margin:auto">
+        <button data-cap="団体のお客様22名様まで対応できます。"><img src="./img/ippati73.jpg" alt="団体のお客様のお食事" width="500" height="374"></button>
+      </div><p class="note" style="text-align:center">団体のお客様22名様まで対応できます。</p></div>
+    </div>
+    <p class="note reveal">※当館は小さな宿ですので、アレルギー対応料理、及び苦手な食材においてもメニューで対応することができません。まことに申し訳ございませんが、ご理解を賜りますようお願い申し上げます。<br>※早朝登山の場合、朝食はお弁当にてご対応いたします（料金は変わりません）。昼のお弁当をご希望の際は、チェックイン時にお申し付けください（来館前の事前予約は承っておりません）。</p>
+  </div>
+</section>
+
+<section id="room">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">ROOMS</span><h2>館内・お部屋</h2><p>木造平屋建てに、和室が10部屋並んでいます。</p></div>
+    <div class="spec reveal">
+      <div><small>客室</small><b>和室10室</b></div>
+      <div><small>広さ</small><b>8畳2・6畳8</b></div>
+      <div><small>チェックイン</small><b>16:00</b></div>
+      <div><small>チェックアウト</small><b>10:00</b></div>
+    </div>
+    <div class="rooms" data-g="room">
+      <div class="rcard reveal"><button data-cap="お部屋の様子です。日当たりもよく、清潔の面には特に気を付けています。冷暖房完備です。"><img src="./img/ippati80.jpg" alt="和室のお部屋" loading="lazy" width="300" height="222"></button><p><b>お部屋</b>日当たりもよく、清潔の面には特に気を付けています。冷暖房完備。</p></div>
+      <div class="rcard reveal"><button data-cap="お部屋の様子です。Wi-Fi対応でテレビは設置しておりません。"><img src="./img/ippati79.jpg" alt="和室のお部屋" loading="lazy" width="300" height="222"></button><p><b>お部屋</b>Wi-Fi対応。テレビは設置しておりません。</p></div>
+      <div class="rcard reveal"><button data-cap="お部屋の様子です。"><img src="./img/ippati78.jpg" alt="和室のお部屋" loading="lazy" width="300" height="222"></button><p><b>お部屋</b>タオル・バスタオルをご用意しております。</p></div>
+      <div class="rcard reveal"><button data-cap="清潔で広いお風呂です。男女別になっています。入浴時間が決まっております。"><img src="./img/ippati32.jpg" alt="お風呂" loading="lazy" width="300" height="222"></button><p><b>お風呂</b>清潔で広いお風呂。男女別・22:00まで。</p></div>
+      <div class="rcard reveal"><button data-cap="洗面所です。宿内2か所にあります。"><img src="./img/ippati31.jpg" alt="洗面所" loading="lazy" width="300" height="222"></button><p><b>洗面所</b>宿内2か所にあります。</p></div>
+      <div class="rcard reveal"><button data-cap="温水洗浄器付き水洗トイレです。宿内4か所にあります。"><img src="./img/ippati81.jpg" alt="トイレ" loading="lazy" width="300" height="222"></button><p><b>トイレ</b>温水洗浄器付き水洗トイレ。宿内4か所。</p></div>
+      <div class="rcard reveal"><button data-cap="廊下です。奥のドアは、トイレになっています。"><img src="./img/ippati85.jpg" alt="廊下" loading="lazy" width="300" height="222"></button><p><b>廊下</b>奥のドアは、トイレになっています。</p></div>
+      <div class="rcard reveal"><button data-cap="壁には屋久島の地図や時刻表、棚にはガイドブックなど揃えています。"><img src="./img/ippati83.jpg" alt="屋久島の地図やガイドブック" loading="lazy" width="300" height="222"></button><p><b>情報コーナー</b>屋久島の地図や時刻表、ガイドブックなど。</p></div>
+      <div class="rcard reveal"><button data-cap="玄関です。共有の冷蔵庫も置いてあります。"><img src="./img/ippati26.jpg" alt="玄関" loading="lazy" width="300" height="222"></button><p><b>玄関</b>共有の冷蔵庫も置いてあります。</p></div>
+      <div class="rcard reveal"><button data-cap="洗濯干し場です。登山用品の干し場としても活躍しています。"><img src="./img/ippati84.jpg" alt="洗濯干し場" loading="lazy" width="300" height="222"></button><p><b>洗濯干し場</b>登山用品の干し場としても活躍しています。</p></div>
+      <div class="rcard reveal"><button data-cap="玄関までバリアフリーのスロープが付いています。"><img src="./img/ippati24.jpg" alt="バリアフリーのスロープ" loading="lazy" width="300" height="222"></button><p><b>スロープ</b>玄関までバリアフリーのスロープ付き。</p></div>
+      <div class="rcard reveal"><button data-cap="駐車場は広く、15台分のスペースがあります（使用料無料）。"><img src="./img/ippati87.jpg" alt="駐車場" loading="lazy" width="300" height="222"></button><p><b>駐車場</b>約15台・バスもOK。使用料無料。</p></div>
+    </div>
+    <div class="acc reveal">
+      <details open><summary>詳細情報</summary><div class="ab"><dl>
+        <dt>客室</dt><dd>和室10室（8畳2部屋、6畳8部屋）。エアコン、インターフォン。屋久島の自然を感じてほしいので、あえてテレビは置いていません。タオル、バスタオルをご用意しております。</dd>
+        <dt>浴室</dt><dd>男女別浴場、利用時間22:00まで（利用料・シャンプー等無料）</dd>
+        <dt>インターネット</dt><dd>館内全室で無線LAN（Wi-Fi）が無料でご利用いただけます。</dd>
+        <dt>駐車場</dt><dd>約15台駐車可能・バスの駐車もOK。駐車料無料。</dd>
+        <dt>禁煙</dt><dd>宿内は禁煙です（玄関前に喫煙スペースがございます）。</dd>
+        <dt>お支払い</dt><dd>現金会計になっております。クレジットカード、電子マネーには対応していません。</dd>
+      </dl></div></details>
+      <details><summary>キャンセル規定</summary><div class="ab"><dl><dt>当日不泊</dt><dd>100％</dd><dt>当日キャンセル</dt><dd>100％</dd><dt>3日前から</dt><dd>80％</dd></dl></div></details>
+      <details><summary>ご宿泊にあたってのお願い</summary><div class="ab"><ul>
+        <li>早朝トレッキングをされる方が多く、夜も早めにご就寝されるため、小学生以下のお子様のご宿泊はお断りさせていただいております。</li>
+        <li>洗濯機、乾燥機の利用サービスはありません。宿より徒歩圏内に2か所のコインランドリーがあります。</li>
+        <li>アメニティの持参、ゴミの分別にご協力をお願いします。</li>
+        <li>アレルギー対応料理、及び苦手な食材においてもメニューで対応することができません。</li>
+        <li>チェックイン時間を過ぎる場合は、必ずご連絡ください。</li>
+      </ul></div></details>
+      <details><summary>間取り</summary><div class="ab"><button class="plan-img" style="border:0;padding:0;display:block" data-g="floor" data-cap="間取り"><img src="./img/ippati33.jpg" alt="間取り図" width="629" height="283"></button></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="walk" class="paper">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">WALK</span><h2>おすすめお散歩コース</h2><p>宿のまわりにも、屋久島の自然がいっぱいです。</p></div>
+    <div class="walks">
+      <article class="walk reveal">
+        <div class="wimgs" data-g="w1">
+          <button data-cap="安房川下流から観た松峰大橋。川面から橋までの高さ80m。"><img src="./img/osanpo5.jpg" alt="安房川下流から観た松峰大橋" loading="lazy" width="250" height="170"></button>
+          <button data-cap="松峰大橋の上から安房川を見下ろしたところ。天気の良い日には、カヌーを楽しむ人や川底にある石を見通すことも出来ます。"><img src="./img/osanpo9.jpg" alt="松峰大橋から見下ろした安房川" loading="lazy" width="250" height="170"></button>
+        </div>
+        <div class="wb"><h3>松峰大橋</h3><span class="dist">宿から歩いて約15分</span><p>V字渓谷に架けられた橋は、川から欄干まで80mの高さがあり圧巻です。川の周りは鬱蒼とした照葉樹で、素晴らしい景観を創り出しています。</p></div>
+      </article>
+      <article class="walk reveal">
+        <div class="wimgs" data-g="w2">
+          <button data-cap="夏場特に賑わう海水浴場。シャワー施設とトイレも完備。山々の連なる景色も楽しめます。"><img src="./img/osanpo10.jpg" alt="春田浜海水浴場" loading="lazy" width="250" height="170"></button>
+          <button data-cap="海水浴場の周りを囲む天然の岩場には、タイドプールがいくつも点在しています。"><img src="./img/osanpo13.jpg" alt="春田浜のタイドプール" loading="lazy" width="250" height="170"></button>
+        </div>
+        <div class="wb"><h3>春田浜満喫コース</h3><span class="dist">海水浴場・タイドプール</span><p>夏場特に賑わう海水浴場。タイドプール（潮溜まり）の中にはサンゴ礁や小さな熱帯魚、様々な貝も数多く生息しています。隣の種子島で行われるロケット打上げの時は、ここからも遠望できます。</p></div>
+      </article>
+      <article class="walk reveal">
+        <div class="wimgs" data-g="w3">
+          <button data-cap="明星岳。いっぱちからも見ることができます。"><img src="./img/osanpo18.jpg" alt="明星岳" loading="lazy" width="250" height="170"></button>
+          <button data-cap="松峰大橋の上から山側を観たところ。山の木々や、野鳥を観察することも出来ます。"><img src="./img/osanpo7.jpg" alt="松峰大橋から山側の眺め" loading="lazy" width="250" height="170"></button>
+        </div>
+        <div class="wb"><h3>明星岳</h3><span class="dist">宿からも見える山</span><p>昔から岳詣りの山として安房集落の皆さんに崇められてきた山。山頂には立派な祠があります。いっぱちからも見ることができ、松峰大橋からの展望もステキです。</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">ACCESS</span><h2>アクセス</h2></div>
+    <div class="acc-grid">
+      <div class="addr reveal">
+        <h3>民宿いっぱち</h3>
+        <p>〒891-4311<br>鹿児島県熊毛郡屋久島町安房1444-15</p>
+        <div class="route">
+          <div><b>船</b><span>安房港より車で3分、または徒歩15分<br>宮之浦港より車で20分、またはバスで30分<br><small>（トッピー＆ロケット、フェリー）</small></span></div>
+          <div><b>飛行機</b><span>屋久島空港より車で10分、バスで15分</span></div>
+          <div><b>バス</b><span>バス停「中央」より徒歩で12分<br>屋久島交通　<span class="nw">TEL 0997-46-2221</span><br>まつばんだ交通　<span class="nw">TEL 0997-43-5000</span></span></div>
+        </div>
+        <p class="figcap">※道路状況（大雨・台風・積雪等）については、各営業所にお尋ねください。</p>
+      </div>
+      <div class="maps reveal" data-g="map">
+        <button class="wide" data-cap="いっぱちMAP"><img src="./img/ippati95.jpg" alt="いっぱち周辺地図" loading="lazy" width="1610" height="1016"></button>
+        <button data-cap="いっぱちMAP（道順）"><img src="./img/access4.gif" alt="宿までの道順" loading="lazy" width="600" height="460"></button>
+        <button data-cap="屋久島全体図"><img src="./img/image53.gif" alt="屋久島の地図" loading="lazy" width="400" height="338"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reserve" class="paper">
+  <div class="wrap">
+    <div class="reserve reveal">
+      <h3>ご予約・お問い合わせ</h3>
+      <p>ご予約は、各トラベルサイトより受け付けております。<br>お問い合わせは、お電話・FAX・メールにて受け付けております。</p>
+      <div class="rbtns">
+        <a href="https://travel.rakuten.co.jp/HOTEL/40478/40478.html" target="_blank" rel="noopener">楽天トラベルで予約する</a>
+        <a href="https://www.jalan.net/yad319204/" target="_blank" rel="noopener">じゃらんで予約する</a>
+      </div>
+      <div class="contact">
+        <a href="tel:0997497118"><small>お電話</small><b>0997-49-7118</b></a>
+        <div><small>FAX</small><b>0997-49-7118</b></div>
+        <a href="mailto:jun7118@gold.ocn.ne.jp"><small>メール</small><b>jun7118@gold.ocn.ne.jp</b></a>
+      </div>
+      <p style="font-size:12.5px;margin-top:18px">※ホームページからの直接予約は行っておりません。<br>※お支払いは現金のみとなります。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <b>民宿いっぱち</b>
+  <p>世界自然遺産屋久島　バリアフリーと魚料理が美味しい宿</p>
+  <p>〒891-4311 鹿児島県熊毛郡屋久島町安房1444-15<br>TEL・FAX 0997-49-7118</p>
+  <p style="margin-top:10px">copyright © 2015 民宿いっぱち all rights reserved.</p>
+</footer>
+
+<nav class="bbar" id="bbar" aria-label="お問い合わせ">
+  <a href="tel:0997497118" class="hl"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>電話する</a>
+  <a href="mailto:jun7118@gold.ocn.ne.jp"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>メール</a>
+  <a href="#reserve"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>ご予約</a>
+  <a href="#access"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>アクセス</a>
+</nav>
+
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="x" aria-label="閉じる">×</button>
+  <button class="nv pv" aria-label="前の写真">‹</button>
+  <img alt="">
+  <p></p>
+  <button class="nv nx" aria-label="次の写真">›</button>
+</div>
+
+<script>
+(function(){
+  var intro=document.getElementById('intro'),done=false,T=3200;
+  var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(rm)T=1600;
+  var dots=intro.querySelector('.dots');
+  var pos=[[12,14],[24,82],[78,12],[88,76],[40,8],[62,90],[8,60],[92,40],[30,92],[70,6]];
+  pos.forEach(function(p,i){var d=document.createElement('span');d.className='dot';d.style.left=p[0]+'%';d.style.top=p[1]+'%';d.style.animationDelay=(i*0.12)+'s';dots.appendChild(d)});
+  function finish(){if(done)return;done=true;intro.classList.add('hide');document.body.classList.remove('lock');setTimeout(function(){intro.style.display='none'},700);}
+  window.__introDone=function(){return done&&getComputedStyle(intro).opacity==='0'||intro.style.display==='none'};
+  intro.addEventListener('click',finish);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Enter')finish()});
+  setTimeout(finish,T-600);
+
+  var hdr=document.getElementById('hdr'),bbar=document.getElementById('bbar');
+  function onScroll(){var y=window.scrollY;hdr.classList.toggle('scrolled',y>10);bbar.classList.toggle('show',y>300)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var burger=document.getElementById('burger');
+  function menu(open){document.documentElement.classList.toggle('menu-open',open);burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く')}
+  burger.addEventListener('click',function(){menu(!document.documentElement.classList.contains('menu-open'))});
+  document.querySelectorAll('#drawer a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=((i%4)*70)+'ms';io.observe(el)});
+  }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+
+  document.querySelectorAll('[data-tabs]').forEach(function(tl){
+    var btns=tl.querySelectorAll('.tab');
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      btns.forEach(function(x){x.setAttribute('aria-selected',x===b);var p=document.getElementById(x.dataset.t);if(p)p.classList.toggle('on',x===b)});
+    })});
+  });
+
+  var lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbp=lb.querySelector('p'),list=[],idx=0;
+  function show(i){idx=(i+list.length)%list.length;var b=list[idx];lbi.src=b.querySelector('img').getAttribute('src');lbi.alt=b.querySelector('img').alt;lbp.textContent=b.dataset.cap||''}
+  document.querySelectorAll('[data-g] button,button[data-g]').forEach(function(b){b.addEventListener('click',function(){
+    var g=b.closest('[data-g]');list=g.tagName==='BUTTON'?[g]:Array.prototype.slice.call(g.querySelectorAll('button[data-cap]'));
+    show(list.indexOf(b));lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.classList.add('lock');
+    var multi=list.length>1;lb.querySelector('.pv').style.display=multi?'':'none';lb.querySelector('.nx').style.display=multi?'':'none';
+  })});
+  function close(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.classList.remove('lock')}
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close()});
+  lb.querySelector('.pv').addEventListener('click',function(){show(idx-1)});
+  lb.querySelector('.nx').addEventListener('click',function(){show(idx+1)});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+})();
+</script>
+</body>
+</html>
