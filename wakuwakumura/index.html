@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ペンション わくわく村｜大山あけまの森・1日2組限定のペンション</title>
+<meta name="description" content="鳥取県大山町あけまの森のペンション わくわく村。ただいま1日2組限定でご予約受付中。一泊朝食付きプラン、母さんシェフの手作りパンの朝食、オーナーとの木工体験。">
+<meta name="theme-color" content="#e6ecef">
+<link rel="icon" href="data:,">
+<style>
+:root{--mist:#e6ecef;--mist2:#cdd8de;--sky:#b9cbd6;--birch:#fbfaf6;--honey:#d8b483;--honey2:#efe0c6;--mint:#a8d8c0;--mint2:#e4f3ea;--rose:#c0807f;--rose2:#f3e1df;--ink:#33414b;--ink2:#5d6b74;--glow:#ffd98a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Hiragino Maru Gothic ProN","Zen Maru Gothic","Noto Sans JP","Noto Sans CJK JP",sans-serif;color:var(--ink);background:var(--birch);line-height:1.8;font-size:15px;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.wrap{width:min(1080px,100%);margin:0 auto;padding:0 20px}
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;background:linear-gradient(180deg,#eef3f5 0%,#f8f6ef 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,4vh,34px);padding:64px 16px 24px;transition:opacity .7s ease,visibility .7s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#skip{position:absolute;top:14px;right:14px;padding:7px 16px;border-radius:999px;background:rgba(255,255,255,.85);border:1px solid var(--mist2);font-size:13px;color:var(--ink2);letter-spacing:.08em}
+.stage{width:min(82vw,440px,52vh);aspect-ratio:320/220;flex:none}
+.stage svg{width:100%;height:100%;display:block}
+.intro-txt{text-align:center;flex:none}
+.intro-txt .tag{display:inline-block;font-size:12px;letter-spacing:.3em;color:var(--ink2);opacity:0;animation:fin .8s .3s forwards}
+.intro-txt h1{font-weight:700;font-size:clamp(22px,6.4vw,34px);line-height:1.5;margin-top:6px;letter-spacing:.06em}
+.intro-txt h1 span{display:block;opacity:0;transform:translateY(8px);animation:fup .9s forwards}
+.intro-txt h1 span:nth-child(1){animation-delay:.6s}.intro-txt h1 span:nth-child(2){animation-delay:1.0s}
+.intro-txt h1 em{font-style:normal;color:var(--rose)}
+.intro-txt .sub{display:inline-block;margin-top:8px;font-size:13px;letter-spacing:.2em;color:var(--ink2);opacity:0;animation:fin .8s 1.5s forwards}
+@keyframes fin{to{opacity:1}}@keyframes fup{to{opacity:1;transform:none}}
+.mist{animation:mistOut 1.6s .1s ease-out forwards}
+.mist.m2{animation-delay:.35s}.mist.m3{animation-delay:.6s}
+@keyframes mistOut{to{opacity:0;transform:translateX(6px)}}
+.ridge{stroke-dasharray:520;stroke-dashoffset:520;animation:draw 1.4s .25s ease-out forwards}
+.ridgefill{opacity:0;animation:fin 1s 1s forwards}
+.tree{opacity:0;transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(.6);animation:grow .8s forwards}
+.tree.t1{animation-delay:.55s}.tree.t2{animation-delay:.7s}.tree.t3{animation-delay:.85s}.tree.t4{animation-delay:1s}
+@keyframes grow{to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.house{opacity:0;animation:fin .8s 1.05s forwards}
+.win{fill:#7d8b94;transition:fill .6s}
+.win.on{fill:var(--glow)}
+.glowc{opacity:0;transition:opacity .7s}
+.glowc.on{opacity:.55}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(251,250,246,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--mist2)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.2}
+.brand small{font-size:10px;letter-spacing:.25em;color:var(--ink2)}
+.brand b{font-size:18px;letter-spacing:.08em}
+#gnav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+#gnav a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+#gnav a:hover{border-color:var(--honey)}
+#menuBtn{display:none;width:44px;height:44px;position:relative}
+#menuBtn i{position:absolute;left:11px;right:11px;height:2px;background:var(--ink);transition:.3s}
+#menuBtn i:nth-child(1){top:15px}#menuBtn i:nth-child(2){top:21px}#menuBtn i:nth-child(3){top:27px}
+.nav-open #menuBtn i:nth-child(1){transform:translateY(6px) rotate(45deg)}.nav-open #menuBtn i:nth-child(2){opacity:0}.nav-open #menuBtn i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:860px){#menuBtn{display:block}#gnav{position:fixed;top:60px;left:0;right:0;background:var(--birch);border-bottom:1px solid var(--mist2);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.3s}.nav-open #gnav{opacity:1;visibility:visible;transform:none}#gnav ul{flex-direction:column;gap:0;padding:8px 20px 16px}#gnav li a{display:block;padding:12px 4px;border-bottom:1px dashed var(--mist2)}}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--mist) 0%,var(--birch) 100%);padding:34px 0 40px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.28em;color:var(--ink2)}
+.hero h2{font-size:clamp(26px,5.4vw,42px);line-height:1.45;margin:8px 0 14px;letter-spacing:.05em}
+.hero h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--mint) 62%)}
+.hero p.lead{color:var(--ink2);font-size:15px}
+.news{margin-top:20px;background:#fff;border:1px solid var(--mist2);border-radius:18px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;box-shadow:0 8px 24px rgba(51,65,75,.06)}
+.news .ako{width:35px;height:35px;border-radius:50%}
+.news time{font-size:12px;color:var(--rose);font-weight:700;letter-spacing:.08em}
+.news strong{display:block;font-size:16px}
+.news span{font-size:13px;color:var(--ink2)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px}
+.btn.tel{background:var(--rose);color:#fff}
+.btn.sub{background:#fff;border:1.5px solid var(--honey)}
+.windows{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:480px;margin-left:auto}
+.archwin{background:var(--honey2);padding:10px;border-radius:999px 999px 18px 18px;box-shadow:inset 0 0 0 3px var(--honey);position:relative}
+.archwin button{display:block;width:100%;border-radius:999px 999px 10px 10px;overflow:hidden;aspect-ratio:3/4}
+.archwin img{width:100%;height:100%;object-fit:cover}
+.archwin figcaption{text-align:center;font-size:12px;margin-top:8px;color:var(--ink2)}
+.archwin.second{margin-top:36px}
+.two{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;font-size:13px;color:var(--ink2)}
+.two b{font-size:30px;color:var(--rose);line-height:1}
+/* sections */
+section{padding:72px 0}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;flex-wrap:wrap}
+.sec-h .en{font-size:12px;letter-spacing:.3em;color:var(--rose);text-transform:uppercase}
+.sec-h h3{font-size:clamp(22px,4.6vw,30px);letter-spacing:.06em}
+.sec-h p{flex-basis:100%;color:var(--ink2);font-size:14px}
+.bg-mist{background:var(--mist)}.bg-mint{background:var(--mint2)}.bg-honey{background:var(--honey2)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+/* info board */
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:#fff;border-radius:18px;padding:18px;border:1px solid var(--mist2)}
+.card h4{font-size:15px;margin-bottom:6px;display:flex;gap:8px;align-items:center}
+.card h4 .dot{width:10px;height:10px;border-radius:50%;background:var(--mint);flex:none}
+.card p,.card li{font-size:13.5px;color:var(--ink2)}
+.card ul{padding-left:1.1em}
+.card.hl{border:2px solid var(--rose);background:#fffaf9}
+/* story */
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.story .card .yr{font-size:28px;font-weight:700;color:var(--honey);line-height:1.2}
+/* tabs */
+.tabs{display:flex;gap:6px;background:#fff;border-radius:999px;padding:5px;border:1px solid var(--mist2);width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none;margin-bottom:22px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{padding:8px 18px;border-radius:999px;font-size:14px;white-space:nowrap;transition:.25s}
+.tabs button.on{background:var(--ink);color:#fff}
+.panel{display:none;animation:fin .5s}
+.panel.on{display:block}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.room{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--mist2)}
+.room .ph{display:block;width:100%;aspect-ratio:4/3;overflow:hidden}
+.room .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.room .ph:hover img{transform:scale(1.04)}
+.room .bd{padding:14px 16px 18px}
+.room h4{font-size:17px}
+.room .meta{font-size:13px;color:var(--ink2)}
+.chip{display:inline-block;font-size:11.5px;padding:2px 10px;border-radius:999px;background:var(--mint2);margin:6px 4px 0 0}
+table.t{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:14px}
+table.t th,table.t td{padding:10px 12px;border-bottom:1px solid var(--mist);text-align:left}
+table.t thead th{background:var(--ink);color:#fff;font-weight:500;font-size:13px}
+table.t td.n{text-align:right;white-space:nowrap;font-weight:700}
+.tscroll{overflow-x:auto;margin-top:18px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+/* price */
+.price-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:start}
+.calc{background:#fff;border-radius:20px;padding:20px;border:2px solid var(--honey)}
+.calc h4{font-size:16px;margin-bottom:10px}
+.crow{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed var(--mist2);gap:10px}
+.crow label{font-size:13.5px}
+.crow small{display:block;color:var(--ink2);font-size:11.5px}
+.step{display:flex;align-items:center;gap:6px;flex:none}
+.step button{width:32px;height:32px;border-radius:50%;background:var(--mist);font-size:18px;line-height:1}
+.step output{min-width:22px;text-align:center;font-weight:700}
+#cOut{margin-top:14px;background:var(--mint2);border-radius:14px;padding:12px 14px;font-size:14px}
+#cOut b{font-size:22px;color:var(--rose)}
+.note{font-size:12.5px;color:var(--ink2);margin-top:10px}
+details.cxl{margin-top:18px;background:#fff;border-radius:14px;border:1px solid var(--mist2);padding:0 16px}
+details.cxl summary{padding:14px 0;cursor:pointer;font-weight:700;list-style:none}
+details.cxl summary::after{content:"＋";float:right;color:var(--rose)}
+details.cxl[open] summary::after{content:"－"}
+/* craft */
+.craft{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.craft .room .price{color:var(--rose);font-weight:700}
+/* area */
+.spots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.spot{background:#fff;border-radius:16px;padding:16px;border-left:5px solid var(--mint)}
+.spot h5{font-size:15px}
+.spot .dist{font-size:12px;color:var(--rose);font-weight:700}
+.spot p{font-size:13px;color:var(--ink2)}
+.spot img{border-radius:10px;margin-top:8px;cursor:zoom-in}
+/* access */
+.acc-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.mapbtn{display:block;background:#fff;border-radius:18px;padding:12px;border:1px solid var(--mist2)}
+.mapbtn img{margin:0 auto;border-radius:8px}
+.route{background:#fff;border-radius:16px;padding:16px 18px;border:1px solid var(--mist2)}
+.route ol{padding-left:1.2em;font-size:14px}
+.route li{margin:4px 0}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.gal button{aspect-ratio:1;border-radius:14px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal button:hover img{transform:scale(1.06)}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(40,52,60,.92);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:.3s;padding:60px 12px}
+#lb.show{opacity:1;visibility:visible}
+#lb figure{max-width:min(92vw,720px);text-align:center;color:#fff}
+#lbImg{max-height:68vh;margin:0 auto;border-radius:10px;background:#fff}
+#lbCap{font-size:13px;margin-top:10px}
+#lbCnt{font-size:12px;opacity:.75}
+#lb .cl{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.15);color:#fff;font-size:22px}
+#lb .nx,#lb .pv{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.15);color:#fff;font-size:20px}
+#lb .nx{right:8px}#lb .pv{left:8px}
+#lb .nx,#lb .pv,#lb .cl{z-index:3}#lb figure{position:relative;z-index:1}
+@media (max-width:560px){#lb{padding:60px 12px 84px}#lb .nx,#lb .pv{top:auto;bottom:22px;transform:none}#lb .nx{right:calc(50% - 56px)}#lb .pv{left:calc(50% - 56px)}}
+/* form */
+.form-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:start}
+.contact-card{background:var(--ink);color:#fff;border-radius:20px;padding:22px}
+.contact-card a{color:#fff}
+.contact-card .big{font-size:24px;font-weight:700;letter-spacing:.04em;text-decoration:none}
+.contact-card p{font-size:13.5px;opacity:.9;margin-top:6px}
+#rform{background:#fff;border-radius:20px;padding:22px;border:1px solid var(--mist2);min-width:0}
+.field{margin-bottom:14px;min-width:0}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+.field label .rq{color:var(--rose);font-size:11px;margin-left:6px}
+.field input,.field select,.field textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1.5px solid var(--mist2);border-radius:12px;padding:11px 12px;font:inherit;font-size:16px;background:var(--birch);color:var(--ink)}
+.field input[type=date]{min-height:46px;line-height:1.3}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--honey)}
+.field.bad input,.field.bad select{border-color:#d0574f;background:#fff5f4}
+.field .err{display:none;color:#c0453c;font-size:12px}
+.field.bad .err{display:block}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.frow>.field{min-width:0}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{font-weight:500;display:flex;align-items:center;gap:6px;padding:6px 12px;border:1.5px solid var(--mist2);border-radius:999px;font-size:13px;cursor:pointer}
+.checks input{width:auto;-webkit-appearance:auto;appearance:auto;accent-color:var(--rose)}
+#dhint{font-size:12.5px;color:var(--ink2);margin-top:6px;min-height:1em}
+.submit{width:100%;padding:14px;border-radius:999px;background:var(--rose);color:#fff;font-weight:700;font-size:16px}
+#done{display:none;background:var(--mint2);border-radius:20px;padding:22px;border:2px solid var(--mint)}
+#done.show{display:block;animation:fin .5s}
+#done ul{list-style:none;margin:10px 0;font-size:14px}
+#done li{padding:4px 0;border-bottom:1px dashed var(--mist2)}
+/* footer */
+footer{background:#2d3a43;color:#e9eef0;padding:44px 0 110px;font-size:13.5px}
+.ft{display:grid;grid-template-columns:1.2fr 1fr;gap:22px}
+.ft .logo{background:#fff;border-radius:12px;padding:8px 12px;display:inline-block;margin-bottom:10px}
+.ft .logo img{width:160px;height:auto}
+footer a{color:#fff}
+.copy{margin-top:22px;font-size:11.5px;opacity:.6}
+/* bottom bar */
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(251,250,246,.96);border-top:1px solid var(--mist2);transform:translateY(110%);transition:transform .35s}
+#bbar.show{transform:none}
+#bbar a{text-align:center;padding:11px 6px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px}
+#bbar .b1{background:var(--rose);color:#fff}#bbar .b2{background:var(--ink);color:#fff}
+@media (max-width:860px){
+ #bbar{display:grid}
+ .hero-grid,.price-grid,.acc-grid,.form-wrap,.ft,.two-col{grid-template-columns:1fr}
+ .windows{margin:0 auto;max-width:400px}
+ .board{grid-template-columns:1fr 1fr}
+ .story,.rooms,.craft{grid-template-columns:1fr 1fr}
+ .gal{grid-template-columns:repeat(3,1fr)}
+ section{padding:56px 0}
+}
+@media (max-width:560px){
+ .wrap{padding:0 16px}
+ .board,.story,.rooms,.craft{grid-template-columns:1fr}
+ .frow{grid-template-columns:1fr}
+ .hero{padding-top:24px}
+ .archwin.second{margin-top:24px}
+ table.t{font-size:13px}table.t th,table.t td{padding:9px 8px}
+}
+.price-grid>*,.acc-grid>*,.hero-grid>*,.form-wrap>*,.two-col>*,.board>*,.rooms>*,.craft>*,.story>*{min-width:0}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235d6b74' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+</style>
+<meta property="og:title" content="Pension Wakuwaku Mura" />
+<meta property="og:description" content="鳥取県大山町のあけまの森にある、1日2組限定のゆったりとした森のペンションです。" />
+<meta property="og:url" content="https://amber-plume-4wrp.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+<div id="intro" role="dialog" aria-label="オープニング">
+ <button id="skip" type="button">スキップ ›</button>
+ <div class="stage" aria-hidden="true">
+  <svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg">
+   <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9e5ec"/><stop offset="1" stop-color="#f7f4ec"/></linearGradient>
+    <radialGradient id="gl"><stop offset="0" stop-color="#ffe2a0"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient>
+   </defs>
+   <rect class="sky" x="0" y="0" width="320" height="220" rx="20" fill="url(#sk)"/>
+   <path class="ridgefill far" d="M6 150 L60 120 L100 108 L130 112 L150 104 L190 112 L240 118 L314 140 L314 214 L6 214 Z" fill="#dde6eb"/>
+   <path class="ridgefill" d="M6 160 L46 136 L84 110 L114 86 L138 70 L156 66 L174 70 L202 88 L236 108 L274 128 L314 146 L314 214 L6 214 Z" fill="#c4d3db"/>
+   <path class="ridge" d="M6 160 L46 136 L84 110 L114 86 L138 70 L156 66 L174 70 L202 88 L236 108 L274 128 L314 146" fill="none" stroke="#7f97a4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+   <path class="ridgefill snow" d="M126 78 L138 70 L156 66 L174 70 L188 79 L176 80 L166 76 L156 80 L146 76 Z" fill="#ffffff"/>
+   <rect class="ridgefill" x="6" y="178" width="308" height="36" rx="0" fill="#e3efe5"/>
+   <g class="tree t1"><ellipse cx="34" cy="146" rx="18" ry="24" fill="#b7dcc6"/><rect x="31" y="150" width="6" height="34" rx="2" fill="#fbfaf6" stroke="#9aa6ad" stroke-width=".8"/><rect x="31" y="160" width="4" height="1.6" fill="#5d6b74"/><rect x="33" y="170" width="4" height="1.6" fill="#5d6b74"/></g>
+   <g class="tree t2"><ellipse cx="66" cy="152" rx="15" ry="20" fill="#cbe7d6"/><rect x="63.5" y="156" width="5" height="28" rx="2" fill="#fbfaf6" stroke="#9aa6ad" stroke-width=".8"/><rect x="63.5" y="166" width="3.5" height="1.5" fill="#5d6b74"/></g>
+   <g class="tree t3"><ellipse cx="254" cy="150" rx="16" ry="22" fill="#cbe7d6"/><rect x="251.5" y="154" width="5" height="30" rx="2" fill="#fbfaf6" stroke="#9aa6ad" stroke-width=".8"/><rect x="253" y="166" width="3.5" height="1.5" fill="#5d6b74"/></g>
+   <g class="tree t4"><ellipse cx="286" cy="144" rx="19" ry="26" fill="#b7dcc6"/><rect x="283" y="148" width="6" height="36" rx="2" fill="#fbfaf6" stroke="#9aa6ad" stroke-width=".8"/><rect x="283" y="158" width="4" height="1.6" fill="#5d6b74"/><rect x="285" y="172" width="4" height="1.6" fill="#5d6b74"/></g>
+   <g class="house">
+    <circle id="g1" class="glowc" cx="143" cy="157" r="17" fill="url(#gl)"/>
+    <circle id="g2" class="glowc" cx="177" cy="157" r="17" fill="url(#gl)"/>
+    <rect x="124" y="136" width="72" height="48" rx="2" fill="#f7f1e6" stroke="#b9a58a" stroke-width="1.2"/>
+    <polygon points="114,140 160,104 206,140" fill="#c0807f"/>
+    <rect x="152" y="112" width="16" height="12" rx="2" fill="#f7f1e6"/>
+    <rect id="win1" class="win" x="134" y="148" width="18" height="18" rx="3"/>
+    <rect id="win2" class="win" x="168" y="148" width="18" height="18" rx="3"/>
+    <rect x="142.4" y="148" width="1.2" height="18" fill="#f7f1e6"/><rect x="176.4" y="148" width="1.2" height="18" fill="#f7f1e6"/>
+    <rect x="154" y="170" width="12" height="14" rx="2" fill="#d8b483"/>
+   </g>
+   <ellipse class="mist m3" cx="160" cy="84" rx="138" ry="22" fill="#ffffff" opacity=".85"/>
+   <ellipse class="mist" cx="160" cy="124" rx="148" ry="28" fill="#ffffff" opacity=".9"/>
+   <ellipse class="mist m2" cx="160" cy="168" rx="146" ry="26" fill="#ffffff" opacity=".9"/>
+  </svg>
+ </div>
+ <div class="intro-txt">
+  <span class="tag">大山 あけまの森</span>
+  <h1><span>1日<em>2組</em>だけの</span><span>森のペンション</span></h1>
+  <span class="sub">ペンション わくわく村</span>
+ </div>
+</div>
+
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#top"><small>DAISEN AKEMANOMORI</small><b>ペンション わくわく村</b></a>
+  <button id="menuBtn" type="button" aria-label="メニュー" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="gnav"><ul>
+   <li><a href="#info">お知らせ</a></li><li><a href="#stay">お部屋・お食事</a></li><li><a href="#price">ご利用料金</a></li><li><a href="#craft">木工体験</a></li><li><a href="#area">周辺観光</a></li><li><a href="#access">アクセス</a></li><li><a href="#reserve">ご予約</a></li>
+  </ul></nav>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <p class="eyebrow">TOTTORI ・ DAISEN ・ SINCE 1985</p>
+   <h2>大山のふもと、<br><em>1日2組</em>だけの<br>ゆったりした森の宿。</h2>
+   <p class="lead">鳥取県大山町あけまの森。オーナーと「わくわく母さん」が1985年4月にひらいた、どなた様も気軽に泊まれるペンションです。</p>
+   <div class="news">
+    <img class="ako" src="img/akochan.jpg" alt="こびとのあこちゃん" width="35" height="35">
+    <div><time datetime="2026-12-11">2026年12月11日 更新</time><strong>ただいま1日2組限定でご予約をお受けしています</strong><span>ご予定が決まりましたらお早めにご予約ください。ご予約はお電話またはFAXで承ります。</span></div>
+   </div>
+   <div class="cta"><a class="btn tel" href="tel:0859538600">☎ 0859-53-8600</a><a class="btn sub" href="#reserve">宿泊のご相談</a></div>
+  </div>
+  <div>
+   <div class="windows">
+    <figure class="archwin"><button type="button" data-g="0" aria-label="外観写真を拡大"><img src="img/exterior-snow.jpg" alt="雪景色のペンションわくわく村の外観" width="320" height="240"></button><figcaption>雪の季節の外観</figcaption></figure>
+    <figure class="archwin second"><button type="button" data-g="1" aria-label="トリプルルームの写真を拡大"><img src="img/room-triple.jpg" alt="トリプルルーム" width="496" height="372"></button><figcaption>窓辺のトリプルルーム</figcaption></figure>
+   </div>
+   <p class="two">1日<b>2</b>組様まで（10名様程度）</p>
+  </div>
+ </div>
+</div>
+
+<section id="info">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Information</span><h3>ご宿泊前のお知らせ</h3></div>
+  <div class="board">
+   <div class="card hl reveal"><h4><span class="dot" style="background:var(--rose)"></span>1日2組限定</h4><p>2026年12月11日更新。ただいま1日2組（10名様程度）でご予約を承っています。ご予約はお電話・FAXでどうぞ。</p></div>
+   <div class="card reveal"><h4><span class="dot"></span>一泊朝食付きのみ</h4><p>2025年11月1日より、ご宿泊プランは一泊朝食付きのみとなりました。</p></div>
+   <div class="card reveal"><h4><span class="dot"></span>夕食について</h4><p>ペンションの近くにはお食事できるところがありません。夕食を済ませてからのチェックインをおすすめしています。</p></div>
+   <div class="card reveal"><h4><span class="dot"></span>お支払い</h4><p>PayPay・au PAY・現金でお支払いいただけます。各種カードでのお支払いはお受けしていません。</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="story" class="bg-mist">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Our story</span><h3>わくわく村のこと</h3><p>「どなた様も気軽に来ていただけるペンションをオープンしたい！」——オーナーとわくわく母さんの夢から始まりました。</p></div>
+  <div class="story">
+   <div class="card reveal"><p class="yr">1985.4</p><h4>ペンションをオープン</h4><p>思い出に残る楽しい旅のお手伝いを。わからないことはご遠慮なくお問い合わせください。</p></div>
+   <div class="card reveal"><p class="yr">木工</p><h4>オーナーと息子のTOMO</h4><p>ふたりは木工クラフトマン。小物から大きな家具まで製作し、TOMOはギター製作・修理にも取り組んでいます。</p></div>
+   <div class="card reveal"><p class="yr">2021</p><h4>わくわく母さんの『大煎』</h4><p>大山が日本遺産に認定されたのを機に、仲間とせんべい『大煎』を商品化。大山参道市場と大山恵の里公社（道の駅）で販売中です。</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="stay">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Stay</span><h3>お部屋・館内・お食事</h3><p>お部屋はすべて2階のベッドルーム。1日2組（10名様程度）のご予約です。</p></div>
+  <div class="tabs" id="rtabs" role="tablist">
+   <button type="button" class="on" data-p="room">客室</button><button type="button" data-p="house">館内・設備</button><button type="button" data-p="meal">お食事</button>
+  </div>
+  <div class="panel on" data-p="room">
+   <div class="rooms">
+    <article class="room reveal"><button type="button" class="ph" data-g="1" aria-label="トリプルルームを拡大"><img src="img/room-triple.jpg" alt="トリプルルーム" loading="lazy" width="496" height="372"></button><div class="bd"><h4>トリプルルーム</h4><p class="meta">1室（2F）・1〜3名様でご利用いただけます</p><span class="chip">ベッド</span><span class="chip">TV・冷暖房</span></div></article>
+    <article class="room reveal"><button type="button" class="ph" data-g="2" aria-label="ファミリールームを拡大"><img src="img/room-family-1.jpg" alt="ファミリールーム" loading="lazy" width="320" height="240"></button><div class="bd"><h4>ファミリールーム</h4><p class="meta">2室（2F）・3〜5名様</p><span class="chip">ご家族・グループに</span><span class="chip">TV・冷暖房</span></div></article>
+    <article class="room reveal"><button type="button" class="ph" data-g="3" aria-label="ファミリールーム（別室）を拡大"><img src="img/room-family-2.jpg" alt="ファミリールーム（別室）" loading="lazy" width="320" height="240"></button><div class="bd"><h4>ファミリールーム（別室）</h4><p class="meta">3〜5名様でご利用いただけます</p><span class="chip">ベッド</span><span class="chip">TV・冷暖房</span></div></article>
+   </div>
+   <div class="tscroll reveal"><table class="t"><thead><tr><th>お部屋の種類</th><th>部屋数</th><th>ご利用人数</th></tr></thead><tbody>
+    <tr><td>トリプルルーム</td><td>1R（2F）</td><td>2〜3名様</td></tr>
+    <tr><td>ファミリールーム</td><td>2R（2F）</td><td>3〜5名様</td></tr>
+    <tr><td>コネクトファミリールーム</td><td>1R（2F）</td><td>4〜6名様</td></tr>
+    <tr><td>リビングルーム付きルーム<br><small>ワーケーション可</small></td><td>1R（2F）</td><td>4〜5名様</td></tr>
+   </tbody></table></div>
+  </div>
+  <div class="panel" data-p="house">
+   <div class="two-col">
+    <div class="card"><h4><span class="dot"></span>チェックイン・アウト</h4><ul><li>チェックイン 15:00〜23:00</li><li>チェックアウト 10:00まで</li><li>全館禁煙です。ご協力をお願いします。</li></ul></div>
+    <div class="card"><h4><span class="dot"></span>お風呂</h4><ul><li>浴室は1階に2か所</li><li>各お部屋専用のお風呂としてご利用いただけます</li></ul></div>
+    <div class="card"><h4><span class="dot"></span>お部屋の設備</h4><ul><li>全室ベッドルーム・TV・冷暖房完備</li><li>歯ブラシ・タオル・シャンプー・リンス・石鹸・ドライヤーは無料でご用意</li><li>パジャマ等はお持ちください</li></ul></div>
+    <div class="card"><h4><span class="dot"></span>森にやさしく</h4><p>わくわく村は「とっとりCO2ダイエット作戦」の協賛店です。節電・節水にご協力ください。</p></div>
+   </div>
+  </div>
+  <div class="panel" data-p="meal">
+   <div class="two-col">
+    <div class="card"><h4><span class="dot"></span>母さんシェフの朝食</h4><p>お料理大好きな母さんシェフが、できる限り地元の新鮮で安心できる食材を使って、やさしい味に仕上げます。朝食のパンも毎日焼いています。</p></div>
+    <div class="card"><h4><span class="dot"></span>除去食について</h4><p>卵・乳製品などの除去食に対応しています。対応できない場合もありますので、あらかじめお電話でご相談ください。宿泊当日やメールでのお申し出にはお応えできません。</p></div>
+    <div class="card"><h4><span class="dot"></span>夕食はお持ち込みOK</h4><p>近くにお食事処がないため、夕食はお済ませいただくか、お持ち込みください。ペンション内の食堂で召し上がれます。コーヒー・お茶はサービス、ビール・ワインなどのお飲み物もご用意しています（自家製のお弁当は衛生上お断りしています）。</p></div>
+    <div class="card hl"><h4><span class="dot" style="background:var(--rose)"></span>和食箱膳のお取り寄せ</h4><p>和食箱膳 3,000円（税込）〜。宿泊日の1週間前までのご注文に限ります。お電話でお問い合わせください。</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="price" class="bg-honey">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Price</span><h3>ご利用料金</h3><p>1泊朝食付きプラン・大人お1人様料金（税込）。大人は中学生以上、幼児は2歳〜小学校入学前です。</p></div>
+  <div class="price-grid">
+   <div>
+    <div class="tabs" id="ptabs" role="tablist">
+     <button type="button" class="on" data-p="living">リビング付き</button><button type="button" data-p="family">ファミリー</button><button type="button" data-p="triple">トリプル</button><button type="button" data-p="connect">コネクト</button>
+    </div>
+    <div class="panel on pp" data-p="living"><table class="t"><thead><tr><th>リビングルーム付きルーム（ワーケーション可）</th><th>大人お1人様</th></tr></thead><tbody><tr><td>3名様でご利用</td><td class="n">9,000円</td></tr><tr><td>4名様でご利用</td><td class="n">8,500円</td></tr><tr><td>5名様でご利用</td><td class="n">8,500円</td></tr></tbody></table>
+     <table class="t" style="margin-top:12px"><thead><tr><th>お子様お1人様</th><th>料金</th></tr></thead><tbody><tr><td>小学生</td><td class="n">7,700円</td></tr><tr><td>幼児</td><td class="n">6,000円</td></tr><tr><td>幼児（食事のみ）</td><td class="n">3,000円</td></tr><tr><td>幼児（ベッドのみ）</td><td class="n">3,300円</td></tr></tbody></table></div>
+    <div class="panel pp" data-p="family"><table class="t"><thead><tr><th>ファミリールーム</th><th>大人お1人様</th></tr></thead><tbody><tr><td>3名様でご利用</td><td class="n">8,500円</td></tr><tr><td>4名様でご利用</td><td class="n">8,000円</td></tr><tr><td>5名様でご利用</td><td class="n">8,000円</td></tr></tbody></table>
+     <table class="t" style="margin-top:12px"><thead><tr><th>お子様お1人様（ファミリー・トリプル共通）</th><th>料金</th></tr></thead><tbody><tr><td>小学生（1〜6年生）</td><td class="n">6,600円</td></tr><tr><td>幼児（2歳〜）</td><td class="n">5,500円</td></tr><tr><td>幼児（食事のみ）</td><td class="n">2,500円</td></tr><tr><td>幼児（ベッドのみ）</td><td class="n">3,000円</td></tr></tbody></table></div>
+    <div class="panel pp" data-p="triple"><table class="t"><thead><tr><th>トリプルルーム</th><th>大人お1人様</th></tr></thead><tbody><tr><td>2名様でご利用</td><td class="n">8,500円</td></tr></tbody></table>
+     <table class="t" style="margin-top:12px"><thead><tr><th>お子様お1人様（ファミリー・トリプル共通）</th><th>料金</th></tr></thead><tbody><tr><td>小学生（1〜6年生）</td><td class="n">6,600円</td></tr><tr><td>幼児（2歳〜）</td><td class="n">5,500円</td></tr><tr><td>幼児（食事のみ）</td><td class="n">2,500円</td></tr><tr><td>幼児（ベッドのみ）</td><td class="n">3,000円</td></tr></tbody></table></div>
+    <div class="panel pp" data-p="connect"><div class="card"><h4><span class="dot"></span>コネクトファミリールーム（4〜6名様）</h4><p>料金はお電話でお問い合わせください（0859-53-8600）。</p></div></div>
+    <p class="note">※お子様は大人の人数に加えることができます（食事のみ・ベッドのみの幼児様と無料の赤ちゃんは除く）。<br>※カードでのお支払いはお受けしていません。PayPay・au PAY・現金でお願いします。</p>
+   </div>
+   <div class="calc reveal" id="calc">
+    <h4>宿泊料金の目安を計算</h4>
+    <div class="field"><label for="cRoom">お部屋</label><select id="cRoom"><option value="living">リビングルーム付きルーム</option><option value="family">ファミリールーム</option><option value="triple">トリプルルーム</option></select></div>
+    <div class="crow"><label>大人<small>中学生以上</small></label><div class="step" data-k="ad"><button type="button" data-d="-1" aria-label="減らす">−</button><output id="cAd">3</output><button type="button" data-d="1" aria-label="増やす">＋</button></div></div>
+    <div class="crow"><label>小学生</label><div class="step" data-k="el"><button type="button" data-d="-1" aria-label="減らす">−</button><output id="cEl">0</output><button type="button" data-d="1" aria-label="増やす">＋</button></div></div>
+    <div class="crow"><label>幼児<small>2歳〜小学校入学前</small></label><div class="step" data-k="in"><button type="button" data-d="-1" aria-label="減らす">−</button><output id="cIn">0</output><button type="button" data-d="1" aria-label="増やす">＋</button></div></div>
+    <div class="crow"><label>幼児（食事のみ）</label><div class="step" data-k="mo"><button type="button" data-d="-1" aria-label="減らす">−</button><output id="cMo">0</output><button type="button" data-d="1" aria-label="増やす">＋</button></div></div>
+    <div class="crow"><label>幼児（ベッドのみ）</label><div class="step" data-k="bo"><button type="button" data-d="-1" aria-label="減らす">−</button><output id="cBo">0</output><button type="button" data-d="1" aria-label="増やす">＋</button></div></div>
+    <div id="cOut" aria-live="polite"></div>
+    <p class="note">※公式掲載の料金表をもとにした1泊あたりの目安です。人数の数え方など、正確な金額はご予約時にご確認ください。</p>
+   </div>
+  </div>
+  <details class="cxl reveal"><summary>キャンセルについて（日本ペンション協会の規定）</summary>
+   <p class="note" style="margin-top:0">宿泊予定日の7日前からキャンセル料がかかります。天災、交通機関のストライキなどによる場合は請求いたしません。詳しくはお問い合わせください。</p>
+   <div class="tscroll" style="margin:10px 0 16px"><table class="t"><thead><tr><th>個人のご予約（9名以下）</th><th>取消料</th></tr></thead><tbody>
+    <tr><td>不泊</td><td class="n">第1日目の宿泊料金の100%</td></tr><tr><td>利用日の当日</td><td class="n">第1日目の宿泊料の80%</td></tr><tr><td>利用日の前日・2日前</td><td class="n">第1日目の宿泊料の50%</td></tr><tr><td>利用日の3日前〜7日前</td><td class="n">第1日目の宿泊料の20%</td></tr><tr><td>利用日の8日前まで</td><td class="n">無料</td></tr>
+   </tbody></table></div>
+   <p class="note" style="margin-bottom:16px">団体のご予約（10名以上）は原則として個人のご予約に準じます。ただし事前のお話し合いにより、別途取消料を取り決めることができます。</p>
+  </details>
+ </div>
+</section>
+
+<section id="craft">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Woodcraft</span><h3>わくわく工房で木工体験</h3><p>夕食後の1〜2時間、オーナーと一緒に簡単な木工を体験できます（要予約）。ご宿泊予約の際に「木工体験希望」とお知らせください。製作：桑原 正・TOMO</p></div>
+  <div class="craft">
+   <article class="room reveal"><button type="button" class="ph" data-g="4" aria-label="木のキーホルダーを拡大"><img src="img/craft-keyholder.jpg" alt="木のキーホルダー" loading="lazy" width="307" height="230"></button><div class="bd"><h4>木のキーホルダー作り</h4><p class="price">1個 500円</p><p class="meta">小枝を切って穴を開け、ペーパーで磨いて金具をつけて完成。</p></div></article>
+   <article class="room reveal"><button type="button" class="ph" data-g="5" aria-label="オルゴールを拡大"><img src="img/craft-orgel.jpg" alt="手作りオルゴール" loading="lazy" width="307" height="230"></button><div class="bd"><h4>オルゴール作り</h4><p class="price">2,500円〜</p><p class="meta">キットを組み立てて外箱をつくり、手回しオルゴールのムーブメントを取り付け。「星に願いを」「おじいさん古時計」など数曲から選べます。</p></div></article>
+   <article class="room reveal"><button type="button" class="ph" data-g="6" aria-label="木の時計作りを拡大"><img src="img/craft-clock-1.jpg" alt="木の時計作り" loading="lazy" width="307" height="230"></button><div class="bd"><h4>木の時計作り</h4><p class="price">3,500円〜<small style="font-weight:400;color:var(--ink2)">（木の種類や大きさで変わります）</small></p><p class="meta">土台の木を選び、12の穴に「ぽっち」や象嵌を。ムーブメントと好きな針をつけ、塗装して完成。<button type="button" data-g="7" style="text-decoration:underline;color:var(--rose)">完成例を見る</button></p></div></article>
+  </div>
+  <div class="card reveal" style="margin-top:18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap"><img src="img/logo-koubou.gif" alt="わくわく工房" width="180" height="51" style="width:180px;height:auto"><p style="flex:1;min-width:220px">小物から家具まで受注製作も承ります。小物製品は米子高島屋・大山参道市場・ペンション館内で販売、大山町ふるさと納税の返礼品にもなっています。ネット通販「iichi」にも出店中（「わくわく工房」で検索）。</p></div>
+ </div>
+</section>
+
+<section id="area" class="bg-mint">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Around Daisen</span><h3>わくわく村を基点に遊ぼう</h3><p>公式サイトでご紹介している周辺のおでかけ先です。営業日や内容は各施設へご確認ください。</p></div>
+  <div class="tabs" id="atabs" role="tablist">
+   <button type="button" class="on" data-p="farm">牧場・体験</button><button type="button" data-p="flower">花・庭園</button><button type="button" data-p="onsen">温泉</button><button type="button" data-p="art">美術館</button><button type="button" data-p="town">まち歩き</button>
+  </div>
+  <div class="panel on" data-p="farm"><div class="spots">
+   <div class="spot"><h5>大山まきば みるくの里</h5><p>大山に広がる放牧場。ソフトクリームが大人気で、ペンションへの行き帰りに立ち寄る方も。10日ほど前の予約で4名様くらいからアイスクリーム作り体験、別コースでバター作りも（0859-52-3698）。</p><button type="button" data-g="8" aria-label="みるくの里の写真を拡大"><img src="img/milk-no-sato.jpg" alt="大山まきば みるくの里の車" loading="lazy" width="240" height="180"></button></div>
+   <div class="spot"><h5>トムソーヤ牧場・乗馬センター</h5><p>アスレチックなど人気のプレイゾーン。ご家族や仲良しさんと、からだいっぱい・心いっぱい大山の自然を楽しめます。</p></div>
+   <div class="spot"><h5>わくわく村の木工体験</h5><p>夕食後にオーナーと。宿泊予約時にお申し込みください。<a href="#craft">体験メニューを見る</a></p></div>
+  </div></div>
+  <div class="panel" data-p="flower"><div class="spots">
+   <div class="spot"><h5>とっとり花回廊</h5><p>花いっぱいの花回廊。イベントももりだくさんです。</p></div>
+   <div class="spot"><span class="dist">わくわく村より車で約1時間</span><h5>由志園</h5><p>島根県大根島の牡丹園。四季折々の花を楽しめる庭園と、1年中鑑賞できる牡丹の名所。バリアフリーもうれしいポイント。</p></div>
+  </div></div>
+  <div class="panel" data-p="onsen"><div class="spots">
+   <div class="spot"><span class="dist">車で約30分</span><h5>皆生温泉</h5><p>OUランドなど公衆浴場があります。</p></div>
+   <div class="spot"><span class="dist">車で約15分</span><h5>淀江夢温泉</h5><p>わくわく村から近い温泉です。</p></div>
+   <div class="spot"><span class="dist">車で約15分</span><h5>ラピスパ</h5><p>プールを併設した温泉施設。バリアフリーです。</p></div>
+  </div></div>
+  <div class="panel" data-p="art"><div class="spots">
+   <div class="spot"><h5>植田正治写真美術館</h5><p>巨匠・植田正治の写真の世界に浸れる美術館。ここから望む大山は神々しい姿を見せてくれます。</p></div>
+   <div class="spot"><span class="dist">車で約1時間</span><h5>島根県立美術館</h5><p>松江・宍道湖のそば。ゆったりと名画を楽しめる、オーナーおすすめの美術館です。</p></div>
+   <div class="spot"><h5>足立美術館</h5><p>日本画が中心。庭園も美しい美術館です。</p></div>
+  </div></div>
+  <div class="panel" data-p="town"><div class="spots">
+   <div class="spot"><h5>水木しげるロード</h5><p>JR境港線に乗るのも楽しみのひとつ。各駅で水木しげるの妖怪の世界が待っています。</p></div>
+   <div class="spot"><h5>青山剛昌ふるさと館（コナンの里）</h5><p>コナンが待っています。お問い合わせ 0858-37-5389</p></div>
+  </div></div>
+ </div>
+</section>
+
+<section id="access">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Access</span><h3>アクセス</h3><p>〒689-3319 鳥取県西伯郡大山町あけまの森313-11</p></div>
+  <div class="acc-grid">
+   <div class="reveal">
+    <button type="button" class="mapbtn" data-g="9" aria-label="周辺地図を拡大"><img src="img/access-map.jpg" alt="ペンションわくわく村 周辺地図" loading="lazy" width="423" height="432" style="max-width:380px;width:100%"></button>
+    <p class="note">地図をタップすると拡大できます。<a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%B3%A5%E5%8F%96%E7%9C%8C%E8%A5%BF%E4%BC%AF%E9%83%A1%E5%A4%A7%E5%B1%B1%E7%94%BA%E3%81%82%E3%81%91%E3%81%BE%E3%81%AE%E6%A3%AE313-11" target="_blank" rel="noopener">地図アプリで開く</a></p>
+   </div>
+   <div class="reveal">
+    <div class="tabs" id="xtabs" role="tablist"><button type="button" class="on" data-p="car">お車</button><button type="button" data-p="train">JR・バス</button><button type="button" data-p="pick">送迎・道路情報</button></div>
+    <div class="panel on" data-p="car"><div class="route"><ol><li>中国自動車道 落合JCTから米子道へ</li><li>米子ICから約10分</li></ol><p class="note">❄ 雪のシーズンには冬用タイヤが必要です。</p></div></div>
+    <div class="panel" data-p="train"><div class="route"><ol><li>JR山陰本線「大山口」駅</li><li>バス（大山寺行き）で「種原」バス停下車</li><li>徒歩約10分</li></ol></div></div>
+    <div class="panel" data-p="pick"><div class="route"><p><b>送迎あり（要予約）</b><br>大山口駅または大山寺バス停よりお迎えします。ご予約時にお申し付けください。</p><p class="note">道路状況のお問い合わせ：大山町役場 観光商工課 0859-53-3110／大山観光案内所 0859-52-2502</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="gallery" class="bg-mist">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Gallery</span><h3>フォトギャラリー</h3><p>写真をタップで拡大。スワイプや矢印で切り替えられます。</p></div>
+  <div class="gal" id="gal"></div>
+ </div>
+</section>
+
+<section id="reserve">
+ <div class="wrap">
+  <div class="sec-h reveal"><span class="en">Reservation</span><h3>宿泊ご予約・お問い合わせ</h3><p>ご予約はお電話またはFAXで承っています。下のフォームは見本サイト用のデモです（送信されません）。</p></div>
+  <div class="form-wrap">
+   <div class="contact-card reveal">
+    <p style="margin:0;opacity:.75">お電話でのご予約・ご相談</p>
+    <a class="big" href="tel:0859538600">☎ 0859-53-8600</a>
+    <p>FAX 0859-53-8500</p>
+    <p>メール <a href="mailto:waku8600@themis.ocn.ne.jp">waku8600@themis.ocn.ne.jp</a></p>
+    <p style="margin-top:14px">ご宿泊・観光・お食事など、お気軽にお問い合わせください。除去食のご相談はお電話でお願いします（宿泊当日・メールでのお申し出には対応できません）。</p>
+   </div>
+   <div style="min-width:0">
+    <form id="rform" novalidate>
+     <div class="frow">
+      <div class="field"><label for="fname">お名前<span class="rq">必須</span></label><input id="fname" type="text" autocomplete="name" placeholder="例）大山 花子"><span class="err">お名前を入力してください</span></div>
+      <div class="field"><label for="ftel">お電話番号</label><input id="ftel" type="tel" autocomplete="tel" placeholder="例）090-0000-0000"><span class="err">電話番号かメールのどちらかを入力してください</span></div>
+     </div>
+     <div class="field"><label for="fmail">メールアドレス</label><input id="fmail" type="email" autocomplete="email" placeholder="例）hanako@example.jp"><span class="err">電話番号かメールのどちらかを入力してください</span></div>
+     <div class="frow">
+      <div class="field"><label for="fdate">ご宿泊日<span class="rq">必須</span></label><input id="fdate" type="date"><span class="err">ご宿泊日を選んでください</span></div>
+      <div class="field"><label for="fnight">泊数</label><select id="fnight"><option>1泊</option><option>2泊</option><option>3泊以上</option></select></div>
+     </div>
+     <p id="dhint" aria-live="polite"></p>
+     <div class="frow">
+      <div class="field"><label for="froom">ご希望のお部屋</label><select id="froom"><option>おまかせ</option><option>トリプルルーム</option><option>ファミリールーム</option><option>コネクトファミリールーム</option><option>リビングルーム付きルーム</option></select></div>
+      <div class="field"><label for="fppl">ご人数（大人・お子様）<span class="rq">必須</span></label><input id="fppl" type="text" placeholder="例）大人2名・小学生1名"><span class="err">ご人数を入力してください</span></div>
+     </div>
+     <div class="field"><label>ご希望（任意）</label><div class="checks"><label><input type="checkbox" value="木工体験希望">木工体験希望</label><label><input type="checkbox" value="送迎希望（大山口駅・大山寺バス停）">送迎希望</label><label><input type="checkbox" value="和食箱膳のお取り寄せ相談">和食箱膳の相談</label></div></div>
+     <div class="field"><label for="fmsg">ご質問・ご要望</label><textarea id="fmsg" rows="3" placeholder="到着予定時刻など"></textarea></div>
+     <button class="submit" type="submit">内容を確認して送信（デモ）</button>
+    </form>
+    <div id="done" role="status"><h4>送信ありがとうございました（デモ）</h4><p class="note" style="margin-top:4px">見本サイトのため実際には送信されていません。実際のご予約は 0859-53-8600 へお電話ください。</p><ul id="doneList"></ul><button type="button" class="btn sub" id="again">入力に戻る</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap ft">
+  <div>
+   <div class="logo"><img src="img/logo-pension.gif" alt="pension わくわく村" width="311" height="115"></div>
+   <p>ペンション わくわく村<br>〒689-3319 鳥取県西伯郡大山町あけまの森313-11</p>
+   <p>TEL <a href="tel:0859538600">0859-53-8600</a>／FAX 0859-53-8500</p>
+  </div>
+  <div>
+   <p>チェックイン 15:00〜23:00／チェックアウト 10:00</p>
+   <p>1泊朝食付きプラン・ただいま1日2組限定</p>
+   <p>お支払い：PayPay・au PAY・現金（カード不可）</p>
+  </div>
+ </div>
+ <p class="wrap copy">© ペンション わくわく村</p>
+</footer>
+
+<div id="bbar"><a class="b1" href="tel:0859538600">☎ 電話で予約</a><a class="b2" href="#reserve">宿泊のご相談</a></div>
+
+<div id="lb" aria-hidden="true"><button type="button" class="cl" aria-label="閉じる">×</button><button type="button" class="pv" aria-label="前へ">‹</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption><div id="lbCnt"></div></figure><button type="button" class="nx" aria-label="次へ">›</button></div>
+<script>(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var intro=$('#intro'),ended=false,timers=[];
+function endIntro(){if(ended)return;ended=true;timers.forEach(clearTimeout);intro.classList.add('gone');document.body.classList.remove('lock');setTimeout(function(){intro.style.display='none'},800)}
+function light(n){$('#win'+n).classList.add('on');$('#g'+n).classList.add('on')}
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+timers.push(setTimeout(function(){light(1)},rm?100:1500));
+timers.push(setTimeout(function(){light(2)},rm?150:1950));
+timers.push(setTimeout(endIntro,rm?900:3200));
+intro.addEventListener('click',endIntro);
+document.addEventListener('keydown',function(e){if(!ended&&(e.key==='Escape'||e.key==='Enter')){e.preventDefault();endIntro()}else if(e.key==='Escape'&&lb.classList.contains('show'))closeLb();else if(lb.classList.contains('show')&&e.key==='ArrowRight')go(1);else if(lb.classList.contains('show')&&e.key==='ArrowLeft')go(-1)});
+/* nav */
+var mb=$('#menuBtn');mb.addEventListener('click',function(){var o=document.body.classList.toggle('nav-open');mb.setAttribute('aria-expanded',o)});
+$$('#gnav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');mb.setAttribute('aria-expanded','false')})});
+/* tabs */
+function tabs(id,cb){var t=$(id);if(!t)return;var box=t.parentElement;t.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;$$('button',t).forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});var ps=$$(':scope > .panel',box).concat($$(':scope > div > .panel',box)).filter(function(p){return p.parentElement===t.parentElement});ps.forEach(function(p){p.classList.toggle('on',p.dataset.p===b.dataset.p)});if(cb)cb(b.dataset.p)})}
+tabs('#rtabs');tabs('#atabs');tabs('#xtabs');
+tabs('#ptabs',function(k){if(k!=='connect'){$('#cRoom').value=k;calc()}});
+/* reveal */
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});$$('.reveal').forEach(function(el){io.observe(el)})}else $$('.reveal').forEach(function(el){el.classList.add('in')});
+/* bottom bar */
+var hero=$('.hero'),bb=$('#bbar');function onScroll(){bb.classList.toggle('show',window.scrollY>hero.offsetHeight*0.6)}window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* gallery + lightbox */
+var G=[['img/exterior-snow.jpg','雪の季節のペンション わくわく村（外観）'],['img/room-triple.jpg','トリプルルーム（1〜3名様）'],['img/room-family-1.jpg','ファミリールーム（3〜5名様）'],['img/room-family-2.jpg','ファミリールーム（3〜5名様）'],['img/craft-keyholder.jpg','木工体験：木のキーホルダー（1個500円）'],['img/craft-orgel.jpg','木工体験：オルゴール（2,500円〜）'],['img/craft-clock-1.jpg','木工体験：木の時計作り（3,500円〜）'],['img/craft-clock-2.jpg','木工体験：木の時計の完成例'],['img/milk-no-sato.jpg','大山まきば みるくの里'],['img/access-map.jpg','ペンション わくわく村 周辺地図']];
+var gal=$('#gal');G.forEach(function(g,i){var b=document.createElement('button');b.type='button';b.dataset.g=i;b.setAttribute('aria-label',g[1]+'を拡大');var im=document.createElement('img');im.src=g[0];im.alt=g[1];im.loading='lazy';b.appendChild(im);gal.appendChild(b)});
+var lb=$('#lb'),lbImg=$('#lbImg'),cur=0;
+function show(i){cur=(i+G.length)%G.length;lbImg.src=G[cur][0];lbImg.alt=G[cur][1];$('#lbCap').textContent=G[cur][1];$('#lbCnt').textContent=(cur+1)+' / '+G.length}
+function openLb(i){show(i);lb.classList.add('show');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+function closeLb(){lb.classList.remove('show');lb.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+function go(d){show(cur+d)}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-g]');if(b&&!b.closest('#lb')){e.preventDefault();openLb(+b.dataset.g)}});
+$('#lb .nx').addEventListener('click',function(e){e.stopPropagation();go(1)});$('#lb .pv').addEventListener('click',function(e){e.stopPropagation();go(-1)});
+$('#lb .cl').addEventListener('click',closeLb);lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);sx=null});
+/* calculator (official prices only) */
+var R={living:{ad:{3:9000,4:8500,5:8500},el:7700,in:6000,mo:3000,bo:3300,name:'リビングルーム付きルーム'},family:{ad:{3:8500,4:8000,5:8000},el:6600,in:5500,mo:2500,bo:3000,name:'ファミリールーム'},triple:{ad:{2:8500},el:6600,in:5500,mo:2500,bo:3000,name:'トリプルルーム'}};
+var C={ad:3,el:0,in:0,mo:0,bo:0},ids={ad:'cAd',el:'cEl',in:'cIn',mo:'cMo',bo:'cBo'};
+function yen(n){return n.toLocaleString('ja-JP')+'円'}
+function calc(){var r=R[$('#cRoom').value];Object.keys(C).forEach(function(k){$('#'+ids[k]).textContent=C[k]});var n=C.ad+C.el+C.in,out=$('#cOut');var rate=r.ad[n];
+ if(C.ad<1){out.innerHTML='大人1名様以上でご入力ください。';return}
+ if(!rate){var ks=Object.keys(r.ad).join('・');out.innerHTML=r.name+'の大人料金は <strong>'+ks+'名様</strong> でのご利用時のみ掲載しています（現在 '+n+'名様）。この人数の料金はお電話でお問い合わせください。';return}
+ var tot=C.ad*rate+C.el*r.el+C.in*r.in+C.mo*r.mo+C.bo*r.bo;
+ var d='大人 '+yen(rate)+'×'+C.ad+(C.el?' ＋ 小学生 '+yen(r.el)+'×'+C.el:'')+(C.in?' ＋ 幼児 '+yen(r.in)+'×'+C.in:'')+(C.mo?' ＋ 幼児(食事のみ) '+yen(r.mo)+'×'+C.mo:'')+(C.bo?' ＋ 幼児(ベッドのみ) '+yen(r.bo)+'×'+C.bo:'');
+ out.innerHTML='1泊朝食付き・税込の目安<br><b>'+yen(tot)+'</b><br><small>'+d+'</small>'}
+$$('#calc .step').forEach(function(s){s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=s.dataset.k;C[k]=Math.max(0,Math.min(k==='ad'?6:4,C[k]+(+b.dataset.d)));calc()})});
+$('#cRoom').addEventListener('change',function(){var v=this.value;if(v==='triple'&&C.ad===3&&!C.el&&!C.in)C.ad=2;if(v!=='triple'&&C.ad===2&&!C.el&&!C.in)C.ad=3;$$('#ptabs button').forEach(function(x){if(x.dataset.p===v)x.click()});calc()});
+calc();
+/* form demo */
+var f=$('#rform'),fd=$('#fdate');
+var t=new Date();t.setHours(0,0,0,0);function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}fd.min=iso(t);
+function hint(){var h=$('#dhint');if(!fd.value){h.textContent='';return}var d=new Date(fd.value+'T00:00:00'),days=Math.round((d-t)/864e5),m=d.getMonth()+1,s=[];
+ if(days<0){h.textContent='過去の日付が選ばれています。';return}
+ s.push('チェックインは15:00〜23:00です。');
+ if(days>=7){var k=new Date(d);k.setDate(k.getDate()-7);s.push('和食箱膳のお取り寄せは '+(k.getMonth()+1)+'月'+k.getDate()+'日 までにお電話でご注文ください。')}else s.push('宿泊日まで7日を切っています。和食箱膳のお取り寄せ（1週間前まで）は承れず、キャンセル規定では7日前から取消料がかかります。');
+ if(m===12||m<=3)s.push('冬のご来館は雪のシーズンにあたる場合があります。お車は冬用タイヤが必要です。');
+ h.textContent=s.join(' ')}
+fd.addEventListener('change',hint);fd.addEventListener('input',hint);
+function setBad(id,b){$('#'+id).closest('.field').classList.toggle('bad',b)}
+f.addEventListener('submit',function(e){e.preventDefault();var ok=true;var nm=$('#fname').value.trim(),tl=$('#ftel').value.trim(),ml=$('#fmail').value.trim(),pp=$('#fppl').value.trim();
+ setBad('fname',!nm);setBad('ftel',!tl&&!ml);setBad('fmail',!tl&&!ml);setBad('fdate',!fd.value);setBad('fppl',!pp);
+ if(!nm||(!tl&&!ml)||!fd.value||!pp)ok=false;if(!ok){var b=$('.field.bad',f);if(b)b.scrollIntoView({block:'center',behavior:'smooth'});return}
+ var ex=$$('.checks input:checked',f).map(function(c){return c.value}).join('、')||'なし';
+ var rows=[['お名前',nm+' 様'],['ご連絡先',[tl,ml].filter(Boolean).join(' ／ ')],['ご宿泊日',fd.value.replace(/-/g,'/')+'（'+$('#fnight').value+'）'],['お部屋',$('#froom').value],['ご人数',pp],['ご希望',ex]];
+ var ul=$('#doneList');ul.innerHTML='';rows.forEach(function(r){var li=document.createElement('li');li.textContent=r[0]+'：'+r[1];ul.appendChild(li)});
+ f.style.display='none';$('#done').classList.add('show');$('#done').scrollIntoView({block:'center',behavior:'smooth'})});
+$('#again').addEventListener('click',function(){$('#done').classList.remove('show');f.style.display=''});
+$$('#rform input,#rform select').forEach(function(i){i.addEventListener('input',function(){var fl=i.closest('.field');if(fl)fl.classList.remove('bad')})});
+})();</script>
+</body>
+</html>
