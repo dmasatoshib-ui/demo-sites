@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>名古屋画廊｜NAGOYA GALLERY 名古屋・栄　since 1942（リニューアル見本）</title>
+<meta name="description" content="名古屋・栄の画廊「名古屋画廊」。1942年の開廊以来、近代から同時代の美術を紹介する展覧会を企画。展覧会のご案内、開廊時間、アクセス。">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#211F1D">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<meta property="og:title" content="Nagoya Gallery" />
+<meta property="og:description" content="名古屋 栄にある1942年創業の画廊。近代から同時代の美術を紹介する展覧会の企画や美術品の紹介を行っています。" />
+<meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/nagoyagallery/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="is-intro">
+<div class="intro" id="intro" role="dialog" aria-label="オープニング">
+  <div class="intro__louver" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="intro__light" aria-hidden="true"><b></b><b></b><b></b></div>
+  <div class="intro__stack">
+    <p class="intro__kicker">SINCE 1942　·　名古屋・栄</p>
+    <div class="intro__art" aria-hidden="true"><span class="intro__line"></span><span class="intro__mark"></span><span class="intro__line"></span></div>
+    <p class="intro__name">名古屋画廊</p>
+    <p class="intro__sub">NAGOYA GALLERY</p>
+  </div>
+  <button type="button" class="intro__skip" id="introSkip">スキップ<span aria-hidden="true"> →</span></button>
+</div>
+
+<header class="hd" id="hd">
+  <a class="hd__logo" href="#top" aria-label="名古屋画廊 トップへ"><span class="hd__ja">名古屋画廊</span><span class="hd__en">NAGOYA GALLERY</span></a>
+  <nav class="hd__nav" aria-label="メイン">
+    <a href="#now">展覧会</a><a href="#schedule">スケジュール</a><a href="#works">作品・作家</a><a href="#about">画廊案内</a><a href="#hours">開廊時間</a><a href="#access">アクセス</a><a href="#contact" class="hd__cta">お問い合わせ</a>
+  </nav>
+  <button type="button" class="hd__menu" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="メニューを開く"><span></span><span></span></button>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="メニュー">
+    <a href="#now"><small>01</small>直近の展覧会</a>
+    <a href="#schedule"><small>02</small>展覧会スケジュール</a>
+    <a href="#works"><small>03</small>作品・作家</a>
+    <a href="#about"><small>04</small>画廊案内・沿革</a>
+    <a href="#hours"><small>05</small>開廊時間・休廊日</a>
+    <a href="#access"><small>06</small>アクセス</a>
+    <a href="#contact"><small>07</small>お問い合わせ</a>
+  </nav>
+  <p class="drawer__tel">TEL <a href="tel:0522111982">052-211-1982</a></p>
+</div>
+
+<main id="top">
+<section class="hero" aria-labelledby="heroTtl">
+  <div class="hero__grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="hero__text">
+    <p class="eyebrow">SINCE 1942 ／ 名古屋・栄 伏見</p>
+    <h1 id="heroTtl" class="hero__ttl"><span>近代から同時代へ。</span><span>美術を手渡す、</span><span>栄の画廊。</span></h1>
+    <p class="hero__lead">内外の作家による油彩画・水彩画・版画・彫刻・陶芸作品など美術品全般をご紹介。近代から同時代の美術を紹介する展覧会を企画しています。</p>
+    <p class="today" id="today"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="todayTxt">開廊時間 月～金 11:00-18:00／土 12:00-17:00</span></p>
+    <div class="hero__btns"><a class="btn btn--solid" href="#schedule">展覧会スケジュール</a><a class="btn" href="#access">アクセス</a></div>
+  </div>
+  <figure class="hero__fig">
+    <div class="hero__slit"><img src="./img/kasai-seibutsu-a.jpg" alt="笠井誠一《静物A》2014年、60F" width="1030" height="1400" fetchpriority="high"></div>
+    <figcaption><span>笠井 誠一</span>《静物A》2014年、60F</figcaption>
+  </figure>
+</section>
+
+<section class="sec now" id="now" aria-labelledby="nowTtl">
+  <div class="sec__head"><p class="sec__no">01</p><h2 id="nowTtl" class="sec__ttl">直近の展覧会<small>Latest Exhibition</small></h2></div>
+  <article class="now__card" data-start="2026-11-30" data-end="2026-12-12">
+    <figure class="now__fig"><button type="button" class="now__zoom" data-src="./img/ex-1389.jpg" data-cap="《風景》162×120.4cm 2026年 油彩、キャンバス" data-sub="田口貴久展 －絵画性とは何か－" aria-label="田口貴久《風景》を拡大"><img src="./img/ex-1389.jpg" alt="田口貴久《風景》162×120.4cm 2026年 油彩、キャンバス" width="1033" height="1400" loading="lazy"></button><figcaption>《風景》162×120.4cm　2026年　油彩、キャンバス</figcaption></figure>
+    <div class="now__body">
+      <p class="now__badge"><span class="badge" data-badge></span></p>
+      <p class="now__en">TAGUCHI YOSHIHISA</p>
+      <h3 class="now__ttl">田口貴久展<span>－絵画性とは何か－</span></h3>
+      <dl class="now__dl">
+        <div><dt>会期</dt><dd>2026年11月30日（月）～12月12日（土）</dd></div>
+        <div><dt>時間</dt><dd>11:00～18:00／土曜日 12:00～17:00<br>（日・祝休廊）</dd></div>
+      </dl>
+      <blockquote class="now__q"><p>対象を忠実に再現することよりも、形の配置と空間の均衡、形態と輪郭の強弱、省略と筆触のリズムを重視し、画面全体の構成によって絵画としての必然性を追求してきた。</p><cite>「具象絵画における絵画性への問い」遊馬賢一（立軌会同人）より</cite></blockquote>
+      <p class="now__bio">1953年 愛知県豊川市生まれ。名古屋芸術大学卒、愛知県立芸術大学大学院修了。1993～2026年 名古屋画廊にて個展11回。</p>
+      <p class="now__next">次回の展覧会は、決まり次第こちらでご案内いたします。</p>
+    </div>
+  </article>
+</section>
+
+<section class="sec sch" id="schedule" aria-labelledby="schTtl">
+  <div class="sec__head"><p class="sec__no">02</p><h2 id="schTtl" class="sec__ttl">展覧会スケジュール<small>Exhibitions</small></h2></div>
+  <div class="tabs" role="tablist" aria-label="展覧会の年">
+    <button type="button" role="tab" id="t-2026" aria-controls="p-2026" aria-selected="true">2026年<small>15展</small></button>
+    <button type="button" role="tab" id="t-2025" aria-controls="p-2025" aria-selected="false" tabindex="-1">2025年<small>14展</small></button>
+    <button type="button" role="tab" id="t-archive" aria-controls="p-archive" aria-selected="false" tabindex="-1">アーカイブ<small>1942–</small></button>
+  </div>
+  <div class="tabpanel" role="tabpanel" id="p-2026" aria-labelledby="t-2026"><ol class="sch__list"><li class="sch__item" data-start="2026-11-30" data-end="2026-12-12"><div class="sch__thumb"><img src="./img/t/ex-1389.jpg" alt="《風景》 162×120.4cm 2026年 油彩、キャンバス" width="1033" height="1400" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>11月30日［月］－12月12日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">田口貴久展 －絵画性とは何か－</h3><p class="sch__cap">《風景》 162×120.4cm 2026年 油彩、キャンバス</p></div></li><li class="sch__item" data-start="2026-11-13" data-end="2026-11-21"><div class="sch__thumb"><img src="./img/t/ex-1387.jpg" alt="《新春の温宿（房総半島）》 1920年 91.0×121.0cm 油彩、キャンバス" width="1000" height="749" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>11月13日［金］－21日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">生誕140年 島田卓二展 －明治から大正、洋画を東三河へ－</h3><p class="sch__cap">《新春の温宿（房総半島）》 1920年 91.0×121.0cm 油彩、キャンバス</p></div></li><li class="sch__item" data-start="2026-10-30" data-end="2026-11-07"><div class="sch__thumb"><img src="./img/t/ex-1386.jpg" alt="《丸髷の夫人［日本髪の女］》 1922年 60.0×49.5cm（12F） 油彩、キャンバス" width="811" height="977" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>10月30日［金］－11月7日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">生誕140年 横井礼以展 －「過渡期の新感覚」－</h3><p class="sch__cap">《丸髷の夫人［日本髪の女］》 1922年 60.0×49.5cm（12F） 油彩、キャンバス</p></div></li><li class="sch__item" data-start="2026-10-09" data-end="2026-10-24"><div class="sch__thumb"><img src="./img/t/ex-1379.jpg" alt="《視る》 2026年 66.5×96.5cm 鉛筆・ケント紙" width="1300" height="886" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>10月9日［金］－24日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">木下晋展－写意と写実の間(あわい)―</h3><p class="sch__cap">《視る》 2026年 66.5×96.5cm 鉛筆・ケント紙</p></div></li><li class="sch__item" data-start="2026-09-11" data-end="2026-10-03"><div class="sch__thumb"><img src="./img/t/ex-1372.jpg" alt="《二〇〇一年九月十一 晴‐垂直線と水平線の物語Ⅰ（上）》2002年 95×60cm 墨・和紙" width="462" height="730" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>9月11日［金］－10月3日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">9・11から四半世紀 石川 九楊 展 －人類の未熟について－</h3><p class="sch__cap">《二〇〇一年九月十一 晴‐垂直線と水平線の物語Ⅰ（上）》2002年 95×60cm 墨・和紙</p></div></li><li class="sch__item" data-start="2026-08-17" data-end="2026-08-28"><div class="sch__thumb"><img src="./img/t/ex-1370.jpg" alt="《バラのある音楽の部屋》73.0×92.0cm（30F）油彩、キャンバス" width="735" height="592" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>8月17日［月］－28日［金］</span><span class="badge" data-badge></span></p><h3 class="sch__title">坂口 紀良 遺作展－「光を感じる空間」に“生きる歓び”－</h3><p class="sch__cap">《バラのある音楽の部屋》73.0×92.0cm（30F）油彩、キャンバス</p></div></li><li class="sch__item" data-start="2026-07-10" data-end="2026-08-01"><div class="sch__thumb"><img src="./img/t/ex-1364.jpg" alt="《平久保崎の海色》15 F 油彩、キャンバス" width="1066" height="862" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>7月10日［金］－8月1日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">没後10年 尾崎 良二 展－水面かがやく「早射ちの良」－</h3><p class="sch__cap">《平久保崎の海色》15 F 油彩、キャンバス</p></div></li><li class="sch__item" data-start="2026-06-23" data-end="2026-06-28"><div class="sch__thumb"><img src="./img/t/ex-1361.jpg" alt="《閑話》 1979年 91.0×73.0 cm（30F）油彩、キャンバス" width="600" height="748" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>6月23日［火］－28日［日］</span><span class="badge" data-badge></span></p><h3 class="sch__title">鬼頭 鍋三郎 展－戦後、婦人像から舞妓へ－（併催：生誕125年 中野安次郎・生誕120年 大澤海蔵 サンサシオンの画家たち展）</h3><p class="sch__cap">《閑話》 1979年 91.0×73.0 cm（30F）油彩、キャンバス</p></div></li><li class="sch__item" data-start="2026-06-05" data-end="2026-06-18"><div class="sch__thumb"><img src="./img/t/ex-1355.jpg" alt="《はこぶね》1966年 194.0×259.1cm（200F）油彩、キャンバス（第40回国展）" width="945" height="705" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>6月5日［金］－18日［木］</span><span class="badge" data-badge></span></p><h3 class="sch__title">没後10年 島田 章三 展 －安井賞時代を中心に－</h3><p class="sch__cap">《はこぶね》1966年 194.0×259.1cm（200F）油彩、キャンバス（第40回国展）</p></div></li><li class="sch__item" data-start="2026-05-21" data-end="2026-05-30"><div class="sch__thumb"><img src="./img/t/ex-1354.jpg" alt="《VIEW-87》 2026年 91.0×116.7cm（50F）油彩、キャンバス" width="739" height="952" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>5月21日［木］－30日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">矢橋 頌太郎 展 －暗示される外へ内への無限－</h3><p class="sch__cap">《VIEW-87》 2026年 91.0×116.7cm（50F）油彩、キャンバス</p></div></li><li class="sch__item" data-start="2026-04-21" data-end="2026-05-16"><div class="sch__thumb"><img src="./img/t/ex-1349.jpg" alt="久野和洋《青い林檎の静物》1988年 41.0×53.0cm（10P）油彩、キャンバス ／ 土屋禮一《薔薇》2026年 32.8×36.0cm 紙本彩色" width="1256" height="518" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>4月21日［火］－5月16日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">久野和洋・土屋禮一 二人展 －絵の道を生きる－</h3><p class="sch__cap">久野和洋《青い林檎の静物》1988年 41.0×53.0cm（10P）油彩、キャンバス ／ 土屋禮一《薔薇》2026年 32.8×36.0cm 紙本彩色</p></div></li><li class="sch__item" data-start="2026-04-01" data-end="2026-04-07"><div class="sch__thumb"><span class="sch__noimg" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="3" width="16" height="18"/><path d="M8 3v18M16 3v18"/></svg></span></div><div class="sch__body"><p class="sch__date"><span>4月1日［水］－7日［火］</span><span class="badge" data-badge></span></p><h3 class="sch__title">佐々木 豊 展－絵画はパッション－</h3><p class="sch__cap">《自画像》1991年 130.3×162.1cm 油彩、キャンバス</p></div></li><li class="sch__item" data-start="2026-02-27" data-end="2026-03-19"><div class="sch__thumb"><img src="./img/t/ex-1338.jpg" alt="《絵の具びん》1974年 33.4×45.6cm 紙本着彩" width="1400" height="1019" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>2月27日［金］－3月19日［木］</span><span class="badge" data-badge></span></p><h3 class="sch__title">星野 眞吾 展 －遺された海外スケッチを中心に</h3><p class="sch__cap">《絵の具びん》1974年 33.4×45.6cm 紙本着彩</p></div></li><li class="sch__item" data-start="2026-02-06" data-end="2026-02-21"><div class="sch__thumb"><img src="./img/t/ex-1335.jpg" alt="《another flower》2025年 91×91cm アクリル絵具、綿キャンバス" width="529" height="529" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>2月6日［金］－21日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">久米 亮子 展 －bouquet－</h3><p class="sch__cap">《another flower》2025年 91×91cm アクリル絵具、綿キャンバス</p></div></li><li class="sch__item" data-start="2026-01-08" data-end="2026-01-24"><div class="sch__thumb"><img src="./img/t/ex-1332.jpg" alt="ファン・ゴッホ《白い帽子の女性》1883年 48.3×30.5cm 水彩・鉛筆、紙" width="529" height="848" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>1月8日［木］－24日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">ファン・ゴッホと日本近現代アート展 No.6</h3><p class="sch__cap">ファン・ゴッホ《白い帽子の女性》1883年 48.3×30.5cm 水彩・鉛筆、紙</p></div></li></ol></div>
+  <div class="tabpanel" role="tabpanel" id="p-2025" aria-labelledby="t-2025" hidden><ol class="sch__list"><li class="sch__item" data-start="2025-12-05" data-end="2025-12-20"><div class="sch__thumb"><img src="./img/t/ex-1328.jpg" alt="《なま玉子Q》2006年 45.5×38cm 油彩、キャンバス" width="1000" height="1191" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>12月5日［金］－20日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">追悼 上田薫先生</h3><p class="sch__cap">《なま玉子Q》2006年 45.5×38cm 油彩、キャンバス</p></div></li><li class="sch__item" data-start="2025-11-14" data-end="2025-12-01"><div class="sch__thumb"><img src="./img/t/ex-1315.jpg" alt="《赤い犬》 2024年 60.0×65.0cm アクリル・コラージュ、ネパール紙・木製パネル" width="871" height="800" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>11月14日［金］－12月1日［月］</span><span class="badge" data-badge></span></p><h3 class="sch__title">吉岡 弘昭 展 －野犬の視線、慈愛の眼－</h3><p class="sch__cap">《赤い犬》 2024年 60.0×65.0cm アクリル・コラージュ、ネパール紙・木製パネル</p></div></li><li class="sch__item" data-start="2025-10-31" data-end="2025-11-10"><div class="sch__thumb"><img src="./img/t/ex-1314.jpg" alt="《ノスタルジア3》2025年 130.6×194.1cm 油彩、キャンバス" width="1294" height="865" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>10月31日［金］－11月10日［月］</span><span class="badge" data-badge></span></p><h3 class="sch__title">直野 宣子 展 －ノスタルジア－</h3><p class="sch__cap">《ノスタルジア3》2025年 130.6×194.1cm 油彩、キャンバス</p></div></li><li class="sch__item" data-start="2025-10-17" data-end="2025-10-27"><div class="sch__thumb"><img src="./img/t/ex-1313.jpg" alt="《Forest》 木彫彩色 楠 54×45×20cm" width="1002" height="1335" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>10月17日［金］－27日［月］</span><span class="badge" data-badge></span></p><h3 class="sch__title">伊津野 雄二 展 －Forest－</h3><p class="sch__cap">《Forest》 木彫彩色 楠 54×45×20cm</p></div></li><li class="sch__item" data-start="2025-09-30" data-end="2025-10-11"><div class="sch__thumb"><img src="./img/t/ex-1312.jpg" alt="《春暁》205×148cm 墨・朱・胡粉、和紙" width="1011" height="1400" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>9月30日［火］－10月11日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">篠田 桃紅 展 －人生は一本の線－</h3><p class="sch__cap">《春暁》205×148cm 墨・朱・胡粉、和紙</p></div></li><li class="sch__item" data-start="2025-09-12" data-end="2025-09-25"><div class="sch__thumb"><img src="./img/t/ex-1311.jpg" alt="庄司 達 展 －垂れ布シリーズ2025－ 展示作品" width="1400" height="815" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>9月12日［金］－25日［木］</span><span class="badge" data-badge></span></p><h3 class="sch__title">庄司 達 展 －垂れ布シリーズ2025－</h3><p class="sch__cap">庄司 達 展 －垂れ布シリーズ2025－ 展示作品</p></div></li><li class="sch__item" data-start="2025-08-22" data-end="2025-09-06"><div class="sch__thumb"><span class="sch__noimg" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="3" width="16" height="18"/><path d="M8 3v18M16 3v18"/></svg></span></div><div class="sch__body"><p class="sch__date"><span>8月22日［金］－9月6日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">没後40年 宮脇晴と愛美社の画家たち展 参考出品：宮脇綾子（併催：追悼、笠井誠一先生）</h3><p class="sch__cap">宮脇晴《自画像十七歳》1919年 30.5×19.8cm 油彩、板</p></div></li><li class="sch__item" data-start="2025-06-26" data-end="2025-07-05"><div class="sch__thumb"><img src="./img/t/ex-1298.jpg" alt="坂本繁二郎《松間馬》1937年 23.9×33.1cm（4号大）油彩、板" width="1073" height="765" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>6月26日［木］－7月5日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">巨匠にみる「絵とは何か」展No.25（併催：追悼、笠井誠一先生）</h3><p class="sch__cap">坂本繁二郎《松間馬》1937年 23.9×33.1cm（4号大）油彩、板</p></div></li><li class="sch__item" data-start="2025-06-12" data-end="2025-06-21"><div class="sch__thumb"><img src="./img/t/ex-1295.jpg" alt="《しまうま》1981年 177.0×150.5cm シルクスクリーン、アルミニウム・パネル" width="660" height="774" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>6月12日［木］－21日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">画業65年 山田彊一展 －“大賞作家”、「生き方すべてが現代美術」－</h3><p class="sch__cap">《しまうま》1981年 177.0×150.5cm シルクスクリーン、アルミニウム・パネル</p></div></li><li class="sch__item" data-start="2025-05-30" data-end="2025-06-07"><div class="sch__thumb"><img src="./img/t/ex-1291.jpg" alt="《男》90.4×72.0cm（30F）油彩、キャンバス" width="626" height="795" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>5月30日［金］－6月7日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">市野 英樹 展 －語りつづける、思索と豊かさ－</h3><p class="sch__cap">《男》90.4×72.0cm（30F）油彩、キャンバス</p></div></li><li class="sch__item" data-start="2025-05-09" data-end="2025-05-24"><div class="sch__thumb"><span class="sch__noimg" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="3" width="16" height="18"/><path d="M8 3v18M16 3v18"/></svg></span></div><div class="sch__body"><p class="sch__date"><span>5月9日［金］－24日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">馬場駿吉×北川健次 －春雷疾駆／ストラヴィンスキーの墓上－</h3><p class="sch__cap">北川健次 《Venezia-ダリオ舘の記憶》 15.7×11.0cm ミクストメディア</p></div></li><li class="sch__item" data-start="2025-03-21" data-end="2025-04-01"><div class="sch__thumb"><span class="sch__noimg" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="3" width="16" height="18"/><path d="M8 3v18M16 3v18"/></svg></span></div><div class="sch__body"><p class="sch__date"><span>3月21日［金］－4月1日［火］</span><span class="badge" data-badge></span></p><h3 class="sch__title">素描する眼「内なる美」― 岸田劉生《麗子像》を中心に</h3><p class="sch__cap">岸田劉生《麗子像》1921年 水彩・コンテ、紙 44.8×33.4cm</p></div></li><li class="sch__item" data-start="2025-02-03" data-end="2025-02-22"><div class="sch__thumb"><img src="./img/t/ex-1261.jpg" alt="《白き里 象像》1980年 116.5×90cm(50F) 油彩、キャンバス" width="624" height="809" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>2月3日［月］－22日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">高橋 幸彦 展 ―1980年代から21世紀へ―</h3><p class="sch__cap">《白き里 象像》1980年 116.5×90cm(50F) 油彩、キャンバス</p></div></li><li class="sch__item" data-start="2025-01-10" data-end="2025-01-25"><div class="sch__thumb"><img src="./img/t/ex-1257.jpg" alt="ファン・ゴッホ《手》1885年 29.5×18.6cm 油彩、板 ／ 白髪一雄《無題》1960年 73.0×91.0cm(30F) 油彩、キャンバス" width="994" height="505" decoding="async"></div><div class="sch__body"><p class="sch__date"><span>1月10日［金］－25日［土］</span><span class="badge" data-badge></span></p><h3 class="sch__title">ファン・ゴッホと日本近現代アート展 No.5</h3><p class="sch__cap">ファン・ゴッホ《手》1885年 29.5×18.6cm 油彩、板 ／ 白髪一雄《無題》1960年 73.0×91.0cm(30F) 油彩、キャンバス</p></div></li></ol></div>
+  <div class="tabpanel" role="tabpanel" id="p-archive" aria-labelledby="t-archive" hidden>
+    <div class="arc">
+      <p class="arc__lead">1942年（昭和17）の開廊から現在まで。名古屋画廊がこれまでに開催してきた展覧会の記録を、年代ごとに保存しています。</p>
+      <ol class="arc__list"><li>1942年～1945年</li><li>1947年～1950年</li><li>1951年～1957年</li><li>1961年～1965年</li><li>1966年～1970年</li><li>1971年～1975年</li><li>1976年～1980年</li><li>1981年～1985年</li><li>1986年～1990年</li><li>1991年～1995年</li><li>1996年～2000年</li><li>2001年～2005年</li><li>2006年～2010年</li><li>2011年～2015年</li><li>2016年～2020年</li><li>2020年～2025年</li></ol>
+      <p class="arc__note">各年代の展覧会記録は、リニューアル後のサイトで年代別ページとして閲覧いただける構成を想定しています。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec works" id="works" aria-labelledby="wkTtl">
+  <div class="sec__head"><p class="sec__no">03</p><h2 id="wkTtl" class="sec__ttl">作品・作家<small>Works &amp; Artists</small></h2></div>
+  <p class="sec__lead">2025～2026年の展覧会でご紹介した作品から25点。画像をタップすると拡大してご覧いただけます。</p>
+  <div class="chips" role="group" aria-label="作品の種類で絞り込み"><button type="button" class="chip" data-f="all" aria-pressed="true">すべて</button><button type="button" class="chip" data-f="oil" aria-pressed="false">油彩</button><button type="button" class="chip" data-f="sumi" aria-pressed="false">墨・紙本・日本画</button><button type="button" class="chip" data-f="draw" aria-pressed="false">素描・水彩</button><button type="button" class="chip" data-f="solid" aria-pressed="false">立体・インスタレーション</button><button type="button" class="chip" data-f="print" aria-pressed="false">版画・アクリルほか</button></div>
+  <ul class="gal" id="gal"><li data-cat="oil"><button type="button" data-i="0" aria-label="《風景》 162×120.4cm 2026年 油彩、キャンバスを拡大"><img src="./img/m/ex-1389.jpg" alt="《風景》 162×120.4cm 2026年 油彩、キャンバス" width="1033" height="1400" loading="lazy" decoding="async"><span class="gal__cap"><b>《風景》 162×120.4cm 2026年 油彩、キャンバス</b><small>油彩｜田口貴久展 －絵画性とは何か－</small></span></button></li><li data-cat="oil"><button type="button" data-i="1" aria-label="《新春の温宿（房総半島）》 1920年 91.0×121.0cm 油彩、キャンバを拡大"><img src="./img/m/ex-1387.jpg" alt="《新春の温宿（房総半島）》 1920年 91.0×121.0cm 油彩、キャンバス" width="1000" height="749" loading="lazy" decoding="async"><span class="gal__cap"><b>《新春の温宿（房総半島）》 1920年 91.0×121.0cm 油彩、キャンバス</b><small>油彩｜生誕140年 島田卓二展 －明治から大正、洋画を東三河へ－</small></span></button></li><li data-cat="oil"><button type="button" data-i="2" aria-label="《丸髷の夫人［日本髪の女］》 1922年 60.0×49.5cm（12F） 油彩を拡大"><img src="./img/m/ex-1386.jpg" alt="《丸髷の夫人［日本髪の女］》 1922年 60.0×49.5cm（12F） 油彩、キャンバス" width="811" height="977" loading="lazy" decoding="async"><span class="gal__cap"><b>《丸髷の夫人［日本髪の女］》 1922年 60.0×49.5cm（12F） 油彩、キャンバス</b><small>油彩｜生誕140年 横井礼以展 －「過渡期の新感覚」－</small></span></button></li><li data-cat="draw"><button type="button" data-i="3" aria-label="《視る》 2026年 66.5×96.5cm 鉛筆・ケント紙を拡大"><img src="./img/m/ex-1379.jpg" alt="《視る》 2026年 66.5×96.5cm 鉛筆・ケント紙" width="1300" height="886" loading="lazy" decoding="async"><span class="gal__cap"><b>《視る》 2026年 66.5×96.5cm 鉛筆・ケント紙</b><small>素描・水彩｜木下晋展－写意と写実の間(あわい)―</small></span></button></li><li data-cat="sumi"><button type="button" data-i="4" aria-label="《二〇〇一年九月十一 晴‐垂直線と水平線の物語Ⅰ（上）》2002年 95×60cを拡大"><img src="./img/m/ex-1372.jpg" alt="《二〇〇一年九月十一 晴‐垂直線と水平線の物語Ⅰ（上）》2002年 95×60cm 墨・和紙" width="462" height="730" loading="lazy" decoding="async"><span class="gal__cap"><b>《二〇〇一年九月十一 晴‐垂直線と水平線の物語Ⅰ（上）》2002年 95×60cm 墨・和紙</b><small>墨・紙本・日本画｜9・11から四半世紀 石川 九楊 展 －人類の未熟について－</small></span></button></li><li data-cat="oil"><button type="button" data-i="5" aria-label="《バラのある音楽の部屋》73.0×92.0cm（30F）油彩、キャンバスを拡大"><img src="./img/m/ex-1370.jpg" alt="《バラのある音楽の部屋》73.0×92.0cm（30F）油彩、キャンバス" width="735" height="592" loading="lazy" decoding="async"><span class="gal__cap"><b>《バラのある音楽の部屋》73.0×92.0cm（30F）油彩、キャンバス</b><small>油彩｜坂口 紀良 遺作展－「光を感じる空間」に“生きる歓び”－</small></span></button></li><li data-cat="oil"><button type="button" data-i="6" aria-label="《平久保崎の海色》15 F 油彩、キャンバスを拡大"><img src="./img/m/ex-1364.jpg" alt="《平久保崎の海色》15 F 油彩、キャンバス" width="1066" height="862" loading="lazy" decoding="async"><span class="gal__cap"><b>《平久保崎の海色》15 F 油彩、キャンバス</b><small>油彩｜没後10年 尾崎 良二 展－水面かがやく「早射ちの良」－</small></span></button></li><li data-cat="oil"><button type="button" data-i="7" aria-label="《閑話》 1979年 91.0×73.0 cm（30F）油彩、キャンバスを拡大"><img src="./img/m/ex-1361.jpg" alt="《閑話》 1979年 91.0×73.0 cm（30F）油彩、キャンバス" width="600" height="748" loading="lazy" decoding="async"><span class="gal__cap"><b>《閑話》 1979年 91.0×73.0 cm（30F）油彩、キャンバス</b><small>油彩｜鬼頭 鍋三郎 展－戦後、婦人像から舞妓へ－</small></span></button></li><li data-cat="oil"><button type="button" data-i="8" aria-label="《はこぶね》1966年 194.0×259.1cm（200F）油彩、キャンバス（を拡大"><img src="./img/m/ex-1355.jpg" alt="《はこぶね》1966年 194.0×259.1cm（200F）油彩、キャンバス（第40回国展）" width="945" height="705" loading="lazy" decoding="async"><span class="gal__cap"><b>《はこぶね》1966年 194.0×259.1cm（200F）油彩、キャンバス（第40回国展）</b><small>油彩｜没後10年 島田 章三 展 －安井賞時代を中心に－</small></span></button></li><li data-cat="oil"><button type="button" data-i="9" aria-label="《VIEW-87》 2026年 91.0×116.7cm（50F）油彩、キャンバを拡大"><img src="./img/m/ex-1354.jpg" alt="《VIEW-87》 2026年 91.0×116.7cm（50F）油彩、キャンバス" width="739" height="952" loading="lazy" decoding="async"><span class="gal__cap"><b>《VIEW-87》 2026年 91.0×116.7cm（50F）油彩、キャンバス</b><small>油彩｜矢橋 頌太郎 展 －暗示される外へ内への無限－</small></span></button></li><li data-cat="oil"><button type="button" data-i="10" aria-label="久野和洋《青い林檎の静物》1988年 41.0×53.0cm（10P）油彩、キャを拡大"><img src="./img/m/ex-1349.jpg" alt="久野和洋《青い林檎の静物》1988年 41.0×53.0cm（10P）油彩、キャンバス ／ 土屋禮一《薔薇》2026年 32.8×36.0cm 紙本彩色" width="1256" height="518" loading="lazy" decoding="async"><span class="gal__cap"><b>久野和洋《青い林檎の静物》1988年 41.0×53.0cm（10P）油彩、キャンバス ／ 土屋禮一《薔薇》2026年 32.8×36.0cm 紙本彩色</b><small>油彩｜久野和洋・土屋禮一 二人展 －絵の道を生きる－</small></span></button></li><li data-cat="sumi"><button type="button" data-i="11" aria-label="《絵の具びん》1974年 33.4×45.6cm 紙本着彩を拡大"><img src="./img/m/ex-1338.jpg" alt="《絵の具びん》1974年 33.4×45.6cm 紙本着彩" width="1400" height="1019" loading="lazy" decoding="async"><span class="gal__cap"><b>《絵の具びん》1974年 33.4×45.6cm 紙本着彩</b><small>墨・紙本・日本画｜星野 眞吾 展 －遺された海外スケッチを中心に</small></span></button></li><li data-cat="print"><button type="button" data-i="12" aria-label="《another flower》2025年 91×91cm アクリル絵具、綿キャを拡大"><img src="./img/m/ex-1335.jpg" alt="《another flower》2025年 91×91cm アクリル絵具、綿キャンバス" width="529" height="529" loading="lazy" decoding="async"><span class="gal__cap"><b>《another flower》2025年 91×91cm アクリル絵具、綿キャンバス</b><small>版画・アクリルほか｜久米 亮子 展 －bouquet－</small></span></button></li><li data-cat="draw"><button type="button" data-i="13" aria-label="ファン・ゴッホ《白い帽子の女性》1883年 48.3×30.5cm 水彩・鉛筆、を拡大"><img src="./img/m/ex-1332.jpg" alt="ファン・ゴッホ《白い帽子の女性》1883年 48.3×30.5cm 水彩・鉛筆、紙" width="529" height="848" loading="lazy" decoding="async"><span class="gal__cap"><b>ファン・ゴッホ《白い帽子の女性》1883年 48.3×30.5cm 水彩・鉛筆、紙</b><small>素描・水彩｜ファン・ゴッホと日本近現代アート展 No.6</small></span></button></li><li data-cat="oil"><button type="button" data-i="14" aria-label="《なま玉子Q》2006年 45.5×38cm 油彩、キャンバスを拡大"><img src="./img/m/ex-1328.jpg" alt="《なま玉子Q》2006年 45.5×38cm 油彩、キャンバス" width="1000" height="1191" loading="lazy" decoding="async"><span class="gal__cap"><b>《なま玉子Q》2006年 45.5×38cm 油彩、キャンバス</b><small>油彩｜追悼 上田薫先生</small></span></button></li><li data-cat="print"><button type="button" data-i="15" aria-label="《赤い犬》 2024年 60.0×65.0cm アクリル・コラージュ、ネパール紙を拡大"><img src="./img/m/ex-1315.jpg" alt="《赤い犬》 2024年 60.0×65.0cm アクリル・コラージュ、ネパール紙・木製パネル" width="871" height="800" loading="lazy" decoding="async"><span class="gal__cap"><b>《赤い犬》 2024年 60.0×65.0cm アクリル・コラージュ、ネパール紙・木製パネル</b><small>版画・アクリルほか｜吉岡 弘昭 展 －野犬の視線、慈愛の眼－</small></span></button></li><li data-cat="oil"><button type="button" data-i="16" aria-label="《ノスタルジア3》2025年 130.6×194.1cm 油彩、キャンバスを拡大"><img src="./img/m/ex-1314.jpg" alt="《ノスタルジア3》2025年 130.6×194.1cm 油彩、キャンバス" width="1294" height="865" loading="lazy" decoding="async"><span class="gal__cap"><b>《ノスタルジア3》2025年 130.6×194.1cm 油彩、キャンバス</b><small>油彩｜直野 宣子 展 －ノスタルジア－</small></span></button></li><li data-cat="solid"><button type="button" data-i="17" aria-label="《Forest》 木彫彩色 楠 54×45×20cmを拡大"><img src="./img/m/ex-1313.jpg" alt="《Forest》 木彫彩色 楠 54×45×20cm" width="1002" height="1335" loading="lazy" decoding="async"><span class="gal__cap"><b>《Forest》 木彫彩色 楠 54×45×20cm</b><small>立体・インスタレーション｜伊津野 雄二 展 －Forest－</small></span></button></li><li data-cat="sumi"><button type="button" data-i="18" aria-label="《春暁》205×148cm 墨・朱・胡粉、和紙を拡大"><img src="./img/m/ex-1312.jpg" alt="《春暁》205×148cm 墨・朱・胡粉、和紙" width="1011" height="1400" loading="lazy" decoding="async"><span class="gal__cap"><b>《春暁》205×148cm 墨・朱・胡粉、和紙</b><small>墨・紙本・日本画｜篠田 桃紅 展 －人生は一本の線－</small></span></button></li><li data-cat="solid"><button type="button" data-i="19" aria-label="庄司 達 展 －垂れ布シリーズ2025－ 展示作品を拡大"><img src="./img/m/ex-1311.jpg" alt="庄司 達 展 －垂れ布シリーズ2025－ 展示作品" width="1400" height="815" loading="lazy" decoding="async"><span class="gal__cap"><b>庄司 達 展 －垂れ布シリーズ2025－ 展示作品</b><small>立体・インスタレーション｜庄司 達 展 －垂れ布シリーズ2025－</small></span></button></li><li data-cat="oil"><button type="button" data-i="20" aria-label="坂本繁二郎《松間馬》1937年 23.9×33.1cm（4号大）油彩、板を拡大"><img src="./img/m/ex-1298.jpg" alt="坂本繁二郎《松間馬》1937年 23.9×33.1cm（4号大）油彩、板" width="1073" height="765" loading="lazy" decoding="async"><span class="gal__cap"><b>坂本繁二郎《松間馬》1937年 23.9×33.1cm（4号大）油彩、板</b><small>油彩｜巨匠にみる「絵とは何か」展No.25</small></span></button></li><li data-cat="print"><button type="button" data-i="21" aria-label="《しまうま》1981年 177.0×150.5cm シルクスクリーン、アルミニウを拡大"><img src="./img/m/ex-1295.jpg" alt="《しまうま》1981年 177.0×150.5cm シルクスクリーン、アルミニウム・パネル" width="660" height="774" loading="lazy" decoding="async"><span class="gal__cap"><b>《しまうま》1981年 177.0×150.5cm シルクスクリーン、アルミニウム・パネル</b><small>版画・アクリルほか｜画業65年 山田彊一展 －“大賞作家”、「生き方すべてが現代美術」－</small></span></button></li><li data-cat="oil"><button type="button" data-i="22" aria-label="《男》90.4×72.0cm（30F）油彩、キャンバスを拡大"><img src="./img/m/ex-1291.jpg" alt="《男》90.4×72.0cm（30F）油彩、キャンバス" width="626" height="795" loading="lazy" decoding="async"><span class="gal__cap"><b>《男》90.4×72.0cm（30F）油彩、キャンバス</b><small>油彩｜市野 英樹 展 －語りつづける、思索と豊かさ－</small></span></button></li><li data-cat="oil"><button type="button" data-i="23" aria-label="《白き里 象像》1980年 116.5×90cm(50F) 油彩、キャンバスを拡大"><img src="./img/m/ex-1261.jpg" alt="《白き里 象像》1980年 116.5×90cm(50F) 油彩、キャンバス" width="624" height="809" loading="lazy" decoding="async"><span class="gal__cap"><b>《白き里 象像》1980年 116.5×90cm(50F) 油彩、キャンバス</b><small>油彩｜高橋 幸彦 展 ―1980年代から21世紀へ―</small></span></button></li><li data-cat="oil"><button type="button" data-i="24" aria-label="ファン・ゴッホ《手》1885年 29.5×18.6cm 油彩、板 ／ 白髪一雄《を拡大"><img src="./img/m/ex-1257.jpg" alt="ファン・ゴッホ《手》1885年 29.5×18.6cm 油彩、板 ／ 白髪一雄《無題》1960年 73.0×91.0cm(30F) 油彩、キャンバス" width="994" height="505" loading="lazy" decoding="async"><span class="gal__cap"><b>ファン・ゴッホ《手》1885年 29.5×18.6cm 油彩、板 ／ 白髪一雄《無題》1960年 73.0×91.0cm(30F) 油彩、キャンバス</b><small>油彩｜ファン・ゴッホと日本近現代アート展 No.5</small></span></button></li></ul>
+  <p class="gal__empty" id="galEmpty" hidden>該当する作品はありません。</p>
+  <div class="artists">
+    <h3 class="artists__ttl">近年の展覧会でご紹介した作家<small>2025–2026／34名</small></h3>
+    <ul class="artists__list"><li>ファン・ゴッホ</li><li>久米亮子</li><li>星野眞吾</li><li>佐々木豊</li><li>久野和洋</li><li>土屋禮一</li><li>矢橋頌太郎</li><li>島田章三</li><li>鬼頭鍋三郎</li><li>中野安次郎</li><li>大澤海蔵</li><li>尾崎良二</li><li>坂口紀良</li><li>石川九楊</li><li>木下晋</li><li>横井礼以</li><li>島田卓二</li><li>田口貴久</li><li>白髪一雄</li><li>高橋幸彦</li><li>岸田劉生</li><li>馬場駿吉</li><li>北川健次</li><li>市野英樹</li><li>山田彊一</li><li>坂本繁二郎</li><li>笠井誠一</li><li>宮脇晴</li><li>庄司達</li><li>篠田桃紅</li><li>伊津野雄二</li><li>直野宣子</li><li>吉岡弘昭</li><li>上田薫</li></ul>
+  </div>
+</section>
+
+<section class="sec about" id="about" aria-labelledby="abTtl">
+  <div class="sec__head"><p class="sec__no">04</p><h2 id="abTtl" class="sec__ttl">画廊案内・沿革<small>About</small></h2></div>
+  <div class="about__grid">
+    <div class="about__biz">
+      <h3 class="sub">業務内容</h3>
+      <ol class="biz">
+        <li><b>美術品の販売</b>内外の作家による油彩画・水彩画・版画・彫刻・陶芸作品その他美術品全般の販売、それに伴う美術品の修復、管理代行業務。</li>
+        <li><b>アートワークのプランニング</b>都市計画・施設計画におけるアートワークのプランニング、設計業務、制作・設置監理業務、メンテナンス業務。</li>
+        <li><b>鑑定仲介・評価</b>美術品全般の鑑定仲介業務、評価業務（時価会計制度に伴う企業所蔵の美術品評価・名古屋国税局委託評価業務）、買取・売却代行業務。</li>
+        <li><b>展覧会の企画運営</b>近代から同時代の美術を紹介する展覧会の企画運営、美術調査研究活動、作品寄贈寄託等、美術文化全般に関わる業務。</li>
+      </ol>
+    </div>
+    <div class="about__hist">
+      <h3 class="sub">沿革</h3>
+      <ol class="tl">
+        <li><time>1942</time><p>6月、栄・本町通り西側に名古屋美交社が開廊。</p></li>
+        <li><time>1945</time><p>名古屋大空襲でビルを焼失。中区不二見町の自宅の一部をギャラリーに改装し営業を継続。</p></li>
+        <li><time>1947</time><p>栄・広小路通り北側の焼け残ったビル3階で再開。</p></li>
+        <li><time>1961</time><p>「名古屋画廊」として再出発。</p></li>
+        <li><time>1964</time><p>画廊をそれまでの倍のスペースに拡張。</p></li>
+        <li><time>2009</time><p>所蔵作品による「移動美術展」を県内の文化施設などで開始。</p></li>
+        <li><time>2022</time><p>名古屋画廊創業80年記念 笠井誠一展を開催。</p></li>
+      </ol>
+      <p class="about__rep">株式会社名古屋画廊　代表取締役 中山 真一</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec hours" id="hours" aria-labelledby="hrTtl">
+  <div class="sec__head"><p class="sec__no">05</p><h2 id="hrTtl" class="sec__ttl">開廊時間・休廊日<small>Hours</small></h2></div>
+  <div class="hours__grid">
+    <table class="htable" aria-label="開廊時間">
+      <tbody>
+        <tr data-d="1,2,3,4,5"><th scope="row">月～金</th><td>11:00 – 18:00</td></tr>
+        <tr data-d="6"><th scope="row">土</th><td>12:00 – 17:00</td></tr>
+        <tr data-d="0"><th scope="row">日・祝</th><td>休廊</td></tr>
+      </tbody>
+    </table>
+    <div class="notice">
+      <h3 class="sub">休廊のお知らせ（2026年）</h3>
+      <ul class="notice__list">
+        <li><time>2026.08.21</time>8月29日（土）は終日臨時休廊</li>
+        <li><time>2026.08.06</time>夏季休廊　8月8日（土）～16日（日）</li>
+        <li><time>2026.04.28</time>春季休廊　4月29日（水）～5月6日（水）</li>
+      </ul>
+      <p class="notice__winter"><b>年末年始（冬季休廊）</b>2026～2027年の冬季休廊の日程は、決まり次第お知らせいたします。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec access" id="access" aria-labelledby="acTtl">
+  <div class="sec__head"><p class="sec__no">06</p><h2 id="acTtl" class="sec__ttl">アクセス<small>Access</small></h2></div>
+  <div class="access__grid">
+    <figure class="access__fig"><button type="button" class="now__zoom" data-src="./img/exterior.jpg" data-cap="名古屋画廊 外観・エントランス" data-sub="三蔵（みつくら）交差点の南西のカド" aria-label="外観写真を拡大"><img src="./img/exterior.jpg" alt="名古屋画廊の外観とエントランス" width="1280" height="975" loading="lazy"></button></figure>
+    <div class="access__body">
+      <p class="access__addr"><span>〒460-0008</span>愛知県名古屋市中区栄一丁目12番10号</p>
+      <ol class="route">
+        <li><span class="route__k">地下鉄</span><p>東山線または鶴舞線「伏見」駅下車（名古屋駅から地下鉄東山線で一駅）。<b>6番出口（御園座口）</b>より直進約100メートル、最初の交差点「三蔵（みつくら）カド」。</p></li>
+        <li><span class="route__k">お車</span><p>広小路伏見交差点を南へ約100m直進し、三蔵（みつくら）交差点の南西のカド。</p></li>
+      </ol>
+      <div class="mapdia" aria-hidden="true">
+        <svg viewBox="0 0 320 170" width="100%" fill="none" stroke="currentColor">
+          <path d="M20 40H300" stroke-width="6" opacity=".18"/><path d="M150 10V160" stroke-width="6" opacity=".18"/><path d="M20 120H300" stroke-width="3" opacity=".14"/>
+          <circle cx="150" cy="40" r="5" fill="currentColor" stroke="none"/>
+          <path d="M150 48V112" stroke-width="1.4" stroke-dasharray="4 4"/>
+          <rect x="120" y="126" width="24" height="18" fill="#A68A56" stroke="none"/>
+          <text x="160" y="36" font-size="10" fill="currentColor" stroke="none">伏見駅 6番出口</text>
+          <text x="24" y="32" font-size="9" fill="currentColor" stroke="none">広小路通</text>
+          <text x="160" y="84" font-size="9" fill="currentColor" stroke="none">南へ約100m</text>
+          <text x="160" y="140" font-size="10" fill="currentColor" stroke="none">三蔵交差点 南西カド</text>
+          <text x="96" y="162" font-size="9" fill="currentColor" stroke="none">名古屋画廊</text>
+        </svg>
+      </div>
+      <p class="mapdia__note">※位置関係を示す略図です（縮尺は正確ではありません）。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="ctTtl">
+  <div class="sec__head"><p class="sec__no">07</p><h2 id="ctTtl" class="sec__ttl">お問い合わせ<small>Contact</small></h2></div>
+  <div class="contact__grid">
+    <a class="cbox" href="tel:0522111982"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="cbox__k">お電話</span><span class="cbox__v">052-211-1982</span><span class="cbox__s">FAX 052-211-1923</span></a>
+    <div class="cbox cbox--mail"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg><span class="cbox__k">メール</span><a class="cbox__v cbox__mail" href="mailto:nagoya@nagoyagallery.co.jp">nagoya@<wbr>nagoyagallery.co.jp</a>
+      <button type="button" class="copy" id="copyBtn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12"/><path d="M16 8V4H4v12h4"/></svg><span>アドレスをコピー</span></button><span class="copy__msg" id="copyMsg" role="status" aria-live="polite"></span></div>
+  </div>
+  <p class="contact__note">回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。</p>
+</section>
+</main>
+
+<footer class="ft">
+  <p class="ft__logo">名古屋画廊<span>NAGOYA GALLERY</span></p>
+  <p class="ft__addr">株式会社名古屋画廊<br>〒460-0008 愛知県名古屋市中区栄一丁目12番10号<br>TEL 052-211-1982　FAX 052-211-1923</p>
+  <p class="ft__c">掲載の作品画像・文章の著作権は、株式会社名古屋画廊に帰属します。<br>© 株式会社名古屋画廊</p>
+</footer>
+
+<nav class="bar" aria-label="クイックアクセス">
+  <a href="tel:0522111982"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>電話</span></a>
+  <a href="mailto:nagoya@nagoyagallery.co.jp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg><span>メール</span></a>
+  <a href="#schedule"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18"/><rect x="8" y="7" width="8" height="8"/><path d="M8 18h8"/></svg><span>展覧会</span></a>
+  <a href="#access"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>アクセス</span></a>
+</nav>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="作品の拡大表示" aria-hidden="true">
+  <button type="button" class="lb__close" id="lbClose" aria-label="閉じる"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <figure class="lb__fig"><img id="lbImg" alt=""><figcaption><b id="lbCap"></b><small id="lbSub"></small><span id="lbCount"></span></figcaption></figure>
+  <button type="button" class="lb__nav lb__prev" id="lbPrev" aria-label="前の作品"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="lb__nav lb__next" id="lbNext" aria-label="次の作品"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<script type="application/json" id="lbData">[{"src": "./img/ex-1389.jpg", "cap": "《風景》 162×120.4cm 2026年 油彩、キャンバス", "sub": "田口貴久展 －絵画性とは何か－（2026年 11月30日［月］－12月12日［土］）"}, {"src": "./img/ex-1387.jpg", "cap": "《新春の温宿（房総半島）》 1920年 91.0×121.0cm 油彩、キャンバス", "sub": "生誕140年 島田卓二展 －明治から大正、洋画を東三河へ－（2026年 11月13日［金］－21日［土］）"}, {"src": "./img/ex-1386.jpg", "cap": "《丸髷の夫人［日本髪の女］》 1922年 60.0×49.5cm（12F） 油彩、キャンバス", "sub": "生誕140年 横井礼以展 －「過渡期の新感覚」－（2026年 10月30日［金］－11月7日［土］）"}, {"src": "./img/ex-1379.jpg", "cap": "《視る》 2026年 66.5×96.5cm 鉛筆・ケント紙", "sub": "木下晋展－写意と写実の間(あわい)―（2026年 10月9日［金］－24日［土］）"}, {"src": "./img/ex-1372.jpg", "cap": "《二〇〇一年九月十一 晴‐垂直線と水平線の物語Ⅰ（上）》2002年 95×60cm 墨・和紙", "sub": "9・11から四半世紀 石川 九楊 展 －人類の未熟について－（2026年 9月11日［金］－10月3日［土］）"}, {"src": "./img/ex-1370.jpg", "cap": "《バラのある音楽の部屋》73.0×92.0cm（30F）油彩、キャンバス", "sub": "坂口 紀良 遺作展－「光を感じる空間」に“生きる歓び”－（2026年 8月17日［月］－28日［金］）"}, {"src": "./img/ex-1364.jpg", "cap": "《平久保崎の海色》15 F 油彩、キャンバス", "sub": "没後10年 尾崎 良二 展－水面かがやく「早射ちの良」－（2026年 7月10日［金］－8月1日［土］）"}, {"src": "./img/ex-1361.jpg", "cap": "《閑話》 1979年 91.0×73.0 cm（30F）油彩、キャンバス", "sub": "鬼頭 鍋三郎 展－戦後、婦人像から舞妓へ－（2026年 6月23日［火］－28日［日］）"}, {"src": "./img/ex-1355.jpg", "cap": "《はこぶね》1966年 194.0×259.1cm（200F）油彩、キャンバス（第40回国展）", "sub": "没後10年 島田 章三 展 －安井賞時代を中心に－（2026年 6月5日［金］－18日［木］）"}, {"src": "./img/ex-1354.jpg", "cap": "《VIEW-87》 2026年 91.0×116.7cm（50F）油彩、キャンバス", "sub": "矢橋 頌太郎 展 －暗示される外へ内への無限－（2026年 5月21日［木］－30日［土］）"}, {"src": "./img/ex-1349.jpg", "cap": "久野和洋《青い林檎の静物》1988年 41.0×53.0cm（10P）油彩、キャンバス ／ 土屋禮一《薔薇》2026年 32.8×36.0cm 紙本彩色", "sub": "久野和洋・土屋禮一 二人展 －絵の道を生きる－（2026年 4月21日［火］－5月16日［土］）"}, {"src": "./img/ex-1338.jpg", "cap": "《絵の具びん》1974年 33.4×45.6cm 紙本着彩", "sub": "星野 眞吾 展 －遺された海外スケッチを中心に（2026年 2月27日［金］－3月19日［木］）"}, {"src": "./img/ex-1335.jpg", "cap": "《another flower》2025年 91×91cm アクリル絵具、綿キャンバス", "sub": "久米 亮子 展 －bouquet－（2026年 2月6日［金］－21日［土］）"}, {"src": "./img/ex-1332.jpg", "cap": "ファン・ゴッホ《白い帽子の女性》1883年 48.3×30.5cm 水彩・鉛筆、紙", "sub": "ファン・ゴッホと日本近現代アート展 No.6（2026年 1月8日［木］－24日［土］）"}, {"src": "./img/ex-1328.jpg", "cap": "《なま玉子Q》2006年 45.5×38cm 油彩、キャンバス", "sub": "追悼 上田薫先生（2025年 12月5日［金］－20日［土］）"}, {"src": "./img/ex-1315.jpg", "cap": "《赤い犬》 2024年 60.0×65.0cm アクリル・コラージュ、ネパール紙・木製パネル", "sub": "吉岡 弘昭 展 －野犬の視線、慈愛の眼－（2025年 11月14日［金］－12月1日［月］）"}, {"src": "./img/ex-1314.jpg", "cap": "《ノスタルジア3》2025年 130.6×194.1cm 油彩、キャンバス", "sub": "直野 宣子 展 －ノスタルジア－（2025年 10月31日［金］－11月10日［月］）"}, {"src": "./img/ex-1313.jpg", "cap": "《Forest》 木彫彩色 楠 54×45×20cm", "sub": "伊津野 雄二 展 －Forest－（2025年 10月17日［金］－27日［月］）"}, {"src": "./img/ex-1312.jpg", "cap": "《春暁》205×148cm 墨・朱・胡粉、和紙", "sub": "篠田 桃紅 展 －人生は一本の線－（2025年 9月30日［火］－10月11日［土］）"}, {"src": "./img/ex-1311.jpg", "cap": "庄司 達 展 －垂れ布シリーズ2025－ 展示作品", "sub": "庄司 達 展 －垂れ布シリーズ2025－（2025年 9月12日［金］－25日［木］）"}, {"src": "./img/ex-1298.jpg", "cap": "坂本繁二郎《松間馬》1937年 23.9×33.1cm（4号大）油彩、板", "sub": "巨匠にみる「絵とは何か」展No.25（2025年 6月26日［木］－7月5日［土］）"}, {"src": "./img/ex-1295.jpg", "cap": "《しまうま》1981年 177.0×150.5cm シルクスクリーン、アルミニウム・パネル", "sub": "画業65年 山田彊一展 －“大賞作家”、「生き方すべてが現代美術」－（2025年 6月12日［木］－21日［土］）"}, {"src": "./img/ex-1291.jpg", "cap": "《男》90.4×72.0cm（30F）油彩、キャンバス", "sub": "市野 英樹 展 －語りつづける、思索と豊かさ－（2025年 5月30日［金］－6月7日［土］）"}, {"src": "./img/ex-1261.jpg", "cap": "《白き里 象像》1980年 116.5×90cm(50F) 油彩、キャンバス", "sub": "高橋 幸彦 展 ―1980年代から21世紀へ―（2025年 2月3日［月］－22日［土］）"}, {"src": "./img/ex-1257.jpg", "cap": "ファン・ゴッホ《手》1885年 29.5×18.6cm 油彩、板 ／ 白髪一雄《無題》1960年 73.0×91.0cm(30F) 油彩、キャンバス", "sub": "ファン・ゴッホと日本近現代アート展 No.5（2025年 1月10日［金］－25日［土］）"}]</script>
+<script src="./main.js"></script>
+</body>
+</html>
