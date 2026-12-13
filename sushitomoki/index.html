@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sushi Tomoki | 鮨 友樹 — Omakase &amp; Sushi in Studio City and Sherman Oaks</title>
+<meta name="description" content="Sushi Tomoki is a Japanese sushi restaurant with locations in Studio City and Sherman Oaks, Los Angeles. Omakase courses from $80 and à la carte sushi with fish from Japan.">
+<meta property="og:title" content="Sushi Tomoki | Omakase &amp; Sushi">
+<meta property="og:image" content="img/storefront-ogp.jpg">
+<meta name="theme-color" content="#f4f2e7">
+<link rel="icon" href="img/favicon-16.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--washi:#f4f2e7;--paper:#faf8f1;--sumi:#2b2925;--sumi2:#4a4640;--gold:#a8874a;--gold2:#e8c98a;--shu:#b23a2e;--line:rgba(43,41,37,.16);--hdr:60px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--sumi);background:var(--washi) url(img/washi.jpg) repeat top center;font-family:'Lora','Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;line-height:1.7;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.jp{font-family:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+body.lock{overflow:hidden}
+
+/* ===== Opening (makisu roll-up) ===== */
+#intro{position:fixed;inset:0;z-index:100;background:var(--paper) url(img/washi.jpg) repeat center;display:flex;align-items:center;justify-content:center;cursor:pointer;clip-path:inset(0 0 0 0);transition:clip-path .75s cubic-bezier(.7,0,.25,1)}
+#intro.out{clip-path:inset(0 0 100% 0)}
+#intro.gone{display:none}
+.i-stage{display:flex;flex-direction:column;align-items:center;gap:22px;padding:0 24px;width:100%;max-width:520px}
+.i-ink{width:min(62vw,280px);height:22px;display:block}
+.i-ink path{fill:none;stroke:var(--sumi);stroke-width:5;stroke-linecap:round;stroke-dasharray:320;stroke-dashoffset:320;animation:ink .9s .15s cubic-bezier(.6,.05,.3,1) forwards}
+@keyframes ink{to{stroke-dashoffset:0}}
+.i-logo{width:min(74vw,330px);clip-path:inset(0 100% 0 0);animation:write 1.1s .45s cubic-bezier(.55,.1,.3,1) forwards}
+.i-logo img{width:100%;height:auto}
+@keyframes write{to{clip-path:inset(0 0 0 0)}}
+.i-row{display:flex;align-items:center;justify-content:center;gap:22px}
+.i-vert{writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:19px;letter-spacing:.42em;margin:0;line-height:1.5;padding:0 2px;color:var(--sumi);display:flex;gap:0}
+.i-vert span{opacity:0;transform:translateY(-8px);animation:ch .5s forwards}
+@keyframes ch{to{opacity:1;transform:none}}
+.i-tag{margin:0;text-align:left;font-size:13px;letter-spacing:.14em;line-height:1.9;color:var(--sumi2);opacity:0;animation:fade .7s 1.5s forwards}
+.i-tag b{display:block;font-weight:600;font-size:15px;color:var(--sumi);letter-spacing:.08em}
+@keyframes fade{to{opacity:1}}
+.i-seal{width:52px;height:52px;flex:0 0 52px;background:var(--shu);color:#fff;border-radius:6px;display:grid;place-items:center;font-family:'Shippori Mincho',serif;font-weight:700;font-size:15px;line-height:1.05;writing-mode:vertical-rl;letter-spacing:.06em;box-shadow:inset 0 0 0 3px var(--shu),inset 0 0 0 4.5px rgba(255,255,255,.75);opacity:0;transform:translateY(-10px) scale(1.22) rotate(-7deg);animation:stamp .42s 1.75s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes stamp{to{opacity:1;transform:scale(1) rotate(-3deg)}}
+.i-mat{width:min(70vw,300px);height:26px;background:repeating-linear-gradient(90deg,transparent 0 9px,rgba(43,41,37,.0) 9px 10px),repeating-linear-gradient(180deg,#d9c79a 0 4px,#c4ad78 4px 5px);border-radius:3px;box-shadow:0 1px 0 rgba(0,0,0,.08);transform-origin:center;transform:scaleX(0);animation:mat .7s 1.1s cubic-bezier(.5,0,.2,1) forwards;opacity:.9}
+@keyframes mat{to{transform:scaleX(1)}}
+@media(max-width:380px){.i-stage{padding:0 16px;gap:20px}.i-row{gap:14px}.i-tag{font-size:12px;letter-spacing:.1em}.i-tag b{font-size:14px;letter-spacing:.04em}.i-seal{width:46px;height:46px;flex-basis:46px;font-size:13px}.i-vert{font-size:17px}}
+.i-row>*{flex-shrink:0}
+#skip{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:101;font:500 12px/1 'Lora',serif;letter-spacing:.18em;color:var(--sumi2);background:rgba(255,255,255,.6);border:1px solid var(--line);border-radius:30px;padding:10px 16px;cursor:pointer}
+.i-tap{position:fixed;left:0;right:0;bottom:max(22px,env(safe-area-inset-bottom));margin:0;text-align:center;font-size:11px;letter-spacing:.3em;color:#8b857a;opacity:0;animation:fade .6s 1.9s forwards}
+
+/* ===== Header ===== */
+header.top{position:fixed;inset:0 0 auto 0;height:var(--hdr);z-index:40;display:flex;align-items:center;justify-content:space-between;padding:0 16px;transition:background .35s,box-shadow .35s}
+header.top.solid{background:rgba(244,242,231,.94);backdrop-filter:blur(6px);box-shadow:0 1px 0 var(--line)}
+.h-logo{display:block;width:92px;height:auto;filter:drop-shadow(0 1px 6px rgba(0,0,0,.35))}
+header.solid .h-logo{filter:none}
+.h-logo .w{display:block}.h-logo .k{display:none}
+header.solid .h-logo .w{display:none}header.solid .h-logo .k{display:block}
+.h-nav{display:flex;align-items:center;gap:22px}
+.h-nav a.l{display:none;text-decoration:none;font-size:14px;letter-spacing:.12em;color:#fff}
+header.solid .h-nav a.l{color:var(--sumi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 13px/1 'Lora',serif;letter-spacing:.16em;text-decoration:none;border:1px solid currentColor;padding:12px 18px;border-radius:2px;cursor:pointer;background:transparent;color:inherit;transition:background .25s,color .25s}
+.btn.fill{background:var(--sumi);color:#fff;border-color:var(--sumi)}
+.btn.fill:hover{background:var(--gold);border-color:var(--gold)}
+.h-res{color:#fff;border-color:rgba(255,255,255,.8)}
+header.solid .h-res{color:#fff;background:var(--sumi);border-color:var(--sumi)}
+@media(min-width:900px){.h-nav a.l{display:inline}.h-logo{width:110px}header.top{padding:0 32px}}
+
+/* ===== Hero ===== */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;color:#fff;display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{object-position:50% 30%;transform:scale(1.08);transition:transform 6s cubic-bezier(.2,.6,.2,1)}
+.ready .hero picture img{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,18,15,.86) 0%,rgba(20,18,15,.45) 42%,rgba(20,18,15,.05) 70%,rgba(20,18,15,.35) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;padding:0 22px calc(34px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr auto;align-items:end;gap:16px}
+.kicker{font-size:12px;letter-spacing:.32em;color:var(--gold2);margin:0 0 10px}
+.hero h1{margin:0;font-weight:400;font-size:clamp(30px,8.6vw,58px);line-height:1.12;letter-spacing:.02em}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero .sub{margin:12px 0 18px;font-size:14px;letter-spacing:.12em;opacity:.92}
+.hero-v{writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:clamp(22px,6vw,34px);letter-spacing:.5em;margin:0 0 4px;padding-top:.5em;border-right:1px solid rgba(232,201,138,.6);padding-right:10px}
+.news{display:inline-flex;align-items:center;gap:12px;text-decoration:none;padding:10px 14px;border:1px solid rgba(232,201,138,.7);background:rgba(20,18,15,.35);font-size:13px;letter-spacing:.08em;max-width:100%}
+.news span{font-size:10px;letter-spacing:.24em;background:var(--gold);color:#fff;padding:4px 7px;white-space:nowrap}
+.hero .anim{opacity:0;transform:translateY(16px);transition:opacity .9s,transform .9s}
+.ready .hero .anim{opacity:1;transform:none}
+.ready .hero .anim:nth-child(2){transition-delay:.12s}.ready .hero .anim:nth-child(3){transition-delay:.24s}.ready .hero .anim:nth-child(4){transition-delay:.36s}
+@media(min-width:900px){.hero-in{padding:0 56px 64px}.hero .sub{font-size:16px}}
+
+/* ===== Sections ===== */
+section{padding:84px 0}
+.sh{display:flex;align-items:baseline;gap:14px;margin:0 0 34px;flex-wrap:wrap}
+.sh .jp{font-size:13px;letter-spacing:.3em;color:var(--gold)}
+.sh h2{margin:0;font-weight:400;font-size:clamp(26px,6.6vw,40px);letter-spacing:.04em}
+.sh::after{content:"";flex:1 1 40px;height:1px;background:var(--line);align-self:center;min-width:30px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* Philosophy */
+.intro-copy{display:grid;gap:30px}
+.lead{font-size:clamp(19px,4.8vw,26px);line-height:1.65;margin:0}
+.lead small{display:block;font-size:13px;letter-spacing:.2em;color:var(--gold);margin-bottom:10px}
+.points{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.points li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--line)}
+.points .k{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);font-family:'Shippori Mincho',serif;font-size:20px}
+.points b{display:block;font-weight:600;letter-spacing:.04em}
+.points p{margin:2px 0 0;font-size:14px;color:var(--sumi2)}
+@media(min-width:900px){.intro-copy{grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}}
+
+/* Omakase (dark counter) */
+.counter{background:#1f1d1a;color:#efe9da;position:relative}
+.counter::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 2px,transparent 2px 7px);pointer-events:none}
+.counter .sh::after{background:rgba(232,201,138,.25)}
+.counter .sh h2{color:#fff}
+.courses{display:grid;gap:18px;position:relative}
+.course{position:relative;border:1px solid rgba(232,201,138,.32);padding:26px 22px 24px 22px;display:grid;grid-template-columns:auto 1fr;gap:18px;background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,0));transition:border-color .3s,transform .4s}
+.course:hover{border-color:var(--gold2);transform:translateY(-3px)}
+.course .kan{writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:44px;line-height:1;color:var(--gold2);padding-right:16px;border-right:1px solid rgba(232,201,138,.3)}
+.course h3{margin:0;font-weight:600;font-size:18px;letter-spacing:.14em}
+.course h3 small{display:block;font-size:11px;letter-spacing:.24em;color:#b9b0a0;font-weight:400}
+.course .pr{font-size:30px;margin:6px 0 10px;color:#fff}
+.course ul{margin:0;padding:0;list-style:none;font-size:14px;color:#d8d0bf}
+.course li{padding:5px 0;border-top:1px dashed rgba(232,201,138,.2)}
+.from{margin:26px 0 0;font-size:12px;color:#a59d8e;text-align:center}
+@media(min-width:900px){.courses{grid-template-columns:repeat(3,1fr)}.course{grid-template-columns:1fr}.course .kan{writing-mode:horizontal-tb;border-right:0;border-bottom:1px solid rgba(232,201,138,.3);padding:0 0 14px}}
+
+/* Menu */
+.chips{position:sticky;top:var(--hdr);z-index:20;display:flex;gap:8px;overflow-x:auto;padding:12px 0;margin:0 0 20px;background:linear-gradient(var(--washi) 80%,rgba(244,242,231,0));scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font:500 13px/1 'Lora',serif;letter-spacing:.06em;padding:10px 14px;border:1px solid var(--line);background:rgba(255,255,255,.55);border-radius:40px;cursor:pointer;color:var(--sumi);white-space:nowrap}
+.chip .jp{margin-left:6px;color:var(--gold)}
+.chip[aria-selected=true]{background:var(--sumi);color:#fff;border-color:var(--sumi)}
+.chip[aria-selected=true] .jp{color:var(--gold2)}
+.panel{display:none}
+.panel.on{display:block;animation:pin .5s ease}
+@keyframes pin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.panel-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 6px;flex-wrap:wrap}
+.panel-h h3{margin:0;font-weight:400;font-size:24px}
+.panel-h h3 .jp{font-size:16px;color:var(--gold);margin-left:8px}
+.panel-h p{margin:0;font-size:13px;color:var(--sumi2)}
+.items{list-style:none;margin:0;padding:0}
+.items li{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.items .n{font-weight:600;letter-spacing:.02em;min-width:0}
+.items .d{grid-column:1/2;font-size:13.5px;color:var(--sumi2);line-height:1.55}
+.items .p{grid-row:1/2;grid-column:2/3;font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:12px;color:#7b756b;margin:22px 0 0}
+@media(min-width:900px){.items{columns:2;column-gap:56px}.items li{break-inside:avoid}}
+
+/* Storefront */
+.store{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.store button{padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden;position:relative;display:block}
+.store button img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.store button:hover img{transform:scale(1.04)}
+.store .a{grid-column:1/3;aspect-ratio:1240/790}
+.store .b{aspect-ratio:3/4}
+.store figcaption,.cap{font-size:12px;letter-spacing:.1em;color:var(--sumi2)}
+.store .txt{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:10px 4px}
+.store .txt img{width:120px}
+.store .txt p{margin:0;font-size:14px}
+@media(min-width:900px){.store{grid-template-columns:2fr 1fr 1fr}.store .a{grid-column:auto}}
+
+/* Locations */
+.locs{display:grid;gap:22px}
+.loc{background:rgba(255,255,255,.62);border:1px solid var(--line);overflow:hidden}
+.loc .ph{aspect-ratio:1200/630;overflow:hidden;cursor:zoom-in;border:0;padding:0;width:100%;display:block;background:none}
+.loc .ph img{width:100%;height:100%;object-fit:cover}
+.loc .ph.ink{display:grid;place-items:center;background:#ece6d4;cursor:default}
+.loc .ph.ink img{width:46%;height:auto;object-fit:contain;opacity:.85}
+.loc .bd{padding:22px}
+.loc h3{margin:0 0 4px;font-weight:400;font-size:24px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.new{font:600 10px/1 Helvetica,Arial,sans-serif;letter-spacing:.2em;background:var(--gold);color:#fff;padding:5px 7px}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.06em;color:var(--sumi2);margin:4px 0 14px}
+.status i{width:8px;height:8px;border-radius:50%;background:#aaa;display:inline-block}
+.status.open i{background:#4f8a5b;box-shadow:0 0 0 4px rgba(79,138,91,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(79,138,91,0)}}
+.loc dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0 0 18px;font-size:14px}
+.loc dt{color:var(--gold);letter-spacing:.1em;font-size:12px;padding-top:2px}
+.loc dd{margin:0}
+.loc table{border-collapse:collapse;font-size:14px}
+.loc td{padding:2px 14px 2px 0}
+.loc tr.today td{color:var(--shu);font-weight:600}
+.loc .acts{display:flex;gap:10px;flex-wrap:wrap}
+@media(min-width:900px){.locs{grid-template-columns:1fr 1fr}}
+
+/* Reservation (demo) */
+.res-box{background:var(--paper);border:1px solid var(--line);padding:26px 20px;position:relative}
+.res-box::before{content:"";position:absolute;inset:6px;border:1px solid rgba(168,135,74,.25);pointer-events:none}
+.demo{display:inline-block;font-size:11px;letter-spacing:.16em;background:#ece6d4;padding:5px 9px;margin:0 0 14px}
+form{display:grid;gap:16px;position:relative;z-index:1}
+.f{display:grid;gap:6px;min-width:0}
+.f label{font-size:12px;letter-spacing:.12em;color:var(--sumi2)}
+.f label .jp{color:var(--gold);margin-left:6px}
+.f input,.f select,.f textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;font:16px/1.4 'Lora',serif;color:var(--sumi);background:#fff;border:1px solid rgba(43,41,37,.25);border-radius:2px;padding:12px;min-height:48px}
+.f input[type=date]{display:block}
+.f input[type=date]::-webkit-date-and-time-value{text-align:left}
+.f select{background-image:linear-gradient(45deg,transparent 50%,var(--sumi) 50%),linear-gradient(135deg,var(--sumi) 50%,transparent 50%);background-position:calc(100% - 18px) 21px,calc(100% - 13px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.g2{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+.g2>.f{min-width:0}
+.warn{font-size:12.5px;color:var(--shu);min-height:1em;margin:0}
+.res-box .small{font-size:12px;color:#7b756b;margin:0}
+#done{display:none;text-align:center;padding:26px 6px;position:relative;z-index:1}
+#done.on{display:block;animation:pin .6s ease}
+#done .seal2{width:64px;height:64px;margin:0 auto 14px;background:var(--shu);color:#fff;border-radius:8px;display:grid;place-items:center;font-family:'Shippori Mincho',serif;font-size:18px;writing-mode:vertical-rl;box-shadow:inset 0 0 0 3px var(--shu),inset 0 0 0 5px rgba(255,255,255,.75);transform:rotate(-4deg)}
+#done dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;text-align:left;max-width:360px;margin:16px auto;font-size:14px}
+#done dt{color:var(--gold);font-size:12px;letter-spacing:.1em}
+#done dd{margin:0;word-break:break-word}
+@media(min-width:900px){.res-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:start}.res-box{padding:36px}}
+
+footer{background:#1f1d1a;color:#cfc7b6;text-align:center;padding:56px 20px calc(110px + env(safe-area-inset-bottom));font-size:12px}
+footer img{width:150px;margin:0 auto 16px;filter:invert(1) brightness(.92)}
+footer p{margin:6px 0}
+@media(min-width:900px){footer{padding-bottom:56px}}
+
+/* Mobile bottom bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:grid;grid-template-columns:1fr 1fr 1.25fr;background:rgba(31,29,26,.96);backdrop-filter:blur(6px);padding-bottom:env(safe-area-inset-bottom);transform:translateY(110%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.bar.on{transform:none}
+.bar a,.bar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:10px 4px;color:#efe9da;text-decoration:none;font:500 11px/1.2 'Lora',serif;letter-spacing:.12em;background:none;border:0;border-right:1px solid rgba(255,255,255,.08);cursor:pointer}
+.bar .r{background:var(--gold);color:#fff;border-right:0}
+.bar svg{width:20px;height:20px}
+@media(min-width:900px){.bar{display:none}}
+.sheet{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.45);display:none;align-items:flex-end}
+.sheet.on{display:flex}
+.sheet-in{background:var(--paper);width:100%;padding:22px 20px calc(22px + env(safe-area-inset-bottom));animation:up .35s ease}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.sheet-in h4{margin:0 0 12px;font-weight:400;font-size:18px}
+.sheet-in a{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;font-size:15px}
+.sheet-in a span:last-child{color:var(--gold);white-space:nowrap}
+.sheet-in button{margin-top:12px;width:100%}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:80;background:rgba(15,14,12,.92);display:none;align-items:center;justify-content:center;padding:20px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:82vh;object-fit:contain;animation:zin .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes zin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+#lbx{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;font-size:22px;cursor:pointer}
+#lbc{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#ddd;font-size:12px;letter-spacing:.1em;margin:0;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body class="lock">
+
+<div id="intro" aria-label="Opening">
+  <div class="i-stage">
+    <svg class="i-ink" viewBox="0 0 300 22" aria-hidden="true"><path d="M6 14 C 60 4, 120 18, 180 10 S 270 8, 294 12"/></svg>
+    <div class="i-logo"><img src="img/logo-ink.png" alt="Sushi Tomoki 鮨 友樹" width="612" height="367"></div>
+    <div class="i-row">
+      <p class="i-vert" aria-label="おまかせ"><span style="animation-delay:1.25s">お</span><span style="animation-delay:1.37s">ま</span><span style="animation-delay:1.49s">か</span><span style="animation-delay:1.61s">せ</span></p>
+      <p class="i-tag"><b>Omakase &amp; Sushi</b>Studio City<br>Sherman Oaks</p>
+      <div class="i-seal" aria-hidden="true">友樹</div>
+    </div>
+    <div class="i-mat" aria-hidden="true"></div>
+  </div>
+  <p class="i-tap">TAP TO ENTER</p>
+</div>
+<button id="skip" type="button">SKIP ›</button>
+
+<header class="top" id="hdr">
+  <a href="#top" class="h-logo" aria-label="Sushi Tomoki"><img class="w" src="img/logo-white.png" alt="Sushi Tomoki" width="612" height="367"><img class="k" src="img/logo-ink.png" alt="" width="612" height="367"></a>
+  <nav class="h-nav">
+    <a class="l" href="#omakase">Omakase</a><a class="l" href="#menu">Menu</a><a class="l" href="#locations">Locations</a>
+    <a class="btn h-res" href="#reserve">Reservation</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <picture>
+    <source media="(min-width:900px)" srcset="img/storefront-wide.jpg">
+    <img src="img/storefront-tall.jpg" alt="Sushi Tomoki storefront in Studio City" width="736" height="1308">
+  </picture>
+  <div class="hero-in">
+    <div>
+      <p class="kicker anim">JAPANESE SUSHI RESTAURANT</p>
+      <h1 class="anim">Omakase <em>&amp;</em><br>Sushi</h1>
+      <p class="sub anim">Studio City &nbsp;·&nbsp; Sherman Oaks</p>
+      <a class="news anim" href="#loc-so"><span>NEW LOCATION</span>Now Open in Sherman Oaks →</a>
+    </div>
+    <p class="hero-v anim">鮨友樹</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap intro-copy">
+    <p class="lead rv"><small class="jp">ようこそ</small>Omakase courses from $80 and à la carte sushi with fish from Japan — now in two neighborhoods of Los Angeles.</p>
+    <ul class="points">
+      <li class="rv"><span class="k">魚</span><div><b>Fish from Japan</b><p>Kanpachi from Japan, Hokkaido Hotate, premium Japanese uni from Hokkaido and Japanese Wagyu.</p></div></li>
+      <li class="rv"><span class="k">手</span><div><b>Made in house</b><p>Home made miso for black cod, homemade soy sauce, Japanese style home made egg.</p></div></li>
+      <li class="rv"><span class="k">二</span><div><b>Two locations</b><p>Studio City on Cahuenga Blvd, and our new home in Sherman Oaks on Ventura Blvd.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="counter" id="omakase">
+  <div class="wrap">
+    <div class="sh rv"><h2>Omakase</h2><span class="jp">おまかせ</span></div>
+    <div class="courses">
+      <article class="course rv"><div class="kan">梅</div><div><h3><small>No.1</small>UME</h3><p class="pr">$80</p><ul><li>Sashimi (Akami &amp; Toro)</li><li>Sushi 10pcs</li><li>Hand roll</li><li>Miso soup</li></ul></div></article>
+      <article class="course rv"><div class="kan">竹</div><div><h3><small>No.2</small>TAKE</h3><p class="pr">$150</p><ul><li>Appetizer</li><li>Sashimi (5 kinds of fish)</li><li>Sushi 9-10pcs</li><li>Soup</li><li>Special Hand roll</li><li>Dessert</li></ul></div></article>
+      <article class="course rv"><div class="kan">松</div><div><h3><small>No.3</small>MATSU</h3><p class="pr">$200</p><ul><li>Appetizer</li><li>Sashimi</li><li>Sushi 8pcs</li><li>Soup</li><li>Wagyu beef or fish</li><li>Chawan mushi</li><li>Special Hand roll</li><li>Dessert</li></ul></div></article>
+    </div>
+    <p class="from">Eating raw or undercooked foods may increase the risk of food-borne illness, especially if you have certain medical conditions.</p>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sh rv"><h2>Oshinagaki</h2><span class="jp">お品書き</span></div>
+    <div class="chips" role="tablist" id="chips"></div>
+    <div id="panels"></div>
+    <p class="note">Eating raw or undercooked foods may increase the risk of food-borne illness, especially if you have certain medical conditions.</p>
+  </div>
+</section>
+
+<section id="store" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh rv"><h2>The Restaurant</h2><span class="jp">店構え</span></div>
+    <div class="store">
+      <button class="a rv" data-lb="img/storefront-wide.jpg" data-cap="Studio City — 3791 Cahuenga Blvd"><img src="img/storefront-wide.jpg" alt="Sushi Tomoki Studio City storefront at dusk" loading="lazy" width="1240" height="790"></button>
+      <button class="b rv" data-lb="img/storefront-tall.jpg" data-cap="Studio City — entrance"><img src="img/storefront-tall.jpg" alt="Entrance of Sushi Tomoki Studio City" loading="lazy" width="736" height="1308"></button>
+      <div class="txt rv"><img src="img/logo-ink.png" alt="" width="612" height="367" loading="lazy"><p>The brush-written sign of <span class="jp">鮨 友樹</span> welcomes you on Cahuenga Blvd, Studio City.</p><p class="cap">Tap a photo to enlarge</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="locations">
+  <div class="wrap">
+    <div class="sh rv"><h2>Locations</h2><span class="jp">店舗</span></div>
+    <div class="locs">
+      <article class="loc rv" id="loc-sc" data-store="sc">
+        <button class="ph" data-lb="img/storefront-ogp.jpg" data-cap="Sushi Tomoki — Studio City"><img src="img/storefront-ogp.jpg" alt="Sushi Tomoki Studio City" loading="lazy" width="1200" height="630"></button>
+        <div class="bd">
+          <h3>Studio City</h3>
+          <p class="status"><i></i><span>—</span></p>
+          <dl><dt>ADDRESS</dt><dd>3791 Cahuenga Blvd,<br>Studio City, CA 91604</dd><dt>PHONE</dt><dd><a href="tel:+17473241109">(747) 324-1109</a></dd></dl>
+          <table><tbody>
+            <tr data-d="1,2,3,4"><td>Mon–Thu</td><td>5:30–10:00 PM</td></tr>
+            <tr data-d="5"><td>Fri</td><td>5:30–11:00 PM</td></tr>
+            <tr data-d="6"><td>Sat</td><td>5:00–11:00 PM</td></tr>
+            <tr data-d="0"><td>Sun</td><td>5:00–10:00 PM</td></tr>
+          </tbody></table>
+          <div class="acts" style="margin-top:18px"><a class="btn fill" href="tel:+17473241109">Call</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sushi+Tomoki+Studio+City&amp;destination_place_id=ChIJX4egqR2_woARZaHVpltHo6Y" target="_blank" rel="noopener">Directions</a></div>
+        </div>
+      </article>
+      <article class="loc rv" id="loc-so" data-store="so">
+        <div class="ph ink"><img src="img/logo-ink.png" alt="" loading="lazy" width="612" height="367"></div>
+        <div class="bd">
+          <h3>Sherman Oaks <span class="new">NEW</span></h3>
+          <p class="status"><i></i><span>—</span></p>
+          <dl><dt>ADDRESS</dt><dd>14622 Ventura Blvd #207,<br>Sherman Oaks, CA 91403</dd><dt>PHONE</dt><dd><a href="tel:+18182576700">(818) 257-6700</a></dd></dl>
+          <table><tbody>
+            <tr data-d="2,3,4"><td>Tue–Thu</td><td>5:30–10:00 PM</td></tr>
+            <tr data-d="5,6"><td>Fri–Sat</td><td>5:30–11:00 PM</td></tr>
+            <tr data-d="0,1"><td>Sun &amp; Mon</td><td>Closed</td></tr>
+          </tbody></table>
+          <div class="acts" style="margin-top:18px"><a class="btn fill" href="tel:+18182576700">Call</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sushi+Tomoki+Sherman+Oaks&amp;destination_place_id=ChIJAWggjXqXwoARlPz9dHc9al8" target="_blank" rel="noopener">Directions</a></div>
+        </div>
+      </article>
+    </div>
+    <p class="note">Open / closed status is shown in Los Angeles time, based on the hours above.</p>
+  </div>
+</section>
+
+<section id="reserve" style="padding-top:20px">
+  <div class="wrap res-grid">
+    <div class="rv">
+      <div class="sh"><h2>Reservation</h2><span class="jp">ご予約</span></div>
+      <p style="margin:0 0 12px">Choose a location, date and party size. For the counter experience, let us know which omakase course you are considering.</p>
+      <p class="small" style="font-size:13px;color:#7b756b">Reservations can also be made by phone — Studio City (747) 324-1109 / Sherman Oaks (818) 257-6700.</p>
+    </div>
+    <div class="res-box rv">
+      <span class="demo">DEMO FORM · デモ — nothing is sent</span>
+      <form id="form" novalidate>
+        <div class="f"><label for="floc">Location<span class="jp">店舗</span></label>
+          <select id="floc" required><option value="">Select a location</option><option value="sc">Studio City</option><option value="so">Sherman Oaks</option></select></div>
+        <div class="g2">
+          <div class="f"><label for="fd">Date<span class="jp">日付</span></label><input type="date" id="fd" required></div>
+          <div class="f"><label for="ft">Time<span class="jp">時間</span></label><select id="ft" required></select></div>
+        </div>
+        <p class="warn" id="warn" aria-live="polite"></p>
+        <div class="g2">
+          <div class="f"><label for="fg">Guests<span class="jp">人数</span></label><select id="fg"></select></div>
+          <div class="f"><label for="fc">Course<span class="jp">コース</span></label><select id="fc"><option>À la carte</option><option>UME No.1 ($80)</option><option>TAKE No.2 ($150)</option><option>MATSU No.3 ($200)</option><option>Undecided</option></select></div>
+        </div>
+        <div class="f"><label for="fn">Name<span class="jp">お名前</span></label><input id="fn" autocomplete="name" required></div>
+        <div class="g2">
+          <div class="f"><label for="fe">Email</label><input id="fe" type="email" autocomplete="email"></div>
+          <div class="f"><label for="fp">Phone<span class="jp">電話</span></label><input id="fp" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="f"><label for="fm">Requests / allergies<span class="jp">ご要望</span></label><textarea id="fm" rows="3"></textarea></div>
+        <button type="submit" class="btn fill" style="padding:16px">Send request (demo)</button>
+        <p class="small">This is a demonstration of an on-site reservation form. No information leaves this page.</p>
+      </form>
+      <div id="done" aria-live="polite">
+        <div class="seal2">承り</div>
+        <h3 style="margin:0;font-weight:400;font-size:22px">Thank you</h3>
+        <p style="margin:6px 0 0;font-size:14px">Your request has been received (demo).</p>
+        <dl id="sum"></dl>
+        <button type="button" class="btn" id="again">Edit request</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo-ink.png" alt="Sushi Tomoki" loading="lazy" width="612" height="367">
+  <p>Studio City · 3791 Cahuenga Blvd · (747) 324-1109</p>
+  <p>Sherman Oaks · 14622 Ventura Blvd #207 · (818) 257-6700</p>
+  <p style="margin-top:16px">&copy; Sushi Tomoki <span id="yr">2026</span></p>
+</footer>
+
+<nav class="bar" id="bar" aria-label="Quick actions">
+  <button type="button" id="callBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>CALL</button>
+  <a href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg>MENU</a>
+  <a href="#reserve" class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg>RESERVE</a>
+</nav>
+<div class="sheet" id="sheet"><div class="sheet-in"><h4>Call Sushi Tomoki</h4>
+  <a href="tel:+17473241109"><span>Studio City</span><span>(747) 324-1109</span></a>
+  <a href="tel:+18182576700"><span>Sherman Oaks</span><span>(818) 257-6700</span></a>
+  <button type="button" class="btn" id="sheetX">Close</button></div></div>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button id="lbx" type="button" aria-label="Close">×</button><img id="lbimg" alt=""><p id="lbc"></p></div>
+
+<script>
+(function(){
+var MENU=[
+ {id:'tuna',en:'Tuna',jp:'鮪',note:'Sushi or Sashimi · 2pcs per order',items:[['Albacore','White Tuna, garlic sauce, green onion','$8.80'],['Albacore Belly','Seared White Tuna Belly with garlic sauce','$9.80'],['Akami','Lean blue fin Tuna','$8.80'],['Chu Toro','Medium loin of blue fin Tuna','$14.50'],['O Toro','Fatty Belly of blue fin Tuna','$20.00'],['Kanpachi','Amber Jack from Japan with yuzu ponzu','$8.80']]},
+ {id:'white',en:'White Fish',jp:'白身',note:'Sushi or Sashimi · 2pcs per order',items:[['Black Cod','Gindara with home made miso','$13.50'],['Golden Eye Snapper','Kinme-Dai, Lightly seared and soy sauce','$13.50'],['Black Snapper','Kurodai, Lemon powder with Shiso','$9.80'],['Red Snapper','Madai, Lemon and Yuzu','$9.80'],['Halibut','Hirame, with sea salt and lime powder','$9.80'],['Halibut Fin','Engawa, Seared and yuzu ponzu sauce','$9.80'],['Truffle Halibut','Hirame with fresh black truffle from Italy','$15.80'],['Rosy Sea Bass','Nodoguro, Lightly seared and Sashimi sauce','$20.80'],['Yellowtail','Hamachi, Homemade soy sauce','$8.80'],['Yellowtail Belly','Center loin of Hamachi with yuzu ponzu','$9.80']]},
+ {id:'blue',en:'Blue Fish, Salmon',jp:'青魚・鮭',note:'Sushi or Sashimi · 2pcs per order',items:[['Japanese Mackerel','Saba, Marinated in vinegar with soy sauce','$8.80'],['Striped Mackerel','Shima Aji with kyushu Japan soy sauce','$9.80'],['Salmon','Scottish salmon with marinated soy sauce','$8.80'],['Salmon Belly','Center loin of Scottish Salmon, yuzu and soy sauce','$9.80'],['Aburi Salmon Belly','Seared Scottish Salmon, with Garlic sauce','$10.80'],['Salmon Egg','Marinated Ikura','$12.80']]},
+ {id:'shell',en:'Shell Fish',jp:'貝類',note:'Sushi or Sashimi · 2pcs per order',items:[['Giant Clam','Miru-gai with soy sauce','$14.80'],['Scallop','Hokkaido Hotate with lemon powder and soy sauce','$12.50'],['Caviar Scallop','Japanese Scallop with Italian Caviar','$18.50'],['Sweet Shrimp','Ama-Ebi with fried shrimp heads','$13.80'],['Oyster','3pcs of raw Kumamoto Oysters','$13.80'],['Sea Urchin','Uni from Santa Barbara','$18.80'],['Japanese Sea Urchin','Premium Japanese uni from Hokkaido','$24.50']]},
+ {id:'special',en:'Speciality',jp:'その他',note:'Sushi or Sashimi · 2pcs per order',items:[['Monk Fish Liver','Ankimo','$12.00'],['Octopus','Tako, with lemon powder','$8.80'],['Squid','Ma-Ika','$8.80'],['Fresh Water Eel','Unagi, with eel sauce and sesame seeds','$8.80'],['Eel Mascal Pone','Seared eel with mascapone cheese, sesame seeds','$9.80'],['Tamago','Japanese style home made egg','$7.80'],['Japanese Wagyu','Seared premium Japanese beef sushi','$20.50'],['Gyoku','Japanese traditional sponge cake Tamago','$6.80']]},
+ {id:'sashimi',en:'Sashimi',jp:'刺身',note:'6pcs per order',items:[['Yellowtail Sashimi','With Yuzu Sauce','$19.80'],['Salmon Sashimi','With Wasabi Tobiko','$19.80'],['Albacore with Fried Onion','','$19.80'],['Halibut Carpaccio','','$20.80'],['Assorted Sashimi',"12 pieces of chef's fresh selection",'$36.00']]},
+ {id:'app',en:'Appetizer',jp:'前菜',note:'',items:[['Edamame','','$5.80'],['Garlic Edamame','','$6.80'],['Shishito Pepper','','$5.80'],['Cucumber Salad','Suno mono with octopus','$8.80'],['House Salad','','$8.80'],['Spicy Tuna Rice Crispy','','$13.50'],['Assorted Tempura','','$15.80'],['Miso Soup','','$4.00'],['Agedashi Tofu','','$9.80']]},
+ {id:'hand',en:'Hand Roll',jp:'手巻き',note:'',items:[['Spicy Tuna','','$7.80'],['Toro','','$9.80'],['Real Crab','','$10.50']]},
+ {id:'cut',en:'Cut Roll',jp:'巻物',note:'',items:[['Dragon','inside spicy tuna, cucumber, outside blue fin tuna','$21.80'],['Albacore Fried Onion','inside spicy tuna, outside albacore','$20.80'],['Yuzu Ponzu','inside spicy tuna, outside yellow tail','$20.80'],['Lemon','inside salmon, cucumber, avocado, outside salmon','$20.80'],['Rainbow','inside imitation crab, outside Akami, Yellow tail, Salmon','$19.80'],['Seared Salmon with Truffle','inside imitation crab, outside salmon','$25.00'],['Zero','inside real crab, avocado, outside albacore','$25.00']]},
+ {id:'bowl',en:'Rice Bowl',jp:'丼',note:'',items:[['Chirashi','','$36.80'],['Delax Chirashi','','$58.80']]},
+ {id:'dessert',en:'Dessert',jp:'甘味',note:'',items:[['Green Tea Mochi Ice Cream','','$2.50'],['Lychee Sherbet','','$4.00'],['Yuzu Sherbet','','$4.00']]}
+];
+var esc=function(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var chips=document.getElementById('chips'),panels=document.getElementById('panels');
+MENU.forEach(function(c,i){
+  var b=document.createElement('button');b.type='button';b.className='chip';b.id='tab-'+c.id;b.setAttribute('role','tab');b.setAttribute('aria-selected',i===0?'true':'false');b.setAttribute('aria-controls','p-'+c.id);
+  b.innerHTML=esc(c.en)+'<span class="jp">'+c.jp+'</span>';chips.appendChild(b);
+  var p=document.createElement('div');p.className='panel'+(i===0?' on':'');p.id='p-'+c.id;p.setAttribute('role','tabpanel');
+  p.innerHTML='<div class="panel-h"><h3>'+esc(c.en)+'<span class="jp">'+c.jp+'</span></h3>'+(c.note?'<p>'+esc(c.note)+'</p>':'')+'</div><ul class="items">'+c.items.map(function(t){return '<li><span class="n">'+esc(t[0])+'</span><span class="p">'+t[2]+'</span>'+(t[1]?'<span class="d">'+esc(t[1])+'</span>':'')+'</li>'}).join('')+'</ul>';
+  panels.appendChild(p);
+  b.addEventListener('click',function(){
+    chips.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');
+    panels.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});p.classList.add('on');
+    var cr=chips.getBoundingClientRect(),br=b.getBoundingClientRect();chips.scrollBy({left:br.left-cr.left-(cr.width-br.width)/2,behavior:'smooth'});
+    var top=document.getElementById('menu').querySelector('.chips').offsetTop;
+    if(window.scrollY>top+40) window.scrollTo({top:document.getElementById('menu').offsetTop+40,behavior:'smooth'});
+  });
+});
+
+/* intro */
+var intro=document.getElementById('intro'),skip=document.getElementById('skip'),ended=false;
+window.__introDone=false;window.__t0=performance.now();
+function endIntro(){
+  if(ended)return;ended=true;clearTimeout(tm);
+  intro.classList.add('out');skip.style.display='none';
+  document.body.classList.remove('lock');document.body.classList.add('ready');
+  setTimeout(function(){intro.classList.add('gone');window.__introMs=Math.round(performance.now()-window.__t0);window.__introDone=true;},780);
+}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var tm=setTimeout(endIntro,reduce?400:2550);
+intro.addEventListener('click',endIntro);skip.addEventListener('click',endIntro);
+document.addEventListener('keydown',function(e){if(!ended&&(e.key==='Escape'||e.key==='Enter'||e.key===' ')){e.preventDefault();endIntro();}});
+
+/* header, bar */
+var hdr=document.getElementById('hdr'),bar=document.getElementById('bar');
+function onScroll(){var y=window.scrollY;hdr.classList.toggle('solid',y>window.innerHeight*0.55);bar.classList.toggle('on',y>window.innerHeight*0.5);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=((i%3)*90)+'ms';io.observe(el)});
+
+/* lightbox */
+var lb=document.getElementById('lb'),lbi=document.getElementById('lbimg'),lbc=document.getElementById('lbc');
+document.querySelectorAll('[data-lb]').forEach(function(b){b.addEventListener('click',function(){lbi.src=b.dataset.lb;lbi.alt=b.dataset.cap||'';lbc.textContent=b.dataset.cap||'';lb.classList.add('on');document.body.style.overflow='hidden';})});
+function closeLb(){lb.classList.remove('on');document.body.style.overflow='';}
+document.getElementById('lbx').addEventListener('click',closeLb);lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('on'))closeLb()});
+
+/* call sheet */
+var sheet=document.getElementById('sheet');
+document.getElementById('callBtn').addEventListener('click',function(){sheet.classList.add('on')});
+document.getElementById('sheetX').addEventListener('click',function(){sheet.classList.remove('on')});
+sheet.addEventListener('click',function(e){if(e.target===sheet)sheet.classList.remove('on')});
+
+/* hours & open status (LA time) */
+var HOURS={sc:{0:[17,0,22,0],1:[17.5,0,22,0],2:[17.5,0,22,0],3:[17.5,0,22,0],4:[17.5,0,22,0],5:[17.5,0,23,0],6:[17,0,23,0]},
+           so:{2:[17.5,0,22,0],3:[17.5,0,22,0],4:[17.5,0,22,0],5:[17.5,0,23,0],6:[17.5,0,23,0]}};
+function laNow(){
+  var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var o={};parts.forEach(function(p){o[p.type]=p.value});
+  var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday);return {d:d,h:(parseInt(o.hour,10)%24)+parseInt(o.minute,10)/60};
+}
+function fmt(h){var hh=Math.floor(h),mm=Math.round((h-hh)*60);return (hh>12?hh-12:hh)+':'+(mm<10?'0':'')+mm+' PM';}
+var n=laNow();
+document.querySelectorAll('.loc').forEach(function(el){
+  var k=el.dataset.store,t=HOURS[k][n.d],st=el.querySelector('.status'),sp=st.querySelector('span');
+  el.querySelectorAll('tr[data-d]').forEach(function(tr){if(tr.dataset.d.split(',').indexOf(String(n.d))>-1)tr.classList.add('today')});
+  if(!t){sp.textContent='Closed today (LA time)';}
+  else if(n.h>=t[0]&&n.h<t[2]){st.classList.add('open');sp.textContent='Open now · until '+fmt(t[2]);}
+  else if(n.h<t[0]){sp.textContent='Opens today at '+fmt(t[0]);}
+  else{sp.textContent='Closed for today · see hours below';}
+});
+
+/* form */
+var fd=document.getElementById('fd'),ft=document.getElementById('ft'),fg=document.getElementById('fg'),floc=document.getElementById('floc'),warn=document.getElementById('warn');
+var today=new Date();fd.min=today.toISOString().slice(0,10);
+for(var g=1;g<=8;g++){var o=document.createElement('option');o.textContent=g+(g===1?' guest':' guests');o.value=g;if(g===2)o.selected=true;fg.appendChild(o);}
+function times(){
+  var loc=floc.value,dt=fd.value?new Date(fd.value+'T12:00:00'):null,day=dt?dt.getDay():null,h=null;
+  warn.textContent='';
+  if(loc&&day!==null){h=HOURS[loc][day];if(!h){warn.textContent=(loc==='so'?'Sherman Oaks':'Studio City')+' is closed on this day. Please choose another date or location.';}}
+  var start=h?h[0]:17,end=h?h[2]-1:22;ft.innerHTML='<option value="">Select a time</option>';
+  if(loc&&day!==null&&!h)return;
+  for(var x=start;x<=end;x+=0.5){var op=document.createElement('option');op.textContent=fmt(x);op.value=fmt(x);ft.appendChild(op);}
+}
+floc.addEventListener('change',times);fd.addEventListener('change',times);times();
+document.getElementById('form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var req=['floc','fd','ft','fn','fp'],bad=null;
+  req.forEach(function(id){var el=document.getElementById(id);var ok=!!el.value.trim();el.style.borderColor=ok?'':'#b23a2e';if(!ok&&!bad)bad=el;});
+  if(warn.textContent){bad=bad||fd;}
+  if(bad){bad.focus();if(!warn.textContent)warn.textContent='Please fill in the highlighted fields.';return;}
+  var rows=[['Location',floc.options[floc.selectedIndex].text],['Date',fd.value],['Time',ft.value],['Guests',fg.options[fg.selectedIndex].text],['Course',document.getElementById('fc').value],['Name',document.getElementById('fn').value]];
+  document.getElementById('sum').innerHTML=rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>'}).join('');
+  this.style.display='none';document.getElementById('done').classList.add('on');
+});
+document.getElementById('again').addEventListener('click',function(){document.getElementById('done').classList.remove('on');document.getElementById('form').style.display='';});
+document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
