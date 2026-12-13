@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>自家焙煎おだ珈琲｜1976年開店・福岡県嘉麻市の自家焙煎コーヒー豆専門店</title>
+<meta name="description" content="1976年開店、福岡県嘉麻市の自家焙煎コーヒー豆専門店・おだ珈琲。コーヒーの持つ“甘み”を引き出す焙煎とハンドピック。コーヒー豆のお取り寄せ、ふるさと納税返礼品、実店舗（喫茶）のご案内。">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#1c2630">
+<style>
+:root{--ink:#1c2630;--ink2:#243241;--parch:#f4efe6;--parch2:#ebe3d5;--cu:#b86535;--cu2:#d2834f;--sage:#58725f;--esp:#2d1e15;--line:rgba(28,38,48,.14);
+--serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","BIZ UDPMincho",serif;
+--sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic","YuGothic",Meiryo,sans-serif;
+--mono:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--parch);color:var(--esp);line-height:1.8;font-size:15px;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;height:auto;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.lab{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--cu)}
+h2.ttl{font-family:var(--serif);font-weight:600;font-size:clamp(24px,5.6vw,36px);line-height:1.4;letter-spacing:.06em;margin:6px 0 14px}
+.lead{color:#4a3a30;max-width:680px}
+section{padding:72px 0;position:relative}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== intro ===== */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(120% 80% at 50% 30%,#26384a 0%,var(--ink) 55%,#121a22 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .35s ease;color:var(--parch)}
+#intro.out{opacity:0}
+#intro.gone{display:none}
+#intro .stage{width:min(62vw,36vh,300px);aspect-ratio:1/1;position:relative;flex:none}
+#intro .stage svg{width:100%;height:100%;display:block;overflow:hidden}
+.drum-rot{transform-origin:100px 112px;animation:spin 1.5s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bean{fill:#a9b78c;animation:roast 2.3s .25s ease-in-out forwards}
+@keyframes roast{0%{fill:#a9b78c}30%{fill:#cdb27c}60%{fill:#9b5b2e}100%{fill:#45291a}}
+.crease{stroke:#3a2a1c;stroke-width:1.1;fill:none;opacity:.55}
+.glow{opacity:0;animation:glow 2.3s .25s ease forwards}
+@keyframes glow{0%{opacity:0}60%{opacity:.55}100%{opacity:.25}}
+.aroma{fill:none;stroke:#f4efe6;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:60;stroke-dashoffset:60;opacity:0;animation:aroma 1.2s 1.45s ease-out forwards}
+.aroma.a2{stroke-width:1.6;animation-delay:1.7s;stroke:#e9c7a5}
+@keyframes aroma{0%{stroke-dashoffset:60;opacity:0}30%{opacity:.95}100%{stroke-dashoffset:0;opacity:.75}}
+.intro-txt{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:0 20px;max-width:92vw}
+.stamp{width:96px;height:96px;border-radius:50%;border:2px solid var(--cu2);box-shadow:inset 0 0 0 4px var(--ink),inset 0 0 0 5.5px var(--cu2);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--mono);color:var(--cu2);line-height:1.15;margin-bottom:10px;opacity:0;transform:scale(1.06) rotate(-11deg);animation:stamp .4s 2.05s cubic-bezier(.3,1.6,.5,1) forwards}
+.stamp b{font-size:13.5px;letter-spacing:.04em;margin:2px 0}
+.stamp small{font-size:8px;letter-spacing:.14em}
+@keyframes stamp{0%{opacity:0;transform:scale(1.06) rotate(-11deg)}55%{opacity:1;transform:scale(.96) rotate(-7deg)}100%{opacity:1;transform:scale(1) rotate(-8deg)}}
+.intro-txt .tag{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:#c9b8a4;opacity:0;animation:up .6s .45s forwards}
+.intro-txt h1{font-family:var(--serif);font-weight:600;font-size:clamp(26px,7.4vw,40px);letter-spacing:.14em;line-height:1.3}
+.intro-txt h1 span{display:inline-block;opacity:0;animation:up .7s forwards}
+.intro-txt h1 span:nth-child(1){animation-delay:.75s}.intro-txt h1 span:nth-child(2){animation-delay:1s}
+.intro-txt .sub{font-size:13px;color:#d9cbb9;letter-spacing:.12em;opacity:0;animation:up .6s 1.3s forwards}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#skip{position:fixed;top:14px;right:14px;z-index:101;font-size:12px;letter-spacing:.14em;color:var(--parch);border:1px solid rgba(244,239,230,.45);border-radius:999px;padding:7px 14px;background:rgba(28,38,48,.6)}
+#intro.gone~#skip,#skip.gone{display:none}
+@media (prefers-reduced-motion:reduce){.drum-rot,.bean,.aroma,.stamp,.intro-txt *{animation-duration:.01s!important;animation-delay:0s!important}}
+
+/* ===== header ===== */
+header.top{position:sticky;top:0;z-index:40;background:rgba(28,38,48,.96);color:var(--parch);backdrop-filter:blur(6px)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand .mk{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--cu2);display:grid;place-items:center;font-family:var(--mono);font-size:9px;color:var(--cu2);line-height:1;flex:none}
+.brand b{font-family:var(--serif);font-size:17px;letter-spacing:.12em;white-space:nowrap}
+.brand small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:#b9a892}
+#gnav{display:flex;gap:18px;font-size:13px;letter-spacing:.08em}
+#gnav a{text-decoration:none;opacity:.88}
+#gnav a:hover{color:var(--cu2)}
+#menuBtn{display:none;width:44px;height:44px;position:relative}
+#menuBtn i{position:absolute;left:11px;right:11px;height:1.6px;background:var(--parch);transition:.3s}
+#menuBtn i:nth-child(1){top:16px}#menuBtn i:nth-child(2){top:22px}#menuBtn i:nth-child(3){top:28px}
+body.nav-open #menuBtn i:nth-child(1){top:22px;transform:rotate(45deg)}body.nav-open #menuBtn i:nth-child(2){opacity:0}body.nav-open #menuBtn i:nth-child(3){top:22px;transform:rotate(-45deg)}
+@media (max-width:900px){
+ #menuBtn{display:block}
+ #gnav{position:fixed;top:60px;left:0;right:0;bottom:0;background:var(--ink);flex-direction:column;gap:0;padding:12px 24px 90px;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .3s ease,transform .3s ease,visibility 0s .3s;overflow:auto}
+ #gnav a{padding:15px 4px;border-bottom:1px solid rgba(244,239,230,.12);font-size:15px}
+ body.nav-open #gnav{transform:none;opacity:1;visibility:visible;transition:opacity .3s ease,transform .3s ease}
+}
+
+/* ===== hero ===== */
+.hero{background:var(--ink);color:var(--parch);padding:40px 0 64px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(244,239,230,.035) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(244,239,230,.035) 0 1px,transparent 1px 64px);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;position:relative}
+.hero h2 .nw{white-space:nowrap}
+.hero h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,7.6vw,50px);line-height:1.35;letter-spacing:.06em;margin:12px 0 18px}
+.hero h2 em{font-style:normal;color:var(--cu2)}
+.hero p.l{color:#d8cab8;font-size:15px;max-width:520px}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:9px 16px;border-radius:999px;background:rgba(244,239,230,.08);border:1px solid rgba(244,239,230,.18);font-size:13px}
+.status .dot{width:9px;height:9px;border-radius:50%;background:#8a9a8f;flex:none}
+.status.open .dot{background:#8fd19e;box-shadow:0 0 0 4px rgba(143,209,158,.18)}
+.status.closed .dot{background:var(--cu2)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.08em;font-size:14px}
+.btn.cu{background:var(--cu);color:#fff}
+.btn.cu:hover{background:#a3552a}
+.btn.ln{border:1px solid rgba(244,239,230,.5);color:var(--parch)}
+.btn.dk{background:var(--ink);color:var(--parch)}
+.hero-vis{position:relative;padding:0 6px 92px}
+.hero-vis .ph1{border-radius:6px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.hero-vis .ph1 img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tk{position:absolute;left:-14px;bottom:0;background:var(--parch);color:var(--esp);width:min(250px,70%);border-radius:6px;padding:12px 16px 12px 20px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;box-shadow:0 14px 30px rgba(0,0,0,.3);transform:rotate(-3deg);
+ -webkit-mask:radial-gradient(circle at 0 50%,transparent 7px,#000 7.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 7px,#000 7.5px) right/51% 100% no-repeat;mask:radial-gradient(circle at 0 50%,transparent 7px,#000 7.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 7px,#000 7.5px) right/51% 100% no-repeat}
+.tk b{display:block;font-family:var(--serif);font-size:15px;letter-spacing:.1em;color:var(--cu);border-bottom:1px dashed rgba(45,30,21,.35);padding-bottom:6px;margin-bottom:6px}
+.tk dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
+.tk dt{color:#8a7461}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(244,239,230,.14);margin-top:46px;border-radius:6px;overflow:hidden;position:relative}
+.facts div{background:var(--ink2);padding:16px 10px;text-align:center}
+.facts b{display:block;font-family:var(--serif);font-size:24px;color:var(--cu2);line-height:1.2}
+.facts span{font-size:11.5px;color:#cbbba8;letter-spacing:.06em}
+
+/* ===== countdown band ===== */
+.band{background:var(--cu);color:#fff;padding:14px 0}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:14px}
+.band b{font-family:var(--mono);letter-spacing:.14em;font-size:11px;background:rgba(0,0,0,.18);padding:3px 8px;border-radius:3px}
+#countTxt strong{font-family:var(--serif);font-size:20px;margin:0 2px}
+
+/* ===== news ===== */
+#nlist{list-style:none;border-top:1px solid var(--line);margin-top:20px}
+#nlist li{border-bottom:1px solid var(--line)}
+#nlist button{width:100%;display:flex;gap:14px;align-items:flex-start;text-align:left;padding:16px 4px}
+#nlist .d{font-family:var(--mono);font-size:11.5px;color:var(--sage);letter-spacing:.06em;flex:none;width:86px;padding-top:3px}
+#nlist .t{flex:1;font-weight:600;font-size:14.5px;min-width:0}
+#nlist .pm{flex:none;width:22px;height:22px;border-radius:50%;border:1px solid var(--line);position:relative;margin-top:2px}
+#nlist .pm:before,#nlist .pm:after{content:"";position:absolute;left:6px;right:6px;top:10px;height:1.4px;background:var(--esp);transition:.3s}
+#nlist .pm:after{transform:rotate(90deg)}
+#nlist li.open .pm:after{transform:none}
+#nlist .b{max-height:0;overflow:hidden;transition:max-height .45s ease;font-size:14px;color:#4a3a30}
+#nlist .b p{padding:0 4px 18px 104px}
+#nlist li.open .b{max-height:420px}
+.tag-new{display:inline-block;font-family:var(--mono);font-size:10px;background:var(--cu);color:#fff;padding:1px 6px;border-radius:2px;margin-right:6px;vertical-align:2px}
+
+/* ===== calendar ===== */
+.calwrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start;margin-top:24px}
+.cal{background:#fff;border-radius:8px;padding:18px;box-shadow:0 10px 30px rgba(28,38,48,.08)}
+.calhd{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.calhd h3{font-family:var(--serif);font-size:19px;letter-spacing:.08em}
+.calhd button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);font-size:16px}
+.calhd button:disabled{opacity:.3}
+.wk,#days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.wk span{font-size:11px;color:#8a7461;font-family:var(--mono)}
+.wk span:first-child{color:var(--cu)}
+#days button{aspect-ratio:1/1;border-radius:6px;font-size:14px;font-family:var(--mono);position:relative;background:var(--parch);min-width:0}
+#days button.cl{background:var(--ink);color:var(--parch)}
+#days button.ny{background:var(--cu);color:#fff}
+#days button.st{background:var(--sage);color:#fff}
+#days button.today{outline:2px solid var(--cu);outline-offset:1px}
+#days button.sel{box-shadow:inset 0 0 0 2px var(--cu2)}
+#days span.blank{aspect-ratio:1/1}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px;margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.dayinfo{background:var(--ink);color:var(--parch);border-radius:8px;padding:22px}
+.dayinfo .lab{color:var(--cu2)}
+#dayDate{font-family:var(--serif);font-size:22px;margin:4px 0}
+#dayTxt{font-size:15px;font-weight:600}
+#nextOpen{font-size:13px;color:#cbbba8;margin-top:6px}
+.dayinfo ul{list-style:none;margin-top:16px;border-top:1px dashed rgba(244,239,230,.25);padding-top:12px;font-size:13px;color:#d9cbb9}
+.dayinfo li{padding:3px 0 3px 16px;position:relative}
+.dayinfo li:before{content:"";position:absolute;left:0;top:12px;width:7px;height:7px;border-radius:50%;background:var(--cu2)}
+
+/* ===== craft ===== */
+.craft{background:var(--parch2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px;counter-reset:s}
+.step{background:var(--parch);border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.step button{display:block;width:100%}
+.step img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.step .tx{padding:16px}
+.step .n{font-family:var(--mono);font-size:11px;color:var(--cu);letter-spacing:.2em}
+.step h3{font-family:var(--serif);font-size:17px;margin:4px 0 6px;letter-spacing:.04em}
+.step p{font-size:13.5px;color:#4a3a30}
+.roast{margin-top:40px;background:var(--ink);color:var(--parch);border-radius:10px;padding:24px}
+.roast h3{font-family:var(--serif);font-size:18px;letter-spacing:.06em}
+.rbar{position:relative;height:18px;border-radius:999px;background:linear-gradient(90deg,#a9b78c 0%,#cdb27c 22%,#b47a45 45%,#7a4424 70%,#3b2416 88%,#22150d 100%);margin:38px 4px 10px}
+.rbar .mk{position:absolute;top:-30px;transform:translateX(-50%);font-size:11px;white-space:nowrap;color:#d9cbb9}
+.rbar .mk:after{content:"";position:absolute;left:50%;top:22px;width:1px;height:12px;background:rgba(244,239,230,.5)}
+.rbar .pin{position:absolute;top:50%;left:2%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--parch);border:3px solid var(--cu2);transition:left 2.2s cubic-bezier(.5,0,.2,1)}
+.roast.in .rbar .pin{left:90%}
+.rnote{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;font-size:13px;color:#d9cbb9}
+.rnote div{border:1px dashed rgba(244,239,230,.25);border-radius:6px;padding:12px}
+.rnote b{color:var(--cu2)}
+
+/* ===== beans ===== */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 22px}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;letter-spacing:.04em}
+.chips button.on{background:var(--ink);color:var(--parch);border-color:var(--ink)}
+#beanCount{font-family:var(--mono);font-size:12px;color:var(--sage);margin-bottom:12px}
+#beanGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bcard{background:#fff;border-radius:8px;display:grid;grid-template-columns:38px 1fr;overflow:hidden;box-shadow:0 8px 22px rgba(28,38,48,.07);position:relative}
+.bcard .stub{background:var(--ink);color:var(--parch);writing-mode:vertical-rl;font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;display:flex;align-items:center;justify-content:center;border-right:2px dashed var(--parch);padding:10px 0}
+.bcard .stub b{color:var(--cu2);font-weight:400;margin-top:8px}
+.bcard .ph{position:relative;display:block;width:100%}
+.bcard .ph img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.bcard .badge{position:absolute;top:10px;right:10px;background:var(--cu);color:#fff;font-size:11px;padding:3px 9px;border-radius:2px;letter-spacing:.08em}
+.bcard .bd{padding:14px 16px 16px}
+.bcard .org{font-size:11.5px;color:var(--sage);letter-spacing:.04em}
+.bcard h3{font-family:var(--serif);font-size:17px;line-height:1.45;margin:2px 0 6px}
+.bcard .pr{font-family:var(--mono);font-size:13px}
+.bcard .pr b{font-family:var(--serif);font-size:20px;color:var(--cu)}
+.bcard .tg{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}
+.bcard .tg span{font-size:11px;background:var(--parch);border-radius:2px;padding:2px 7px;color:#5b4637}
+.bcard p.ld{font-size:13px;color:#4a3a30}
+.bcard .more{max-height:0;overflow:hidden;transition:max-height .45s ease;font-size:12.5px;color:#4a3a30}
+.bcard.open .more{max-height:900px}
+.bcard .more p{padding-top:8px}
+.bcard .spec{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12px;margin-top:8px;background:var(--parch);padding:8px 10px;border-radius:4px}
+.bcard .spec dt{color:#8a7461}
+.meter{margin-top:8px}
+.meter div{display:grid;grid-template-columns:40px 1fr;align-items:center;gap:8px;font-size:12px}
+.meter i{display:block;height:7px;border-radius:9px;background:var(--parch2);overflow:hidden}
+.meter i u{display:block;height:100%;background:var(--cu)}
+.bcard .acts{display:flex;gap:8px;margin-top:12px}
+.bcard .acts button{flex:1;min-height:40px;border-radius:4px;font-size:12.5px;font-weight:600}
+.bcard .acts .m{border:1px solid var(--line)}
+.bcard .acts .r{background:var(--ink);color:var(--parch)}
+.bcard.hide{display:none}
+
+/* ===== finder & grind ===== */
+.finder{background:var(--ink);color:var(--parch)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
+.qbox,.gbox{background:var(--ink2);border-radius:10px;padding:22px;border:1px solid rgba(244,239,230,.1)}
+.qbox h3,.gbox h3{font-family:var(--serif);font-size:18px;margin-bottom:10px}
+.q{margin-bottom:16px}
+.q p{font-size:13px;color:#cbbba8;margin-bottom:8px}
+.q .opts{display:flex;flex-wrap:wrap;gap:8px}
+.q .opts button{border:1px solid rgba(244,239,230,.3);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--parch)}
+.q .opts button.on{background:var(--cu);border-color:var(--cu)}
+#qGo{width:100%;margin-top:4px}
+#qRes{margin-top:16px;display:grid;gap:10px}
+.res{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;background:var(--parch);color:var(--esp);border-radius:8px;padding:10px}
+.res img{width:64px;height:64px;object-fit:cover;border-radius:6px}
+.res b{font-family:var(--serif);font-size:15px;display:block}
+.res small{font-size:12px;color:#5b4637;display:block;line-height:1.6}
+.res button{font-size:12px;color:var(--cu);font-weight:700;margin-top:2px;padding:0}
+.gbox input[type=range]{width:100%;accent-color:var(--cu);margin:16px 0 8px}
+.gvis{display:flex;align-items:center;gap:16px;margin-top:8px}
+.gdots{width:96px;height:96px;border-radius:50%;background:#14100c;flex:none;position:relative;overflow:hidden;border:3px solid var(--cu)}
+.gdots i{position:absolute;border-radius:40%;background:#8a5530}
+#gName{font-family:var(--serif);font-size:22px}
+#gUse{font-size:13px;color:#d9cbb9}
+.gnote{font-size:12.5px;color:#cbbba8;margin-top:14px;border-top:1px dashed rgba(244,239,230,.2);padding-top:10px}
+
+/* ===== furusato ===== */
+.fsbanner{border-radius:10px;overflow:hidden;position:relative;margin-top:20px}
+.fsbanner img{width:100%;aspect-ratio:21/8;object-fit:cover}
+#fsGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.fs{background:#fff;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.fs button.ph{display:block;width:100%}
+.fs img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.fs .bd{padding:14px}
+.fs h3{font-family:var(--serif);font-size:16px;line-height:1.45}
+.fs .amt{font-family:var(--mono);font-size:12px;margin:4px 0}
+.fs .amt b{font-family:var(--serif);font-size:19px;color:var(--cu)}
+.fs ul{list-style:none;font-size:12.5px;color:#4a3a30}
+.fs li:before{content:"・"}
+.portals{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.portals span{font-size:12px;border:1px solid var(--line);border-radius:3px;padding:3px 9px;background:#fff}
+.note{font-size:12.5px;color:#6a5444;margin-top:12px}
+
+/* ===== order ===== */
+.order{background:var(--parch2)}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px;align-items:start}
+.calc{background:#fff;border-radius:10px;padding:22px;box-shadow:0 10px 30px rgba(28,38,48,.08)}
+.calc h3,.oinfo h3{font-family:var(--serif);font-size:18px;margin-bottom:12px}
+.row{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:10px;margin-bottom:10px;font-size:13px}
+.row select,.qty{width:100%;min-width:0;height:44px;border:1px solid var(--line);border-radius:4px;background:var(--parch);padding:0 10px}
+.qty{display:grid;grid-template-columns:44px 1fr 44px;padding:0;overflow:hidden}
+.qty button{font-size:18px;background:var(--parch2)}
+.qty output{display:grid;place-items:center;font-family:var(--mono);font-weight:700;background:#fff}
+.seg{display:flex;gap:6px}
+.seg button{flex:1;height:40px;border:1px solid var(--line);border-radius:4px;font-size:12.5px}
+.seg button.on{background:var(--ink);color:var(--parch)}
+#shipOut{margin-top:14px;background:var(--ink);color:var(--parch);border-radius:8px;padding:14px 16px;font-size:13px}
+#shipOut dl{display:grid;grid-template-columns:1fr auto;gap:3px 10px}
+#shipOut dd{font-family:var(--mono);text-align:right}
+#shipOut .tot{border-top:1px dashed rgba(244,239,230,.3);padding-top:6px;margin-top:4px;font-size:15px}
+#shipOut .tot dd{color:var(--cu2);font-size:18px}
+.oinfo{display:grid;gap:14px}
+.ocard{background:var(--parch);border-left:4px solid var(--sage);border-radius:4px;padding:14px 16px;font-size:13.5px}
+.ocard b{display:block;font-family:var(--serif);font-size:15px;margin-bottom:4px}
+table.fee{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:8px}
+table.fee td{border-bottom:1px solid var(--line);padding:5px 4px}
+table.fee td:last-child{text-align:right;font-family:var(--mono);white-space:nowrap}
+
+/* ===== brew ===== */
+.bgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;margin-top:20px}
+.bphotos{display:grid;grid-template-columns:1.4fr 1fr;gap:10px}
+.bphotos button{display:block;border-radius:8px;overflow:hidden}
+.bphotos img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+ol.tips{list-style:none;counter-reset:t}
+ol.tips li{counter-increment:t;position:relative;padding:10px 0 10px 46px;border-bottom:1px dashed var(--line);font-size:14px}
+ol.tips li:before{content:counter(t,decimal-leading-zero);position:absolute;left:0;top:10px;font-family:var(--mono);color:var(--cu);font-size:13px;border:1px solid var(--cu);border-radius:3px;padding:0 5px}
+.keep{margin-top:18px;background:var(--ink);color:var(--parch);border-radius:8px;padding:16px 18px;font-size:13.5px}
+.keep b{color:var(--cu2)}
+
+/* ===== shop ===== */
+.shop{background:var(--ink);color:var(--parch)}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:22px}
+.sphotos{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+.sphotos button{border-radius:8px;overflow:hidden;display:block}
+.sphotos img{width:100%;height:100%;object-fit:cover}
+.sphotos .a img{aspect-ratio:4/3}
+dl.info{display:grid;grid-template-columns:86px 1fr;border-top:1px solid rgba(244,239,230,.15)}
+dl.info dt,dl.info dd{padding:11px 0;border-bottom:1px solid rgba(244,239,230,.15);font-size:13.5px}
+dl.info dt{color:var(--cu2);font-family:var(--serif)}
+.route{margin-top:18px;background:var(--ink2);border-radius:8px;padding:16px;font-size:13px;color:#d9cbb9}
+.route ol{list-style:none;display:grid;gap:8px;margin-top:8px}
+.route li{display:grid;grid-template-columns:24px 1fr;gap:8px}
+.route li span{width:22px;height:22px;border-radius:50%;background:var(--cu);color:#fff;font-family:var(--mono);font-size:11px;display:grid;place-items:center}
+.owner{margin-top:36px;border:1px solid rgba(244,239,230,.18);border-radius:10px;padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.owner .q{font-family:var(--serif);font-size:56px;color:var(--cu2);line-height:1}
+.owner p{font-family:var(--serif);font-size:15px;line-height:2}
+.owner small{display:block;margin-top:6px;font-family:var(--sans);color:#cbbba8;font-size:12.5px}
+
+/* ===== reserve form ===== */
+.fwrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;margin-top:20px;align-items:start}
+#rform{background:#fff;border-radius:10px;padding:22px;box-shadow:0 10px 30px rgba(28,38,48,.08);min-width:0}
+.field{margin-bottom:14px;min-width:0}
+.field label,.field .fl{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
+.field label em,.field .fl em{font-style:normal;color:#fff;background:var(--cu);font-size:10px;padding:1px 6px;border-radius:2px;margin-left:6px;vertical-align:1px}
+.field input,.field select,.field textarea{display:block;width:100%;max-width:100%;min-width:0;border:1px solid var(--line);border-radius:4px;background:var(--parch);padding:11px 12px;font-size:16px;-webkit-appearance:none;appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--esp) 50%),linear-gradient(135deg,var(--esp) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+.field input[type=date]{-webkit-appearance:none;appearance:none;min-height:46px;line-height:1.2;text-align:left}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
+.field input[type=date]::-webkit-calendar-picker-indicator{margin-left:auto}
+.field textarea{min-height:100px;resize:vertical}
+.field .err{display:none;color:#b03a2e;font-size:12px;margin-top:4px}
+.field.bad input,.field.bad select{border-color:#b03a2e;background:#fbefec}
+.field.bad .err{display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.radios{display:flex;gap:8px}
+.radios label{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);border-radius:4px;height:44px;font-weight:400;font-size:13.5px;margin:0;cursor:pointer}
+.radios input{width:auto;-webkit-appearance:auto;appearance:auto;accent-color:var(--cu);display:inline-block}
+#dhint{font-size:12px;color:var(--sage);margin-top:4px;min-height:18px}
+.demo{font-size:12px;color:#6a5444;margin-top:10px}
+#done{display:none;background:var(--ink);color:var(--parch);border-radius:10px;padding:22px;margin-top:14px}
+#done.show{display:block}
+#done h3{font-family:var(--serif);font-size:18px;color:var(--cu2)}
+#doneList{list-style:none;font-size:13px;margin-top:10px}
+#doneList li{padding:4px 0;border-bottom:1px dashed rgba(244,239,230,.2)}
+.side{display:grid;gap:14px}
+.side .ocard{background:#fff}
+
+/* ===== footer ===== */
+footer{background:#141c24;color:#cbbba8;padding:44px 0 110px;font-size:13px}
+footer .wrap{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+footer img{width:200px;border-radius:4px}
+footer b{color:var(--parch);font-family:var(--serif);font-size:16px;letter-spacing:.1em}
+footer small{display:block;margin-top:10px;font-size:11px;color:#8b7d6c}
+
+/* ===== bottom bar ===== */
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:repeat(3,1fr);background:var(--ink);border-top:2px solid var(--cu);transform:translateY(110%);transition:transform .35s ease;padding-bottom:env(safe-area-inset-bottom)}
+#bbar.show{transform:none}
+#bbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;height:58px;color:var(--parch);text-decoration:none;font-size:11.5px;letter-spacing:.06em;gap:2px}
+#bbar a.r{background:var(--cu)}
+#bbar svg{width:20px;height:20px}
+
+/* ===== lightbox ===== */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(14,18,24,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 12px 70px;touch-action:pan-y}
+#lb.show{display:flex}
+#lbImg{max-width:min(1000px,100%);max-height:calc(100vh - 170px);object-fit:contain;border-radius:4px}
+#lbCap{color:var(--parch);font-size:13px;margin-top:12px;text-align:center}
+#lbCnt{color:#b9a892;font-family:var(--mono);font-size:12px;margin-top:4px}
+#lb .x{position:absolute;top:10px;right:12px;width:44px;height:44px;color:var(--parch);font-size:26px}
+#lb .pv,#lb .nx{position:absolute;top:50%;width:46px;height:46px;margin-top:-23px;border-radius:50%;background:rgba(244,239,230,.12);color:var(--parch);font-size:20px}
+#lb .pv{left:10px}#lb .nx{right:10px}
+
+/* ===== responsive ===== */
+@media (max-width:1000px){
+ #beanGrid,#fsGrid{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+ #bbar{display:grid}
+ body{padding-bottom:0}
+ .hero .wrap,.calwrap,.fgrid,.ogrid,.bgrid,.sgrid,.fwrap{grid-template-columns:1fr}
+ .hero-vis{order:-1}
+ section{padding:56px 0}
+}
+@media (max-width:640px){
+ .wrap{padding:0 18px}
+ #beanGrid,#fsGrid{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr;gap:12px}
+ .step .tx{padding:12px}.step h3{font-size:15px}.step p{font-size:12.5px}
+ .facts{grid-template-columns:repeat(2,1fr)}
+ .rnote{grid-template-columns:1fr}
+ #nlist .b p{padding:0 4px 16px 4px}
+ #nlist .d{width:76px}
+ .two{grid-template-columns:1fr}
+ .owner{grid-template-columns:1fr;gap:4px}
+ footer .wrap{grid-template-columns:1fr}
+ .tk{left:0}
+ .fsbanner img{aspect-ratio:16/9}
+ .rbar .mk{font-size:10px}
+ .brand b{font-size:16px}
+}
+@media (max-width:370px){
+ .steps{grid-template-columns:1fr}
+ .row{grid-template-columns:80px 1fr}
+ .brand small{display:none}
+}
+</style>
+<meta property="og:title" content="自家焙煎おだ珈琲" />
+<meta property="og:description" content="1976年創業、福岡県嘉麻市の自家焙煎コーヒー豆専門店。こだわりの焙煎とハンドピックで仕上げた新鮮なコーヒー豆を販売しています。" />
+<meta property="og:url" content="https://saffron-lasso-9ktv.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body>
+
+<div id="intro" role="dialog" aria-label="オープニング演出">
+ <div class="stage" aria-hidden="true">
+  <svg viewBox="0 0 200 200">
+   <defs>
+    <radialGradient id="cu" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#e3a173"/><stop offset=".55" stop-color="#b86535"/><stop offset="1" stop-color="#6e3518"/></radialGradient>
+    <radialGradient id="ember" cx="50%" cy="60%" r="60%"><stop offset="0" stop-color="#ff9a4d"/><stop offset="1" stop-color="#ff9a4d" stop-opacity="0"/></radialGradient>
+   </defs>
+   <rect class="flue" x="132" y="34" width="13" height="34" rx="3" fill="#8e4a24"/>
+   <rect class="flue-cap" x="128" y="30" width="21" height="7" rx="2" fill="#c97a47"/>
+   <path class="aroma" d="M138.5 28 C130 21 147 15 138.5 7"/>
+   <path class="aroma a2" d="M144 29 C152 22 138 17 147 9"/>
+   <path class="leg" d="M68 160 L58 188 M132 160 L142 188" stroke="#6e3518" stroke-width="6" stroke-linecap="round" fill="none"/>
+   <rect class="floor" x="40" y="187" width="120" height="4" rx="2" fill="#3a4a5a"/>
+   <g class="drum-rot">
+    <circle cx="100" cy="112" r="55" fill="url(#cu)" stroke="#5e2c13" stroke-width="3"/>
+    <circle cx="100" cy="112" r="43" fill="#1a1410"/>
+    <circle class="glow" cx="100" cy="122" r="38" fill="url(#ember)"/>
+    <g fill="#f0c49e"><circle cx="100" cy="62" r="2.4"/><circle cx="150" cy="112" r="2.4"/><circle cx="100" cy="162" r="2.4"/><circle cx="50" cy="112" r="2.4"/><circle cx="135.4" cy="76.6" r="2.4"/><circle cx="135.4" cy="147.4" r="2.4"/><circle cx="64.6" cy="147.4" r="2.4"/><circle cx="64.6" cy="76.6" r="2.4"/></g>
+    <g stroke="#3a2a1c" stroke-width="2"><line x1="100" y1="72" x2="100" y2="152"/><line x1="60" y1="112" x2="140" y2="112"/></g>
+    <g>
+     <g transform="translate(84 92) rotate(20)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(118 94) rotate(-30)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(78 128) rotate(70)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(121 130) rotate(-60)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(100 140) rotate(5)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(104 86) rotate(100)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(130 112) rotate(80)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(71 108) rotate(-15)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(90 120) rotate(140)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+     <g transform="translate(112 118) rotate(45)"><ellipse class="bean" rx="7" ry="4.6"/><path class="crease" d="M-6 0 Q0 -2 6 0"/></g>
+    </g>
+   </g>
+   <circle class="hub" cx="100" cy="112" r="6" fill="#c97a47" stroke="#5e2c13" stroke-width="2"/>
+  </svg>
+ </div>
+ <div class="intro-txt">
+  <div class="stamp" aria-label="EST. 1976"><small>ROASTED</small><b>EST.1976</b><small>KAMA</small></div>
+  <p class="tag">自家焙煎コーヒー豆専門店</p>
+  <h1><span>自家焙煎</span><span>おだ珈琲</span></h1>
+  <p class="sub">生豆が、甘い香りに変わるまで。</p>
+ </div>
+</div>
+<button id="skip" type="button">スキップ ›</button>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#top"><span class="mk">1976</span><span><b>自家焙煎 おだ珈琲</b><small>ODA COFFEE ROASTER CAFE</small></span></a>
+  <nav id="gnav" aria-label="メインメニュー">
+   <a href="#news">お知らせ</a><a href="#calendar">営業日</a><a href="#craft">焙煎のこだわり</a><a href="#beans">コーヒー豆</a><a href="#finder">豆えらび診断</a><a href="#furusato">ふるさと納税</a><a href="#order">お取り寄せ</a><a href="#shop">店舗案内</a><a href="#reserve">ご予約・ご相談</a>
+  </nav>
+  <button id="menuBtn" type="button" aria-label="メニュー"><i></i><i></i><i></i></button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="lab">Since 1976 · Kama, Fukuoka</p>
+   <h2><span class="nw">コーヒーの“甘み”。</span><br><span class="nw">それこそが<em>旨み</em>です。</span></h2>
+   <p class="l">1976年開店以来、美味しいコーヒーを求め続けて日々焙煎。最大限に引き出された豊かな味わいのコーヒーを、福岡県嘉麻市よりお届けしています。</p>
+   <div class="status" id="status"><span class="dot"></span><span id="statusTxt">本日の営業状況を確認中…</span></div>
+   <div class="cta"><a class="btn cu" href="#beans">コーヒー豆を選ぶ</a><a class="btn ln" href="#reserve">豆の予約・ご相談</a></div>
+  </div>
+  <div class="hero-vis">
+   <button class="ph1" type="button" data-lb="img/storefront.jpg" data-cap="ODA COFFEE ROASTER CAFE（実店舗外観）"><img src="img/storefront.jpg" alt="ODA COFFEE ROASTER CAFEの看板が掲げられた実店舗外観" width="1600" height="1066"></button>
+   <div class="tk"><b>自家焙煎 おだ珈琲</b><dl><dt>開店</dt><dd>1976年</dd><dt>焙煎所</dt><dd>福岡県嘉麻市鴨生</dd><dt>単位</dt><dd>100g〜</dd><dt>発送</dt><dd>クール便（冷蔵）</dd></dl></div>
+  </div>
+ </div>
+ <div class="wrap"><div class="facts reveal"><div><b>1976</b><span>開店</span></div><div><b>12</b><span>銘柄のコーヒー豆</span></div><div><b>100g</b><span>単位でご注文</span></div><div><b>8台</b><span>駐車場（共用）</span></div></div></div>
+</section>
+
+<div class="band"><div class="wrap"><b>NEW YEAR</b><span id="countTxt">年末年始は12/31〜1/4まで休業。2027年は1/5より営業いたします。</span></div></div>
+
+<section id="news">
+ <div class="wrap">
+  <p class="lab">News</p><h2 class="ttl">お知らせ</h2>
+  <ul id="nlist">
+   <li class="open"><button type="button"><span class="d">2026.11.28</span><span class="t"><span class="tag-new">NEW</span>12月・1月の店休日と年末年始休業のご案内</span><span class="pm"></span></button><div class="b"><p>12月の店休日は6日、13日、20日、27日、31日です。1月の店休日は1日、2日、3日、4日、10日、17日、24日、31日です。年末年始は12/31〜1/4まで休業いたします。2027年は1/5より営業となります。</p></div></li>
+   <li><button type="button"><span class="d">2026.11.28</span><span class="t">年末年始の配送について</span><span class="pm"></span></button><div class="b"><p>年末年始にかけて配送の遅延の可能性がありますので、コーヒー豆は余裕をもってご注文ください。</p></div></li>
+   <li><button type="button"><span class="d">2025.11.08</span><span class="t">トップページから会員ページへログインできるようになりました</span><span class="pm"></span></button><div class="b"><p>現状、会員価格などはございませんが購入履歴を見ることができます。今まで通り会員登録なしでカートのみのご利用も可能です。必要に応じてご利用ください。</p></div></li>
+   <li><button type="button"><span class="d">2025.10.27</span><span class="t">[重要] ご注文に関するメールアドレスが変更になりました</span><span class="pm"></span></button><div class="b"><p>新しいアドレスは「shop@odacoffee.shop-pro.jp」です。ドメイン受信設定などをご利用の方はご注意ください。（2025/11/8追記）shop-pro.jpドメインのメールはGmailでの受信が遅くなる場合があるようです。届かない場合は迷惑メールフォルダなどをご確認ください。</p></div></li>
+   <li><button type="button"><span class="d">2025.04</span><span class="t">[重要] クレジットカード決済の「3Dセキュア」について</span><span class="pm"></span></button><div class="b"><p>2025年4月より本人認証サービス「3Dセキュア」導入が義務化となり、クレジットカード決済時に3Dセキュアの認証が求められるようになっております。</p></div></li>
+  </ul>
+ </div>
+</section>
+
+<section id="calendar" style="padding-top:20px">
+ <div class="wrap">
+  <p class="lab">Calendar</p><h2 class="ttl">営業日カレンダー</h2>
+  <p class="lead">日付をタップすると、その日の営業案内を表示します。日曜日は発送を含む全ての業務をお休みしています。</p>
+  <div class="calwrap">
+   <div class="cal reveal">
+    <div class="calhd"><button id="calPrev" type="button" aria-label="前の月">‹</button><h3 id="calTitle">2026年12月</h3><button id="calNext" type="button" aria-label="次の月">›</button></div>
+    <div class="wk"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div>
+    <div id="days"></div>
+    <div class="legend"><span><i style="background:var(--parch);border:1px solid var(--line)"></i>営業日</span><span><i style="background:var(--ink)"></i>店休日</span><span><i style="background:var(--cu)"></i>年末年始休業</span><span><i style="background:var(--sage)"></i>営業開始日</span></div>
+   </div>
+   <div class="dayinfo reveal">
+    <p class="lab">Selected day</p>
+    <p id="dayDate">—</p>
+    <p id="dayTxt">—</p>
+    <p id="nextOpen"></p>
+    <ul><li>営業時間 10:00〜18:00（喫茶）</li><li>コーヒー豆の購入は10時前でも対応いたします</li><li>定休日：日曜日・大晦日・正月・GW（祝日は営業）</li><li>12/31〜1/4 年末年始休業、2027年は1/5より営業</li></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="craft" class="craft">
+ <div class="wrap">
+  <p class="lab">Craft</p><h2 class="ttl">焙煎機と会話するように。</h2>
+  <p class="lead">甘みを引き出すのに必要な条件を満たすため、銘柄をテストして選び、豆の状態も精査し、求める味わいを引き出すために焙煎機とつきっきりで焙煎しています。</p>
+  <div class="steps">
+   <div class="step reveal"><button type="button" data-lb="img/green-beans.jpg" data-cap="厳選した生豆"><img src="img/green-beans.jpg" alt="麻袋に入った生豆" loading="lazy"></button><div class="tx"><p class="n">STEP 01</p><h3>生豆を厳選</h3><p>ブランド／等級／高品質／農薬残留検査などのチェックをクリアーした生豆を厳選。甘みを引き出すため、ニュークロップ（収穫から時間の経っていない青みのある豆）をできる限り使用しています。</p></div></div>
+   <div class="step reveal"><button type="button" data-lb="img/beans-basket.jpg" data-cap="焙煎したコーヒー豆"><img src="img/beans-basket.jpg" alt="焙煎したてのコーヒー豆" loading="lazy"></button><div class="tx"><p class="n">STEP 02</p><h3>つきっきりで焙煎</h3><p>思わず「エクセレント！」と叫びたくなるような仕上がりを目指し、豆ごとの持ち味を引き出すポイントまで焙煎します。</p></div></div>
+   <div class="step reveal"><button type="button" data-lb="img/handpick-tray.jpg" data-cap="焙煎後のハンドピック"><img src="img/handpick-tray.jpg" alt="焙煎後の豆を手で選別する様子" loading="lazy"></button><div class="tx"><p class="n">STEP 03</p><h3>丹念にハンドピック</h3><p>焙煎後に手作業で未熟豆や欠点豆、焼きムラのある豆などを取り除き、雑味を減らしてコーヒーの甘みと風味を向上。小さな石やガラスの混入もこの作業でチェックしています。</p></div></div>
+   <div class="step reveal"><button type="button" data-lb="img/cup.jpg" data-cap="一杯のコーヒー"><img src="img/cup.jpg" alt="カップに注がれたコーヒー" loading="lazy"></button><div class="tx"><p class="n">STEP 04</p><h3>新鮮なままお届け</h3><p>なるべくストックを作らず、ご注文分の焙煎豆があれば当日発送、確保できない場合は翌営業日の発送。品質保持のためクール便（冷蔵）でお届けします。</p></div></div>
+  </div>
+  <div class="roast reveal" id="roast">
+   <h3>焙煎で、生豆の色は甘い香りの色へ。</h3>
+   <div class="rbar"><span class="mk" style="left:3%">生豆</span><span class="mk" style="left:30%">浅煎り</span><span class="mk" style="left:58%">中煎り</span><span class="mk" style="left:88%">深煎り</span><span class="pin"></span></div>
+   <div class="rnote"><div><b>深煎りのブレンド「フレンチ」</b><br>コロンビアAPIAスプレモエスペシャルをベースにたっぷり使用し、深めに煎り上げたブレンド。ウインナー、オ・レ、アイスコーヒーなどに最適です。</div><div><b>豆ごとの“甘みのポイント”</b><br>たとえば「タンザニア AA モンデュール」は、持ち味であるコクを生かしつつ、しっかりと甘みが出るポイントまで焙煎しています。</div></div>
+  </div>
+ </div>
+</section>
+
+<section id="beans">
+ <div class="wrap">
+  <p class="lab">Coffee Beans</p><h2 class="ttl">コーヒー豆のラインナップ</h2>
+  <p class="lead">価格はすべて100gあたりの税込価格です（ご注文は100g単位）。お引渡しは豆のまま、または＃10 極粗挽き〜＃3.5 極細挽きからお選びいただけます。</p>
+  <div class="chips" id="beanChips">
+   <button type="button" class="on" data-c="all">すべて</button><button type="button" data-c="blend">オリジナルブレンド</button><button type="button" data-c="straight">ストレート豆</button><button type="button" data-c="spec">農園・地区指定スペシャリティ</button><button type="button" data-c="choco">チョコレート系</button><button type="button" data-c="mocha">モカの香気</button><button type="button" data-c="aroma">華やか・芳醇な香り</button><button type="button" data-c="milk">深煎り・ミルク向き</button>
+  </div>
+  <p id="beanCount"></p>
+  <div id="beanGrid"></div>
+ </div>
+</section>
+
+<section id="finder" class="finder">
+ <div class="wrap">
+  <p class="lab" style="color:var(--cu2)">Bean Finder</p><h2 class="ttl">好みから選ぶ、豆えらび診断</h2>
+  <p class="lead" style="color:#d9cbb9">公式の商品説明にある味わいの特徴から、実在するラインナップの中でおすすめをご提案します。挽き目のガイドもあわせてどうぞ。</p>
+  <div class="fgrid">
+   <div class="qbox reveal" id="quiz">
+    <h3>2つの質問に答えてください</h3>
+    <div class="q"><p>Q1. どんな飲み方が多いですか？</p><div class="opts" data-q="1"><button type="button" data-v="black">ブラック（ドリップ）</button><button type="button" data-v="milk">オ・レ／ウインナー／アイス</button></div></div>
+    <div class="q"><p>Q2. 惹かれる味わいは？</p><div class="opts" data-q="2"><button type="button" data-v="easy">飲みやすさ・マイルド</button><button type="button" data-v="choco">チョコのような甘み</button><button type="button" data-v="mocha">モカの独特な香気</button><button type="button" data-v="aroma">華やか・芳醇な香り</button><button type="button" data-v="koku">しっかりしたコク</button></div></div>
+    <button class="btn cu" id="qGo" type="button">おすすめの豆を見る</button>
+    <div id="qRes" aria-live="polite"></div>
+   </div>
+   <div class="gbox reveal" id="grind">
+    <h3>挽き目ガイド</h3>
+    <p style="font-size:13px;color:#cbbba8">スライダーで挽き目を選ぶと、粒の大きさと用途の目安を表示します。</p>
+    <input type="range" id="gRange" min="0" max="8" value="2" aria-label="挽き目">
+    <div class="gvis"><div class="gdots" id="gDots"></div><div><p id="gName">＃9 粗挽き</p><p id="gUse">当店オススメ！の基本の挽き</p></div></div>
+    <p class="gnote">当店のオススメは＃9の粗挽きです。以前「中挽き」の設定でご購入されていた方は、＃9 粗挽きでご購入いただくと今までと変わらない挽き具合になります。ミルをお持ちならぜひ「豆のまま」で。</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="furusato">
+ <div class="wrap">
+  <p class="lab">Furusato Nozei</p><h2 class="ttl">嘉麻市ふるさと納税の返礼品</h2>
+  <p class="lead">ふるさと納税でも、おだ珈琲のコーヒー豆をお申し込みいただけます。※最新情報は各ポータルサイトでご確認ください。</p>
+  <div class="fsbanner reveal"><button type="button" data-lb="img/furusato-bags.jpg" data-cap="嘉麻市ふるさと納税の返礼品" style="display:block;width:100%"><img src="img/furusato-bags.jpg" alt="おだ珈琲のコーヒー豆の袋が3つ並んだ写真" loading="lazy"></button></div>
+  <div id="fsGrid">
+   <div class="fs reveal"><button class="ph" type="button" data-lb="img/fs-setA.jpg" data-cap="世界を味わう3銘柄セットA"><img src="img/fs-setA.jpg" alt="世界を味わう3銘柄セットA" loading="lazy"></button><div class="bd"><h3>世界を味わう3銘柄セットA 510g</h3><p class="amt">寄付金額 <b>20,000</b>円</p><ul><li>タンザニア エーデルワイス 170g</li><li>グァテマラ レタナYB 170g</li><li>モカマタリ アルマッカ 170g</li></ul></div></div>
+   <div class="fs reveal"><button class="ph" type="button" data-lb="img/fs-setB.jpg" data-cap="世界を味わう3銘柄セットB"><img src="img/fs-setB.jpg" alt="世界を味わう3銘柄セットB" loading="lazy"></button><div class="bd"><h3>世界を味わう3銘柄セットB 510g</h3><p class="amt">寄付金額 <b>19,000</b>円</p><ul><li>タンザニア オルディアニ 170g</li><li>コロンビア アピア 170g</li><li>モカマタリ バニーマタル 170g</li></ul></div></div>
+   <div class="fs reveal"><button class="ph" type="button" data-lb="img/fs-tanzania3.jpg" data-cap="タンザニア3種セット"><img src="img/fs-tanzania3.jpg" alt="タンザニア3種セット" loading="lazy"></button><div class="bd"><h3>タンザニア3種セット 510g</h3><p class="amt">寄付金額 <b>18,000</b>円</p><ul><li>エーデルワイス 170g</li><li>オルディアニ 170g</li><li>モンデュール 170g</li></ul></div></div>
+   <div class="fs reveal"><button class="ph" type="button" data-lb="img/fs-mild340.jpg" data-cap="マイルドブレンド340g"><img src="img/fs-mild340.jpg" alt="マイルドブレンド340g（豆・挽き）" loading="lazy"></button><div class="bd"><h3>マイルドブレンド 340g</h3><p class="amt">寄付金額 <b>10,000</b>円</p><ul><li>170g×2個（豆・挽きから選択）</li></ul></div></div>
+   <div class="fs reveal"><button class="ph" type="button" data-lb="img/fs-oldeani.jpg" data-cap="タンザニアオルディアニセット"><img src="img/fs-oldeani.jpg" alt="タンザニアオルディアニセット" loading="lazy"></button><div class="bd"><h3>タンザニアオルディアニセット 400g</h3><p class="amt">寄付金額 <b>13,000</b>円</p><ul><li>オルディアニ 200g</li><li>マイルドブレンド 200g</li></ul></div></div>
+   <div class="fs reveal"><button class="ph" type="button" data-lb="img/fs-almacca.jpg" data-cap="モカマタリアルマッカセット"><img src="img/fs-almacca.jpg" alt="モカマタリアルマッカセット" loading="lazy"></button><div class="bd"><h3>モカマタリアルマッカセット 400g</h3><p class="amt">寄付金額 <b>15,000</b>円</p><ul><li>アルマッカ 200g</li><li>マイルドブレンド 200g</li></ul></div></div>
+  </div>
+  <div class="portals"><span>ふるさとチョイス</span><span>楽天ふるさと納税</span><span>ふるなび</span><span>ANAふるさと納税</span><span>九州ふるさと納税 by JR九州</span><span>マイナビふるさと納税</span><span>JALふるさと納税</span><span>dショッピングふるさと納税百選</span></div>
+  <p class="note">※一部のサイトでは「自家焙煎おだ珈琲」とキーワード検索してください。※ふるさとチョイス・楽天ふるさと納税でのお申し込みは着日指定ができないため、受取ができない日や曜日・長期不在の日程を備考欄にご記入いただければ日程を調整いたします。</p>
+ </div>
+</section>
+
+<section id="order" class="order">
+ <div class="wrap">
+  <p class="lab">Order &amp; Shipping</p><h2 class="ttl">お取り寄せ・送料のご案内</h2>
+  <div class="ogrid">
+   <div class="calc reveal">
+    <h3>お届け金額シミュレーター</h3>
+    <div class="row"><span>コーヒー豆</span><select id="shipBean" aria-label="コーヒー豆"></select></div>
+    <div class="row"><span>数量</span><div class="qty"><button type="button" id="qMinus" aria-label="減らす">−</button><output id="shipQty">200g</output><button type="button" id="qPlus" aria-label="増やす">＋</button></div></div>
+    <div class="row"><span>お届け地域</span><select id="shipArea" aria-label="お届け地域"></select></div>
+    <div class="row"><span>お支払い</span><div class="seg" id="paySeg"><button type="button" class="on" data-p="card">カード決済</button><button type="button" data-p="cod">代金引換</button></div></div>
+    <div id="shipOut"></div>
+    <p class="note">※送料はクール便（冷蔵）料金込み・内税表示。1kg以上のご注文で送料から300円を当店が負担いたします。代引き手数料は全国一律330円（税込）。</p>
+   </div>
+   <div class="oinfo reveal">
+    <div class="ocard"><b>発送について</b>ご注文分の量の焙煎豆があれば当日発送、確保できない場合は翌営業日の発送となります。交通障害等が無い場合は発送日の翌日または翌々日に到着します（地域によりさらに一日掛かる場合があります）。日曜日は発送を含む全ての業務をお休みしています。到着日のご都合は備考欄にご記載ください。</div>
+    <div class="ocard"><b>クール便（冷蔵）でお届け</b>品質保持のため冷蔵での配送です。到着後は冷凍室での保存をおすすめしています。不在で持ち帰りとなった場合、ヤマト運輸での保管方法が冷凍に切り替わる場合がございます。</div>
+    <div class="ocard"><b>お支払い方法</b>クレジットカード決済（クロネコwebコレクト）、代金引換（手数料330円）。店頭では現金のほか各種クレジットカード、QRコード決済、タッチ式電子決済がご利用いただけます。</div>
+    <div class="ocard"><b>地域別送料（クール料金込み）</b><table class="fee" id="feeTable"></table></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="brew">
+ <div class="wrap">
+  <p class="lab">How to Brew</p><h2 class="ttl">おいしい珈琲の淹れ方と保存</h2>
+  <div class="bgrid">
+   <div class="bphotos reveal"><button type="button" data-lb="img/nel-drip.jpg" data-cap="ネルドリップで淹れるコーヒー"><img src="img/nel-drip.jpg" alt="ネルドリップにお湯を注ぐ様子" loading="lazy"></button><button type="button" data-lb="img/beans-oldeani.jpg" data-cap="焙煎したコーヒー豆（タンザニア オルディアニ）"><img src="img/beans-oldeani.jpg" alt="焙煎したコーヒー豆" loading="lazy"></button></div>
+   <div class="reveal">
+    <p class="lead">当店ではネルドリップですが、円錐形のドリッパーであれば同じ感覚で淹れることができます。</p>
+    <ol class="tips">
+     <li>豆は粗めに挽くため、使用量はやや多めに。雑味が少なく、旨みもしっかりお湯に溶け込みます。</li>
+     <li>お湯の量はあらかじめ決め、沸騰したお湯を専用のポットに移して温度を調節します。</li>
+     <li>一投目はすっと全体に行き渡らせたら一度止めます。かけ過ぎるとその後の膨らみが弱くなります。</li>
+     <li>一投目の膨らみがしぼみ始める前に二投目へ。粉量の多い中心部を多めに、端はあまりかけないように。</li>
+     <li>膨らみを持続させるように「の」の字のような動きで注ぎます。</li>
+    </ol>
+    <div class="keep"><b>保存のおすすめ：</b>「豆のまま、できるだけ空気を絞った状態で冷凍室で保存」。温度による劣化・酸化・湿気を防ぎ、しっかり保管すれば一ヶ月以上はお湯を注いだ時の泡の膨らみが保てます。</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="shop" class="shop">
+ <div class="wrap">
+  <p class="lab" style="color:var(--cu2)">Shop</p><h2 class="ttl">実店舗のご案内</h2>
+  <p class="lead" style="color:#d9cbb9">実店舗は喫茶店として営業しております。コーヒー豆のご購入のみのご来店でもお気軽にお立ち寄りください。</p>
+  <div class="sgrid">
+   <div class="reveal">
+    <div class="sphotos"><button class="a" type="button" data-lb="img/storefront.jpg" data-cap="店舗外観（味よし食堂の二階）"><img src="img/storefront.jpg" alt="店舗外観" loading="lazy"></button><button type="button" data-lb="img/interior.jpg" data-cap="店内（喫茶）"><img src="img/interior.jpg" alt="カウンターのある落ち着いた店内" loading="lazy"></button></div>
+    <div class="route"><b style="color:var(--parch)">福岡方面からのアクセス</b><ol><li><span>1</span>八木山バイパスから直進し、鶴三緒橋西交差点（右手にセブンイレブン）で右折</li><li><span>2</span>しばらく道沿いに進み、稲築中学校前交差点で左折</li><li><span>3</span>鴨生口交差点を通り過ぎて進んだ先の右手（福岡銀行稲築支店とエネオスの間）</li></ol></div>
+   </div>
+   <div class="reveal">
+    <dl class="info">
+     <dt>所在地</dt><dd>〒820-0206 福岡県嘉麻市鴨生240<br>（味よし食堂の二階です）</dd>
+     <dt>営業時間</dt><dd>10:00〜18:00（喫茶）<br>※コーヒー豆の購入は10時前でも対応いたします</dd>
+     <dt>定休日</dt><dd>日曜日・大晦日・正月・GW（祝日は営業）</dd>
+     <dt>電話</dt><dd><a href="tel:0948425671">0948-42-5671</a></dd>
+     <dt>駐車場</dt><dd>全8台（店舗正面4台＋左奥側3台＋軽専用1台、味よし食堂と共用）。バイク・自転車用スペースあり。白線内に駐車をお願いします</dd>
+     <dt>店内</dt><dd>Wi-Fi無料（パスワードは店内に掲示）。「珈琲の香り」を大切に考え、全面禁煙です</dd>
+     <dt>お支払い</dt><dd>現金・各種クレジットカード・QRコード決済・タッチ式電子決済</dd>
+    </dl>
+   </div>
+  </div>
+  <div class="owner reveal"><div class="q">“</div><p>お客様からの「おいしい！」の一言が一番の喜びであり、何よりの励みになります。地元はもとより、福岡・九州・全国のコーヒー好きの皆さまに一人でも多く、この旨みを味わって頂けたら幸いと存じます。<small>店主　小田 勇雄</small></p></div>
+ </div>
+</section>
+
+<section id="reserve">
+ <div class="wrap">
+  <p class="lab">Reserve &amp; Consult</p><h2 class="ttl">豆のご予約・ご相談（デモ）</h2>
+  <div class="fwrap">
+   <div class="side reveal">
+    <p class="lead">店頭受け取りのご予約や、豆選び・挽き目のご相談をこちらからどうぞ。日曜日・年末年始（12/31〜1/4）は店休日のため、受け取り日に選べません。</p>
+    <div class="ocard"><b>お電話でのお問い合わせ</b><a href="tel:0948425671" style="font-family:var(--serif);font-size:22px;text-decoration:none">0948-42-5671</a><br>営業時間 10:00〜18:00（日曜定休）</div>
+    <div class="ocard"><b>ご注文は100g単位</b>一日に出荷できる量に限りがございますので、大量のご注文は一度にお受けできかねる場合がございます。</div>
+   </div>
+   <div class="reveal">
+    <form id="rform" novalidate>
+     <div class="field"><label for="ftype">ご用件<em>必須</em></label><select id="ftype"><option value="">選択してください</option><option value="予約">豆の予約（店頭受け取り）</option><option value="相談">豆選び・挽き目のご相談</option><option value="配送">お取り寄せ（配送）のご相談</option><option value="ふるさと納税">ふるさと納税について</option><option value="店舗">店舗・喫茶について</option></select><p class="err">ご用件を選択してください</p></div>
+     <div class="two"><div class="field"><label for="fbean">コーヒー豆</label><select id="fbean"><option value="">未定・相談したい</option></select></div><div class="field"><label for="fgrind">お引渡しの状態</label><select id="fgrind"></select></div></div>
+     <div class="two"><div class="field"><label for="fqty">数量</label><select id="fqty"></select></div><div class="field"><span class="fl">受け取り方法</span><div class="radios"><label><input type="radio" name="recv" value="店頭" checked>店頭</label><label><input type="radio" name="recv" value="配送">配送</label></div></div></div>
+     <div class="field"><label for="fdate">受け取り・ご来店希望日</label><input type="date" id="fdate"><p id="dhint"></p><p class="err" id="dErr">営業日を選択してください</p></div>
+     <div class="two"><div class="field"><label for="fname">お名前<em>必須</em></label><input id="fname" autocomplete="name" placeholder="例）嘉麻 花子"><p class="err">お名前を入力してください</p></div><div class="field"><label for="ftel">電話番号<em>必須</em></label><input id="ftel" type="tel" autocomplete="tel" placeholder="例）090-0000-0000"><p class="err">電話番号を入力してください</p></div></div>
+     <div class="field"><label for="fmail">メールアドレス</label><input id="fmail" type="email" autocomplete="email" placeholder="例）name@example.jp"><p class="err">メールアドレスの形式をご確認ください</p></div>
+     <div class="field"><label for="fmsg">ご相談内容</label><textarea id="fmsg" placeholder="好みの味わいや飲み方、受け取り時間のご希望など"></textarea></div>
+     <button class="btn cu" type="submit" style="width:100%">内容を確認して送信（デモ）</button>
+     <p class="demo">※これは見本サイトのデモフォームです。入力内容は送信・保存されません。</p>
+    </form>
+    <div id="done" aria-live="polite"><h3>ご予約・ご相談を受け付けました（デモ）</h3><p style="font-size:13px;margin-top:4px">実際の運用では、店舗から折り返しご連絡いたします。</p><ul id="doneList"></ul></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="img/logo.png" alt="自家焙煎おだ珈琲 ロゴ" width="398" height="105" loading="lazy">
+  <div><b>自家焙煎 おだ珈琲</b><br>〒820-0206 福岡県嘉麻市鴨生240（味よし食堂の二階）／TEL 0948-42-5671<br>営業 10:00〜18:00・日曜定休（祝日は営業）<small>ロゴデザイン：Maniackers Design ／ このページはリニューアル提案用の見本サイトです。© 自家焙煎 おだ珈琲</small></div>
+ </div>
+</footer>
+
+<nav id="bbar" aria-label="クイックメニュー">
+ <a href="tel:0948425671"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>電話</a>
+ <a href="#reserve" class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="12" rx="6" ry="9" transform="rotate(30 12 12)"/><path d="M9 5c3 4 3 10 6 14"/></svg>豆の相談</a>
+ <a href="#shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>アクセス</a>
+</nav>
+
+<div id="lb" role="dialog" aria-label="写真の拡大表示"><button class="x" type="button" aria-label="閉じる">×</button><button class="pv" type="button" aria-label="前の写真">‹</button><img id="lbImg" alt=""><p id="lbCap"></p><p id="lbCnt"></p><button class="nx" type="button" aria-label="次の写真">›</button></div>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+/* ---------- intro ---------- */
+var intro=$('#intro'),skip=$('#skip'),introDone=false;
+document.body.classList.add('lock');
+function endIntro(){if(introDone)return;introDone=true;intro.classList.add('out');skip.classList.add('gone');setTimeout(function(){intro.classList.add('gone');document.body.classList.remove('lock');},350);}
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+setTimeout(endIntro,reduce?700:3050);
+skip.addEventListener('click',function(e){e.stopPropagation();endIntro();});
+intro.addEventListener('click',endIntro);
+intro.addEventListener('touchend',function(e){e.preventDefault();endIntro();},{passive:false});
+document.addEventListener('keydown',function(e){if(!introDone&&(e.key==='Escape'||e.key==='Enter')){e.preventDefault();endIntro();}});
+
+/* ---------- JST helpers ---------- */
+function jstNow(){var d=new Date(Date.now()+9*3600000);return {y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate(),w:d.getUTCDay(),h:d.getUTCHours(),mi:d.getUTCMinutes()};}
+var WD=['日','月','火','水','木','金','土'];
+var CLOSED={'2026-12':{6:'店休日',13:'店休日',20:'店休日',27:'店休日',31:'年末年始休業'},'2027-1':{1:'年末年始休業',2:'年末年始休業',3:'年末年始休業',4:'年末年始休業',10:'店休日',17:'店休日',24:'店休日',31:'店休日'}};
+function wday(y,m,d){return new Date(Date.UTC(y,m-1,d)).getUTCDay();}
+function dayState(y,m,d){var k=y+'-'+m;if(CLOSED[k]&&CLOSED[k][d])return CLOSED[k][d];if(wday(y,m,d)===0)return '店休日';return 'open';}
+function addDay(y,m,d,n){var t=new Date(Date.UTC(y,m-1,d+n));return [t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate()];}
+function nextOpen(y,m,d){for(var i=1;i<40;i++){var a=addDay(y,m,d,i);if(dayState(a[0],a[1],a[2])==='open')return a;}return null;}
+function fmt(a){return a[1]+'月'+a[2]+'日('+WD[wday(a[0],a[1],a[2])]+')';}
+function cmp(a,b){return (a[0]*10000+a[1]*100+a[2])-(b[0]*10000+b[1]*100+b[2]);}
+
+/* ---------- status & countdown ---------- */
+(function(){var n=jstNow(),st=dayState(n.y,n.m,n.d),el=$('#status'),tx=$('#statusTxt'),mins=n.h*60+n.mi,no;
+ if(st==='open'){
+  if(mins<600){el.classList.add('open');tx.textContent='本日は営業日・10:00開店（豆のご購入は10時前でも対応）';}
+  else if(mins<1080){el.classList.add('open');tx.textContent='ただいま営業中（本日 10:00〜18:00）';}
+  else{no=nextOpen(n.y,n.m,n.d);el.classList.add('closed');tx.textContent='本日の営業は終了しました／次の営業日 '+(no?fmt(no):'')+' 10:00〜';}
+ }else{no=nextOpen(n.y,n.m,n.d);el.classList.add('closed');tx.textContent='本日は'+st+'です／次の営業日 '+(no?fmt(no):'')+' 10:00〜';}
+ var today=[n.y,n.m,n.d],s=[2026,12,31],e=[2027,1,4],c=$('#countTxt');
+ if(cmp(today,s)<0){var diff=Math.round((Date.UTC(2026,11,31)-Date.UTC(n.y,n.m-1,n.d))/86400000);c.innerHTML='年末年始休業（12/31〜1/4）まで あと<strong>'+diff+'</strong>日。年内最終営業日は12月30日(水)、2027年は1月5日(火)より営業いたします。';}
+ else if(cmp(today,e)<=0){c.innerHTML='ただいま年末年始休業中です。2027年は<strong>1月5日(火)</strong>より営業いたします。';}
+ else{c.textContent='本年もどうぞよろしくお願いいたします。営業時間 10:00〜18:00（日曜定休）';}
+})();
+
+/* ---------- calendar ---------- */
+var calMonths=[[2026,12],[2027,1]],calIdx=0,selDay=null;
+(function(){var n=jstNow();if(n.y===2027)calIdx=1;})();
+function renderCal(){var y=calMonths[calIdx][0],m=calMonths[calIdx][1],n=jstNow(),box=$('#days');
+ $('#calTitle').textContent=y+'年'+m+'月';$('#calPrev').disabled=calIdx===0;$('#calNext').disabled=calIdx===calMonths.length-1;
+ var first=wday(y,m,1),len=new Date(Date.UTC(y,m,0)).getUTCDate(),h='';
+ for(var i=0;i<first;i++)h+='<span class="blank"></span>';
+ for(var d=1;d<=len;d++){var st=dayState(y,m,d),c=st==='open'?'':(st==='年末年始休業'?'ny':'cl');if(y===2027&&m===1&&d===5)c='st';if(n.y===y&&n.m===m&&n.d===d)c+=' today';h+='<button type="button" data-d="'+d+'" class="'+c+'" aria-label="'+m+'月'+d+'日 '+(st==='open'?'営業日':st)+'">'+d+'</button>';}
+ box.innerHTML=h;
+ var def=(n.y===y&&n.m===m)?n.d:1;showDay(y,m,def);
+}
+function showDay(y,m,d){var st=dayState(y,m,d),a=[y,m,d],t;
+ $$('#days button').forEach(function(b){b.classList.toggle('sel',+b.dataset.d===d);});
+ $('#dayDate').textContent=y+'年'+fmt(a);
+ if(st==='open'){t='営業 10:00〜18:00（喫茶）';if(y===2027&&m===1&&d===5)t='2027年の営業開始日 10:00〜18:00';if(y===2026&&m===12&&d===30)t='年内最終営業日 10:00〜18:00';$('#nextOpen').textContent='コーヒー豆の購入は10時前でも対応いたします'+(wday(y,m,d)===6?'／翌日曜は発送を含む全業務がお休み':'');}
+ else{t=st==='年末年始休業'?'年末年始休業（12/31〜1/4）':'店休日（'+(wday(y,m,d)===0?'日曜・発送もお休み':'休業')+'）';var no=nextOpen(y,m,d);$('#nextOpen').textContent=no?'次の営業日：'+fmt(no)+' 10:00〜18:00':'';}
+ $('#dayTxt').textContent=t;
+}
+$('#days').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var y=calMonths[calIdx][0],m=calMonths[calIdx][1];showDay(y,m,+b.dataset.d);});
+$('#calPrev').addEventListener('click',function(){if(calIdx>0){calIdx--;renderCal();}});
+$('#calNext').addEventListener('click',function(){if(calIdx<calMonths.length-1){calIdx++;renderCal();}});
+renderCal();
+
+/* ---------- news accordion ---------- */
+$$('#nlist button').forEach(function(b){b.addEventListener('click',function(){b.parentNode.classList.toggle('open');});});
+
+/* ---------- beans ---------- */
+var BEANS=[
+{id:'mild',name:'マイルドブレンド',c:['blend'],f:[],price:680,org:'オリジナルブレンド',badge:'売れ筋',tags:['マイルドな口当たり','飲みやすさ','当店の顔'],ld:'マイルドな口当たりと飲みやすさにこだわったブレンドで、店主の焙煎の研究とともに育ってきた当店の顔ともいえるコーヒーです。',more:['甘みを引き出すのに必要な条件を満たすため、銘柄をテストして選び、豆の状態も精査し、焙煎機と会話をするようにつきっきりで焙煎。さらに丁寧なハンドピックで雑味の元となる豆を取り除き、ようやくブレンドされます。','一日に何杯もコーヒーを飲む店主自身が「このコーヒーが一番美味い！」と自負し日々愛飲するコーヒーです。']},
+{id:'mocha-blend',name:'モカブレンド',c:['blend'],f:['mocha'],price:780,org:'オリジナルブレンド（イエメン産モカマタリ使用）',tags:['モカの香気','バランス'],ld:'イエメン産のモカマタリを使用したオリジナルブレンド。独特の香気を生かした味わいです。',more:['イエメン産モカマタリを飲みやすくブレンドしました。モカの風味を生かしたバランスのよい味わいです。']},
+{id:'french',name:'フレンチ',c:['blend'],f:['milk'],price:760,org:'オリジナルブレンド（深煎り）',tags:['深煎り','オ・レ／アイス向き','力強いコク'],ld:'深煎りブレンドです。ウインナーコーヒー、オ・レ、アイスコーヒーなどに最適です。',more:['コロンビアAPIAスプレモエスペシャルをベースとしてたっぷり使用し、深めに煎り上げています。力強いコロンビアのコクと酸味とまろやかさがあります。','おいしいドリップコーヒーなら粗挽き（粗挽きを冷やしてアイスで飲んでもGOOD!!）、ウインナー、オ・レ、アイスコーヒーなどにはやや細挽きがおすすめです。']},
+{id:'colombia',name:'コロンビア アピア スプレモ エスペシャル',c:['straight','spec'],f:[],price:780,org:'南米コロンビア／APIA村',tags:['甘さ・まろやかさ','力強い香り','しっかりしたコク'],ld:'甘さ・まろやかさに加え、力強い香りも持ち、しっかりとしたコクのある味わいが口いっぱいに広がります。',more:['ティピカ種の木々と標高1,850mの環境から生まれるコーヒーの実は、スクリーン18以上の大粒のものだけが精選され、さらに昔ながらの手選別を経て「スプレモ エスペシャル」を名乗ることを許されます。']},
+{id:'guatemala',name:'グァテマラ SHB アンティグア ジャスミン',c:['straight','spec'],f:['aroma'],price:880,org:'中米グァテマラ／アンティグア パストレスミル',badge:'限定ロット',tags:['華やかな香り','ボディ感','バランス'],ld:'しっかりとしたボディ感、マイルドな甘み、華やかな香り、バランスの良い味わい。',more:['100年以上の歴史を誇るPastores Mill（精製場）の熟練カッパーが全ロットをカップし、アンティグアらしい風味特性を持ったロットのみを厳選した限定ロット、それがジャスミンです。'],spec:[['規格','SHB'],['品種','ブルボン、アラビゴ(ティピカ)、カツアイ'],['精製','Washed／天日乾燥'],['標高','1500m〜1850m'],['収穫','1月〜3月']]},
+{id:'oldeani',name:'タンザニア オルディアニ AA++／カラツ農園',c:['straight','spec'],f:['choco'],price:800,org:'アフリカ東部タンザニア／カラツ地方',badge:'おすすめ',tags:['チョコレート系','濃厚なコク','甘い後味'],ld:'タンザニア、カラツ地方産。チョコレート系の風味と濃厚なコクと甘み。',more:['カラツ農園（KARATU ESTATE）で栽培される豆で、品種はブルボン種とケント種。従来のタンザニア最高とされていたAAを超えるAA++グレードで、芳醇で甘くて心地よい後味が口の中にいつまでも残ります。']},
+{id:'edelweiss',name:'タンザニア エーデルワイス AA／エーデルワイス農園',c:['straight','spec'],f:['choco'],price:810,org:'タンザニア／オルディアニ地区',badge:'売れ筋',tags:['チョコレート系の香り','しっかりした甘み','とろっとした口当たり'],ld:'チョコレート系の香りとしっかりした甘み、とろっとした口当たり。',more:['品種はブルボン種主体。優れた柔らかな酸味、しっかりとした甘味を持ち、チョコレート系の香りと少しとろっとしたような口当たりが飲んだ後に余韻となって残ります。']},
+{id:'mondul',name:'タンザニア AA モンデュール',c:['straight','spec'],f:[],price:800,org:'タンザニア／アルーシャ／モンデュール農園',badge:'おすすめ',tags:['深いコク','甘み','旨味'],ld:'深いコクと甘みを兼ね備えた旨味あるコーヒー。',more:['1931年に開設されたモンデュール農園は、タンザニアコーヒー協会のコンクールで2度金賞を受賞。持ち味であるコクを生かしつつ、しっかりと甘みが出るポイントまで焙煎しています。'],spec:[['規格','AA'],['品種','N39､KP423他'],['精製','Washed']],meter:[['甘味',2],['酸味',4],['苦味',3],['コク',4]]},
+{id:'kibo',name:'タンザニア AA KIBO マサマ・キボ',c:['straight','spec'],f:['aroma'],price:790,org:'アフリカ／タンザニア（キリマンジャロ山麓 マサマ村農園）',tags:['芳醇な香り','柔らかな口当たり','甘くコクのある味わい'],ld:'芳醇な香りと口当たりの柔らかさ、しっかりと甘くコクのある味わい。',more:['キボはキリマンジャロの中で最も高い峰の名で、タンザニア国内最高品質のコーヒーにのみつけられる冠。大粒でふっくらと形のよい豆のみを選別しています。']},
+{id:'almacca',name:'モカマタリ アルマッカ G-A',c:['straight','spec'],f:['mocha'],price:1120,org:'イエメン',badge:'おすすめ',tags:['モカの香気','香り高い','最高級クラス'],ld:'口当たりが柔らかく香り高い、モカマタリの最高級クラス品です。',more:['急な山の斜面で雨量も少なく大量生産ができない産地。厳格な品質管理の下で精選処理が行われ、欠点豆は除去されています。深煎りにすると深いコクと芳醇な香りが生まれ「ワインフレーバー」とも形容されます。']},
+{id:'banimatar',name:'モカマタリ バニーマタル',c:['straight','spec'],f:['mocha'],price:1080,org:'イエメン／バニーマタル地方',tags:['モカの香気','豊かな甘み','上品'],ld:'口当たりが柔らかく豊かな甘み、香り高く上品なモカ。',more:['バニーマタルとはアラビア語で「雨の子孫たち」の意味。金色の豆が入っていることもあり、ゴールデンマタリとも呼ばれます。独特のモカ臭は芳醇で柔らかくコクがあり、甘みを多く含むあと口に優れた珈琲です。']},
+{id:'mataris9',name:'モカマタリ９',c:['straight'],f:['mocha'],price:820,org:'中東イエメン',tags:['独特の香気','柔らかな酸味','豊かなコク'],ld:'独特の香気に柔らかな酸味、豊かなコク。',more:['モカの中でもマタリは独特のコクと香り、心地よい酸味をもち、モカマタリ好きを自負する方の多い珈琲です。']}
+];
+var CATN={blend:'BLEND',straight:'STRAIGHT',spec:'SPECIALTY'};
+function yen(n){return n.toLocaleString('ja-JP');}
+var grid=$('#beanGrid');
+grid.innerHTML=BEANS.map(function(b,i){
+ var sp=b.spec?'<dl class="spec">'+b.spec.map(function(s){return '<dt>'+s[0]+'</dt><dd>'+s[1]+'</dd>';}).join('')+'</dl>':'';
+ var mt=b.meter?'<div class="meter">'+b.meter.map(function(s){return '<div><span>'+s[0]+'</span><i><u style="width:'+(s[1]*20)+'%"></u></i></div>';}).join('')+'<p style="font-size:11px;color:#8a7461">味覚レベル（5段階・公式商品ページより）</p></div>':'';
+ return '<article class="bcard" data-id="'+b.id+'"><div class="stub">No.'+('0'+(i+1)).slice(-2)+' <b>'+CATN[b.c[b.c.length-1]]+'</b></div><div><button class="ph" type="button" data-lb="img/bean-'+b.id+'.jpg" data-cap="'+b.name+'"><img src="img/bean-'+b.id+'.jpg" alt="'+b.name+'の焙煎豆" loading="lazy" width="500" height="500">'+(b.badge?'<span class="badge">'+b.badge+'</span>':'')+'</button><div class="bd"><p class="org">'+b.org+'</p><h3>'+b.name+'</h3><p class="pr">100g <b>'+yen(b.price)+'</b>円(税込)</p><div class="tg">'+b.tags.map(function(t){return '<span>'+t+'</span>';}).join('')+'</div><p class="ld">'+b.ld+'</p><div class="more">'+b.more.map(function(t){return '<p>'+t+'</p>';}).join('')+sp+mt+'</div><div class="acts"><button type="button" class="m">詳しく見る</button><button type="button" class="r">この豆を予約</button></div></div></div></article>';
+}).join('');
+function filterBeans(c){var n=0;$$('.bcard',grid).forEach(function(el){var b=BEANS.filter(function(x){return x.id===el.dataset.id;})[0];var ok=c==='all'||b.c.indexOf(c)>=0||b.f.indexOf(c)>=0;el.classList.toggle('hide',!ok);if(ok)n++;});$('#beanCount').textContent=n+' 銘柄を表示中';$$('#beanChips button').forEach(function(x){x.classList.toggle('on',x.dataset.c===c);});}
+$('#beanChips').addEventListener('click',function(e){var b=e.target.closest('button');if(b)filterBeans(b.dataset.c);});
+filterBeans('all');
+grid.addEventListener('click',function(e){var m=e.target.closest('.acts .m'),r=e.target.closest('.acts .r');
+ if(m){var c=m.closest('.bcard');c.classList.toggle('open');m.textContent=c.classList.contains('open')?'閉じる':'詳しく見る';}
+ if(r){presetForm('予約',r.closest('.bcard').dataset.id);}
+});
+
+/* ---------- finder ---------- */
+var ans={};
+$$('#quiz .opts').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;$$('button',g).forEach(function(x){x.classList.toggle('on',x===b);});ans[g.dataset.q]=b.dataset.v;});});
+var REC={easy:[['mild','マイルドな口当たりと飲みやすさにこだわった当店の顔'],['mocha-blend','モカの風味を生かしたバランスのよい味わい']],choco:[['oldeani','チョコレート系の風味と濃厚なコクと甘み'],['edelweiss','チョコレート系の香りとしっかりした甘み、とろっとした口当たり']],mocha:[['almacca','口当たりが柔らかく香り高いモカマタリの最高級クラス品'],['banimatar','豊かな甘み、香り高く上品なモカ'],['mataris9','独特の香気に柔らかな酸味、豊かなコク']],aroma:[['guatemala','華やかな香りとしっかりとしたボディ感'],['kibo','芳醇な香りと口当たりの柔らかさ']],koku:[['mondul','深いコクと甘みを兼ね備えた旨味あるコーヒー'],['colombia','力強い香りとしっかりとしたコク']]};
+$('#qGo').addEventListener('click',function(){var out=$('#qRes');if(!ans[1]||!ans[2]){out.innerHTML='<p style="font-size:13px;color:#e9c7a5">Q1とQ2を選択してください。</p>';return;}
+ var list=REC[ans[2]].slice(0,ans[1]==='milk'?1:3);if(ans[1]==='milk')list=[['french','深煎りブレンド。オ・レ、ウインナー、アイスにはやや細挽き（＃6）がおすすめ']].concat(list);
+ out.innerHTML=list.map(function(r){var b=BEANS.filter(function(x){return x.id===r[0];})[0];return '<div class="res"><img src="img/bean-'+b.id+'.jpg" alt=""><div><b>'+b.name+'</b><small>'+r[1]+'／100g '+yen(b.price)+'円(税込)</small><button type="button" data-id="'+b.id+'">この豆を予約する ›</button></div></div>';}).join('');
+});
+$('#qRes').addEventListener('click',function(e){var b=e.target.closest('button[data-id]');if(b)presetForm('予約',b.dataset.id);});
+
+/* ---------- grind ---------- */
+var GR=[['豆のまま','ミルをお持ちならぜひこちらを！',0],['＃10 極粗挽き','目盛り最大値',15],['＃9 粗挽き','当店オススメ！の基本の挽き',13],['＃8','粗挽きと中挽きの間',11.5],['＃7 中挽き','標準的な中挽き',10],['＃6 やや細挽き','当店オ・レ、ウインナー用',8],['＃5 細挽き','細かめの挽き',6.5],['＃4','細挽きと極細挽きの間',5],['＃3.5 極細挽き','もっとも細かい挽き',3.5]];
+function drawGrind(){var i=+$('#gRange').value,g=GR[i],box=$('#gDots'),h='';$('#gName').textContent=g[0];$('#gUse').textContent=g[1];
+ if(i===0){h='<i style="left:22px;top:30px;width:26px;height:18px;transform:rotate(25deg)"></i><i style="left:50px;top:52px;width:26px;height:18px;transform:rotate(-30deg)"></i><i style="left:30px;top:60px;width:24px;height:17px;transform:rotate(70deg)"></i><i style="left:52px;top:22px;width:24px;height:17px;transform:rotate(-70deg)"></i>';}
+ else{var s=g[2],seed=7;for(var y=4;y<92;y+=s*1.25){for(var x=4;x<92;x+=s*1.25){seed=(seed*9301+49297)%233280;var r=seed/233280;h+='<i style="left:'+(x+r*3).toFixed(1)+'px;top:'+(y+r*2).toFixed(1)+'px;width:'+s.toFixed(1)+'px;height:'+(s*.8).toFixed(1)+'px"></i>';}}}
+ box.innerHTML=h;}
+$('#gRange').addEventListener('input',drawGrind);drawGrind();
+
+/* ---------- shipping calc ---------- */
+var AREAS=[['北海道',2380],['北東北（青森・岩手・秋田）',1560],['南東北（宮城・山形・福島）',1560],['関東（茨城・栃木・群馬・埼玉・千葉・神奈川・山梨・東京）',1380],['信越（新潟・長野）',1380],['北陸（富山・石川・福井）',1160],['中部（静岡・愛知・三重・岐阜）',1160],['関西（大阪・京都・滋賀・奈良・和歌山・兵庫）',920],['中国（岡山・広島・山口・鳥取・島根）',810],['四国（香川・徳島・愛媛・高知）',920],['九州（福岡・佐賀・長崎・熊本・大分・宮崎・鹿児島）',810],['沖縄',1400]];
+$('#shipBean').innerHTML=BEANS.map(function(b){return '<option value="'+b.id+'">'+b.name+'（100g '+yen(b.price)+'円）</option>';}).join('');
+$('#shipArea').innerHTML=AREAS.map(function(a,i){return '<option value="'+i+'"'+(i===10?' selected':'')+'>'+a[0]+'</option>';}).join('');
+$('#feeTable').innerHTML=AREAS.map(function(a){return '<tr><td>'+a[0]+'</td><td>'+yen(a[1])+'円</td></tr>';}).join('');
+var qty=200,pay='card';
+function calc(){var b=BEANS.filter(function(x){return x.id===$('#shipBean').value;})[0],a=AREAS[+$('#shipArea').value],item=b.price*qty/100,ship=a[1]-(qty>=1000?300:0),cod=pay==='cod'?330:0;
+ $('#shipQty').textContent=qty+'g';
+ $('#shipOut').innerHTML='<dl><dt>商品代金（'+qty+'g）</dt><dd>'+yen(item)+'円</dd><dt>送料・'+a[0].split('（')[0]+(qty>=1000?'（1kg以上 −300円）':'')+'</dt><dd>'+yen(ship)+'円</dd>'+(cod?'<dt>代引き手数料</dt><dd>330円</dd>':'')+'</dl><dl class="tot"><dt>お支払い目安（税込）</dt><dd>'+yen(item+ship+cod)+'円</dd></dl>';}
+$('#qMinus').addEventListener('click',function(){if(qty>100){qty-=100;calc();}});
+$('#qPlus').addEventListener('click',function(){if(qty<3000){qty+=100;calc();}});
+$('#shipBean').addEventListener('change',calc);$('#shipArea').addEventListener('change',calc);
+$('#paySeg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pay=b.dataset.p;$$('#paySeg button').forEach(function(x){x.classList.toggle('on',x===b);});calc();});
+calc();
+
+/* ---------- reveal ---------- */
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'}):null;
+$$('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in');});
+
+/* ---------- nav ---------- */
+$('#menuBtn').addEventListener('click',function(){document.body.classList.toggle('nav-open');});
+$$('#gnav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');});});
+var bbar=$('#bbar');window.addEventListener('scroll',function(){bbar.classList.toggle('show',window.scrollY>420);},{passive:true});
+$('#bbar a.r').addEventListener('click',function(){presetForm('相談');});
+
+/* ---------- lightbox ---------- */
+var lb=$('#lb'),lbImg=$('#lbImg'),items=[],cur=0;
+function collect(){var seen={};items=[];$$('[data-lb]').forEach(function(el){var s=el.getAttribute('data-lb');if(seen[s])return;seen[s]=1;items.push([s,el.getAttribute('data-cap')||'']);});}
+function openLb(src){collect();cur=0;for(var i=0;i<items.length;i++)if(items[i][0]===src)cur=i;showLb();lb.classList.add('show');document.body.classList.add('lock');}
+function showLb(){lbImg.src=items[cur][0];lbImg.alt=items[cur][1];$('#lbCap').textContent=items[cur][1];$('#lbCnt').textContent=(cur+1)+' / '+items.length;}
+function step(n){cur=(cur+n+items.length)%items.length;showLb();}
+function closeLb(){lb.classList.remove('show');document.body.classList.remove('lock');}
+document.addEventListener('click',function(e){var t=e.target.closest('[data-lb]');if(t&&!lb.contains(t)){e.preventDefault();openLb(t.getAttribute('data-lb'));}});
+$('#lb .nx').addEventListener('click',function(e){e.stopPropagation();step(1);});
+$('#lb .pv').addEventListener('click',function(e){e.stopPropagation();step(-1);});
+$('#lb .x').addEventListener('click',closeLb);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)step(dx<0?1:-1);sx=null;});
+
+/* ---------- form ---------- */
+var GOPT=['豆のまま','＃10 極粗挽き','＃9 粗挽き（当店オススメ）','＃8','＃7 中挽き','＃6 やや細挽き（オ・レ、ウインナー用）','＃5 細挽き','＃4','＃3.5 極細挽き'];
+$('#fbean').innerHTML+=BEANS.map(function(b){return '<option value="'+b.id+'">'+b.name+'</option>';}).join('');
+$('#fgrind').innerHTML=GOPT.map(function(g,i){return '<option'+(i===2?' selected':'')+'>'+g+'</option>';}).join('');
+var qh='';for(var q=100;q<=1000;q+=100)qh+='<option'+(q===200?' selected':'')+'>'+q+'g</option>';$('#fqty').innerHTML=qh;
+var fd=$('#fdate'),n0=jstNow(),tm=addDay(n0.y,n0.m,n0.d,1);function iso(a){return a[0]+'-'+('0'+a[1]).slice(-2)+'-'+('0'+a[2]).slice(-2);}
+fd.min=iso(tm);fd.max='2027-01-31';
+function checkDate(){var f=fd.closest('.field'),h=$('#dhint'),v=fd.value;f.classList.remove('bad');h.textContent='';if(!v)return true;var p=v.split('-').map(Number);
+ if(v<fd.min||v>fd.max){f.classList.add('bad');$('#dErr').textContent='明日以降、2027年1月31日までの日付を選択してください';return false;}
+ var st=dayState(p[0],p[1],p[2]);if(st!=='open'){var no=nextOpen(p[0],p[1],p[2]);f.classList.add('bad');$('#dErr').textContent=fmt(p)+'は'+st+'です。'+(no?'次の営業日は'+fmt(no)+'です。':'');return false;}
+ h.textContent=fmt(p)+' 営業日（10:00〜18:00）';return true;}
+fd.addEventListener('change',checkDate);fd.addEventListener('input',checkDate);
+function presetForm(type,bean){$('#ftype').value=type;if(bean)$('#fbean').value=bean;var t=$('#reserve');t.scrollIntoView({behavior:'smooth'});}
+window.presetForm=presetForm;
+$('#rform').addEventListener('submit',function(e){e.preventDefault();var ok=true;
+ function req(id,cond){var f=$(id).closest('.field');var good=cond($(id).value.trim());f.classList.toggle('bad',!good);if(!good)ok=false;}
+ req('#ftype',function(v){return !!v;});req('#fname',function(v){return v.length>0;});req('#ftel',function(v){return /^[0-9０-９\-－()+ ]{10,}$/.test(v);});req('#fmail',function(v){return !v||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);});
+ if($('#ftype').value==='予約'&&!fd.value){fd.closest('.field').classList.add('bad');$('#dErr').textContent='受け取り希望日を選択してください';ok=false;}else if(!checkDate())ok=false;
+ if(!ok){var b=$('#rform .field.bad');if(b)b.scrollIntoView({block:'center',behavior:'smooth'});return;}
+ var bean=$('#fbean').value?BEANS.filter(function(x){return x.id===$('#fbean').value;})[0].name:'未定・相談したい';
+ var rows=[['ご用件',$('#ftype').selectedOptions[0].textContent],['コーヒー豆',bean],['お引渡し',$('#fgrind').value],['数量',$('#fqty').value],['受け取り',document.querySelector('input[name=recv]:checked').value],['希望日',fd.value?fmt(fd.value.split('-').map(Number)):'指定なし'],['お名前',$('#fname').value],['電話番号',$('#ftel').value]];
+ var ul=$('#doneList');ul.innerHTML='';rows.forEach(function(r){var li=document.createElement('li');li.textContent=r[0]+'：'+r[1];ul.appendChild(li);});
+ $('#done').classList.add('show');$('#done').scrollIntoView({block:'center',behavior:'smooth'});
+});
+})();
+</script>
+</body>
+</html>
