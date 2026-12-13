@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>手作り料理の宿 四季｜長野県白馬村のペンション（一泊朝食付き）</title>
+<meta name="description" content="長野県北安曇郡白馬村、標高840m、閑静な木立の中にある客室4部屋の小さな宿「手作り料理の宿 四季」。since 1981。現在は一泊朝食付き（B&B）プランでご案内しています。">
+<meta name="theme-color" content="#eef4f8">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="手作り料理の宿 四季" />
+<meta property="og:description" content="長野県白馬村の標高840mに位置する、客室4部屋の閑静なペンション。四季折々の自然と手作りの朝食を楽しめる小さな宿です。" />
+<meta property="og:url" content="https://hazy-solace-ef2m.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="is-intro">
+
+<!-- ===== 最初の演出 ===== -->
+<div id="intro" aria-hidden="true">
+  <button class="skip" type="button" aria-label="演出をスキップ">スキップ ›</button>
+  <div class="intro-sky"></div>
+  <div class="intro-fall" id="introFall"></div>
+  <div class="intro-stage">
+    <svg class="intro-wreath" viewBox="0 0 240 240" aria-hidden="true">
+      <circle class="wr-ring" cx="120" cy="120" r="92"/>
+      <circle class="wr-ring2" cx="120" cy="120" r="80"/>
+      <g class="wr-vine">
+        <path d="M120 28c22 4 40 14 54 30"/><path d="M212 120c-4 22-14 40-30 54"/>
+        <path d="M120 212c-22-4-40-14-54-30"/><path d="M28 120c4-22 14-40 30-54"/>
+      </g>
+      <!-- プレート（食卓のお皿） -->
+      <g class="wr-plate">
+        <circle cx="120" cy="120" r="42"/><circle cx="120" cy="120" r="30"/>
+        <path d="M120 98c-4 6 4 10 0 16M128 100c-4 6 4 10 0 16M112 100c-4 6 4 10 0 16" class="steam"/>
+      </g>
+      <!-- 春：花 -->
+      <g class="m m-spring" transform="translate(120 28)">
+        <g><ellipse rx="5" ry="10" cy="-8"/><ellipse rx="5" ry="10" cy="-8" transform="rotate(72)"/><ellipse rx="5" ry="10" cy="-8" transform="rotate(144)"/><ellipse rx="5" ry="10" cy="-8" transform="rotate(216)"/><ellipse rx="5" ry="10" cy="-8" transform="rotate(288)"/><circle r="4" class="core"/></g>
+      </g>
+      <!-- 夏：葉 -->
+      <g class="m m-summer" transform="translate(212 120)">
+        <g><path d="M0 -16C12 -8 12 8 0 16C-12 8 -12 -8 0 -16Z"/><path d="M0 -14V14" class="vein"/></g>
+      </g>
+      <!-- 秋：紅葉 -->
+      <g class="m m-autumn" transform="translate(120 212)">
+        <g><path d="M0-17L3-7L12-11L8-2L16 2L7 4L9 12L1 8L0 17L-1 8L-9 12L-7 4L-16 2L-8-2L-12-11L-3-7Z"/></g>
+      </g>
+      <!-- 冬：雪の結晶 -->
+      <g class="m m-winter" transform="translate(28 120)">
+        <g><path d="M0-16V16M-14-8L14 8M-14 8L14-8M-4-12L0-8L4-12M-4 12L0 8L4 12M-14-3L-9-5L-12-10M14 3L9 5L12 10M14-3L9-5L12-10M-14 3L-9 5L-12 10"/></g>
+      </g>
+    </svg>
+    <p class="intro-sub"><span>白馬村</span><span>since 1981</span></p>
+    <h1 class="intro-title"><span class="it-s">手作り料理の宿</span><span class="it-l"><i>四</i><i>季</i></span></h1>
+  </div>
+  <svg class="intro-ridge" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+    <path class="rg-back" d="M0 120L90 92L160 104L250 58L330 86L410 40L470 70L560 22L640 64L720 44L800 80L880 36L960 72L1040 52L1120 88L1200 70V160H0Z"/>
+    <path class="rg-line" d="M0 120L90 92L160 104L250 58L330 86L410 40L470 70L560 22L640 64L720 44L800 80L880 36L960 72L1040 52L1120 88L1200 70"/>
+  </svg>
+</div>
+
+<!-- ===== ヘッダー ===== -->
+<header class="hd" id="hd">
+  <a class="brand" href="#top" aria-label="手作り料理の宿 四季 トップへ">
+    <svg viewBox="0 0 40 40" class="brand-mark" aria-hidden="true"><circle cx="20" cy="20" r="17"/><path d="M20 6V34M8 13L32 27M8 27L32 13"/></svg>
+    <span class="brand-t"><small>手作り料理の宿</small>四季</span>
+  </a>
+  <nav class="gnav" id="gnav" aria-label="メニュー">
+    <a href="#about">四季について</a><a href="#seasons">白馬の季節</a><a href="#breakfast">朝食</a><a href="#rooms">お部屋</a><a href="#stay">料金・ご予約</a><a href="#access">アクセス</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="gnav"><span></span><span></span><em>MENU</em></button>
+</header>
+
+<main id="top">
+<!-- ===== ヒーロー ===== -->
+<section class="hero">
+  <div class="hero-txt">
+    <p class="hero-kicker rv">長野県 白馬村・標高840m</p>
+    <h2 class="hero-h rv">山の景色と、<br>お庭のおいしい空気。</h2>
+    <p class="hero-lead rv">客室4部屋の小さな宿。静かな時間とお庭のおいしい空気と山の景色。閑静な別荘気分を満喫できる爽やかな宿です。</p>
+    <div class="hero-price rv">
+      <p class="hp-l">2026.12.1 〜 2027.3.31 スノーシーズン</p>
+      <p class="hp-v"><span>一泊朝食付き（B&amp;B）</span><b>12,100<small>円</small></b></p>
+      <p class="hp-n">一室2名様〜3名様ご利用・全室洋室</p>
+    </div>
+    <div class="hero-cta rv">
+      <a class="btn btn-main" href="#stay">料金・ご予約</a>
+      <a class="btn btn-sub" href="#rooms">お部屋を見る</a>
+    </div>
+  </div>
+  <figure class="hero-arch">
+    <div class="arch-in">
+      <img src="img/hero-winter.jpg" alt="岩岳スノーフィールド頂上付近から望む白馬の山々" width="1600" height="994">
+      <div class="arch-snow" id="archSnow" aria-hidden="true"></div>
+    </div>
+    <figcaption>岩岳スノーフィールド頂上付近（四季撮影）</figcaption>
+  </figure>
+</section>
+
+<div class="notice rv">
+  <p><b>お知らせ</b>現在は<strong>一泊朝食付き（B&amp;B）プランのみ</strong>のご案内です。ご宿泊のお問い合わせはメールでどうぞ。折り返しご返信いたします。</p>
+  <p class="upd">最終更新日：2026年12月6日</p>
+</div>
+
+<!-- ===== 四季について ===== -->
+<section class="sec about" id="about">
+  <div class="sec-head rv"><p class="en">About</p><h2>四季について</h2></div>
+  <div class="about-grid">
+    <div class="about-photo rv">
+      <img src="img/exterior.jpg" alt="木立に囲まれた四季の外観" width="640" height="428" loading="lazy">
+      <span class="since">since<br><b>1981.11</b></span>
+    </div>
+    <div class="about-txt rv">
+      <p>食堂の天井には丸太をそのまま使った梁。夏は木立の中にある広いお庭でゆっくりと…。</p>
+      <p>お部屋数は少ないですが、皆様にごゆっくりして頂く為に<strong>少人数4部屋・最高9名</strong>でやっております。すべてのお部屋が角部屋です。</p>
+      <p>どこへ行くにも白馬を拠点に日帰りできます。安曇野・鬼無里・戸隠・善光寺・小布施・糸魚川等々。そんな白馬でゆっくりなさいませんか。</p>
+      <ul class="facts">
+        <li><b>4</b><span>客室</span></li>
+        <li><b>9</b><span>最高定員（名）</span></li>
+        <li><b>840</b><span>標高（m）</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="strip rv" aria-label="館内の様子">
+    <figure data-lb><img src="img/dining-view.jpg" alt="食堂からの八方尾根スキー場" width="640" height="480" loading="lazy"><figcaption>食堂からの八方尾根スキー場</figcaption></figure>
+    <figure data-lb><img src="img/hall-lamp.jpg" alt="廊下の灯り" width="829" height="260" loading="lazy"><figcaption>廊下</figcaption></figure>
+    <figure data-lb><img src="img/piano.jpg" alt="ピアノのある一角" width="829" height="260" loading="lazy"><figcaption>ピアノ</figcaption></figure>
+    <figure data-lb><img src="img/stained-lamp.jpg" alt="ステンドグラスのライト" width="299" height="224" loading="lazy"><figcaption>ステンドグラスのライト</figcaption></figure>
+  </div>
+</section>
+
+<!-- ===== 白馬の季節 ===== -->
+<section class="sec seasons" id="seasons">
+  <div class="sec-head rv"><p class="en">Seasons</p><h2>白馬の季節と、四季のお庭</h2></div>
+  <div class="tabs season-tabs rv" role="tablist" aria-label="季節の切り替え">
+    <button role="tab" aria-selected="true" aria-controls="ss-snow" id="t-snow" class="on"><svg viewBox="-17 -17 34 34" aria-hidden="true"><path d="M0-16V16M-14-8L14 8M-14 8L14-8"/></svg>スノーシーズン</button>
+    <button role="tab" aria-selected="false" aria-controls="ss-green" id="t-green"><svg viewBox="-17 -17 34 34" aria-hidden="true"><path d="M0 -16C12 -8 12 8 0 16C-12 8 -12 -8 0 -16Z"/></svg>グリーンシーズン</button>
+  </div>
+  <div class="season-panels">
+    <div class="sp on" id="ss-snow" role="tabpanel" aria-labelledby="t-snow">
+      <div class="sp-grid">
+        <figure data-lb class="sp-big"><img src="img/winter-breakfast.jpg" alt="雪景色を望む食堂での朝食" width="1200" height="1600" loading="lazy"><figcaption>昨年2月の雪景色（雪が少ないシーズンでした）</figcaption></figure>
+        <div class="sp-txt">
+          <h3>白と茶を基調にした、落ち着きのある食堂</h3>
+          <p>白色と茶系色を基調とした落ち着きのある食堂…。朝食はこちらでどうぞ。食堂からは八方尾根スキー場を望みます。</p>
+          <ul class="ski rv">
+            <li><span>白馬岩岳ゴンドラ乗場</span><i style="--w:42%"></i><b>車で8分</b></li>
+            <li><span>白馬八方尾根ゴンドラ乗場</span><i style="--w:53%"></i><b>車で10分</b></li>
+            <li><span>栂池高原スキー場</span><i style="--w:79%"></i><b>車で15分</b></li>
+            <li><span>エイブル白馬五竜ゴンドラ乗場</span><i style="--w:100%"></i><b>車で19分</b></li>
+            <li><span>Hakuba47</span><i style="--w:100%"></i><b>車で19分</b></li>
+          </ul>
+          <p class="note">※道路事情により多少お時間前後します</p>
+        </div>
+      </div>
+    </div>
+    <div class="sp" id="ss-green" role="tabpanel" aria-labelledby="t-green" hidden>
+      <div class="sp-grid">
+        <figure data-lb class="sp-big"><img src="img/yurien.jpg" alt="岩岳ゆり園" width="1222" height="1600" loading="lazy"><figcaption>岩岳ゆり園</figcaption></figure>
+        <div class="sp-txt">
+          <h3>木立の中の広いお庭で、ゆっくりと</h3>
+          <p>お庭の整備は、お庭と山の景色が一体化した感じにすることが出来ました。夏は木立の中にある広いお庭でゆっくりとお過ごしください。</p>
+          <div class="mini">
+            <figure data-lb><img src="img/garden.jpg" alt="木立の中のお庭とベンチ" width="700" height="525" loading="lazy"><figcaption>お庭</figcaption></figure>
+            <figure data-lb><img src="img/flowers.jpg" alt="お庭に咲く花" width="1600" height="1167" loading="lazy"><figcaption>お庭の花</figcaption></figure>
+          </div>
+          <figure data-lb class="wide"><img src="img/butterfly.jpg" alt="草にとまる蝶" width="699" height="243" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 朝食 ===== -->
+<section class="sec breakfast" id="breakfast">
+  <div class="sec-head rv"><p class="en">Breakfast</p><h2>手作りの朝食</h2></div>
+  <div class="bf-wrap">
+    <div class="bf-lead rv">
+      <p>長年（40数年）、四季の厨房で料理をしてきました者が引き続き、手作りの朝食をご用意しております。お客様に対する気持ちは今も同じです。こころこめて準備いたしております。</p>
+      <p class="bf-time"><span>朝食</span>食堂にて <b>7:30</b> にご用意・日替わり／洋食</p>
+    </div>
+    <div class="menu-card rv">
+      <p class="mc-h">朝食付きプランの現在のメニュー<br><small>2026〜2027</small></p>
+      <ul class="mc-list">
+        <li>信州ハムとチーズの焼き立て自家製クロックムッシュ</li>
+        <li>自家製キャロットラペ</li>
+        <li>フルーツ</li>
+        <li>信州卵のゆでたまご</li>
+        <li>ジュース</li>
+        <li>コーヒー、紅茶、シリアルを信州産牛乳（または近県産）でお楽しみください</li>
+      </ul>
+      <dl class="mc-more">
+        <div><dt>二泊目</dt><dd>信州のベーコン・信州の卵・信州のウインナを使った四季オリジナルベーコンエッグ・その他</dd></div>
+        <div><dt>三泊目〜五泊目</dt><dd>四季オリジナルおまかせ料理</dd></div>
+      </dl>
+      <p class="mc-note">※2泊目・3泊目は只今調整中。材料の仕入状況により変更になることがございます。</p>
+    </div>
+  </div>
+
+  <details class="ayumi rv">
+    <summary><span>四季のあゆみ ― 2食付き時代の料理</span><i aria-hidden="true"></i></summary>
+    <div class="ayumi-in">
+      <p>2026年4月・5月・6月の2食付を最後にB&amp;Bに移行しました。長年、約46年。その時の最後の料理となった一部をご紹介します（現在は朝食付きプランのみとなります）。</p>
+      <div class="dish">
+        <figure data-lb><img src="img/trout.jpg" alt="自家製・虹鱒の燻製" width="299" height="224" loading="lazy"><figcaption>自家製・虹鱒の燻製</figcaption></figure>
+        <figure data-lb><img src="img/meat.jpg" alt="ワインにぴったりのお肉料理" width="728" height="546" loading="lazy"><figcaption>ワインにぴったりのお肉料理</figcaption></figure>
+        <figure data-lb><img src="img/choco-cake.jpg" alt="四季特製のチョコケーキ" width="1600" height="1200" loading="lazy"><figcaption>四季特製のチョコケーキ</figcaption></figure>
+      </div>
+      <p class="quote">食事作りに時間が多くかかる生活から、現在はその時間をお客様のお部屋の模様替え・庭の整備と時間が取れるようになりました。ソファの位置を山が見える方向に移動したり、お部屋の空間作りができました。サステナブル（持続可能な）な宿をめざして参ります。</p>
+    </div>
+  </details>
+</section>
+
+<!-- ===== お部屋 ===== -->
+<section class="sec rooms" id="rooms">
+  <div class="sec-head rv"><p class="en">Rooms</p><h2>お部屋のご案内</h2></div>
+  <p class="rooms-lead rv">ダブルベッドのお部屋、ツインのお部屋と全部で4部屋。すべてのお部屋が角部屋です。</p>
+  <div class="room-track rv" id="roomTrack">
+    <article class="room" data-lb><img src="img/room-a.jpg" alt="お部屋A" width="640" height="480" loading="lazy">
+      <div class="rm-b"><p class="rm-n">A</p><h3>白いダブルベッド1台＋シングルベッド1台のお部屋</h3><p>ダブルルーム／約23㎡／定員2名様</p></div></article>
+    <article class="room" data-lb><img src="img/room-b.jpg" alt="お部屋B リニューアルルーム" width="640" height="480" loading="lazy">
+      <div class="rm-b"><p class="rm-n">B</p><h3>リニューアルルーム</h3><p>ツインルーム／約17㎡<br>2022年1月リニューアル</p></div></article>
+    <article class="room" data-lb><img src="img/room-e.jpg" alt="お部屋E" width="1600" height="1200" loading="lazy">
+      <div class="rm-b"><p class="rm-n">E</p><h3>お部屋 E</h3><p>ツインルーム／約20㎡</p></div></article>
+    <article class="room" data-lb><img src="img/room-d.jpg" alt="お部屋D" width="210" height="157" loading="lazy">
+      <div class="rm-b"><p class="rm-n">D</p><h3>お部屋 D</h3><p>ツインルーム（トリプル可能）／約20㎡</p></div></article>
+  </div>
+  <div class="room-ctl rv"><button type="button" class="rc" data-d="-1" aria-label="前のお部屋">‹</button><div class="dots" id="roomDots"></div><button type="button" class="rc" data-d="1" aria-label="次のお部屋">›</button></div>
+
+  <div class="acc rv">
+    <details open><summary>四季へのご宿泊をご検討のお客様へ<i aria-hidden="true"></i></summary>
+      <ul>
+        <li>大人に選ばれているペンションです。ご予約は大人の方2名様からでお願いしております。</li>
+        <li>ペンションタイプの宿の為、ホテルのような設備はございません。全室共用バス・トイレになります。</li>
+        <li>ペットのご入館はお断りしております。館内は全て禁煙です。</li>
+      </ul></details>
+    <details><summary>館内・アメニティ<i aria-hidden="true"></i></summary>
+      <ul>
+        <li>食堂に電子レンジ・お湯ポットをご用意しております（ご利用時間17時〜20時）。お持ちになったお弁当や冷凍食品を温めてお召上がりいただけます。</li>
+        <li>徒歩圏内にはコンビニ・スーパーはございません。お店で食料品やお飲み物をご購入後のチェックインがスムーズです。</li>
+        <li>2階の廊下にバスタオル（無料貸出）・フェイスタオル・使い捨てスリッパの棚を用意しています。洗面所には使い捨て紙コップ、ペーパータオルを設置しております。</li>
+        <li>お部屋には500ミリリットルの富士山のお水をご用意しています（無料・一泊お1人様一本）。</li>
+        <li>プラスチックゴミを少しでも減らしたいと考え、マイ歯ブラシのご持参をお願いしております（お忘れの方はチェックイン時にお申し付けください・有料）。浴衣は有料の貸し出しとなります。</li>
+      </ul></details>
+    <details><summary>近年の改装工事<i aria-hidden="true"></i></summary>
+      <ul>
+        <li>客室のある階のトイレ3つの改修工事。</li>
+        <li>お風呂2か所の改修工事（浴槽内・洗い場の石タイル交換、シャワーの新設、鏡・換気扇の交換、脱衣場のタイルカーペット交換・鍵の設置、脱衣カゴの交換、脱衣場に暖房機器設置）。</li>
+        <li>厨房床を石のタイルに張替え、厨房機器を新しいものに総入れ替え。</li>
+      </ul></details>
+  </div>
+</section>
+
+<!-- ===== 料金・ご予約 ===== -->
+<section class="sec stay" id="stay">
+  <div class="sec-head rv"><p class="en">Stay</p><h2>料金・ご予約</h2></div>
+  <div class="tabs stay-tabs rv" role="tablist" aria-label="料金・ご予約の切り替え">
+    <button role="tab" class="on" aria-selected="true" aria-controls="p-price" id="t-price">料金</button>
+    <button role="tab" aria-selected="false" aria-controls="p-res" id="t-res">ご予約</button>
+    <button role="tab" aria-selected="false" aria-controls="p-cancel" id="t-cancel">キャンセル</button>
+  </div>
+  <div class="stay-panels rv">
+    <div class="pp on" id="p-price" role="tabpanel" aria-labelledby="t-price">
+      <div class="price-card">
+        <p class="pc-term">ご宿泊料金<br>2026年12月1日 〜 2027年3月31日</p>
+        <p class="pc-plan">一室2名様〜3名様使用<br>一泊朝食付きプラン</p>
+        <p class="pc-yen">12,100<small>円</small></p>
+      </div>
+      <ul class="plist">
+        <li><b>宿泊税</b>2026年6月1日から、お1人様一泊に付き200円が別途かかります（白馬村宿泊税）。</li>
+        <li><b>暖房費</b>スノーシーズン（12月1日〜3月31日）は、一部負担としてお1人様一泊につき600円を別途いただいております。</li>
+        <li><b>お支払い</b>現地でのお支払いは現金のみとなります。インボイス制度に未対応の宿となります。</li>
+        <li><b>チェックイン</b>16時〜（16時開館。それまでは準備中です）／最終チェックイン19時</li>
+        <li><b>チェックアウト</b>10時まで</li>
+        <li><b>ご予約</b>大人2名様から。子供料金は設定しておりません。準備等の関係で、ご予約は前々日（2日前）までにお願い致します。</li>
+        <li><b>補助券</b>ふるさと納税白馬村宿泊補助券が使えます（宿泊予約サイトご利用以外の場合、精算時にお使いいただけます）。</li>
+      </ul>
+    </div>
+    <div class="pp" id="p-res" role="tabpanel" aria-labelledby="t-res" hidden>
+      <p>メールでご予約される場合、代表者の方のお名前・ご住所・電話番号・ご宿泊希望日・人数をお知らせください。空室状況を確認後、<b>12時間以内</b>に確認のメールをお送りいたします。</p>
+      <div class="mailbox">
+        <p class="mb-l">ご予約＆お問い合わせ</p>
+        <a class="mb-a" href="mailto:galette-mama@hotmail.co.jp?subject=%E5%AE%BF%E6%B3%8A%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">galette-mama@hotmail.co.jp</a>
+      </div>
+      <div class="tpl">
+        <div class="tpl-h"><span>ご予約時、以下をコピーしてお使いください</span><button type="button" id="copyBtn">コピー</button></div>
+<pre id="tplText">・代表者様のお名前：　　様
+・郵便番号：
+・ご住所：
+・お電話番号：
+・ご希望宿泊日：　月　日
+・泊数：　泊
+・人数：　名様</pre>
+      </div>
+    </div>
+    <div class="pp" id="p-cancel" role="tabpanel" aria-labelledby="t-cancel" hidden>
+      <p>キャンセルされる場合、ご宿泊日の14日前から当日までキャンセル料が発生いたします（一人当たりの料金）。</p>
+      <ol class="cancel">
+        <li><span>14日前〜8日前</span><b>50%</b><i style="--w:50%"></i></li>
+        <li><span>7日前〜1日前</span><b>100%</b><i style="--w:100%"></i></li>
+        <li><span>当日</span><b>100%</b><i style="--w:100%"></i></li>
+        <li><span>無連絡キャンセル</span><b>100%</b><i style="--w:100%"></i></li>
+      </ol>
+      <p class="note">※宿泊料金に対する割合です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== アクセス ===== -->
+<section class="sec access" id="access">
+  <div class="sec-head rv"><p class="en">Access</p><h2>アクセス</h2></div>
+  <div class="ac-grid">
+    <div class="ac-card rv">
+      <p class="ac-name">手作り料理の宿 四季</p>
+      <p>〒399-9301<br>長野県北安曇郡白馬村大字北城9464-57</p>
+      <p class="ac-tel"><a href="tel:0261725178">TEL 0261-72-5178</a></p>
+      <a class="btn btn-sub" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%95%B7%E9%87%8E%E7%9C%8C%E5%8C%97%E5%AE%89%E6%9B%87%E9%83%A1%E7%99%BD%E9%A6%AC%E6%9D%91%E5%8C%97%E5%9F%8E9464-57" target="_blank" rel="noopener">地図アプリで開く</a>
+    </div>
+    <div class="ac-route rv">
+      <h3>道案内</h3>
+      <ol class="route">
+        <li>どんぐり村を入ってから坂道を登ってきます。</li>
+        <li>どんぐり村入口から550m上がってきて左折。</li>
+        <li>そこから100m進むと、右手に四季があります。<small>この間看板はありません。</small></li>
+      </ol>
+      <p class="note">四季は標高840mにある宿です。お気をつけてお越しくださいませ。</p>
+      <ul class="near">
+        <li>温泉施設：車10分圏内に多数</li><li>コンビニ：車10分圏内に3店舗</li><li>スーパー：車15分圏内に3店舗</li>
+      </ul>
+    </div>
+  </div>
+  <div class="winter rv">
+    <h3><svg viewBox="-17 -17 34 34" aria-hidden="true"><path d="M0-16V16M-14-8L14 8M-14 8L14-8"/></svg>冬期間のご利用についてお願い</h3>
+    <ul>
+      <li>お車でお越しのお客様は、4WDが大前提となります。</li>
+      <li>必ずスタッドレスタイヤを装着して頂き、鉄チェーンもお持ちください。</li>
+      <li>冬季は積雪のため駐車場が狭くなることから、1室につきお車1台でのご利用をお願いしております。</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <svg class="ft-ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60L90 46L160 52L250 29L330 43L410 20L470 35L560 11L640 32L720 22L800 40L880 18L960 36L1040 26L1120 44L1200 35V80H0Z"/></svg>
+  <div class="ft-in">
+    <p class="ft-name"><small>手作り料理の宿</small>四季</p>
+    <p>〒399-9301 長野県北安曇郡白馬村大字北城9464-57<br>TEL 0261-72-5178 ／ galette-mama@hotmail.co.jp</p>
+    <p>当館ブログ「静かな一日」<br><a href="https://hakuba-shiki.seesaa.net/" target="_blank" rel="noopener">hakuba-shiki.seesaa.net</a></p>
+    <p class="copy">© 1999-2026 copyright by shiki. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<a class="fab" href="#stay" aria-label="料金・ご予約へ">ご予約</a>
+
+<div class="lb" id="lb" hidden>
+  <button type="button" class="lb-x" aria-label="閉じる">×</button>
+  <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
