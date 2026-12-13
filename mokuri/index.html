@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>民宿 木理（もくり）｜北海道・釧路湿原 標茶町の家庭的な小さい宿</title>
+<meta name="description" content="北海道川上郡標茶町南標茶の民宿 木理（もくり）。家庭的な小さい宿、ホッとする宿。1泊2食6,500円、釧路湿原カヌー下り（5月〜10月・宿泊者限定）、JR標茶駅送迎あり。">
+<meta name="theme-color" content="#f3ece0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Ccircle cx=%2220%22 cy=%2220%22 r=%2218%22 fill=%22%23f3ece0%22 stroke=%22%239c6439%22 stroke-width=%222%22/%3E%3Ccircle cx=%2221%22 cy=%2219%22 r=%2212%22 fill=%22none%22 stroke=%22%239c6439%22 stroke-width=%222%22/%3E%3Ccircle cx=%2220%22 cy=%2220%22 r=%225%22 fill=%22none%22 stroke=%22%239c6439%22 stroke-width=%222%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Minshuku Mokuri" />
+<meta property="og:description" content="北海道釧路湿原の標茶町にある家庭的な宿。湿原カヌー体験や手料理を提供し、旅人の交流拠点として親しまれています。" />
+<meta property="og:url" content="https://alpine-soul-f6zd.here.now/index.html" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="intro-on">
+
+<!-- ===== 最初の演出 ===== -->
+<div id="intro" role="dialog" aria-label="オープニング演出">
+  <div class="leaf leaf-l"></div><div class="leaf leaf-r"></div>
+  <div class="in-stage">
+    <div class="in-skiprow"><button type="button" class="skip">スキップ ›</button></div>
+    <svg id="inTop" class="in-rings" aria-hidden="true"></svg>
+    <div class="in-center">
+      <p class="in-pre">おかえりなさい</p>
+      <h1 class="in-name">民宿 木理</h1>
+      <p class="in-kana">（もくり）</p>
+      <p class="in-sub">北海道・釧路湿原 標茶町</p>
+    </div>
+    <svg id="inBot" class="in-river" aria-hidden="true"></svg>
+  </div>
+</div>
+
+<!-- 川の進み具合（スクロール） -->
+<div class="riverbar" aria-hidden="true"><svg id="riverSvg"></svg></div>
+
+<header class="hd" id="top">
+  <a href="#top" class="brand" aria-label="民宿 木理 トップへ">
+    <svg class="brand-ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="21" cy="19" r="13.5"/><circle cx="20" cy="20" r="9"/><circle cx="21" cy="20" r="4.5"/></svg>
+    <span class="brand-t"><b>民宿 木理</b><small>もくり ・ 標茶町南標茶</small></span>
+  </a>
+  <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="gnav"><span></span><span></span><i>メニュー</i></button>
+  <nav class="gnav" id="gnav" aria-label="ページ内メニュー">
+    <a href="#news">お知らせ</a><a href="#yado">宿のこと</a><a href="#calendar">営業カレンダー</a><a href="#canoe">カヌー・ツアー</a><a href="#price">料金</a><a href="#gallery">写真</a><a href="#around">周辺案内</a><a href="#contact" class="nav-cta">ご予約・アクセス</a>
+  </nav>
+</header>
+
+<main>
+<!-- ===== ヒーロー ===== -->
+<section class="hero">
+  <div class="hero-photo rv">
+    <svg class="hero-grain" id="heroGrain" aria-hidden="true"></svg>
+    <figure class="slice"><img src="img/gaikan.jpg" alt="新緑の木々に囲まれた民宿 木理の外観と看板" width="1361" height="765"></figure>
+  </div>
+  <div class="hero-txt rv">
+    <p class="eyebrow">平成7年7月新築開業 ・ 道東のヘソ 標茶</p>
+    <h2 class="hero-h">家庭的な小さい宿、<br>ホッとする宿。</h2>
+    <p class="hero-lead">道東の小さな家庭的な宿です。一人旅の方でも、グループでもお気軽にご利用ください。知床、根室、阿寒など日帰り圏内。木理を拠点にした道東めぐりはいかがでしょうか。</p>
+    <ul class="chips">
+      <li><b>1泊2食</b>6,500円</li>
+      <li><b>定員</b>5室8名</li>
+      <li><b>JR標茶駅</b>送迎あり</li>
+      <li><b>湿原カヌー</b>5月〜10月</li>
+    </ul>
+    <div class="hero-cta">
+      <a class="btn btn-cedar" href="tel:0154851785">電話で予約 015-485-1785</a>
+      <a class="btn btn-line" href="#calendar">休業日を確かめる</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== お知らせ ===== -->
+<section class="sec" id="news">
+  <div class="sec-hd rv"><span class="ring-ico" data-n="1"></span><div><p class="sec-en">木理のひとりごと</p><h2>お知らせ</h2></div></div>
+  <ul class="news rv">
+    <li class="nw"><button type="button" class="nw-q" aria-expanded="true"><span class="tag tag-c">料金</span>宿泊料金に関するお知らせ</button>
+      <div class="nw-a"><p>4月1日より、<strong>1泊2食付き 6,500円/人</strong>、<strong>宿泊税 100円/人</strong>とさせていただきます。どうぞご理解をお願いします。</p></div></li>
+    <li class="nw"><button type="button" class="nw-q" aria-expanded="false"><span class="tag">営業</span>個室対応をとらせていただきます</button>
+      <div class="nw-a"><p>ご夫婦・ご家族・グループはこの限りではありません。</p></div></li>
+    <li class="nw"><button type="button" class="nw-q" aria-expanded="false"><span class="tag">精算</span>キャッシュレス精算を導入しました</button>
+      <div class="nw-a"><p>「J-Coin Pay」が使えます。アプリをダウンロードしてお越しください。</p></div></li>
+    <li class="nw"><button type="button" class="nw-q" aria-expanded="false"><span class="tag tag-m">カヌー</span>カヌーツアーは2名様までです（5月〜10月）</button>
+      <div class="nw-a"><p>3名様以上は「塘路ネイチャーセンター」をご紹介させていただきます。</p></div></li>
+    <li class="nw"><button type="button" class="nw-q" aria-expanded="false"><span class="tag">お願い</span>住居併用の宿です</button>
+      <div class="nw-a"><p>玄関でチャイムを押すか、声をかけてください。お迎えに出ます。無言での入室はご遠慮ください。連泊のゲスト様は10時〜16時の間はお出かけくださいますようお願いいたします。チェックイン・チェックアウトの時刻をお守りください。</p></div></li>
+  </ul>
+</section>
+
+<!-- ===== 宿のこと ===== -->
+<section class="sec sec-yado" id="yado">
+  <div class="sec-hd rv"><span class="ring-ico" data-n="2"></span><div><p class="sec-en">一人旅、ライダー、グループ、家族、みんな大歓迎</p><h2>宿のこと</h2></div></div>
+  <div class="yado-grid">
+    <figure class="yado-food rv"><img src="img/gratin.jpg" alt="ステーキとグラタンが並ぶ、か〜さんの手料理" width="350" height="233" loading="lazy"><figcaption>ボリューム満点、か〜さんの手料理</figcaption></figure>
+    <div class="yado-txt rv">
+      <h3>必ずお腹は空かせておいてね！</h3>
+      <p>宿主は加藤正道（と〜さん）、お料理は妻の伸子（か〜さん）。ボリューム満点の家庭料理でお迎えします。ソフトドリンクやアルコールなど、お好みの物は持ち込み自由。クラシックビール（350ml缶）のみ250円で販売しています。</p>
+      <dl class="facts">
+        <div><dt>定員</dt><dd>5室8名（ご家族以外は個室対応）</dd></div>
+        <div><dt>チェックイン</dt><dd>16時から ・ JR標茶駅 送迎あり</dd></div>
+        <div><dt>インターネット</dt><dd>フリーWi-Fiあり（ご自分の端末をご用意ください）</dd></div>
+        <div><dt>持ち物</dt><dd>タオル・洗面道具はご用意がありません。ご持参ください</dd></div>
+        <div><dt>お支払い</dt><dd>現地精算 ・ キャッシュレス「J-Coin Pay」可</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="toho rv">
+    <div class="toho-hd"><h3>とほ宿ってどんなところ？</h3><p>木理は旅人宿の情報誌「とほ」のネットワークの宿です。</p></div>
+    <ol class="toho-list">
+      <li><b>小規模でゆったり</b>宿の定員は30人以下と比較的小規模。リラックスして過ごせます。</li>
+      <li><b>旅人どうしの出会い</b>一人旅の方が多く、宿のスタッフはもちろん他の旅人とも気軽にコミュニケーション。土地の情報を教え合うことも。</li>
+      <li><b>自分のプランで旅する人を応援</b>とほ宿が初めての方も気軽に泊まれ、それぞれのスタイルでくつろげるよう気を配っています。</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== 営業カレンダー ===== -->
+<section class="sec" id="calendar">
+  <div class="sec-hd rv"><span class="ring-ico" data-n="3"></span><div><p class="sec-en">ご検討の方は必ずご確認ください</p><h2>営業カレンダー</h2></div></div>
+  <div class="cal-wrap rv">
+    <div class="mtabs" role="tablist" aria-label="月の切替">
+      <button type="button" role="tab" data-m="0" class="on">12月</button><button type="button" role="tab" data-m="1">1月</button><button type="button" role="tab" data-m="2">2月</button><button type="button" role="tab" data-m="3">3月</button>
+    </div>
+    <div class="cal">
+      <p class="cal-title" id="calTitle">2026年12月</p>
+      <div class="cal-dow"><span class="sun">日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span class="sat">土</span></div>
+      <div class="cal-grid" id="calGrid"></div>
+      <p class="cal-sum" id="calSum"></p>
+      <p class="cal-legend"><span class="lg lg-off"></span>休業日　<span class="lg lg-open"></span>営業日</p>
+    </div>
+    <div class="cal-note">
+      <h3>ご予約前のお願い</h3>
+      <ul>
+        <li>休みが多いです。必ずカレンダーをご確認ください。</li>
+        <li>休業日は予約を確認できない場合があります。お急ぎの方はお電話でお申し込みください。</li>
+        <li><strong>前日・当日のご予約はお電話</strong>にてお受けします。</li>
+        <li>当日のお電話の場合、ご飯を提供できないことがありますのでご了承ください。</li>
+      </ul>
+      <p class="mini">※2026年12月13日時点の公式カレンダーより掲載。最新の状況はお電話でご確認ください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== カヌー・ツアー ===== -->
+<section class="sec sec-canoe" id="canoe">
+  <div class="sec-hd rv"><span class="ring-ico" data-n="4"></span><div><p class="sec-en">宿泊者限定 ・ 要予約</p><h2>湿原カヌー下り・ツアー</h2></div></div>
+  <div class="canoe-grid">
+    <div class="course rv">
+      <svg id="courseSvg" viewBox="0 0 520 360" role="img" aria-label="五十石橋から茅沼カヌーポートまでのコース図">
+        <defs><linearGradient id="cw" x1="0" x2="1"><stop offset="0" stop-color="#9fb0b8"/><stop offset="1" stop-color="#7f939d"/></linearGradient></defs>
+        <g class="reeds" id="courseReeds"></g>
+        <path id="coursePath" d="M40 70 C120 40 170 120 130 170 S150 270 240 250 S330 140 390 190 S420 300 480 300" fill="none" stroke="url(#cw)" stroke-width="20" stroke-linecap="round"/>
+        <path d="M40 70 C120 40 170 120 130 170 S150 270 240 250 S330 140 390 190 S420 300 480 300" fill="none" stroke="#f3ece0" stroke-width="2" stroke-dasharray="3 9" opacity=".8"/>
+        <g class="pin"><circle cx="40" cy="70" r="9"/><text x="62" y="54">五十石橋</text><text x="62" y="80" class="sm">出発 6:30</text></g>
+        <g class="pin"><circle cx="480" cy="300" r="9"/><text x="470" y="336" text-anchor="end">茅沼カヌーポート</text></g>
+        <text x="300" y="120" class="sm">約1時間半・6〜7km</text>
+        <g id="courseCanoe"><path d="M-22 0 Q0 9 22 0 Q0 4 -22 0Z" fill="#9c6439"/><path d="M-2 -1 L1 -12 L4 -1Z" fill="#6f4426"/><circle cx="1.5" cy="-14" r="3.2" fill="#6f4426"/><path d="M-12 -12 L14 4" stroke="#6f4426" stroke-width="1.6"/></g>
+      </svg>
+      <button type="button" class="btn btn-line btn-sm" id="coursePlay">コースをたどる ›</button>
+    </div>
+    <div class="canoe-txt rv">
+      <figure class="canoe-ph"><img src="img/canoe.jpg" alt="新緑の釧路川をゆく赤いカヌー" width="480" height="318" loading="lazy"></figure>
+      <p class="canoe-lead">湿原の中をゆったりと。時にはタンチョウやエゾシカとニアミスすることも。ガイドが同乗しますので初体験でも安心です。</p>
+      <dl class="facts facts-c">
+        <div><dt>コース</dt><dd>五十石橋から茅沼カヌーポートまで</dd></div>
+        <div><dt>時間</dt><dd>午前6時半出発 ・ 約1時間半（6〜7km）</dd></div>
+        <div><dt>料金</dt><dd><strong>1名様 8,000円</strong>（宿泊者のみの特価）</dd></div>
+        <div><dt>期間・人数</dt><dd>5月〜10月 ・ 2名様まで（3名様以上はカヌー業者さんをご紹介）</dd></div>
+        <div><dt>朝ごはん</dt><dd>景色を見ながら途中で食べます</dd></div>
+        <div><dt>お子さま</dt><dd>小学生以上可 ・ 料金は同額です</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="tours rv">
+    <h3 class="tours-h">オプショナルツアー<small>宿泊者に限る ・ 要予約</small></h3>
+    <div class="tfilter" role="tablist" aria-label="ツアーの絞り込み">
+      <button type="button" data-t="all" class="on">すべて</button><button type="button" data-t="water">湿原・水辺</button><button type="button" data-t="life">生きもの・景色</button><button type="button" data-t="winter">冬・お正月</button>
+    </div>
+    <ul class="tour-list" id="tourList">
+      <li data-t="water"><span class="t-ico">◠</span><h4>湿原カヌー下り</h4><p>五十石橋〜茅沼カヌーポート。5月〜10月、6:30出発、2名様まで。</p><b>1名様 8,000円</b></li>
+      <li data-t="life"><span class="t-ico">◎</span><h4>写真撮影ツアー</h4><p>タンチョウ、エゾフクロウ、キタキツネ、エゾシカや絶景などの写真撮影。プロのカメラマンのと〜さんがついているから初心者でも安心。</p><b>1名様 5,000円</b></li>
+      <li data-t="life"><span class="t-ico">◇</span><h4>タンチョウウォッチング</h4><p>鶴居村や釧路湿原周辺でタンチョウウォッチング。4名様まで。</p><b>1名様 5,000円</b></li>
+      <li data-t="water winter"><span class="t-ico">❄</span><h4>ワカサギ釣りツアー</h4><p>凍った湖の上でワカサギを釣りましょう。その場でワカサギのフライも食べられます。4名様まで。</p><b>1名様 1,500円より<small>（別途遊漁料実費）</small></b></li>
+      <li data-t="water"><span class="t-ico">〜</span><h4>川釣り体験</h4><p>山奥の川に入って釣りを楽しみましょう。大自然に包まれてゆったりとした時間を。</p><b>要相談</b></li>
+      <li data-t="winter"><span class="t-ico">☀</span><h4>初日の出ツアー</h4><p>毎年恒例、お正月の初日の出を見に行きます。</p><b>無料<small>（飲食は各自実費）</small></b></li>
+      <li data-t="life"><span class="t-ico">△</span><h4>林道ツアー</h4><p>鶴居村や釧路湿原周辺でオフロードを疾走。</p><b>要相談</b></li>
+    </ul>
+    <p class="tour-cnt" id="tourCnt"></p>
+  </div>
+</section>
+
+<!-- ===== 料金 ===== -->
+<section class="sec" id="price">
+  <div class="sec-hd rv"><span class="ring-ico" data-n="5"></span><div><p class="sec-en">お一人様あたり</p><h2>宿泊料金</h2></div></div>
+  <div class="price-wrap rv">
+    <div class="ftabs" role="tablist" aria-label="料金の切替">
+      <button type="button" data-f="adult" class="on">大人</button><button type="button" data-f="child">お子さま</button><button type="button" data-f="extra">加算・ご案内</button>
+    </div>
+    <div class="fpanel on" data-f="adult">
+      <ul class="plist">
+        <li><span>1泊2食</span><b>6,500<small>円</small></b></li>
+        <li><span>1泊夕食</span><b>6,000<small>円</small></b></li>
+        <li><span>1泊朝食</span><b>5,500<small>円</small></b></li>
+        <li><span>素泊り</span><b>5,000<small>円</small></b></li>
+      </ul>
+      <p class="mini">中学生は大人料金です。カップル・ご家族は1室で対応いたします。</p>
+    </div>
+    <div class="fpanel" data-f="child" hidden>
+      <ul class="plist">
+        <li><span>小学生（2食付）</span><b>4,500<small>円</small></b></li>
+        <li><span>幼児（2食付き）</span><b>1,500<small>円</small></b></li>
+        <li><span>幼児（食事なし）</span><b>無料</b></li>
+      </ul>
+    </div>
+    <div class="fpanel" data-f="extra" hidden>
+      <ul class="plist">
+        <li><span>北海道宿泊税（1名様1泊につき）</span><b>100<small>円</small></b></li>
+        <li><span>暖房料（10月〜5月）</span><b>+400<small>円</small></b></li>
+        <li><span>クラシックビール（350ml缶）</span><b>250<small>円</small></b></li>
+      </ul>
+      <p class="mini">無断キャンセル料金は100％です。万が一来られなくなったら、必ずお電話ください。</p>
+    </div>
+    <div class="calc">
+      <h3>大人おひとり様の目安</h3>
+      <div class="calc-row">
+        <label>プラン<select id="cPlan"><option value="6500">1泊2食</option><option value="6000">1泊夕食</option><option value="5500">1泊朝食</option><option value="5000">素泊り</option></select></label>
+        <label>泊数<select id="cNight"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+        <label>人数<select id="cPeople"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+      </div>
+      <label class="sw"><input type="checkbox" id="cHeat" checked><span></span>暖房期（10月〜5月）</label>
+      <p class="calc-out"><span id="cTotal">7,000</span><small>円</small></p>
+      <p class="calc-break" id="cBreak"></p>
+      <p class="mini">※公式の料金表をもとにした目安です。正式な金額はご予約時に宿へご確認ください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 写真 ===== -->
+<section class="sec sec-gal" id="gallery">
+  <div class="sec-hd rv"><span class="ring-ico" data-n="6"></span><div><p class="sec-en">木理の写真館</p><h2>宿と湿原の写真</h2></div></div>
+  <div class="gfilter rv" role="tablist" aria-label="写真の絞り込み">
+    <button type="button" data-g="all" class="on">すべて</button><button type="button" data-g="yado">宿と食事</button><button type="button" data-g="wet">カヌーと湿原</button><button type="button" data-g="life">生きもの</button><button type="button" data-g="doto">道東めぐり</button>
+  </div>
+  <ul class="ggrid rv" id="ggrid">
+    <li data-g="yado" ><button type="button"><img src="img/gaikan.jpg" alt="新緑の木理" loading="lazy" width="1361" height="765"></button><span>新緑の木理</span></li>
+    <li data-g="yado"><button type="button"><img src="img/gratin.jpg" alt="か〜さんの手料理" loading="lazy" width="350" height="233"></button><span>か〜さんの手料理</span></li>
+    <li data-g="yado"><button type="button"><img src="img/gaikan2.jpg" alt="木理の外観" loading="lazy" width="250" height="170"></button><span>木理の外観</span></li>
+    <li data-g="wet"><button type="button"><img src="img/canoe.jpg" alt="湿原カヌー下り" loading="lazy" width="480" height="318"></button><span>湿原カヌー下り</span></li>
+    <li data-g="wet"><button type="button"><img src="img/kushirogawa.jpg" alt="冬の釧路川" loading="lazy" width="503" height="365"></button><span>冬の釧路川</span></li>
+    <li data-g="wet" ><button type="button"><img src="img/hosooka.jpg" alt="細岡からの夕陽" loading="lazy" width="361" height="525"></button><span>細岡からの夕陽</span></li>
+    <li data-g="wet"><button type="button"><img src="img/kottaro.jpg" alt="コッタロ湿原" loading="lazy" width="523" height="335"></button><span>コッタロ湿原</span></li>
+    <li data-g="wet"><button type="button"><img src="img/touro.jpg" alt="塘路湖" loading="lazy" width="224" height="150"></button><span>塘路湖</span></li>
+    <li data-g="life" ><button type="button"><img src="img/g-tancho.jpg" alt="晩秋のタンチョウ" loading="lazy" width="1400" height="1050"></button><span>晩秋のタンチョウ</span></li>
+    <li data-g="life"><button type="button"><img src="img/g-tsuru.jpg" alt="大空を舞うタンチョウ" loading="lazy" width="480" height="321"></button><span>大空を舞うタンチョウ</span></li>
+    <li data-g="life"><button type="button"><img src="img/tancho-snow.jpg" alt="雪原のタンチョウ" loading="lazy" width="320" height="214"></button><span>雪原のタンチョウ</span></li>
+    <li data-g="life"><button type="button"><img src="img/tancho-river.jpg" alt="川辺のタンチョウ" loading="lazy" width="320" height="214"></button><span>川辺のタンチョウ</span></li>
+    <li data-g="life"><button type="button"><img src="img/g-washi.jpg" alt="雪原のタンチョウと猛禽" loading="lazy" width="640" height="480"></button><span>雪原のタンチョウと猛禽</span></li>
+    <li data-g="life"><button type="button"><img src="img/g-risu.jpg" alt="雪の上のエゾリス" loading="lazy" width="320" height="214"></button><span>雪の上のエゾリス</span></li>
+    <li data-g="doto"><button type="button"><img src="img/g-shibare.jpg" alt="しばれる朝" loading="lazy" width="320" height="214"></button><span>しばれる朝</span></li>
+    <li data-g="doto"><button type="button"><img src="img/muhyo.jpg" alt="霧氷の林" loading="lazy" width="320" height="214"></button><span>霧氷の林</span></li>
+    <li data-g="doto"><button type="button"><img src="img/mashu.jpg" alt="摩周湖の朝焼け" loading="lazy" width="594" height="403"></button><span>摩周湖の朝焼け</span></li>
+    <li data-g="doto"><button type="button"><img src="img/mashu-moon.jpg" alt="月夜の摩周" loading="lazy" width="500" height="333"></button><span>月夜の摩周</span></li>
+    <li data-g="doto"><button type="button"><img src="img/sankaku.jpg" alt="三角点からSL" loading="lazy" width="503" height="363"></button><span>三角点からSL</span></li>
+    <li data-g="doto"><button type="button"><img src="img/tawa.jpg" alt="多和平の色とりどりのテント" loading="lazy" width="527" height="363"></button><span>多和平の色とりどりのテント</span></li>
+    <li data-g="doto"><button type="button"><img src="img/bokujo.jpg" alt="残雪の山並みと牧草地" loading="lazy" width="320" height="240"></button><span>残雪の山並みと牧草地</span></li>
+    <li data-g="doto"><button type="button"><img src="img/lake.jpg" alt="展望台から望む湖" loading="lazy" width="320" height="240"></button><span>展望台から望む湖</span></li>
+  </ul>
+  <p class="g-cnt" id="gCnt"></p>
+</section>
+
+<!-- ===== 周辺案内 ===== -->
+<section class="sec" id="around">
+  <div class="sec-hd rv"><span class="ring-ico" data-n="7"></span><div><p class="sec-en">標茶は道東のヘソ</p><h2>周辺案内</h2></div></div>
+  <div class="around rv">
+    <article class="spot spot-big"><img src="img/kushirogawa.jpg" alt="冬の釧路川" loading="lazy" width="503" height="365"><div><h3>釧路湿原</h3><p>釧路市の北部に広がる日本最大の湿原。特別天然記念物のタンチョウをはじめ、エゾシカ、キタキツネ、エゾリス、シマフクロウ、オジロワシなど野生動物も数多く、植物もおよそ1000種。厳冬の湿原では川面の蓮氷、けあらし、サンピラー、霧氷も。</p></div></article>
+    <article class="spot"><img src="img/touro.jpg" alt="塘路湖" loading="lazy" width="224" height="150"><div><h3>塘路湖</h3><p>夏は釧路湿原カヌーの出発点、冬はワカサギ釣りなど。冬の御神渡りは神秘的です。</p></div></article>
+    <article class="spot"><img src="img/hosooka.jpg" alt="細岡からの夕陽" loading="lazy" width="361" height="525"><div><h3>細岡展望台</h3><p>釧路川の蛇行と湿原、雄阿寒・雌阿寒の山並みを一望。夕暮れ時の赤く染まる湿原もきれい。</p></div></article>
+    <article class="spot"><img src="img/kottaro.jpg" alt="コッタロ湿原" loading="lazy" width="523" height="335"><div><h3>コッタロ展望台</h3><p>釧路湿原の北部。コッタロ川流域の湿原を一望でき、夏季はタンチョウがよく見られます。</p></div></article>
+    <article class="spot"><img src="img/sankaku.jpg" alt="三角点からSL" loading="lazy" width="503" height="363"><div><h3>サルボ展望台・三角点</h3><p>塘路湖やサルルン沼などの湖沼群、阿寒岳を望めます。少し早起きして日の出もおすすめ。</p></div></article>
+    <article class="spot"><img src="img/tawa.jpg" alt="多和平" loading="lazy" width="527" height="363"><div><h3>多和平</h3><p>360度の地平線が見渡せる大牧場。木理から車で約25分。夜には満天の星空、毎年1月1日には初日の出フェスティバルも。</p></div></article>
+    <article class="spot"><img src="img/mashu.jpg" alt="摩周湖の朝焼け" loading="lazy" width="594" height="403"><div><h3>摩周湖</h3><p>世界屈指の透明度を誇るカルデラ湖。「霧の湖」とも。摩周の朝焼け、月夜の摩周湖も神秘的です。</p></div></article>
+    <article class="spot spot-txt"><div><h3>900草原・屈斜路湖</h3><p>開陽台、多和平とならぶ三大展望地の900草原。北海道で第二位の広さのカルデラ湖・屈斜路湖は周辺に多くの温泉があり、2、3月には御神渡りも。</p></div></article>
+    <article class="spot"><img src="img/aurora.jpg" alt="オーロラリゾート入り口" loading="lazy" width="544" height="374"><div><h3>温泉</h3><p>木理周辺に9軒。近くでは美人の湯と言われる味幸園がおすすめ。無料の露天風呂・からまつの湯や川北温泉、屈斜路湖畔、川湯など道東には温泉が数多くあります。</p><button type="button" class="btn btn-line btn-sm" id="spaBtn">木理 温泉マップを見る ›</button></div></article>
+  </div>
+</section>
+
+<!-- ===== ご予約・アクセス ===== -->
+<section class="sec sec-contact" id="contact">
+  <div class="sec-hd rv"><span class="ring-ico" data-n="8"></span><div><p class="sec-en">お問い合わせ、ご予約お待ちしています</p><h2>ご予約・アクセス</h2></div></div>
+  <div class="contact-grid">
+    <div class="ct rv">
+      <div class="ctabs" role="tablist" aria-label="連絡方法">
+        <button type="button" data-c="tel" class="on">電話</button><button type="button" data-c="mail">メール</button><button type="button" data-c="fax">FAX</button>
+      </div>
+      <div class="cpanel on" data-c="tel">
+        <p class="big-num"><a href="tel:0154851785">015-485-1785</a></p>
+        <p>前日・当日のご予約、当日のキャンセルはお電話でお受けします。お急ぎの方もお電話ください。</p>
+        <a class="btn btn-cedar" href="tel:0154851785">電話をかける</a>
+      </div>
+      <div class="cpanel" data-c="mail" hidden>
+        <p class="mail-addr">mokuri@palette.plala.or.jp</p>
+        <label class="purpose">ご用件
+          <select id="purpose"><option value="0">ご予約</option><option value="1">お問い合わせ</option><option value="2">キャンセル（前日まで）</option></select>
+        </label>
+        <p class="subj">件名：<span id="subjTxt"></span></p>
+        <p class="mini">「予約」または「問い合わせ」を明記し、宿泊日・お名前・食事の有無・人数・携帯の番号を必ずご記入ください。24時間以内にお返事いたします（メールの確認は午前と午後8時の2回）。受付の返信が届いていない場合は必ずお電話ください。相互の確認で予約確定となります。</p>
+        <a class="btn btn-cedar" id="mailBtn" href="#">メールを作成する</a>
+      </div>
+      <div class="cpanel" data-c="fax" hidden>
+        <p class="big-num">FAX 015-485-1726</p>
+        <p>ご予約はお電話・FAX・メールで受け付けております。宿泊日・お名前・食事の有無・人数・携帯の番号をご記入ください。</p>
+      </div>
+      <ul class="rules">
+        <li>メッセンジャー・メールは電話と重複しないようにお願いします。</li>
+        <li>Facebookページのコメント欄では予約の管理をしていません。</li>
+        <li>無断キャンセル料金は100％です。</li>
+      </ul>
+    </div>
+    <div class="access rv">
+      <svg class="amap" viewBox="0 0 520 300" role="img" aria-label="木理への道順（開運橋から国道391号を釧路方向へ約6km）">
+        <path class="a-river" d="M10 245 C90 225 140 272 220 250 S360 215 510 232"/>
+        <path class="a-road" d="M440 14 L440 296"/>
+        <path class="a-road" d="M40 140 L510 140"/>
+        <path class="a-road a-dash" id="aRoute" d="M440 236 L440 140 L190 140"/>
+        <text x="430" y="40" text-anchor="end">国道274号</text>
+        <text x="350" y="124" text-anchor="middle">国道391号</text>
+        <text x="430" y="272" text-anchor="end">開運橋</text>
+        <text x="510" y="294" text-anchor="end" class="sm">標茶市街・JR標茶駅方面 ↓</text>
+        <text x="14" y="124" class="sm">← 釧路方面</text>
+        <rect x="176" y="98" width="34" height="26" rx="5" class="a-p"/><text x="193" y="118" text-anchor="middle" class="p">P</text>
+        <circle cx="190" cy="168" r="12" class="a-home"/><text x="212" y="176">木理（一画奥）</text>
+        <text x="236" y="206" class="sm">← 道なりに約6km</text>
+        <text x="40" y="288" class="sm">釧路川</text>
+      </svg>
+      <address>〒088-2338 北海道川上郡標茶町南標茶</address>
+      <ol class="route">
+        <li>開運橋から国道391号にぶつかる交差点を、釧路方向へ道なりに直進して約6km。</li>
+        <li>国道をはさんで向かいのパーキング（P）を目印にしてください。</li>
+        <li>木理はお隣より一画引っ込んでいます。お隣は元お蕎麦屋さんで、大きなタヌキの置物が目印です。</li>
+        <li>JR標茶駅からは送迎あり（チェックインは16時からです）。</li>
+      </ol>
+      <a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B0%91%E5%AE%BF%E6%9C%A8%E7%90%86%20%E6%A8%99%E8%8C%B6%E7%94%BA%E5%8D%97%E6%A8%99%E8%8C%B6" target="_blank" rel="noopener">地図アプリで開く ›</a>
+      <p class="mini">※セイコーマート、そば店、コンビニエンスストアは閉業しています。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <svg class="ft-ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="21" cy="19" r="13.5"/><circle cx="20" cy="20" r="9"/><circle cx="21" cy="20" r="4.5"/></svg>
+  <p class="ft-name">民宿 木理（もくり）</p>
+  <p>〒088-2338 北海道川上郡標茶町南標茶<br>TEL 015-485-1785 ／ FAX 015-485-1726<br>mokuri@palette.plala.or.jp</p>
+  <p class="ft-note">※本ページはホームページリニューアルのご提案用見本です。</p>
+</footer>
+
+<div class="spbar" aria-label="ご予約ショートカット">
+  <a href="tel:0154851785"><b>☎</b>電話</a><a href="#contact" data-mail="1"><b>✉</b>メール</a><a href="#calendar"><b>▦</b>休業日</a>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-label="写真の拡大表示">
+  <button type="button" class="lb-x" aria-label="閉じる">×</button>
+  <button type="button" class="lb-p" aria-label="前の写真">‹</button>
+  <figure><img id="lbImg" src="img/gaikan.jpg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-n" aria-label="次の写真">›</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
