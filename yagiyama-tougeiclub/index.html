@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>八木山陶芸倶楽部｜仙台・瑞鳳殿入口の器と陶芸教室</title>
+<meta name="description" content="仙台市青葉区霊屋下、瑞鳳殿参道入口の陶芸工房。一日体験教室（1名3,000円）、一般教室、親子一日教室、出張教室。器の制作・販売も。">
+<meta name="theme-color" content="#2E241E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M5 9h22l-3 16a4 4 0 0 1-4 3h-8a4 4 0 0 1-4-3z%22 fill=%22%23B85D3B%22/%3E%3Cpath d=%22M5 9h22l-.6 4c-4 2-7-1-10 1s-7 1-10-1z%22 fill=%22%232E5B4F%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<meta property="og:title" content="八木山陶芸倶楽部" />
+<meta property="og:description" content="仙台市瑞鳳殿参道入口にある陶芸工房。一日体験教室や一般教室のほか、器の制作と販売を行っています。" />
+<meta property="og:url" content="https://rising-maple-ndm2.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="is-intro">
+<div id="intro" class="intro" role="dialog" aria-label="オープニング（タップでスキップ）">
+  <div class="intro__grain" aria-hidden="true"></div>
+  <p class="intro__kicker">仙台市青葉区・霊屋下</p>
+  <div class="intro__art" aria-hidden="true">
+    <svg viewBox="0 0 240 220" class="kiln">
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="78%" r="70%"><stop offset="0" stop-color="#FFD79A"/><stop offset=".45" stop-color="#E9894E"/><stop offset="1" stop-color="#7A2F1C" stop-opacity="0"/></radialGradient>
+        <clipPath id="archClip"><path d="M40 210V110a80 80 0 0 1 160 0v100z"/></clipPath>
+        <linearGradient id="cupG" x1="0" x2="1"><stop offset="0" stop-color="#8E4630"/><stop offset=".5" stop-color="#C06B45"/><stop offset="1" stop-color="#7C3A27"/></linearGradient>
+        <linearGradient id="oribe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4F8A75"/><stop offset="1" stop-color="#2E5B4F"/></linearGradient>
+      </defs>
+      <g class="kiln__bricks" fill="none" stroke="#B85D3B" stroke-width="3">
+        <path d="M24 212V110a96 96 0 0 1 192 0v102" stroke-width="10" stroke="#5A3426"/>
+        <path d="M24 212V110a96 96 0 0 1 192 0v102" stroke-dasharray="14 5"/>
+      </g>
+      <g clip-path="url(#archClip)">
+        <rect x="40" y="20" width="160" height="200" fill="#1C1511"/>
+        <ellipse class="kiln__glow" cx="120" cy="190" rx="120" ry="110" fill="url(#glow)"/>
+        <g class="kiln__shelf"><rect x="52" y="196" width="136" height="6" rx="2" fill="#3B2A21"/></g>
+        <g class="clay">
+          <path class="clay__lump" d="M84 196c-6-24 10-40 36-40s42 16 36 40z" fill="#B85D3B"/>
+          <g class="clay__cup">
+            <path d="M80 118h80l-8 66a10 10 0 0 1-10 9h-44a10 10 0 0 1-10-9z" fill="url(#cupG)"/>
+            <ellipse cx="120" cy="118" rx="40" ry="7" fill="#6E3221"/>
+            <ellipse cx="120" cy="118" rx="36" ry="5" fill="#3E1E14"/>
+            <path class="clay__glaze" d="M80 118h80l-1.6 13c-9 5-16-2-24 3s-14 6-22 1-17 2-24-2z" fill="url(#oribe)"/>
+            <path d="M104 193h32v3h-32z" fill="#5A2C1E"/>
+          </g>
+        </g>
+        <path class="drop" d="M120 40c5 8 8 12 8 16a8 8 0 0 1-16 0c0-4 3-8 8-16z" fill="#4F8A75"/>
+      </g>
+    </svg>
+  </div>
+  <h1 class="intro__name">八木山陶芸倶楽部</h1>
+  <p class="intro__sub">器と陶芸教室 ・ 瑞鳳殿入口の工房</p>
+  <button type="button" id="introSkip" class="intro__skip">スキップ</button>
+</div>
+
+<header class="hd" id="top">
+  <a class="hd__logo" href="#top"><span class="hd__mark" aria-hidden="true"></span><span>八木山陶芸倶楽部</span></a>
+  <nav class="hd__nav" aria-label="メインメニュー">
+    <a href="#lesson">教室案内</a><a href="#reserve">ご予約</a><a href="#works">器</a><a href="#away">出張教室</a><a href="#teacher">講師</a><a href="#access">アクセス</a>
+  </nav>
+  <a class="hd__tel" href="tel:09018153748"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>090-1815-3748</span></a>
+  <button type="button" class="hd__menu" id="menuBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <button type="button" class="drawer__close" id="drawerClose" aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <nav aria-label="スマホメニュー">
+    <a href="#news">お知らせ</a><a href="#lesson">教室のご案内</a><a href="#reserve">ご予約・お問い合わせ</a><a href="#works">器</a><a href="#away">出張教室の様子</a><a href="#teacher">講師</a><a href="#access">アクセス</a>
+  </nav>
+  <p class="drawer__tel"><a href="tel:09018153748"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>090-1815-3748</span></a></p>
+</div>
+
+<main>
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero__inner">
+    <div class="hero__text">
+      <p class="hero__kicker">仙台・瑞鳳殿入口の陶芸工房</p>
+      <h2 id="heroTitle" class="hero__title"><span>陶土の感触を、</span><span>暮らしの器に。</span></h2>
+      <p class="hero__lead">参道に面した落ち着きのある明るい工房で、初心者の方から経験者の方まで、思い思いの作品作りを楽しんでいます。</p>
+      <div class="hero__cta">
+        <a class="btn btn--clay" href="#lesson">一日体験 1名 3,000円</a>
+        <a class="btn btn--line" href="#reserve">予約のしかた</a>
+      </div>
+    </div>
+    <figure class="hero__arch">
+      <div class="hero__archImg"><img src="./img/top-madobe.jpg" alt="工房の窓辺に並ぶ花器と湯呑み" width="1012" height="1012"></div>
+      <figcaption>器 と 陶芸教室</figcaption>
+    </figure>
+  </div>
+  <ul class="hero__facts">
+    <li><b>粘土750g</b><span>手びねり／電動ろくろ</span></li>
+    <li><b>約1時間</b><span>作品作りの目安</span></li>
+    <li><b>約1ヵ月後</b><span>焼成してお渡し</span></li>
+    <li><b>持ち物なし</b><span>作りたいものだけ考えて</span></li>
+  </ul>
+</section>
+
+<section class="news reveal" id="news" aria-labelledby="newsT">
+  <div class="news__tag"><span>2026.9</span></div>
+  <div class="news__body">
+    <h2 id="newsT" class="news__title">通常営業しております</h2>
+    <p>パソコンの調子が悪く更新していませんでしたが、通常営業しております。一日体験教室などメール、電話で受け付けております。</p>
+  </div>
+</section>
+
+<section class="about reveal" id="about" aria-labelledby="aboutT">
+  <div class="wrap about__grid">
+    <div class="about__img"><img src="./img/works-gallery.jpg" alt="工房の入口に並べた器" width="1552" height="1052" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">About</p>
+      <h2 id="aboutT" class="h2">一人一人の工房として、<br>陶芸に親しんで。</h2>
+      <p>陶土の感触、造形の奥深さ、日々の暮らしの中で使う楽しみ。ぜひ体験していただいて、一人一人の工房として陶芸に親しんでいただきたいと思っています。</p>
+      <p>お気軽に見学、一日体験教室にお立ち寄りください。仙台への旅の思い出として、器作りを楽しんでいただくこともできます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="lesson" id="lesson" aria-labelledby="lessonT">
+  <div class="wrap">
+    <p class="eyebrow">Lesson</p>
+    <h2 id="lessonT" class="h2">陶芸教室のご案内</h2>
+    <p class="lesson__intro">はじめての方は「一日体験」、続けて通いたい方は「一般教室」。まずは見比べてみてください。</p>
+    <div class="compare reveal">
+      <article class="compare__card compare__card--try">
+        <p class="compare__label">はじめての方に</p>
+        <h3>一日体験教室</h3>
+        <p class="compare__price"><b>3,000</b><span>円／1名様</span></p>
+        <p class="compare__note">材料・焼成費込み</p>
+        <ul><li>粘土750gで手びねり、または電動ろくろ</li><li>作品作りは1時間前後</li><li>焼成後、約1ヵ月後にお渡し</li><li>お持ちいただくものはありません</li></ul>
+      </article>
+      <article class="compare__card compare__card--club">
+        <p class="compare__label">通って腕をあげたい方に</p>
+        <h3>一般教室</h3>
+        <p class="compare__price"><b>5,500</b><span>円／月4回クラス</span></p>
+        <p class="compare__price compare__price--sub"><b>3,500</b><span>円／月2回クラス</span></p>
+        <ul><li>水・土・日　10:00〜12:00／14:00〜16:00</li><li>決まったカリキュラムなし、講師と相談しながら制作</li><li>粘土代（釉薬・焼成費込み）2,000円〜／kg</li></ul>
+      </article>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="教室の種類">
+      <button role="tab" id="t-taiken" aria-controls="p-taiken" aria-selected="true">一日体験</button>
+      <button role="tab" id="t-ippan" aria-controls="p-ippan" aria-selected="false" tabindex="-1">一般教室</button>
+      <button role="tab" id="t-oyako" aria-controls="p-oyako" aria-selected="false" tabindex="-1">親子一日</button>
+      <button role="tab" id="t-shutcho" aria-controls="p-shutcho" aria-selected="false" tabindex="-1">出張教室</button>
+    </div>
+    <div class="panels">
+      <div role="tabpanel" id="p-taiken" aria-labelledby="t-taiken" class="panel">
+        <div class="panel__img"><img src="./img/lesson-rokuro.jpg" alt="電動ろくろで器を挽く手元" width="200" height="229" loading="lazy"></div>
+        <div class="panel__txt">
+          <h3>一日体験教室</h3>
+          <p>陶芸に初挑戦！してみよう、という方や、教室に通いたいけれど雰囲気を知りたいという方におすすめの一日体験。</p>
+          <dl class="spec"><dt>内容</dt><dd>粘土750gを使って好きな物を手びねり、または電動ろくろで</dd><dt>目安</dt><dd>粘土750gでカップ2個、または茶碗と小皿など</dd><dt>時間</dt><dd>作品作りは1時間前後</dd><dt>お渡し</dt><dd>焼成後、約1ヵ月後</dd><dt>料金</dt><dd>1名様 3,000円（材料、焼成費込み）</dd><dt>ご予約</dt><dd>お電話、またはメールで日時をご予約ください</dd></dl>
+          <p class="panel__memo">当日お持ちいただくものはありません。作りたいものを考えてきてください。</p>
+        </div>
+      </div>
+      <div role="tabpanel" id="p-ippan" aria-labelledby="t-ippan" class="panel" hidden>
+        <div class="panel__img"><img src="./img/lesson-estuke.jpg" alt="絵付けの道具と素焼きのカップ" width="250" height="250" loading="lazy"></div>
+        <div class="panel__txt">
+          <h3>一般教室</h3>
+          <p>決まったカリキュラムはなく、作りたいものを講師と相談しながら作り上げていきます。自由に陶芸を楽しみながら、腕をあげていきましょう。</p>
+          <dl class="spec"><dt>開講日</dt><dd>水・土・日</dd><dt>時間</dt><dd>10:00〜12:00／14:00〜16:00</dd><dt>月謝</dt><dd>月4回クラス 5,500円<br>月2回クラス 3,500円</dd><dt>粘土代</dt><dd>2,000円〜／kg（釉薬、焼成費込み）</dd></dl>
+        </div>
+      </div>
+      <div role="tabpanel" id="p-oyako" aria-labelledby="t-oyako" class="panel" hidden>
+        <div class="panel__img"><img src="./img/lesson-oyako.jpg" alt="親子一日教室で作った絵皿" width="1408" height="894" loading="lazy"></div>
+        <div class="panel__txt">
+          <h3>親子一日教室</h3>
+          <p>親子で一日体験教室に来てみませんか？幼稚園児から楽しむことができます。</p>
+          <dl class="spec"><dt>時間</dt><dd>作品作りは1時間前後</dd><dt>お渡し</dt><dd>焼成後、約1ヵ月後</dd><dt>受付</dt><dd>月 〜 土・日　10:00 〜 19:00</dd><dt>料金</dt><dd>大人 3,000円／子供 1,500円（材料、焼成費込）</dd><dt>ご予約</dt><dd>お電話、またはメールで日時をご予約ください</dd></dl>
+        </div>
+      </div>
+      <div role="tabpanel" id="p-shutcho" aria-labelledby="t-shutcho" class="panel" hidden>
+        <div class="panel__img"><img src="./img/away-4.jpg" alt="出張教室で子どもたちが作った絵皿" width="636" height="470" loading="lazy"></div>
+        <div class="panel__txt">
+          <h3>出張教室</h3>
+          <p>小学校での陶芸体験や子供会の親子レクリエーションなどに、材料を持って講師が出向き、陶芸教室を開きます。</p>
+          <dl class="spec"><dt>人数</dt><dd>6名様よりお受けします</dd><dt>粘土400g</dt><dd>マグカップ、湯のみ　1名様 1,500円</dd><dt>粘土600g</dt><dd>鉢物、ご飯茶碗など　1名様 2,000円</dd></dl>
+          <p class="panel__memo">お早めに日時をご相談ください。<a href="#away">出張教室の様子を見る</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reserve" id="reserve" aria-labelledby="reserveT">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--light">Reservation</p>
+    <h2 id="reserveT" class="h2 h2--light">ご予約・お問い合わせ</h2>
+    <p class="reserve__lead">一日体験教室・親子一日教室は、お電話またはメールで日時をご予約ください。</p>
+    <div class="reserve__grid">
+      <div class="rcard reveal">
+        <div class="rcard__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></div>
+        <h3>お電話</h3>
+        <a class="rcard__big" href="tel:09018153748">090-1815-3748</a>
+        <p>お急ぎのご予約はお電話でお願いします。工房は一人で運営しているため、外出している場合もございます。</p>
+      </div>
+      <div class="rcard reveal">
+        <div class="rcard__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+        <h3>メール</h3>
+        <a class="rcard__big rcard__big--mail" href="mailto:oriha@bg8.so-net.ne.jp" id="mailAddr">oriha@bg8.so-net.ne.jp</a>
+        <button type="button" class="copy" id="copyBtn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><span>アドレスをコピー</span></button>
+        <p class="copy__msg" id="copyMsg" role="status" aria-live="polite"></p>
+        <p>メールの返信は翌日以降になります。PCから返信のため、ブロック設定の場合など送信できないことが時々ございます。返信がない場合にはお電話でお問い合わせください。</p>
+      </div>
+      <div class="rcard rcard--list reveal">
+        <h3>メールに書いておくとスムーズなこと（例）</h3>
+        <ol>
+          <li>ご希望の教室（一日体験／親子一日 など）</li>
+          <li>ご希望の日時</li>
+          <li>人数（親子の場合は大人・子供それぞれ）</li>
+          <li>手びねり・電動ろくろのどちらにしたいか</li>
+          <li>作りたいもの（カップ、茶碗と小皿 など）</li>
+          <li>返信が届かない時のためのお電話番号</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="works" aria-labelledby="worksT">
+  <div class="wrap">
+    <p class="eyebrow">Works</p>
+    <h2 id="worksT" class="h2">器と工房の風景</h2>
+    <p class="works__lead">器の制作、販売もしております。器は工房の入口に並べていますので、お近くにお越しの際はお立ち寄りください。記念品、引き出物などのご注文も承ります（お早めにご相談ください）。</p>
+    <ul class="gal" id="gal">
+      <li class="reveal"><button type="button" data-i="0" aria-label="拡大：窓辺の花器と湯呑み"><img src="./img/top-madobe.jpg" alt="窓辺の花器と湯呑み" loading="lazy"><span>窓辺の花器と湯呑み</span></button></li>
+      <li class="reveal"><button type="button" data-i="1" aria-label="拡大：工房入口に並ぶ器"><img src="./img/works-gallery.jpg" alt="工房入口に並ぶ器" loading="lazy"><span>工房入口に並ぶ器</span></button></li>
+      <li class="reveal"><button type="button" data-i="2" aria-label="拡大：窓辺の作品とろくろ"><img src="./img/lesson-madobe.jpg" alt="窓辺の作品とろくろ" loading="lazy"><span>窓辺の作品とろくろ</span></button></li>
+      <li class="reveal"><button type="button" data-i="3" aria-label="拡大：電動ろくろでの成形"><img src="./img/lesson-rokuro.jpg" alt="電動ろくろでの成形" loading="lazy"><span>電動ろくろでの成形</span></button></li>
+      <li class="reveal"><button type="button" data-i="4" aria-label="拡大：カップと絵付けの道具"><img src="./img/lesson-estuke.jpg" alt="カップと絵付けの道具" loading="lazy"><span>カップと絵付けの道具</span></button></li>
+      <li class="reveal"><button type="button" data-i="5" aria-label="拡大：親子一日教室の絵皿"><img src="./img/lesson-oyako.jpg" alt="親子一日教室の絵皿" loading="lazy"><span>親子一日教室の絵皿</span></button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="away" id="away" aria-labelledby="awayT">
+  <div class="wrap">
+    <p class="eyebrow">Outreach</p>
+    <h2 id="awayT" class="h2">出張教室の様子</h2>
+    <p class="away__lead">子供会の集まり、市民センターでの陶芸体験。小学生1〜6年生とお母様方、約50名。1時間ほどで作ることができます。</p>
+    <ol class="steps">
+      <li class="reveal"><figure><img src="./img/away-2.jpg" alt="板状の粘土に色粘土を自由にはりつけて、絵や模様に。" loading="lazy"><figcaption><span class="steps__n">01</span>板状の粘土に色粘土を自由にはりつけて、絵や模様に。</figcaption></figure></li>
+      <li class="reveal"><figure><img src="./img/away-3.jpg" alt="のし棒で平らに密着させ、縁を少し立ち上げたらおしまい。" loading="lazy"><figcaption><span class="steps__n">02</span>のし棒で平らに密着させ、縁を少し立ち上げたらおしまい。</figcaption></figure></li>
+      <li class="reveal"><figure><img src="./img/away-4.jpg" alt="焼成するときれいに色がでます。" loading="lazy"><figcaption><span class="steps__n">03</span>焼成するときれいに色がでます。</figcaption></figure></li>
+      <li class="reveal"><figure><img src="./img/away-5.jpg" alt="元気なかわいい絵皿。" loading="lazy"><figcaption><span class="steps__n">04</span>元気なかわいい絵皿。</figcaption></figure></li>
+      <li class="reveal"><figure><img src="./img/away-6.jpg" alt="子供たちの創造性にはいつも感心。" loading="lazy"><figcaption><span class="steps__n">05</span>子供たちの創造性にはいつも感心。</figcaption></figure></li>
+    </ol>
+  </div>
+</section>
+
+<section class="teacher reveal" id="teacher" aria-labelledby="teacherT">
+  <div class="wrap teacher__grid">
+    <div class="teacher__img"><img src="./img/lesson-madobe.jpg" alt="工房の窓辺に置かれた作品とろくろ" width="600" height="854" loading="lazy"></div>
+    <div class="teacher__txt">
+      <p class="eyebrow">Teacher</p>
+      <h2 id="teacherT" class="h2">講師　折原 慎一</h2>
+      <ul class="cv">
+        <li>筑波大学 芸術学系卒</li>
+        <li>文具、雑貨デザイナーを経て、瀬戸で陶芸を学ぶ</li>
+        <li>石川県九谷の窯元で作陶</li>
+      </ul>
+      <p class="teacher__love">写真、建築、現代美術、スキー、テニス、美味しいもの、娘を愛す。</p>
+      <details class="history">
+        <summary>これまでの出展歴</summary>
+        <ul>
+          <li><b>2022</b>「奇数アトリエ in AER」出展（仙台アエル）／奇数アトリエ 限定ショップ「家で楽しむ 豊かな時間」宮城13名の器 出品（仙台アエル2F）</li>
+          <li><b>2021</b>「奇数アトリエ in AER」出展</li>
+          <li><b>2020</b>「奇数アトリエ in AER」出展</li>
+          <li><b>2019</b>「奇数アトリエ in AER」／第6回「とうほく陶芸家展」（東北の18窯・八幡研修センター）／「第19回みやぎ村田町 蔵の陶器市」出展</li>
+          <li><b>2018</b>「とうほく陶芸家展」（東北の19窯）／「第18回みやぎ村田町 蔵の陶器市」出展</li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="access" id="access" aria-labelledby="accessT">
+  <div class="wrap">
+    <p class="eyebrow">Access</p>
+    <h2 id="accessT" class="h2">アクセス</h2>
+    <div class="access__grid">
+      <div class="access__info reveal">
+        <p class="access__name">八木山陶芸工房（八木山陶芸倶楽部）</p>
+        <p class="access__addr">〒980-0814<br>仙台市青葉区霊屋下19-10 伊藤ビル1F</p>
+        <p class="access__mark">瑞鳳殿参道入りすぐ右側<br>レストラン「パリンカ」さん隣り</p>
+        <ul class="access__list">
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3"/><circle cx="8" cy="14.5" r=".8"/><circle cx="16" cy="14.5" r=".8"/></svg><span>市営バス「霊屋橋瑞鳳殿入口」より徒歩2分</span></li>
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3"/><circle cx="8" cy="14.5" r=".8"/><circle cx="16" cy="14.5" r=".8"/></svg><span>るーぷるバス「瑞鳳殿前」よりすぐ</span></li>
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3H3z"/><circle cx="7.5" cy="13.5" r=".8"/><circle cx="16.5" cy="13.5" r=".8"/></svg><span>駐車スペース2台分あり</span></li>
+        </ul>
+        <p class="access__note">工房は一人で運営しているため、外出している場合などもございます。お越しの際は、事前にお電話でご確認ください。</p>
+        <a class="btn btn--clay" href="tel:09018153748"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>来訪前にお電話で確認</span></a>
+      </div>
+      <div class="access__pics reveal">
+        <figure><img src="./img/access-entrance.jpg" alt="工房の入口" width="300" height="204" loading="lazy"><figcaption>工房の入口</figcaption></figure>
+        <figure class="access__map"><img src="./img/access-map.jpg" alt="瑞鳳殿・霊屋橋付近の略地図" width="269" height="193" loading="lazy"><figcaption>略地図（瑞鳳殿前・霊屋橋瑞鳳殿入口）</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <p class="ft__name">八木山陶芸倶楽部</p>
+  <p>〒980-0814 仙台市青葉区霊屋下19-10 伊藤ビル1F</p>
+  <p>TEL <a href="tel:09018153748">090-1815-3748</a>　／　<a href="mailto:oriha@bg8.so-net.ne.jp">oriha@bg8.so-net.ne.jp</a></p>
+  <p class="ft__c">&copy; 八木山陶芸工房</p>
+</footer>
+
+<nav class="bar" aria-label="クイックメニュー">
+  <a href="tel:09018153748"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>電話</span></a>
+  <a href="mailto:oriha@bg8.so-net.ne.jp"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>メール</span></a>
+  <a href="#lesson"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg><span>体験</span></a>
+  <a href="#access"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>アクセス</span></a>
+</nav>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="写真の拡大表示" aria-hidden="true">
+  <button type="button" class="lb__close" id="lbClose" aria-label="閉じる"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button type="button" class="lb__nav lb__prev" id="lbPrev" aria-label="前の写真"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <figure class="lb__fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb__nav lb__next" id="lbNext" aria-label="次の写真"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>
