@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>御菓子司 小田弘月堂｜備後・福山市新市町の和菓子店（リニューアル見本）</title>
+<meta name="description" content="昭和11年創業、広島県福山市新市町の御菓子司 小田弘月堂。一宮さん最中・もっこく・あうんなど地元に因む創作菓子と季節の生菓子。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="御菓子司 小田弘月堂" />
+<meta property="og:description" content="広島県福山市新市町で昭和11年創業の和菓子店。備後一宮吉備津神社に因んだ創作菓子や季節の生菓子を販売しています。" />
+<meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/odakougetsudo/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="is-intro">
+<div id="intro" aria-label="オープニング演出">
+  <div class="panel l"></div><div class="panel r"></div>
+  <button class="skip" type="button" aria-label="演出をスキップ">スキップ <span aria-hidden="true">›</span></button>
+  <div class="stage">
+    <div class="sky">
+      <span class="cloud c1"></span><span class="cloud c2"></span>
+      <span class="moon"></span>
+    </div>
+    <svg class="mizuhiki" viewBox="0 0 240 24" aria-hidden="true"><path d="M4 12 C 60 -4, 90 28, 120 12 S 180 -4, 236 12"/><path d="M4 16 C 60 0, 90 32, 120 16 S 180 0, 236 16"/></svg>
+    <div class="ttl">
+      <p class="sub">御菓子司</p>
+      <h1 class="name"><span>小</span><span>田</span><span>弘</span><span>月</span><span>堂</span></h1>
+      <p class="sub2">備後 新市町</p>
+    </div>
+  </div>
+</div>
+
+<header class="hd">
+  <a href="#top" class="brand"><span class="brand-moon" aria-hidden="true"></span><span><small>御菓子司</small>小田弘月堂</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="gnav"><span></span><span></span><span class="sr">メニュー</span></button>
+  <nav id="gnav" class="gnav">
+    <a href="#greeting">ご挨拶</a><a href="#local">地元のお菓子</a><a href="#season">季節の生菓子</a><a href="#story">歩み</a><a href="#diary">お菓子な日記</a><a href="#shop">お店情報</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-txt">
+    <p class="v-copy rv">日々移ろう気候に合う<br>お菓子ができるよう<br>精進しています</p>
+    <div class="hero-h rv">
+      <p class="est">昭和十一年創業</p>
+      <h2>備後のこだわりの<br>お菓子を作ることが<br>楽しいです</h2>
+      <p class="lead">広島県福山市新市町、備後一宮 吉備津神社のふもとの小さなお菓子屋です。「一宮さん最中」をはじめ、地元に因むお菓子と季節の生菓子をそろえております。</p>
+      <div class="hero-cta"><a href="#local" class="btn">お菓子を見る</a><a href="#shop" class="btn ghost">お店情報</a></div>
+    </div>
+  </div>
+  <figure class="hero-img rv"><span class="ring" aria-hidden="true"></span><img src="img/hero_botan.jpg" alt="牡丹をかたどった練り切りの生菓子" width="1400" height="1050"></figure>
+</section>
+
+<section id="greeting" class="sec greeting">
+  <div class="wrap g-grid">
+    <h2 class="sec-v rv"><span>ご挨拶</span></h2>
+    <div class="g-body rv">
+      <p>福山市新市町のお菓子屋です。<br>小さなお店ですが「一宮さん最中」をはじめ、地元に因むお菓子もいろいろそろえております。</p>
+      <p>「カフェオレ大福」もみなさんに好評いただいております。<br>ごゆっくりご覧ください。</p>
+      <p class="sign">店主　小田 敏光</p>
+    </div>
+    <figure class="g-img rv"><img src="img/tento1.jpg" alt="店頭に並ぶお菓子" width="1200" height="900" loading="lazy"><figcaption>店頭の様子</figcaption></figure>
+  </div>
+</section>
+
+<section id="local" class="sec local">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="en">LOCAL SWEETS</p><h2>地元に因むお菓子</h2><p>新市には吉備津神社をはじめ、歴史ある町です。史跡・物語をもとに創作したお菓子を味わっていただければ幸いです。</p></header>
+    <div class="tabs rv" role="tablist" aria-label="お菓子の種類">
+      <button role="tab" aria-selected="true" data-cat="kibitsu">吉備津神社に因む</button>
+      <button role="tab" aria-selected="false" data-cat="minwa">地元の物語・特産</button>
+      <button role="tab" aria-selected="false" data-cat="oyatsu">定番のおやつ</button>
+    </div>
+    <div class="cards" id="cards">
+      <article class="card" data-cat="kibitsu"><div class="ph"><img src="img/ichinomiya_monaka.jpg" alt="一宮さん最中" width="1000" height="1000" loading="lazy"></div><div class="cb"><p class="tag">二代目 弘 創作</p><h3>一宮さん最中</h3><p>北海小豆粒あんを詰めた、本殿の形の最中。</p>
+        <details><summary>くわしく</summary><p>吉備津神社は「いっきゅうさん」と呼ばれ親しまれています。国重要文化財の本殿のカタチの、北海小豆粒餡の最中です。素材は北海小豆・ザラメ糖・糸寒天。</p></details></div></article>
+      <article class="card" data-cat="kibitsu"><div class="ph"><img src="img/aun.jpg" alt="狛犬菓 あうん" width="277" height="350" loading="lazy"></div><div class="cb"><p class="tag">備後吉備津神社 狛犬菓</p><h3>あうん</h3><p>白と黒のゴマどら。阿は白ゴマ生地に抹茶餡、吽は黒ゴマ生地に小倉餡。</p>
+        <details><summary>くわしく</summary><p>吉備津神社の国重要文化財の木造狛犬が、2001年にイギリスの大英博物館に出展されたのを記念して生まれました。地元のハチミツを使い始め、美味しさアップ。ふっくら皮をどうぞ。狛犬の足型がワンポイントです。</p></details></div></article>
+      <article class="card" data-cat="kibitsu"><div class="ph"><img src="img/nichinichi.jpg" alt="日日 にちにち" width="1400" height="1400" loading="lazy"></div><div class="cb"><p class="tag">令和大遷宮に寄せて</p><h3>日日 <small>にちにち</small></h3><p>檜皮葺きの修理を見て創作した新しいお菓子。</p>
+        <details><summary>くわしく</summary><p>何層にもよる檜皮による美しさ、長い年月も風雨から守る力強さ。今までも、これからも・・・。本殿は慶安元年（1648年）に初代福山藩主 水野勝成によって再建され、令和の大修理により美しい姿を取り戻しました。</p></details></div></article>
+      <article class="card" data-cat="kibitsu"><div class="ph"><img src="img/saisai.jpg" alt="彩々 さいさい" width="1400" height="1050" loading="lazy"></div><div class="cb"><p class="tag">鎮座1200年記念</p><h3>彩々 <small>さいさい</small></h3><p>卵せんべいに粒あんを挟んだ、しっとりとしたお菓子。</p>
+        <details><summary>くわしく</summary><p>「一宮さん」は2008年に鎮座1200年を迎えました。それを記念して創作いたしました。</p></details></div></article>
+      <article class="card" data-cat="kibitsu"><div class="ph"><img src="img/kosuizan.jpg" alt="こすいざん" width="225" height="273" loading="lazy"></div><div class="cb"><p class="tag">北海小豆粒餡</p><h3>こすいざん</h3><p>北海小豆粒餡の風味が生きています。</p>
+        <details><summary>くわしく</summary><p>吉備津神社の本殿背後の左右に突き出た約一町（約109m）の山を東方より遠望すると、頭を北側にして虎が眠る姿に見えるところから「虎睡山」と号したと伝えられています。</p></details></div></article>
+      <article class="card" data-cat="minwa" hidden><div class="ph"><img src="img/mokkoku.jpg" alt="もっこく" width="800" height="800" loading="lazy"></div><div class="cb"><p class="tag">福山市の推奨木</p><h3>もっこく</h3><p>もっこくの葉っぱを型どった焼き饅頭。</p>
+        <details><summary>くわしく</summary><p>フレッシュバターの入ったさっくりとした焼き皮に、しっとり小豆餡を包んだお饅頭です。「もっこく」は福山市の推奨木になっています。</p></details></div></article>
+      <article class="card" data-cat="minwa" hidden><div class="ph"><img src="img/omusubi.jpg" alt="おむすび" width="206" height="261" loading="lazy"></div><div class="cb"><p class="tag">サルカニ合戦の昔話</p><h3>おむすび</h3><p>地元に伝わる民話をもとにした、おむすびのダックワーズ。</p>
+        <details><summary>くわしく</summary><p>クリームと梅ジャムが入っています。</p></details></div></article>
+      <article class="card" data-cat="minwa" hidden><div class="ph"><img src="img/usagi_okurimono.jpg" alt="うさぎさんの贈りもの" width="231" height="162" loading="lazy"></div><div class="cb"><p class="tag">かわいい形の乳菓</p><h3>うさぎさんの贈りもの</h3><p>伝統の花うさぎ型の、ミルク味の焼き饅頭。</p>
+        <details><summary>くわしく</summary><p>むかし「うさぎ谷」と呼ばれた地名に思いを馳せて作りました。</p></details></div></article>
+      <article class="card" data-cat="minwa" hidden><div class="ph"><img src="img/asupara.jpg" alt="アスパラクッキー" width="182" height="257" loading="lazy"></div><div class="cb"><p class="tag">やさしい味の和風クッキー</p><h3>アスパラクッキー</h3><p>特産のアスパラを刻んで練りこんだ、松葉風のクッキー。</p>
+        <details><summary>くわしく</summary><p>干菓子としても重宝いたします。</p></details></div></article>
+      <article class="card" data-cat="oyatsu" hidden><div class="ph"><img src="img/cafeore.jpg" alt="カフェオレ大福" width="421" height="554" loading="lazy"></div><div class="cb"><p class="tag">クールなお菓子</p><h3>カフェオレ大福</h3><p>自家炊きのコーヒー餡とホイップが絶妙。</p>
+        <details><summary>くわしく</summary><p>凍らせたものを少し解凍して食べると、腰のある餅皮と中のひんやり感が美味。餡の風味が生きるよう、植物性のクリームを使っています。</p></details></div></article>
+      <article class="card" data-cat="oyatsu" hidden><div class="ph"><img src="img/namadora.jpg" alt="生どら焼き" width="240" height="320" loading="lazy"></div><div class="cb"><p class="tag">当店おやつの定番</p><h3>生どら焼き</h3><p>ふんわり焼き皮に、つぶ餡＋ホイップクリームが好評です。</p></div></article>
+      <article class="card" data-cat="oyatsu" hidden><div class="ph"><img src="img/dora.jpg" alt="どら焼き" width="1400" height="1050" loading="lazy"></div><div class="cb"><p class="tag">どら焼き</p><h3>もちっとどら</h3><p>もちもち焼き皮にしっとり粒あん。これぞ和菓子の醍醐味。</p>
+        <details><summary>くわしく</summary><p>季節には「秋色どら焼き」（黒糖焼き皮に白粒あん）や、栗の蜜で炊いた餡に刻み栗の「栗どら」も登場します。</p></details></div></article>
+      <article class="card" data-cat="oyatsu" hidden><div class="ph"><img src="img/shiawase.jpg" alt="しあわせの木いちご" width="225" height="268" loading="lazy"></div><div class="cb"><p class="tag">自家製ジャム</p><h3>しあわせの木いちご</h3><p>バターケーキとクッキー生地のあいだに、ラズベリージャムをサンド。</p>
+        <details><summary>くわしく</summary><p>自家製ジャムの甘酸っぱさが魅力の、しあわせなお菓子です。小さな工場に香りが広がります。</p></details></div></article>
+      <article class="card" data-cat="oyatsu" hidden><div class="ph"><img src="img/kyaraman.jpg" alt="きゃらまん" width="214" height="291" loading="lazy"></div><div class="cb"><p class="tag">新しい味のご提案</p><h3>きゃらまん</h3><p>おまんじゅうの中餡は時代で変わるもの。現代の餡を創作しました。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="season" class="sec season">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="en">SEASONAL</p><h2>季節の生菓子</h2><p>日本の季節のうつろい、感じる喜びのままに表現できればいいですね。</p></header>
+    <div class="stabs rv" role="tablist" aria-label="季節">
+      <button role="tab" data-s="haru" aria-selected="false"><i>春</i></button>
+      <button role="tab" data-s="natsu" aria-selected="false"><i>夏</i></button>
+      <button role="tab" data-s="aki" aria-selected="false"><i>秋</i></button>
+      <button role="tab" data-s="fuyu" aria-selected="true"><i>冬</i></button>
+    </div>
+    <div class="gal" id="gal"></div>
+    <p class="note">※季節の生菓子は時期により内容が変わります。</p>
+  </div>
+</section>
+
+<section class="kodawari sec">
+  <div class="wrap k-grid">
+    <figure class="k-img rv"><img src="img/kigata.jpg" alt="木型と練り切り" width="1300" height="1300" loading="lazy"></figure>
+    <div class="k-txt rv">
+      <p class="en">KODAWARI</p>
+      <h2>甘いのがお菓子</h2>
+      <p>砂糖を使うことで、柔らかさが保たれたり、保存性が高められたり、うま味を表現できたり。</p>
+      <p>先人からの知恵と工夫を今後も大事にして、時代時代に合ったお菓子が残っていけば、作り手として嬉しいことです。</p>
+      <ul class="points">
+        <li><b>植物性の素材で優しいお味</b>餡やお米の粉などを使って作られるお饅頭。これからも大事に丁寧に作っていきます。</li>
+        <li><b>木型を活かす</b>昭和30年代の木型が現在に生きる。使ってこその木型です。</li>
+        <li><b>食の安心・安全</b>食品衛生はゆるめてはいけない。五つ星認証は最低限の目標です。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="sec story">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="en">STORY</p><h2>小田弘月堂の歩み</h2></header>
+    <ol class="tl">
+      <li class="rv"><span class="y">昭和11年</span><p>創業。初代は煎餅屋でした。</p></li>
+      <li class="rv"><span class="y">二代目</span><p>二代目 弘（ひろむ）は饅頭やケーキを主体に、「一宮さん最中」を創作いたしました。</p></li>
+      <li class="rv"><span class="y">三代目</span><p>尾道 中屋での修行を経て、「もっこく」「あうん」「おむすび」など地元に因んだ創作菓子と、季節の生菓子に日々励んでおります。</p></li>
+      <li class="rv"><span class="y">2001年</span><p>吉備津神社の木造狛犬の大英博物館出展を記念し「あうん」誕生。</p></li>
+      <li class="rv"><span class="y">2008年</span><p>「一宮さん」鎮座1200年を記念し「彩々～さいさい～」を創作。</p></li>
+      <li class="rv"><span class="y">2011年</span><p>春・福山創作和菓子展（福山市福寿会館）に「下萌～アスパラ編～」「ふくやま逍遥」を出展。</p></li>
+      <li class="rv"><span class="y">令和</span><p>吉備津神社 令和大遷宮。檜皮葺きの修理に寄せて「日日 にちにち」を創作。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="diary" class="sec diary">
+  <div class="wrap">
+    <header class="sec-h rv"><p class="en">DIARY 2026</p><h2>お菓子な日記</h2><p>しっとり生菓子をどうぞ。日々のお菓子づくりを綴っています（2026年の日記より）。</p></header>
+  </div>
+  <div class="strip-wrap rv">
+    <div class="strip" id="strip"></div>
+    <div class="strip-ctl"><button type="button" class="sbtn" data-d="-1" aria-label="前へ">‹</button><button type="button" class="sbtn" data-d="1" aria-label="次へ">›</button></div>
+  </div>
+</section>
+
+<section id="shop" class="sec shop">
+  <div class="wrap s-grid">
+    <div class="s-info rv">
+      <p class="en">SHOP</p>
+      <h2>お店情報</h2>
+      <dl>
+        <dt>店名</dt><dd>御菓子司 小田弘月堂</dd>
+        <dt>所在地</dt><dd>〒729-3104<br>広島県福山市新市町宮内627-2</dd>
+        <dt>TEL / FAX</dt><dd><a href="tel:0847512514">0847-51-2514</a></dd>
+        <dt>お問い合わせ</dt><dd><a href="mailto:oda1967dao@gmail.com">oda1967dao@gmail.com</a></dd>
+        <dt>営業時間・定休日</dt><dd>お電話にてお問い合わせください</dd>
+        <dt>周辺</dt><dd>備後一宮 吉備津神社のある、歴史ある町・新市</dd>
+      </dl>
+      <div class="hero-cta"><a class="btn" href="tel:0847512514">電話する</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E6%96%B0%E5%B8%82%E7%94%BA%E5%AE%AE%E5%86%85627-2" target="_blank" rel="noopener">地図で見る</a></div>
+    </div>
+    <figure class="s-img rv"><img src="img/kibitsu.jpg" alt="備後一宮 吉備津神社" width="900" height="1200" loading="lazy"><figcaption>備後一宮 吉備津神社</figcaption></figure>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <img src="img/logo.gif" alt="御菓子司 小田弘月堂" class="ft-logo" width="872" height="165" loading="lazy">
+  <p>〒729-3104 広島県福山市新市町宮内627-2　TEL/FAX 0847-51-2514</p>
+  <p class="ft-links"><a href="https://www.facebook.com/oda.kougetsudo/" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/channel/UCwqJU57jHqhwRfTk7M-_pUw" target="_blank" rel="noopener">YouTube</a></p>
+  <p class="cp">© 御菓子司 小田弘月堂</p>
+</footer>
+
+<div class="lb" id="lb" hidden><button class="lb-x" type="button" aria-label="閉じる">×</button><figure><img alt="" id="lbimg"><figcaption id="lbcap"></figcaption></figure></div>
+<script src="main.js"></script>
+</body>
+</html>
