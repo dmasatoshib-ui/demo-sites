@@ -6,362 +6,550 @@
 <title>ケーキハウス C・C｜新座・野火止の手づくり洋菓子店（リニューアル デモ）</title>
 <meta name="description" content="埼玉県新座市野火止の手づくりケーキ店「ケーキハウス C・C」。2026年クリスマスケーキのご予約は12月14日(月)まで・店頭受付のみ。">
 <meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#FFF8EC">
+<script>document.documentElement.className+=' js introing';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700;800&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#FFFBF6;--cream2:#FFF3E6;--cocoa:#3A261D;--cocoa2:#6B5246;--berry:#C84B59;--berry-d:#A83646;--gold:#C59B5F;--line:#EBDCCB;--card:#fff;--r:22px;--shadow:0 10px 30px rgba(94,56,36,.10)}
+:root{--van:#FFF8EC;--van2:#FFEFD5;--pink:#FDE3E8;--pink2:#F7BFCB;--berry:#D93F5E;--berry-d:#B02A48;--cocoa:#4A3228;--cocoa2:#7A5E52;--gold:#C99A5B;--line:#F0D9D2;--serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;--maru:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;--sans:"Noto Sans JP","Hiragino Sans",sans-serif;--hand:"Klee One","Zen Maru Gothic",cursive;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--cream);color:var(--cocoa);font-family:"Zen Maru Gothic","Noto Sans JP","Hiragino Maru Gothic ProN",sans-serif;line-height:1.85;font-size:15.5px;overflow-x:hidden}
-img{max-width:100%;display:block}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+html.introing{overflow:hidden}
+body{margin:0;background:var(--van);color:var(--cocoa);font-family:var(--sans);line-height:1.85;font-size:15px;overflow-x:clip}
+img{max-width:100%;display:block;object-fit:contain}
 a{color:var(--berry-d)}
-h1,h2,h3,h4{font-family:"Shippori Mincho","Hiragino Mincho ProN",serif;line-height:1.45;margin:0;font-weight:700}
-.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
-section{padding:64px 0}
-.eyebrow{font-family:"Zen Maru Gothic",sans-serif;font-size:12px;letter-spacing:.28em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:8px}
-.sec-title{font-size:26px;margin-bottom:6px}
-.sec-lead{color:var(--cocoa2);margin:8px 0 28px;font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;font-family:inherit;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s}
-.btn:active{transform:scale(.98)}
-.btn.primary{background:var(--berry);color:#fff;box-shadow:0 8px 20px rgba(200,75,89,.3)}
-.btn.ghost{background:#fff;color:var(--cocoa);border-color:var(--line)}
-.btn.gold{background:var(--gold);color:#fff}
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(255,251,246,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.hbar{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cocoa)}
-.logo .mark{width:34px;height:34px;border-radius:50%;background:var(--berry);color:#fff;display:grid;place-items:center;font-family:"Shippori Mincho",serif;font-size:13px;font-weight:700;letter-spacing:-.02em}
-.logo b{font-family:"Shippori Mincho",serif;font-size:17px;letter-spacing:.04em}
-nav.pc{display:none}
-.burger{width:44px;height:44px;border:0;background:transparent;display:grid;place-content:center;gap:5px;cursor:pointer}
-.burger i{display:block;width:24px;height:2px;background:var(--cocoa);border-radius:2px;transition:.25s}
-.burger[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.burger[aria-expanded=true] i:nth-child(2){opacity:0}
-.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-#mnav{display:none;border-top:1px solid var(--line);background:var(--cream);padding:8px 20px 20px}
-#mnav.open{display:block}
-#mnav a{display:flex;justify-content:space-between;padding:14px 4px;border-bottom:1px dashed var(--line);color:var(--cocoa);text-decoration:none;font-weight:700}
-#mnav a::after{content:"›";color:var(--gold)}
-#mnav .btn{margin-top:14px;width:100%}
-/* hero */
-.hero{padding:28px 0 56px;background:radial-gradient(900px 420px at 85% -10%,#FFE6E1 0,transparent 60%),radial-gradient(700px 400px at -10% 40%,#FFF0D6 0,transparent 60%)}
-.hero .chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #F3C9CD;color:var(--berry-d);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;margin-bottom:16px}
-.hero h1{font-size:34px;letter-spacing:.03em}
-.hero h1 em{font-style:normal;color:var(--berry)}
-.hero p.tag{margin:16px 0 22px;color:var(--cocoa2)}
-.cta{display:flex;flex-direction:column;gap:12px}
-.collage{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px}
-.collage figure{margin:0;overflow:hidden;box-shadow:var(--shadow);background:#fff}
-.collage img{width:100%;height:100%;object-fit:cover}
-.collage .big{grid-column:1 / -1;aspect-ratio:4/3;border-radius:140px 140px 24px 24px / 90px 90px 24px 24px}
-.collage .s1{border-radius:24px;aspect-ratio:4/3}
-.collage .s2{border-radius:24px;aspect-ratio:4/3}
-.facts{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.facts div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:13px}
-.facts b{display:block;font-size:12px;color:var(--gold);letter-spacing:.1em}
-/* news */
-#news{background:linear-gradient(180deg,var(--cream) 0,#FFF1EC 100%)}
-.alert{background:var(--berry);color:#fff;border-radius:var(--r);padding:22px;box-shadow:0 14px 34px rgba(200,75,89,.28);position:relative;overflow:hidden}
-.alert::after{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.12)}
-.alert h3{font-size:22px;margin-bottom:8px}
-.alert .dl{font-family:"Shippori Mincho",serif;font-size:19px;background:#fff;color:var(--berry-d);display:inline-block;padding:2px 14px;border-radius:12px;margin:6px 0 10px}
-.alert p{margin:6px 0;font-size:14.5px;position:relative;z-index:1}
-.xgrid{display:grid;gap:16px;margin-top:26px}
-.xcard{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:grid;grid-template-columns:128px 1fr}
-.xph{position:relative;background:#E8452E}
-.xph{display:flex;align-items:center;justify-content:center}
-.xph img{width:100%;height:auto;object-fit:contain}
-.badge{position:absolute;left:6px;top:6px;background:var(--gold);color:#fff;border-radius:999px;font-size:10.5px;padding:2px 8px;font-weight:700}
-.xbody{padding:14px 16px}
-.xbody h4{font-size:18px;color:var(--berry-d)}
-.xbody p{font-size:12.5px;margin:4px 0 8px;color:var(--cocoa2);line-height:1.65}
-.prices{list-style:none;margin:0;padding:0}
-.prices li{display:flex;justify-content:space-between;font-size:13px;border-top:1px dashed var(--line);padding:3px 0}
-.prices strong{font-family:"Shippori Mincho",serif;color:var(--cocoa)}
-.sub-h{font-size:19px;margin:34px 0 4px}
-.sub-h small{font-family:"Zen Maru Gothic";font-size:12.5px;color:var(--cocoa2);font-weight:500;margin-left:8px}
-.rules{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 20px 20px;margin-top:28px}
-.rules h4{font-size:18px;margin-bottom:10px}
-.rules ul{margin:0;padding-left:1.2em;font-size:14px}
-.rules li{margin:6px 0}
-.rules li::marker{color:var(--berry)}
-.twocol{display:grid;gap:20px;margin-top:30px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
-.panel h4{font-size:18px;margin-bottom:10px}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
-.cal-h{font-size:12px;font-weight:700;padding:4px 0}
-.cal-h.sun,.cal-d.sun b{color:#D0434E}.cal-h.sat,.cal-d.sat b{color:#3d5aa8}
-.cal-d{aspect-ratio:1/1.05;border-radius:10px;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;line-height:1.1;min-width:0}
-.cal-d.empty{background:transparent}
-.cal-d small{font-size:9.5px;margin-top:2px}
-.cal-d.closed{background:#F7D9DC;box-shadow:inset 0 0 0 2px var(--berry)}
-.cal-d.closed small{color:var(--berry-d);font-weight:700}
-.cal-d.xmas{background:#FFF0CF;box-shadow:inset 0 0 0 2px var(--gold)}
-.cal-d.thu small{color:var(--cocoa2)}
-.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;margin-top:12px;color:var(--cocoa2)}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:4px}
-.hours{width:100%;border-collapse:collapse;font-size:14.5px}
-.hours td,.hours th{padding:10px 6px;border-bottom:1px dashed var(--line);text-align:left}
-.hours th{font-weight:700;width:40%}
-.note{font-size:13px;color:var(--cocoa2);margin-top:12px}
-.poster{display:flex;gap:14px;align-items:center;margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px;text-decoration:none;color:var(--cocoa)}
-.poster img{width:74px;border-radius:10px}
-.poster b{display:block}
-.poster span{font-size:12.5px;color:var(--cocoa2)}
-/* menu */
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin:0 -20px;padding-left:20px;padding-right:20px;scrollbar-width:none}
-.tabs::-webkit-scrollbar{display:none}
-.tab{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;color:var(--cocoa);border-radius:999px;padding:10px 20px;font-family:inherit;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.tab[aria-selected=true]{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
-.panelx{display:none;animation:fade .35s}
-.panelx.on{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mcard{margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
-.mcard img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--cream2)}
-/* square (1:1) cake & cookie photos: keep the whole cake visible */
-.mcard img[src*="deco-"],.mcard img[src*="shortcake"],.mcard img[src*="chococake"],.mcard img[src*="montblanc"],.mcard img[src*="rarecheese"],.mcard img[src*="cookie-"]{aspect-ratio:1/1;object-fit:contain;background:var(--cream2)}
-.mcard figcaption{padding:10px 12px 14px}
-.mcard h4{font-size:15.5px}
-.mcard p{font-size:12px;color:var(--cocoa2);margin:4px 0 0;line-height:1.6}
-.callout{background:var(--cream2);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:16px;font-size:13.5px}
-.callout b{color:var(--berry-d)}
-.mcard.wide{grid-column:1 / -1}
-.mcard.wide img{aspect-ratio:4/3}
-.noprice{font-size:12.5px;color:var(--cocoa2);margin-top:16px}
-/* craft */
-.craft{background:var(--cocoa);color:#FFF3E6;text-align:center}
-.craft .wrap{max-width:720px}
-.craft h2{font-size:24px;margin-bottom:14px}
-.craft p{margin:0;color:#EBD9C8}
-.craft .eyebrow{color:var(--gold)}
-/* form */
-#contact{background:var(--cream2)}
-form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
-.field{margin-bottom:16px;min-width:0}
-label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
-label .req{color:var(--berry);font-size:11px;margin-left:6px}
-input,select,textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box;font-family:inherit;font-size:16px;color:var(--cocoa);background:var(--cream);border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;min-height:50px;outline:none;-webkit-appearance:none;appearance:none}
-input[type=date]{width:100%;max-width:100%;min-width:0;box-sizing:border-box;display:block}
-select{background-image:linear-gradient(45deg,transparent 50%,var(--cocoa2) 50%),linear-gradient(135deg,var(--cocoa2) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 14px) 22px;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
-textarea{min-height:110px;resize:vertical}
-input:focus,select:focus,textarea:focus{border-color:var(--berry);box-shadow:0 0 0 4px rgba(200,75,89,.14)}
-.two{display:grid;gap:0 14px}
-.warn{background:#FFF0CF;border:1px solid #EBCB8C;border-radius:14px;padding:12px 14px;font-size:13.5px;margin-bottom:18px}
-.demo-tag{display:inline-block;background:var(--cocoa);color:#fff;font-size:11px;border-radius:6px;padding:1px 8px;letter-spacing:.1em;margin-left:8px;vertical-align:3px;font-family:"Zen Maru Gothic"}
-#thanks{display:none;text-align:center;background:#fff;border:2px solid var(--gold);border-radius:var(--r);padding:30px 22px;box-shadow:var(--shadow)}
-#thanks.show{display:block;animation:fade .4s}
-#thanks .ok{width:60px;height:60px;border-radius:50%;background:var(--berry);color:#fff;display:grid;place-items:center;margin:0 auto 14px;font-size:28px}
-#thanks h3{font-size:22px;margin-bottom:8px}
-#thanks dl{text-align:left;background:var(--cream);border-radius:14px;padding:12px 16px;font-size:14px;margin:16px 0}
-#thanks dt{font-weight:700;font-size:12px;color:var(--gold)}
-#thanks dd{margin:0 0 8px;overflow-wrap:anywhere}
-/* access */
-.acc{display:grid;gap:20px}
-.info dl{margin:0}
-.info div.row{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:13px 0;border-bottom:1px dashed var(--line)}
-.info dt{font-weight:700;color:var(--gold);font-size:13.5px}
-.info dd{margin:0;font-size:14.5px}
-.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
-.map iframe{width:100%;height:280px;border:0;display:block}
-.maps2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
-.maps2 figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px;font-size:12px;text-align:center}
-.maps2 img{border-radius:10px;width:100%}
-.linkrow{display:flex;flex-direction:column;gap:12px;margin-top:20px}
-footer{background:var(--cocoa);color:#EBD9C8;padding:36px 0 90px;font-size:13px;text-align:center}
-footer b{font-family:"Shippori Mincho",serif;font-size:18px;color:#fff;display:block;margin-bottom:6px}
-footer small{display:block;margin-top:14px;opacity:.7;line-height:1.7}
-.fixbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,251,246,.96);border-top:1px solid var(--line);backdrop-filter:blur(10px)}
-.fixbar a{flex:1;min-height:46px;font-size:14px;padding:0 10px}
-@media(min-width:760px){
- body{font-size:16.5px}
- section{padding:96px 0}
- .sec-title{font-size:34px}
- .alert .dl{font-size:26px}
- nav.pc{display:flex;gap:26px;align-items:center}
- nav.pc a{color:var(--cocoa);text-decoration:none;font-weight:700;font-size:14.5px}
- nav.pc a:hover{color:var(--berry)}
- nav.pc .btn{min-height:42px;color:#fff;padding:0 20px}
- .burger,#mnav{display:none!important}
- .hero{padding:64px 0 90px}
- .hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
- .hero h1{font-size:48px}
- .cta{flex-direction:row}
- .collage{margin-top:0}
- .xgrid{grid-template-columns:1fr 1fr}
- .xcard{grid-template-columns:150px 1fr}
- .twocol{grid-template-columns:1fr 1fr}
- .mgrid{grid-template-columns:repeat(3,1fr);gap:18px}
- .mcard.wide{grid-column:span 3}
- .two{grid-template-columns:1fr 1fr}
- .acc{grid-template-columns:1fr 1fr;align-items:start}
- .linkrow{flex-direction:row}
- .fixbar{display:none}
- footer{padding-bottom:36px}
- .tabs{margin:0;padding-left:0;padding-right:0}
+h1,h2,h3,h4,p,ul,figure{margin:0;padding:0}
+ul{list-style:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.4}
+button{font-family:inherit}
+.kick{font-family:var(--maru);font-weight:700;font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--berry)}
+.kick::before{content:"✿ "}
+.h-ed{font-size:clamp(28px,6.4vw,52px);letter-spacing:.04em;margin-top:8px}
+.lead{color:var(--cocoa2);font-size:14.5px;margin-top:12px;max-width:34em}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 28px;border-radius:999px;font-family:var(--maru);font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:linear-gradient(135deg,#EE6A84,#D93F5E);color:#fff;box-shadow:0 10px 22px rgba(217,63,94,.32)}
+.btn.gh{background:rgba(255,255,255,.8);color:var(--cocoa);border-color:var(--pink2)}
+.btn:focus-visible,.tab:focus-visible,.cbtn:focus-visible,.sz:focus-visible,.cornerbtn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* ============ OPENING REVEAL: pastry-box lid ============ */
+.intro{position:fixed;inset:0;z-index:100;overflow:hidden;cursor:pointer;animation:introGone 0s linear 2.2s forwards;-webkit-tap-highlight-color:transparent}
+@keyframes introGone{to{visibility:hidden;pointer-events:none}}
+.intro.skipped{opacity:0;transition:opacity .35s ease;pointer-events:none}
+.lid,.base{position:absolute;left:0;right:0;height:50.3%;background-color:var(--van);background-image:radial-gradient(circle at 50% 50%,rgba(247,191,203,.55) 0 2.2px,transparent 2.8px),radial-gradient(circle at 50% 50%,rgba(201,154,91,.28) 0 1.4px,transparent 2px);background-size:34px 34px,34px 34px;background-position:0 0,17px 17px;will-change:transform}
+.lid{top:0;transform-origin:0 100%;animation:lidUp .9s cubic-bezier(.7,0,.2,1) 1.25s forwards;box-shadow:0 14px 40px rgba(120,50,50,.28)}
+.base{bottom:0;animation:baseDown .9s cubic-bezier(.7,0,.2,1) 1.3s forwards}
+.lid::after,.base::before{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,var(--pink2) 0 22px,#fff 22px 44px)}
+.lid::after{bottom:0;border-radius:0 0 8px 8px}
+.base::before{top:0}
+@keyframes lidUp{to{transform:translateY(-104%) rotate(-3deg)}}
+@keyframes baseDown{to{transform:translateY(104%)}}
+.rib{position:absolute;top:0;bottom:0;left:50%;width:46px;margin-left:-23px;background:linear-gradient(90deg,#B82C4B 0,#EA5A76 38%,#F27A92 50%,#EA5A76 62%,#B82C4B 100%)}
+.rib::before,.rib::after{content:"";position:absolute;top:0;bottom:0;width:2px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.75) 0 7px,transparent 7px 13px)}
+.rib::before{left:6px}.rib::after{right:6px}
+.seal{position:absolute;left:50%;top:50%;width:min(86vw,330px);aspect-ratio:1;margin:calc(min(86vw,330px) / -2) 0 0 calc(min(86vw,330px) / -2);border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff 0,var(--van) 62%,#FFEBD0 100%);box-shadow:0 0 0 6px var(--van),0 0 0 8px var(--gold),0 22px 50px rgba(120,50,50,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;z-index:3;animation:sealIn .8s var(--ease) .15s both,sealOut .35s ease-in 1.2s forwards}
+.seal::before{content:"";position:absolute;inset:12px;border-radius:50%;border:1.5px dashed rgba(201,154,91,.8)}
+@keyframes sealIn{from{opacity:0;transform:scale(.7) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes sealOut{to{opacity:0;transform:scale(1.18)}}
+.seal svg{width:46%;height:auto;overflow:visible}
+.seal .dr{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1s ease-out .35s forwards}
+.seal .dr2{animation-delay:.6s}
+.seal .fl{opacity:0;animation:fadeUp .5s ease-out 1s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.seal .ttl{font-family:var(--serif);font-weight:800;font-size:clamp(20px,6.2vw,27px);letter-spacing:.1em;color:var(--cocoa);margin-top:8px;opacity:0;animation:fadeUp .7s ease-out .6s forwards}
+.seal .sub{font-family:var(--maru);font-weight:500;font-size:9.5px;letter-spacing:.2em;color:var(--berry-d);margin-top:6px;opacity:0;animation:fadeUp .7s ease-out .85s forwards;text-transform:uppercase;line-height:1.7}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.skiphint{position:absolute;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));text-align:center;z-index:4;font-family:var(--maru);font-size:11px;letter-spacing:.3em;color:var(--cocoa2);opacity:0;animation:fadeUp .6s ease-out 1s forwards,sealOut .3s ease-in 1.2s forwards}
+.skiphint span{background:rgba(255,248,236,.9);padding:4px 14px;border-radius:99px}
+
+/* ============ corner menu ============ */
+.brandmini{position:fixed;left:14px;top:14px;z-index:60;width:48px;height:48px;border-radius:50%;background:var(--berry);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:14px;text-decoration:none;box-shadow:0 8px 20px rgba(217,63,94,.35);letter-spacing:-.02em;transition:transform .3s}
+.brandmini:hover{transform:rotate(-8deg) scale(1.05)}
+.cornerbtn{position:fixed;right:14px;top:14px;z-index:95;width:56px;height:56px;border-radius:50%;border:1.5px solid var(--pink2);background:rgba(255,248,236,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:grid;place-content:center;justify-items:center;gap:4px;cursor:pointer;box-shadow:0 8px 22px rgba(120,50,50,.14);color:var(--cocoa);padding:0}
+.cornerbtn i{display:block;width:22px;height:2px;background:var(--cocoa);border-radius:2px;transition:transform .35s var(--ease),opacity .2s}
+.cornerbtn small{font-family:var(--maru);font-size:8px;letter-spacing:.18em;font-weight:700;line-height:1;margin-top:1px}
+.cornerbtn[aria-expanded=true] i:nth-child(1){transform:translateY(3px) rotate(45deg)}
+.cornerbtn[aria-expanded=true] i:nth-child(2){transform:translateY(-3px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;z-index:90;background:radial-gradient(circle at 15% 85%,#FFF1D6 0,transparent 50%),var(--pink);clip-path:circle(0 at calc(100% - 42px) 42px);visibility:hidden;transition:clip-path .75s cubic-bezier(.7,0,.2,1),visibility 0s .75s;display:flex;flex-direction:column;justify-content:center;padding:90px 8vw 40px;overflow:auto}
+.drawer.open{clip-path:circle(160% at calc(100% - 42px) 42px);visibility:visible;transition:clip-path .85s cubic-bezier(.7,0,.2,1),visibility 0s}
+.drawer a.dl{display:flex;align-items:baseline;gap:14px;font-family:var(--serif);font-weight:700;font-size:clamp(24px,5.4vw,40px);color:var(--cocoa);text-decoration:none;padding:12px 0;border-bottom:1px dashed var(--pink2);opacity:0;transform:translateY(18px);transition:opacity .5s,transform .6s var(--ease),color .2s}
+.drawer a.dl em{font-style:normal;font-family:var(--maru);font-size:10.5px;letter-spacing:.28em;color:var(--berry);font-weight:700;min-width:5.2em}
+.drawer a.dl:hover{color:var(--berry-d)}
+.drawer.open a.dl{opacity:1;transform:none}
+.drawer.open a.dl:nth-of-type(1){transition-delay:.25s}.drawer.open a.dl:nth-of-type(2){transition-delay:.32s}.drawer.open a.dl:nth-of-type(3){transition-delay:.39s}.drawer.open a.dl:nth-of-type(4){transition-delay:.46s}.drawer.open a.dl:nth-of-type(5){transition-delay:.53s}.drawer.open a.dl:nth-of-type(6){transition-delay:.6s}
+.drawer .dtel{margin-top:22px;font-family:var(--maru);font-size:14px}
+.drawer .dtel a{color:var(--berry-d);font-weight:700}
+
+/* ============ HERO ============ */
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden;isolation:isolate;background:linear-gradient(165deg,#FFF9EE 0%,#FFEBEF 58%,#FFEFD2 100%)}
+.hero-bg{position:absolute;inset:-4%;z-index:-1;transform:scale(1.14);transition:transform 2.6s var(--ease)}
+.revealed .hero-bg{transform:scale(1)}
+.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.75;animation:drift 18s ease-in-out infinite alternate}
+.b1{width:60vmax;height:60vmax;left:-20vmax;top:-18vmax;background:radial-gradient(circle,#FFD5DD 0,transparent 66%)}
+.b2{width:56vmax;height:56vmax;right:-22vmax;bottom:-20vmax;background:radial-gradient(circle,#FFE2B0 0,transparent 66%);animation-duration:23s}
+.b3{width:36vmax;height:36vmax;right:8vmax;top:-12vmax;background:radial-gradient(circle,#FFC9D4 0,transparent 66%);animation-duration:27s;animation-direction:alternate-reverse}
+@keyframes drift{to{transform:translate3d(5vmax,4vmax,0) scale(1.08)}}
+.hero-rib{position:absolute;left:0;bottom:0;width:100%;height:100%;pointer-events:none}
+.hero-rib path{fill:none;stroke-linecap:round}
+.rp1{stroke:var(--berry);stroke-width:26;opacity:.92}
+.rp2{stroke:rgba(255,255,255,.8);stroke-width:2;stroke-dasharray:3 10}
+.rp1,.rp2{stroke-dashoffset:0}
+.js:not(.revealed) .rp1{stroke-dasharray:2600;stroke-dashoffset:2600}
+.rp1{transition:stroke-dashoffset 2.4s cubic-bezier(.5,0,.2,1) .5s}
+.sparks{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.sp{position:absolute;left:var(--x);top:var(--y);font-size:var(--s);color:var(--c,#E3B063);line-height:1;opacity:0;animation:twinkle var(--t) ease-in-out var(--d) infinite;will-change:transform,opacity}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:.95;transform:scale(1) rotate(90deg)}}
+.fk{position:absolute;left:var(--x);top:-4vh;width:var(--s);height:var(--s);border-radius:50%;background:#fff;box-shadow:0 0 6px rgba(247,191,203,.9);opacity:.85;animation:fall var(--t) linear var(--d) infinite;will-change:transform}
+@keyframes fall{from{transform:translate3d(0,0,0)}to{transform:translate3d(var(--dx),112vh,0)}}
+.hero.paused .sp,.hero.paused .fk,.hero.paused .blob,.hero.paused .pola{animation-play-state:paused}
+.hc{position:absolute;z-index:2;left:22px;right:22px;top:78px}
+.hero .eb{font-family:var(--maru);font-weight:700;font-size:11px;letter-spacing:.3em;color:var(--berry-d);text-transform:uppercase}
+.hero h1{font-size:clamp(40px,12.2vw,60px);letter-spacing:.05em;line-height:1.18;margin-top:10px;color:var(--cocoa);font-weight:800}
+.hero h1 span{display:block}
+.hero h1 .cc{color:var(--berry);letter-spacing:.12em;font-size:1.08em}
+.hero .tg{font-family:var(--serif);font-weight:600;font-size:clamp(15.5px,4.4vw,19px);margin-top:14px;line-height:1.9;letter-spacing:.08em;color:var(--cocoa);padding-left:16px;border-left:3px solid var(--berry)}
+.vert{display:none}
+.hero .cta{position:absolute;z-index:3;left:22px;right:22px;bottom:calc(22px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
+.hero .cta .btn{min-height:48px;padding:0 16px;flex:1;font-size:14px;white-space:nowrap}
+.hero .hrs{display:none}
+.pf{position:absolute;z-index:2;will-change:transform}
+.pi{transition:opacity 1.1s var(--ease),transform 1.3s var(--ease);transition-delay:var(--dl,0s)}
+.js:not(.revealed) .pi{opacity:0;transform:translateY(90px) scale(.9)}
+.pola{background:#FFFDF8;padding:8px 8px 26px;border-radius:4px;box-shadow:0 14px 28px rgba(120,50,50,.22),0 2px 4px rgba(120,50,50,.12);transform:rotate(var(--r,0deg));animation:bob 7s ease-in-out var(--bd,0s) infinite alternate;position:relative}
+.pola .ph{background:var(--van2);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pola .ph.ls{aspect-ratio:4/3}
+.pola .ph img{width:100%;height:100%;object-fit:contain}
+.pola figcaption{position:absolute;left:0;right:0;bottom:5px;text-align:center;font-family:var(--hand);font-size:11.5px;color:var(--cocoa2);line-height:1.2}
+.pola::before{content:"";position:absolute;top:-9px;left:50%;width:54px;height:18px;margin-left:-27px;background:rgba(247,191,203,.75);transform:rotate(-3deg)}
+@keyframes bob{from{transform:rotate(var(--r,0deg)) translateY(-5px)}to{transform:rotate(calc(var(--r,0deg) + 1.2deg)) translateY(6px)}}
+.pf1{left:4vw;bottom:31vh;width:46vw;max-width:210px}
+.pf2{right:5vw;bottom:25vh;width:41vw;max-width:190px}
+.pf3{left:31vw;bottom:15.5vh;width:28vw;max-width:130px;z-index:3}
+@media(max-height:760px) and (max-width:899px){.pf1{bottom:27vh}.pf3{display:none}.pf2{bottom:21vh}}
+.badge{position:absolute;z-index:4;right:4vw;top:34vh;width:94px;height:94px;border-radius:50%;background:var(--berry);color:#fff;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--serif);line-height:1.25;box-shadow:0 10px 24px rgba(217,63,94,.4),0 0 0 4px #fff,0 0 0 5.5px var(--berry);transform:rotate(8deg);animation:bob2 5s ease-in-out infinite alternate}
+.badge b{font-size:15px;letter-spacing:.06em}.badge small{font-family:var(--maru);font-size:9.5px;font-weight:700;letter-spacing:.06em}
+@keyframes bob2{to{transform:rotate(-2deg) translateY(-6px)}}
+.scrollcue{position:absolute;z-index:3;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));display:none}
+.hero .h-anim{transition:opacity 1s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--i,0) * 130ms + .15s)}
+.js:not(.revealed) .h-anim{opacity:0;transform:translateY(34px)}
+@media(min-width:900px){
+ .hc{left:6vw;right:auto;top:17vh;width:46vw}
+ .hero h1{font-size:clamp(48px,5.4vw,80px)}
+ .hero .tg{display:none}
+ .vert{display:block;position:absolute;z-index:3;right:5.5vw;top:13vh;writing-mode:vertical-rl;font-family:var(--serif);font-weight:600;font-size:clamp(19px,1.9vw,27px);letter-spacing:.32em;color:var(--cocoa);line-height:1.8}
+ .vert span{display:block}
+ .vert span:last-child{margin-right:.9em;color:var(--berry-d);margin-top:3.2em}
+ .hero .cta{left:6vw;right:auto;bottom:22vh;width:auto}
+ .hero .cta .btn{flex:none;min-width:200px;font-size:15px;min-height:52px}
+ .hero .hrs{display:block;position:absolute;z-index:3;left:6vw;bottom:7vh;font-family:var(--maru);font-size:12.5px;color:var(--cocoa2);letter-spacing:.08em}
+ .pf1{left:46vw;top:14vh;bottom:auto;width:23vw;max-width:290px}
+ .pf2{right:19vw;top:44vh;bottom:auto;width:19vw;max-width:250px}
+ .pf3{left:43vw;top:52vh;bottom:auto;width:13vw;max-width:170px}
+ .badge{right:auto;left:68vw;top:24vh;width:112px;height:112px}
+ .badge b{font-size:18px}
+ .brandmini{left:24px;top:22px}.cornerbtn{right:26px;top:20px}
+ .drawer{clip-path:circle(0 at calc(100% - 54px) 48px)}.drawer.open{clip-path:circle(160% at calc(100% - 54px) 48px)}
 }
 
-/* ===== cute patisserie restyle (strawberry-milk & vanilla) ===== */
-:root{--cream:#FFFDF9;--cream2:#FFF5F7;--pink:#FDE8EE;--pink2:#F9D3DD;--cocoa:#4A3228;--cocoa2:#7A5E52;--berry:#E26D83;--berry-d:#C8506A;--gold:#D9A066;--line:#F6DDE3;--shadow:0 10px 26px rgba(226,109,131,.14);--r:24px}
-body{background:var(--cream);color:var(--cocoa);font-family:"Noto Sans JP","Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif}
-h1,h2,h3,h4,.btn,.tab,.chip,.logo b,.eyebrow,.alert .dl,.prices strong{font-family:"Zen Maru Gothic","Noto Sans JP","Hiragino Maru Gothic ProN",sans-serif}
-h1,h2,h3,h4{font-weight:700;letter-spacing:.02em}
-.eyebrow{color:var(--berry);letter-spacing:.22em}
-.eyebrow::before{content:"✿ ";color:var(--berry)}
-.sec-title{position:relative;padding-bottom:14px}
-.sec-title::after{content:"";display:block;width:120px;height:8px;margin-top:8px;background-image:radial-gradient(circle,var(--pink2) 3px,transparent 3.5px);background-size:14px 8px;background-repeat:repeat-x}
-header{background:rgba(255,253,249,.92);border-bottom:2px dotted var(--pink2)}
-.logo .mark{background:linear-gradient(135deg,#F29AAB,#E26D83);box-shadow:0 4px 10px rgba(226,109,131,.3)}
-.btn.primary{background:linear-gradient(135deg,#EE8A9C,#E26D83);box-shadow:0 8px 18px rgba(226,109,131,.32)}
-.btn.ghost{border-color:var(--pink2);color:var(--cocoa)}
-.btn.gold{background:var(--gold)}
-.hero{background:radial-gradient(900px 420px at 85% -10%,#FDE3EA 0,transparent 60%),radial-gradient(700px 400px at -10% 40%,#FFF4E3 0,transparent 60%)}
-.hero .chip{background:#fff;border:1.5px solid var(--pink2);color:var(--berry-d);box-shadow:0 4px 12px rgba(226,109,131,.12)}
-.hero h1 em{color:var(--berry)}
-.collage figure{border:4px solid #fff;box-shadow:0 10px 24px rgba(226,109,131,.18)}
-.facts div{border-color:var(--line);border-radius:18px;background:#fff}
-.facts b{color:var(--berry)}
-#news{background:linear-gradient(180deg,var(--cream) 0,#FFF0F4 100%)}
-.alert{background:linear-gradient(135deg,#F29AAB 0%,#E26D83 100%);box-shadow:0 14px 30px rgba(226,109,131,.28);border-radius:26px}
-.alert .dl{color:var(--berry-d);border-radius:999px;padding:3px 16px}
-.xcard{border-color:var(--line);border-radius:24px;box-shadow:var(--shadow)}
-.xph{background:#FDE8EE;padding:8px 7px}
-.xph img{border-radius:12px}
-.badge{background:#fff;color:var(--berry-d);border:1.5px solid var(--pink2);box-shadow:0 2px 6px rgba(226,109,131,.18)}
-.xbody h4{color:var(--berry-d)}
-.prices li{border-top:1px dashed var(--pink2)}
-.sub-h::before{content:""}
-.rules,.panel{border-color:var(--line);border-radius:24px;box-shadow:var(--shadow)}
-.rules li::marker{color:var(--berry)}
-.cal-d{background:#FFF7F8;border-radius:12px}
+/* ============ marquee ============ */
+.marq{background:var(--berry);color:#fff;overflow:hidden;white-space:nowrap;padding:12px 0;transform:rotate(-1.4deg);width:106%;margin:0 0 0 -3%;position:relative;z-index:4;box-shadow:0 8px 22px rgba(176,42,72,.28)}
+.marqw{overflow:hidden;position:relative;z-index:4;margin-top:-18px;padding:18px 0 14px}
+.marq div{display:inline-block;animation:mq 30s linear infinite;font-family:var(--serif);font-weight:700;font-size:16px;letter-spacing:.24em}
+.marq span{margin:0 1.3em}.marq span:nth-child(even){color:#FFE2A8}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ============ reveal ============ */
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform 1s var(--ease);transition-delay:calc(var(--i,0) * 110ms)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ============ story ============ */
+.story{position:relative;padding:92px 0 70px;background:var(--van)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.vcopy{writing-mode:vertical-rl;font-family:var(--serif);font-weight:700;font-size:clamp(28px,7vw,46px);letter-spacing:.3em;line-height:1.5;color:var(--berry-d);justify-self:start;height:7.2em}
+.story .tx p{font-size:15px;color:var(--cocoa2);margin-top:14px;max-width:30em}
+.story .tx .big{font-family:var(--serif);font-size:clamp(18px,4.6vw,24px);font-weight:700;color:var(--cocoa);line-height:1.9;letter-spacing:.06em;margin-top:6px}
+.duo{position:relative;height:300px;margin-top:6px}
+.duo .pola{position:absolute;width:min(60%,250px)}
+.duo .d1{left:0;top:0;--r:-4deg}.duo .d2{right:0;top:96px;--r:3.5deg}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.facts span{font-family:var(--maru);font-size:12px;font-weight:700;background:#fff;border:1.5px dashed var(--pink2);border-radius:99px;padding:5px 14px;color:var(--cocoa)}
+@media(min-width:900px){
+ .story{padding:130px 0 100px}
+ .story .wrap{grid-template-columns:auto 1.1fr 1fr;gap:5vw;align-items:center}
+ .duo{height:420px}.duo .pola{width:min(62%,280px)}.duo .d2{top:150px}
+}
+
+/* ============ showcase (glass case) ============ */
+.show{padding:80px 0 90px;background:linear-gradient(180deg,var(--van) 0,#FFEBEF 100%)}
+.shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:1.5px solid var(--pink2);background:#fff;color:var(--cocoa);border-radius:99px;padding:0 20px;min-height:44px;font-weight:700;font-size:14px;cursor:pointer;font-family:var(--maru);transition:background .25s,color .25s,transform .2s}
+.tab[aria-selected=true]{background:var(--berry);border-color:var(--berry);color:#fff;box-shadow:0 8px 18px rgba(217,63,94,.28)}
+.case{position:relative;margin:26px 0 0;border-radius:30px;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.35));border:1.5px solid rgba(255,255,255,.9);box-shadow:0 24px 50px rgba(176,42,72,.14),inset 0 0 0 6px rgba(247,191,203,.35);overflow:hidden}
+.case::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 42%,transparent 50%),linear-gradient(115deg,transparent 60%,rgba(255,255,255,.3) 66%,transparent 72%)}
+.case::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:linear-gradient(180deg,#F7BFCB,#EBA2B3);box-shadow:inset 0 5px 8px rgba(176,42,72,.2)}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:34px 24px 52px;scroll-padding:0 24px;scrollbar-width:none;position:relative;z-index:2;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 min(70vw,268px);scroll-snap-align:start}
+.pc{background:#FFFDF8;border-radius:6px;padding:12px 12px 14px;box-shadow:0 14px 26px rgba(120,50,50,.2),0 2px 4px rgba(120,50,50,.1);transform:rotate(var(--sr,-1deg));transition:transform .4s var(--ease);height:100%;position:relative}
+.slide:nth-child(3n+1) .pc{--sr:-1.4deg}.slide:nth-child(3n+2) .pc{--sr:1.1deg}.slide:nth-child(3n) .pc{--sr:-.4deg}
+.pc:hover{transform:rotate(0) translateY(-4px)}
+.mat{background:var(--van2);border:1px solid #F3DFC6;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.mat.ls{aspect-ratio:4/3}
+.mat img{width:100%;height:100%;object-fit:contain}
+.pc figcaption{padding:12px 4px 0}
+.pc h4{font-size:16.5px;letter-spacing:.05em}
+.pc h4::before{content:"♡ ";color:var(--berry);font-size:.85em}
+.pc p{font-size:12.2px;color:var(--cocoa2);line-height:1.7;margin-top:4px}
+.note-pc{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(160deg,#FFF3F5,#FFF3DC);border:2px dashed var(--pink2);min-height:100%;aspect-ratio:auto;padding:22px}
+.note-pc .ni{color:var(--berry);font-size:22px}.note-pc h4{margin:6px 0}.note-pc h4::before{content:""}
+.ctrl{display:flex;align-items:center;justify-content:space-between;margin-top:18px;gap:12px}
+.cnt{font-family:var(--serif);font-size:15px;letter-spacing:.14em;color:var(--cocoa2)}
+.cnt b{font-size:22px;color:var(--berry-d)}
+.cbs{display:flex;gap:10px}
+.cbtn{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--pink2);background:#fff;color:var(--berry-d);font-size:20px;cursor:pointer;display:grid;place-items:center;transition:background .2s,transform .2s;padding:0}
+.cbtn:hover{background:var(--berry);color:#fff}.cbtn:active{transform:scale(.92)}
+.mnote{font-size:12.5px;color:var(--cocoa2);margin-top:14px}
+@media(min-width:900px){.slide{flex-basis:276px}.track{padding:44px 44px 62px;scroll-padding:0 44px;gap:26px}}
+
+/* ============ size simulator ============ */
+.sim{padding:90px 0;background:#FFF4F6;position:relative}
+.simgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:30px}
+.stage{position:relative;background:radial-gradient(circle at 50% 40%,#fff 0,#FFF0F3 70%);border-radius:34px;border:1.5px dashed var(--pink2);padding:14px;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;max-width:440px;width:100%;margin:0 auto}
+.stage svg{width:100%;height:auto;display:block;overflow:visible}
+.szs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sz{border:1.5px solid var(--pink2);background:#fff;border-radius:20px;padding:12px 10px;cursor:pointer;text-align:center;color:var(--cocoa);transition:all .25s var(--ease);min-height:68px}
+.sz b{display:block;font-family:var(--serif);font-size:19px;letter-spacing:.05em}
+.sz small{font-family:var(--maru);font-size:11px;color:var(--cocoa2)}
+.sz[aria-pressed=true]{background:var(--berry);border-color:var(--berry);color:#fff;transform:translateY(-3px);box-shadow:0 12px 22px rgba(217,63,94,.3)}
+.sz[aria-pressed=true] small{color:#FFE6EA}
+.read{margin-top:18px;background:#fff;border-radius:26px;padding:20px 20px 18px;box-shadow:0 12px 28px rgba(176,42,72,.12);border:1.5px solid var(--line)}
+.read .go{font-family:var(--serif);font-size:44px;font-weight:800;color:var(--berry-d);line-height:1;letter-spacing:.02em}
+.read .go small{font-size:16px;margin-left:6px;color:var(--cocoa)}
+.read dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 0;font-size:14px}
+.read dt{color:var(--berry);font-weight:700;font-family:var(--maru);font-size:12.5px;padding-top:2px}
+.read dd{margin:0}
+.read dd strong{font-family:var(--serif);font-size:18px}
+.read .fine{font-size:11.8px;color:var(--cocoa2);margin-top:12px;line-height:1.7}
+.sim .btn{margin-top:16px;width:100%}
+@media(min-width:900px){.simgrid{grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}.stage{margin:0}}
+
+/* ============ Christmas ============ */
+.xmas{position:relative;color:var(--van);padding:100px 0 90px;background:radial-gradient(circle at 85% 0,rgba(255,226,168,.22) 0,transparent 40%),linear-gradient(170deg,#C2304F 0%,#A32643 100%);overflow:hidden}
+.xmas::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.22) 0 1.6px,transparent 2.2px);background-size:46px 46px;pointer-events:none;opacity:.7}
+.xmas .wrap{position:relative}
+.xmas .kick{color:#FFE2A8}
+.xmas h2{font-size:clamp(40px,11vw,84px);font-weight:800;letter-spacing:.06em;line-height:1.1;margin-top:6px}
+.xmas h2 em{font-style:normal;color:#FFE2A8}
+.xmas .lead{color:#FFE9EC}
+.ribban{display:inline-block;margin-top:22px;background:var(--van);color:var(--berry-d);padding:10px 24px;border-radius:6px;font-family:var(--serif);font-weight:800;font-size:clamp(15px,4vw,20px);letter-spacing:.1em;position:relative;transform:rotate(-1.5deg);box-shadow:0 10px 22px rgba(0,0,0,.2)}
+.ribban::before,.ribban::after{content:"";position:absolute;top:8px;width:20px;height:100%;background:#8C1E37;z-index:-1}
+.ribban::before{left:-12px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,30% 50%)}
+.ribban::after{right:-12px;clip-path:polygon(0 0,100% 0,70% 50%,100% 100%,0 100%)}
+.xsub{font-size:21px;margin:56px 0 8px;letter-spacing:.08em;color:#FFE2A8}
+.xsub small{font-family:var(--maru);font-weight:500;font-size:12.5px;color:#FFE9EC;margin-left:10px;letter-spacing:.04em;display:block;margin-top:4px}
+.xg{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:22px}
+.xc{background:#FFFDF8;color:var(--cocoa);border-radius:8px;padding:12px;display:grid;grid-template-columns:128px 1fr;gap:14px;box-shadow:0 18px 34px rgba(60,0,16,.35);align-items:start}
+.xc .mat{aspect-ratio:1/1;align-self:start}
+.xc .tag{position:absolute;left:0;top:0;z-index:2;background:var(--berry);color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:0 0 8px 0;font-family:var(--maru)}
+.xb h4{font-size:18px;color:var(--berry-d);letter-spacing:.05em}
+.xb p{font-size:12.3px;color:var(--cocoa2);line-height:1.7;margin:4px 0 8px}
+.pr li{display:flex;justify-content:space-between;gap:8px;font-size:13px;border-top:1px dashed var(--pink2);padding:3px 0}
+.pr strong{font-family:var(--serif);font-size:15px}
+.xc.ltd{background:#FFF6DD}
+.papers{margin-top:50px;background:var(--van);color:var(--cocoa);border-radius:10px;padding:26px 22px;box-shadow:0 20px 40px rgba(60,0,16,.3);position:relative}
+.papers::before{content:"";position:absolute;left:0;right:0;top:-8px;height:16px;background:radial-gradient(circle at 10px 16px,var(--van) 0 8px,transparent 8.5px) 0 0/20px 16px repeat-x}
+.papers h3{font-size:20px;color:var(--berry-d);margin-bottom:12px}
+.papers ol{list-style:none;counter-reset:r;display:grid;gap:10px;font-size:13.8px;line-height:1.75}
+.papers li{counter-increment:r;position:relative;padding-left:34px}
+.papers li::before{content:counter(r);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--berry);color:#fff;font-family:var(--serif);font-weight:700;font-size:12.5px;display:grid;place-items:center;line-height:1}
+.xposter{display:flex;align-items:center;gap:14px;margin-top:22px;background:rgba(255,255,255,.12);border:1.5px dashed rgba(255,255,255,.5);border-radius:18px;padding:12px;color:#fff;text-decoration:none}
+.xposter img{width:70px;height:92px;object-fit:contain;background:#fff;border-radius:6px;padding:3px}
+.xposter b{display:block;font-family:var(--serif);font-size:16px}.xposter span{font-size:12.3px;color:#FFE9EC}
+@media(min-width:900px){
+ .xmas{padding:140px 0 120px}
+ .xg{grid-template-columns:repeat(2,1fr);gap:30px 36px}
+ .xg.l3{grid-template-columns:repeat(3,1fr)}
+ .xg .xc{grid-template-columns:150px 1fr}
+ .xg.l3 .xc{grid-template-columns:1fr}
+ .xg .xc:nth-child(even){transform:translateY(34px)}
+ .xg.l3 .xc:nth-child(2){transform:translateY(30px)}.xg.l3 .xc:nth-child(odd){transform:none}
+ .js .xg .xc.rv:nth-child(even).in{transform:translateY(34px)}
+ .js .xg.l3 .xc.rv:nth-child(odd).in{transform:none}
+ .xg.l3 .xc .mat{max-width:230px;margin:0 auto;width:100%}
+ .papers ol{grid-template-columns:1fr 1fr;gap:14px 34px}
+ .papers{padding:40px 44px}
+}
+
+/* ============ calendar ============ */
+.cals{padding:90px 0;background:var(--van)}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+.panel{background:#fff;border:1.5px solid var(--line);border-radius:26px;padding:22px;box-shadow:0 14px 30px rgba(176,42,72,.1);position:relative}
+.panel h4{font-size:19px;margin-bottom:12px;letter-spacing:.06em}
+.panel.calp{padding-top:30px;background:#FFFDF8}
+.panel.calp::before,.panel.calp::after{content:"";position:absolute;top:-10px;width:14px;height:26px;border-radius:7px;background:var(--gold);box-shadow:inset 0 0 0 3px #E6C48E}
+.panel.calp::before{left:22%}.panel.calp::after{right:22%}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.cal-h{font-size:12px;font-weight:700;padding:4px 0;font-family:var(--maru)}
+.cal-d{aspect-ratio:1/1.05;border-radius:12px;background:#FFF7F8;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;line-height:1.1;min-width:0}
+.cal-d.empty{background:transparent}
+.cal-d small{font-size:9.5px;margin-top:2px}
 .cal-d.closed{background:#FBDDE4;box-shadow:inset 0 0 0 2px var(--berry)}
-.cal-d.closed small{color:var(--berry-d)}
-.cal-d.xmas{background:#FFF3D9;box-shadow:inset 0 0 0 2px var(--gold)}
-.cal-h.sun,.cal-d.sun b{color:var(--berry-d)}
-.legend i[style]{}
-.poster{border-color:var(--line);border-radius:24px}
-.tab{border-color:var(--pink2);background:#fff}
-.tab[aria-selected=true]{background:var(--berry);border-color:var(--berry);color:#fff;box-shadow:0 6px 14px rgba(226,109,131,.28)}
-.mcard{border-color:var(--line);border-radius:24px;box-shadow:var(--shadow)}
-.mcard img{background:#FFF5F7}
-.mcard h4{color:var(--cocoa)}
-.mcard h4::before{content:"♡ ";color:var(--berry);font-size:.9em}
-.callout{background:#FFF5F7;border:1.5px dashed var(--pink2);border-radius:20px}
-.callout b{color:var(--berry-d)}
-.craft{background:linear-gradient(135deg,#FDE8EE,#FFF3E6);color:var(--cocoa);position:relative}
-.craft h2{color:var(--berry-d)}
-.craft h2::before{content:"🍓 "}
-.craft p{color:var(--cocoa2)}
-.craft .eyebrow{color:var(--berry)}
-#contact{background:var(--cream2)}
-form,#thanks{border-color:var(--line);border-radius:24px;box-shadow:var(--shadow)}
-input,select,textarea{background:#FFF8F9;border-color:var(--pink2);border-radius:16px}
-input:focus,select:focus,textarea:focus{border-color:var(--berry);box-shadow:0 0 0 4px rgba(226,109,131,.16)}
-label .req{color:var(--berry-d)}
-.warn{background:#FFF3D9;border-color:#F1D6A0;border-radius:16px}
-.demo-tag{background:var(--berry);border-radius:999px}
-#thanks{border-color:var(--pink2)}
-#thanks .ok{background:var(--berry)}
-.info dt{color:var(--berry)}
-.map,.maps2 figure{border-color:var(--line);border-radius:24px}
-footer{background:#FDE8EE;color:var(--cocoa2);border-top:3px dotted #F4BFCC}
-footer b{color:var(--berry-d);font-family:"Zen Maru Gothic",sans-serif}
-footer b::before{content:"🍰 "}
-.fixbar{background:rgba(255,253,249,.96);border-top:2px dotted var(--pink2)}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.cal-d.closed small{color:var(--berry-d);font-weight:700}
+.cal-d.lim{background:#FFF3D9;box-shadow:inset 0 0 0 2px var(--gold)}
+.cal-h.sun,.cal-d.sun b{color:var(--berry-d)}.cal-h.sat,.cal-d.sat b{color:#3d5aa8}
+.cal-d.thu small{color:var(--cocoa2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;margin-top:14px;color:var(--cocoa2)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:4px}
+.hours{width:100%;border-collapse:collapse;font-size:14.5px}
+.hours td,.hours th{padding:11px 6px;border-bottom:1px dashed var(--pink2);text-align:left;vertical-align:top}
+.hours th{width:38%;font-family:var(--maru)}
+.note{font-size:12.8px;color:var(--cocoa2);margin-top:14px}
+@media(min-width:900px){.two{grid-template-columns:1.15fr 1fr;gap:36px}.cals{padding:120px 0}}
+
+/* ============ order slip form ============ */
+.slipsec{padding:90px 0;background:linear-gradient(180deg,#FFEBEF,#FFF4F6)}
+.warn{background:#FFF3D9;border:1.5px dashed #EBCB8C;border-radius:16px;padding:12px 16px;font-size:13.5px;margin:20px 0 28px}
+.slip{position:relative;max-width:720px;margin:0 auto;background:#FFFDF7;padding:30px 22px 26px 34px;border-radius:6px;box-shadow:0 22px 44px rgba(120,50,50,.2);border:10px solid transparent;border-image:repeating-linear-gradient(135deg,#E8607A 0 14px,#FFFDF7 14px 24px,#6C94C8 24px 38px,#FFFDF7 38px 48px) 10}
+.slip::before{content:"";position:absolute;left:10px;top:20px;bottom:20px;width:8px;background:radial-gradient(circle at 4px 50%,var(--van) 0 3.2px,transparent 3.7px) 0 0/8px 24px repeat-y}
+.shd{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:16px;padding-bottom:14px;border-bottom:2px dotted var(--pink2)}
+.shd h3{font-size:clamp(20px,5vw,26px);letter-spacing:.1em}
+.shd small{display:block;font-family:var(--hand);color:var(--berry-d);font-size:13px;margin-top:2px}
+.stamp{flex:none;width:68px;height:78px;border:2px dashed var(--berry);color:var(--berry-d);display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:12px;letter-spacing:.12em;transform:rotate(5deg);background:repeating-linear-gradient(45deg,#FFF0F2 0 6px,#fff 6px 12px);border-radius:3px}
+.fld{margin-bottom:18px;min-width:0}
+.fld label{display:block;font-family:var(--hand);font-weight:600;font-size:14px;color:var(--berry-d);margin-bottom:2px}
+.fld .req{font-size:10px;margin-left:6px;background:var(--berry);color:#fff;border-radius:99px;padding:1px 8px;font-family:var(--maru)}
+.fld input,.fld select,.fld textarea{width:100%;max-width:100%;min-width:0;display:block;font-family:var(--hand);font-size:16px;color:var(--cocoa);background:transparent;border:0;border-bottom:2px dotted #D9A9B5;border-radius:0;padding:9px 2px;min-height:46px;outline:none;-webkit-appearance:none;appearance:none}
+.fld textarea{min-height:104px;resize:vertical;background:repeating-linear-gradient(180deg,transparent 0 31px,#F0D9D2 31px 32px);line-height:32px;border-bottom:0;padding-top:0}
+.fld select{background-image:linear-gradient(45deg,transparent 50%,var(--berry) 50%),linear-gradient(135deg,var(--berry) 50%,transparent 50%);background-position:calc(100% - 14px) 20px,calc(100% - 8px) 20px;background-size:6px 6px;background-repeat:no-repeat;padding-right:30px}
+.fld input:focus,.fld select:focus{border-bottom-style:solid;border-bottom-color:var(--berry)}
+.fld textarea:focus{box-shadow:0 2px 0 var(--berry)}
+.frow{display:grid;gap:0 18px}
+#err{color:var(--berry-d);font-weight:700;font-size:13.5px;margin:0 0 12px;display:none}
+.slip .btn{width:100%}
+.slip .fine{font-size:12px;color:var(--cocoa2);margin:0 0 16px}
+.modal{position:fixed;inset:0;z-index:120;background:rgba(74,50,40,.5);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.mcard{background:#FFFDF8;border-radius:24px;padding:30px 24px 24px;max-width:440px;width:100%;max-height:90vh;overflow:auto;text-align:center;border:3px solid var(--pink2);box-shadow:0 30px 60px rgba(0,0,0,.3);animation:pop .5s var(--ease)}
+@keyframes pop{from{transform:translateY(30px) scale(.94);opacity:0}to{transform:none;opacity:1}}
+.mcard .ok{width:62px;height:62px;border-radius:50%;background:var(--berry);color:#fff;display:grid;place-items:center;margin:0 auto 12px;font-size:30px}
+.mcard h3{font-size:23px;margin-bottom:8px}
+.mcard dl{text-align:left;background:var(--van);border-radius:14px;padding:12px 16px;font-size:14px;margin:16px 0}
+.mcard dt{font-weight:700;font-size:11.5px;color:var(--berry);font-family:var(--maru)}
+.mcard dd{margin:0 0 8px;overflow-wrap:anywhere}
+
+/* ============ access ============ */
+.acc{padding:90px 0 40px;background:var(--van)}
+.accg{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:28px}
+.row{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:13px 0;border-bottom:1px dashed var(--pink2)}
+.row dt{font-weight:700;color:var(--berry);font-size:13px;font-family:var(--maru)}
+.row dd{margin:0;font-size:14.5px}
+.links{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.mapb{border-radius:26px;overflow:hidden;border:1.5px solid var(--line);box-shadow:0 14px 30px rgba(176,42,72,.1);background:#fff}
+.mapb iframe{width:100%;height:280px;border:0;display:block}
+.maps2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.maps2 figure{background:#FFFDF8;border-radius:6px;padding:8px 8px 10px;box-shadow:0 10px 20px rgba(120,50,50,.14);font-size:11.8px;text-align:center;color:var(--cocoa2);transform:rotate(-1deg)}
+.maps2 figure:last-child{transform:rotate(1.2deg)}
+.maps2 .mat{aspect-ratio:4/3;margin-bottom:6px}
+@media(min-width:900px){.accg{grid-template-columns:1fr 1fr;gap:44px;align-items:start}.links{flex-direction:row}.acc{padding:120px 0 60px}}
+footer{background:linear-gradient(180deg,var(--van),#FDE3E8);text-align:center;padding:60px 22px calc(40px + env(safe-area-inset-bottom));color:var(--cocoa2);font-size:13px}
+footer .lg{font-family:var(--serif);font-weight:800;font-size:22px;color:var(--berry-d);letter-spacing:.1em}
+footer small{display:block;margin-top:16px;font-size:11.5px;line-height:1.8;opacity:.85}
+footer a{color:var(--berry-d);font-weight:700}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ .intro{display:none!important}
+ .sp,.fk{display:none}
+ .marq div{animation:none}
+}
+@media(min-width:700px){.frow{grid-template-columns:1fr 1fr}}
 </style>
 <meta property="og:title" content="Cake House CC" />
-<meta property="og:description" content="埼玉県新座市野火止にある手づくり洋菓子店「ケーキハウス C・C」のウェブサイトです。" />
+<meta property="og:description" content="埼玉県新座市野火止にある手づくり洋菓子店ケーキハウスCCのウェブサイトです" />
 <meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/cakehousecc/" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" /></head>
 <body>
-<header>
- <div class="wrap hbar">
-  <a href="#top" class="logo" aria-label="ケーキハウス C・C トップへ"><span class="mark">C·C</span><b>ケーキハウス C・C</b></a>
-  <nav class="pc" aria-label="メインメニュー">
-   <a href="#news">お知らせ</a><a href="#menu">メニュー</a><a href="#contact">お問い合わせ</a><a href="#access">店舗情報</a>
-   <a class="btn primary" href="#news">クリスマスケーキ</a>
-  </nav>
-  <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
- </div>
- <div id="mnav">
-  <a href="#news">季節のお知らせ・クリスマス</a><a href="#menu">ケーキ・メニュー</a><a href="#contact">ご予約・お問い合わせ</a><a href="#access">店舗情報・アクセス</a>
-  <a class="btn primary" href="tel:0484771515">お電話 048-477-1515</a>
- </div>
-</header>
 
-<main id="top">
-<section class="hero">
- <div class="wrap grid">
-  <div>
-   <span class="chip">🎄 2026 クリスマスケーキ受付中｜12/14(月)締切</span>
-   <h1>心を込めた、<br><em>手づくり</em>の<br>お菓子を。</h1>
-   <p class="tag">みなさまにいつまでも愛されるお菓子をお届けできますように。当店のお菓子は最高の素材で、すべて私どもがひとつひとつ心を込め、手仕事でお創りしております。</p>
-   <div class="cta">
-    <a class="btn primary" href="#menu">メニューを見る</a>
-    <a class="btn ghost" href="#contact">ご予約・お問い合わせ</a>
-   </div>
-   <div class="facts">
-    <div><b>ADDRESS</b>埼玉県新座市野火止7-4-28</div>
-    <div><b>OPEN</b>11:00〜19:00（木曜は17時閉店）</div>
-    <div><b>CLOSED</b>火曜日（不定休）</div>
-    <div><b>TEL</b>048-477-1515</div>
-   </div>
+<div class="intro" id="intro" role="button" tabindex="0" aria-label="オープニング演出をスキップ">
+ <div class="lid"><div class="rib"></div></div>
+ <div class="base"><div class="rib"></div></div>
+ <div class="seal">
+  <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path class="dr" pathLength="1" stroke="#C99A5B" stroke-width="3" d="M30 160H170"/>
+   <path class="dr" pathLength="1" stroke="#4A3228" stroke-width="4" d="M50 160V108Q50 100 58 100H142Q150 100 150 108V160"/>
+   <path class="dr dr2" pathLength="1" stroke="#4A3228" stroke-width="4" d="M68 100V80Q68 72 76 72H124Q132 72 132 80V100"/>
+   <path class="dr dr2" pathLength="1" stroke="#D93F5E" stroke-width="4" d="M50 116q8.3 11 16.7 0t16.6 0t16.7 0t16.7 0t16.6 0t16.7 0"/>
+   <path class="dr dr2" pathLength="1" stroke="#D93F5E" stroke-width="4" d="M68 84q6.4 9 12.8 0t12.8 0t12.8 0t12.7 0t12.9 0"/>
+   <path class="fl" fill="#D93F5E" stroke="#B02A48" stroke-width="2.5" d="M100 70C86 63 86 46 97 46C99.5 46 100 49 100 49C100 49 100.5 46 103 46C114 46 114 63 100 70Z"/>
+   <path class="fl" stroke="#5E8C5A" stroke-width="3.5" d="M92 46Q100 38 108 46"/>
+   <g class="fl"><path fill="#D93F5E" stroke="#B02A48" stroke-width="2" d="M100 136C90 128 80 132 82 140C84 148 96 143 100 138C104 143 116 148 118 140C120 132 110 128 100 136Z"/><circle cx="100" cy="137" r="3.4" fill="#FFF8EC" stroke="#B02A48" stroke-width="1.6"/></g>
+  </svg>
+  <div class="ttl">ケーキハウス C・C</div>
+  <div class="sub">Patisserie in Niiza<br>Handmade Sweets</div>
+ </div>
+ <div class="skiphint"><span>TAP TO SKIP</span></div>
+</div>
+
+<a class="brandmini" href="#top" aria-label="トップへ">C·C</a>
+<button class="cornerbtn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><i></i><i></i><small>MENU</small></button>
+<nav class="drawer" id="drawer" aria-label="メインメニュー">
+ <a class="dl" href="#xmas"><em>NOËL 2026</em>クリスマスケーキ</a>
+ <a class="dl" href="#show"><em>SHOWCASE</em>ショーケース</a>
+ <a class="dl" href="#sim"><em>SIZE GUIDE</em>人数から選ぶ</a>
+ <a class="dl" href="#cals"><em>CALENDAR</em>12月の営業日</a>
+ <a class="dl" href="#slip"><em>CONTACT</em>ご予約・ご相談</a>
+ <a class="dl" href="#acc"><em>ACCESS</em>店舗情報・アクセス</a>
+ <p class="dtel">お電話：<a href="tel:0484771515">048-477-1515</a>（11:00〜19:00・火曜定休）</p>
+</nav>
+
+<main>
+<section class="hero" id="top">
+ <div class="hero-bg" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <svg class="hero-rib" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice"><path class="rp1" d="M-60 780C220 640 420 860 700 760S1180 560 1500 700"/><path class="rp2" d="M-60 780C220 640 420 860 700 760S1180 560 1500 700"/></svg>
+  <div class="sparks" id="sparks"></div>
+ </div>
+ <div class="hc">
+  <div class="eb h-anim" style="--i:0">Patisserie in Niiza · Handmade</div>
+  <h1 class="h-anim" style="--i:1"><span>ケーキハウス</span><span class="cc">C・C</span></h1>
+  <p class="tg h-anim" style="--i:2">心を込めた、<br>手づくりのお菓子を。</p>
+ </div>
+ <div class="vert h-anim" style="--i:3" aria-hidden="true"><span>心を込めた、手づくりのお菓子を。</span><span>ひとつひとつ、手仕事で。</span></div>
+ <a class="badge h-anim" style="--i:4" href="#xmas"><small>CHRISTMAS 2026</small><b>12/14まで</b><small>店頭ご予約</small></a>
+ <div class="pf pf1" data-sp=".06"><div class="pi" style="--dl:.1s"><figure class="pola" style="--r:-5deg"><div class="ph ls"><img src="img/hero.jpg" alt="苺のショートケーキ" fetchpriority="high"></div><figcaption>苺のショートケーキ</figcaption></figure></div></div>
+ <div class="pf pf2" data-sp=".12"><div class="pi" style="--dl:.3s"><figure class="pola" style="--r:4deg;--bd:-2s"><div class="ph"><img src="img/xmas-nama.jpg" alt="クリスマスケーキ 生クリーム"></div><figcaption>Noël 2026 · 生クリーム</figcaption></figure></div></div>
+ <div class="pf pf3" data-sp=".2"><div class="pi" style="--dl:.5s"><figure class="pola" style="--r:-3deg;--bd:-4s"><div class="ph"><img src="img/montblanc.jpg" alt="モンブラン"></div><figcaption>モンブラン</figcaption></figure></div></div>
+ <div class="cta h-anim" style="--i:5"><a class="btn pri" href="#xmas">クリスマスケーキ</a><a class="btn gh" href="#show">ショーケース</a></div>
+ <p class="hrs h-anim" style="--i:6">OPEN 11:00–19:00（木曜は17時閉店） / 火曜定休（不定休） / 新座市野火止7-4-28</p>
+</section>
+
+<div class="marqw"><div class="marq" aria-hidden="true"><div><span>HANDMADE SWEETS</span><span>手づくりのお菓子</span><span>NIIZA · NOBIDOME</span><span>ケーキハウス C・C</span><span>HANDMADE SWEETS</span><span>手づくりのお菓子</span><span>NIIZA · NOBIDOME</span><span>ケーキハウス C・C</span><span>HANDMADE SWEETS</span><span>手づくりのお菓子</span><span>NIIZA · NOBIDOME</span><span>ケーキハウス C・C</span><span>HANDMADE SWEETS</span><span>手づくりのお菓子</span><span>NIIZA · NOBIDOME</span><span>ケーキハウス C・C</span></div></div></div>
+
+<section class="story" id="story">
+ <div class="wrap">
+  <div class="vcopy rv">ひとつひとつ、<br>手仕事で。</div>
+  <div class="tx rv" style="--i:1">
+   <div class="kick">Our Craft</div>
+   <p class="big">みなさまにいつまでも愛されるお菓子を<br>お届けできますように。</p>
+   <p>当店のお菓子は最高の素材で、すべて私どもがひとつひとつ心を込め、手仕事でお創りしております。</p>
+   <div class="facts"><span>新座市野火止</span><span>11:00〜19:00</span><span>火曜定休（不定休）</span><span>TEL 048-477-1515</span></div>
   </div>
-  <div class="collage" aria-label="お店とケーキの写真">
-   <figure class="big"><img src="img/hero.jpg" alt="苺のショートケーキ" fetchpriority="high"></figure>
-   <figure class="s1"><img src="img/exterior.jpg" alt="ケーキハウス C・C の外観"></figure>
-   <figure class="s2"><img src="img/interior1.jpg" alt="店内の様子"></figure>
+  <div class="duo rv" style="--i:2">
+   <figure class="pola d1"><div class="ph ls"><img src="img/exterior.jpg" alt="ケーキハウス C・C の外観"></div><figcaption>お店の外観</figcaption></figure>
+   <figure class="pola d2" style="--bd:-3s"><div class="ph ls"><img src="img/interior1.jpg" alt="店内の様子"></div><figcaption>店内の様子</figcaption></figure>
   </div>
  </div>
 </section>
 
-<section id="news">
+<section class="show" id="show">
  <div class="wrap">
-  <div class="eyebrow">Seasonal News</div>
-  <h2 class="sec-title">季節のお知らせ</h2>
-  <p class="sec-lead">2026年クリスマスケーキのご案内と、12月の営業日・営業時間です。</p>
-
-  <div class="alert">
-   <h3>🎄 クリスマスケーキのご予約承ります</h3>
-   <div class="dl">ご予約締切 12月14日（月）まで</div>
-   <p><b>ご予約は店頭受付のみ</b>とさせていただきます。人員体制の都合により、<b>お電話でのご予約は承っておりません</b>。ご不便をおかけしますが、よろしくお願いいたします。</p>
-   <p>ご予約がいっぱいになり次第、締切日前でも終了とさせていただくことがございます。</p>
+  <div class="shead">
+   <div class="rv"><div class="kick">Today's Showcase</div><h2 class="h-ed">本日のショーケース</h2><p class="lead">ガラスケースをのぞくように、指でスワイプしてご覧ください。</p></div>
+   <div class="tabs rv" style="--i:1" role="tablist" aria-label="カテゴリ">
+    <button class="tab" role="tab" aria-selected="true" data-cat="nama">生ケーキ</button>
+    <button class="tab" role="tab" aria-selected="false" data-cat="deco">デコレーション</button>
+    <button class="tab" role="tab" aria-selected="false" data-cat="baked">焼き菓子</button>
+   </div>
   </div>
-
-  <h3 class="sub-h">クリスマスケーキ<small>価格は税込</small></h3>
-  <div class="xgrid">
-   <article class="xcard"><div class="xph"><img src="img/xmas-nama.jpg" alt="① 生クリーム" loading="lazy"></div><div class="xbody"><h4>① 生クリーム</h4><p>ふんわり白スポンジの間に、苺と最高級の濃厚な生クリームをたっぷり使用しています。</p><ul class="prices"><li><span>4号（約12cm）</span><strong>4,000円</strong></li><li><span>5号（約15cm）</span><strong>5,200円</strong></li><li><span>6号（約18cm）</span><strong>6,300円</strong></li><li><span>7号（約21cm）</span><strong>8,800円</strong></li></ul></div></article><article class="xcard"><div class="xph"><img src="img/xmas-choco.jpg" alt="② チョコクリーム" loading="lazy"></div><div class="xbody"><h4>② チョコクリーム</h4><p>ふわふわ白スポンジの間に、苺とチョコクリームをサンドしました。フランス産のチョコレートを使用したドーム型のケーキです。</p><ul class="prices"><li><span>4号（約12cm）</span><strong>4,200円</strong></li><li><span>5号（約15cm）</span><strong>5,700円</strong></li><li><span>6号（約18cm）</span><strong>6,700円</strong></li></ul></div></article>
-  </div>
-  <h3 class="sub-h">☆ 限定ケーキ<small>12月24日・25日のみのお受け渡し／限定数がなくなり次第終了</small></h3>
-  <div class="xgrid">
-   <article class="xcard ltd"><div class="xph"><img src="img/xmas-wakuri.jpg" alt="③ 和栗のケーキ" loading="lazy"><span class="badge">12/24・25限定</span></div><div class="xbody"><h4>③ 和栗のケーキ</h4><p>栗の入ったバタースポンジの上に、熊本産の和栗のクリームをのせたケーキです。</p><ul class="prices"><li><span>4号（約12cm）</span><strong>4,500円</strong></li></ul></div></article><article class="xcard ltd"><div class="xph"><img src="img/xmas-noel.jpg" alt="④ ノエル" loading="lazy"><span class="badge">12/24・25限定</span></div><div class="xbody"><h4>④ ノエル</h4><p>ふわふわチョコスポンジで、ベルギー産とフランス産のチョコクリームをロールしました。</p><ul class="prices"><li><span>約15.5cm</span><strong>4,900円</strong></li></ul></div></article><article class="xcard ltd"><div class="xph"><img src="img/xmas-gateau.jpg" alt="⑤ ガトーショコラ" loading="lazy"><span class="badge">12/24・25限定</span></div><div class="xbody"><h4>⑤ ガトーショコラ</h4><p>ヘーゼルナッツ風味のチョコクリームと、濃厚なチョコバタースポンジを重ねたケーキです。</p><ul class="prices"><li><span>4号（約12cm）</span><strong>4,600円</strong></li></ul></div></article>
-  </div>
-
-  <div class="rules">
-   <h4>ご予約・お受け取りについて</h4>
-   <ul>
-    <li>店頭でのご予約のみとなります。電話予約はお受けしておりません。</li>
-    <li>クリスマスケーキはご予約が優先です。クリスマス当日にご予約なしでご来店いただいた場合、ご希望の商品をご購入いただけない場合もございますので、事前のご予約をお願いいたします。</li>
-    <li>クリスマス期間は小物のケーキのお取り置きは、ご遠慮いただいております。</li>
-    <li>お誕生日ケーキはご予約のみです。クリスマスケーキの上にメッセージをお付けする場合もご予約のみで、当日のご依頼はお受けしておりません。</li>
-    <li>お支払いはお引き渡し当日で統一。現金・PayPay・新座市プラスクーポンのみご利用いただけます。</li>
-    <li>12月24日・25日は、店の前の駐車場はご利用いただけません。</li>
-    <li>混雑時はご予約のお時間を過ぎてもお待たせしてしまう可能性がございます。スタッフ一同精一杯対応いたしますので、ご理解いただけますようお願いいたします。</li>
-    <li>ケーキの飾りは見本と異なる場合もございます。</li>
-    <li>年末年始も営業いたします。</li>
+  <div class="case rv" style="--i:2">
+   <ul class="track" id="track" tabindex="0" aria-label="ケーキの一覧（横にスクロールできます）">
+<li class="slide" data-cat="nama"><figure class="pc"><div class="mat "><img src="img/shortcake.jpg" alt="ショートケーキ"></div><figcaption><h4>ショートケーキ</h4></figcaption></figure></li>
+<li class="slide" data-cat="nama"><figure class="pc"><div class="mat "><img src="img/chococake.jpg" alt="チョコケーキ"></div><figcaption><h4>チョコケーキ</h4></figcaption></figure></li>
+<li class="slide" data-cat="nama"><figure class="pc"><div class="mat "><img src="img/montblanc.jpg" alt="モンブラン"></div><figcaption><h4>モンブラン</h4></figcaption></figure></li>
+<li class="slide" data-cat="nama"><figure class="pc"><div class="mat "><img src="img/rarecheese.jpg" alt="レアチーズケーキ"></div><figcaption><h4>レアチーズケーキ</h4></figcaption></figure></li>
+<li class="slide" data-cat="nama"><figure class="pc"><div class="mat ls"><img src="img/tarts.jpg" alt="店頭のケースから"></div><figcaption><h4>店頭のケースから</h4><p>店頭ケースの様子。</p></figcaption></figure></li>
+<li class="slide" data-cat="nama"><figure class="pc"><div class="mat ls"><img src="img/fruitcups.jpg" alt="フルーツいっぱい"></div><figcaption><h4>フルーツいっぱい</h4><p>フルーツのデザート。</p></figcaption></figure></li>
+<li class="slide" data-cat="nama"><figure class="pc"><div class="mat ls"><img src="img/showcase.jpg" alt="店頭のショーケース"></div><figcaption><h4>店頭のショーケース</h4></figcaption></figure></li>
+<li class="slide" data-cat="deco"><figure class="pc"><div class="mat "><img src="img/deco-nama.jpg" alt="生クリームケーキ"></div><figcaption><h4>生クリームケーキ</h4><p>こだわりの高級生クリームを使った手作りのケーキです。4〜8号サイズ。</p></figcaption></figure></li>
+<li class="slide" data-cat="deco"><figure class="pc"><div class="mat "><img src="img/deco-choco.jpg" alt="チョコクリームケーキ"></div><figcaption><h4>チョコクリームケーキ</h4><p>生クリームに高級チョコレートをたっぷり加えて作りました。4〜7号サイズ。</p></figcaption></figure></li>
+<li class="slide" data-cat="deco"><div class="pc note-pc"><span class="ni">✿</span><h4>ご予約の目安</h4><p>4・5・6号サイズ：前日までに／7号サイズ：2日前までに／8号サイズ（生クリームのみ）：5日前までにご予約ください。※人手不足のため、ご希望に添えない場合もございます。</p></div></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/madeleine.jpg" alt="マドレーヌ"></div><figcaption><h4>マドレーヌ</h4><p>新鮮な卵とバターとはちみつを使って作りました。</p></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/financier.jpg" alt="フィナンシェ"></div><figcaption><h4>フィナンシェ</h4><p>焦がしバターとアーモンドの香りをお楽しみください。</p></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/choux.jpg" alt="シュークリーム"></div><figcaption><h4>シュークリーム</h4><p>さっくりと焼き上げたシューの中に、濃厚なカスタードクリームが入っています。</p></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat "><img src="img/cookie-tea.jpg" alt="クッキー 紅茶"></div><figcaption><h4>クッキー 紅茶</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat "><img src="img/cookie-plain.jpg" alt="クッキー プレーン"></div><figcaption><h4>クッキー プレーン</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat "><img src="img/cookie-matcha.jpg" alt="クッキー 抹茶"></div><figcaption><h4>クッキー 抹茶</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/set1.jpg" alt="詰め合わせ（一例）"></div><figcaption><h4>詰め合わせ（一例）</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/set2.jpg" alt="詰め合わせ（一例）"></div><figcaption><h4>詰め合わせ（一例）</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/set3.jpg" alt="詰め合わせ（一例）"></div><figcaption><h4>詰め合わせ（一例）</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/set4.jpg" alt="詰め合わせ（一例）"></div><figcaption><h4>詰め合わせ（一例）</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/giftbox.jpg" alt="ギフトボックス"></div><figcaption><h4>ギフトボックス</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><figure class="pc"><div class="mat ls"><img src="img/gifts.jpg" alt="店内のギフト"></div><figcaption><h4>店内のギフト</h4></figcaption></figure></li>
+<li class="slide" data-cat="baked"><div class="pc note-pc"><span class="ni">✿</span><h4>詰め合わせ・ラッピング</h4><p>焼き菓子6個入り／20個入りなど、予算に合わせて自由に組み合わせられます。化粧箱、オリジナルイラスト入りの袋、かごなど、ご希望に応じてアレンジいたします。</p></div></li>
    </ul>
   </div>
+  <div class="ctrl"><div class="cnt"><b id="cn">01</b> / <span id="ct">07</span></div><div class="cbs"><button class="cbtn" id="prev" aria-label="前へ">←</button><button class="cbtn" id="next" aria-label="次へ">→</button></div></div>
+  <p class="mnote">※ 品ぞろえは日によって異なります。営業日・在庫はお店にお問い合わせください。クリスマスケーキ以外の価格は掲載していません。ご注文の際はお店でご確認ください。</p>
+ </div>
+</section>
 
-  <div class="twocol">
-   <div class="panel">
-    <h4>12月の営業カレンダー</h4>
-    <div class="cal"><div class="cal-h sun">日</div><div class="cal-h">月</div><div class="cal-h">火</div><div class="cal-h">水</div><div class="cal-h">木</div><div class="cal-h">金</div><div class="cal-h sat">土</div><div class="cal-d empty"></div><div class="cal-d empty"></div><div class="cal-d closed"><b>1</b><small>休</small></div><div class="cal-d closed"><b>2</b><small>休</small></div><div class="cal-d thu"><b>3</b><small>17時</small></div><div class="cal-d"><b>4</b></div><div class="cal-d sat"><b>5</b></div><div class="cal-d sun"><b>6</b></div><div class="cal-d"><b>7</b></div><div class="cal-d closed"><b>8</b><small>休</small></div><div class="cal-d closed"><b>9</b><small>休</small></div><div class="cal-d thu"><b>10</b><small>17時</small></div><div class="cal-d"><b>11</b></div><div class="cal-d sat"><b>12</b></div><div class="cal-d sun"><b>13</b></div><div class="cal-d"><b>14</b></div><div class="cal-d closed"><b>15</b><small>休</small></div><div class="cal-d closed"><b>16</b><small>休</small></div><div class="cal-d thu"><b>17</b><small>17時</small></div><div class="cal-d"><b>18</b></div><div class="cal-d sat"><b>19</b></div><div class="cal-d sun"><b>20</b></div><div class="cal-d"><b>21</b></div><div class="cal-d closed"><b>22</b><small>休</small></div><div class="cal-d"><b>23</b></div><div class="cal-d xmas"><b>24</b><small>限定</small></div><div class="cal-d xmas"><b>25</b><small>限定</small></div><div class="cal-d closed sat"><b>26</b><small>休</small></div><div class="cal-d closed sun"><b>27</b><small>休</small></div><div class="cal-d"><b>28</b></div><div class="cal-d"><b>29</b></div><div class="cal-d"><b>30</b></div><div class="cal-d thu"><b>31</b><small>17時</small></div></div>
-    <div class="legend"><span><i style="background:#FBDDE4;box-shadow:inset 0 0 0 2px #E26D83"></i>お休み</span><span><i style="background:#FFF3D9;box-shadow:inset 0 0 0 2px #D9A066"></i>限定ケーキお渡し日</span><span>17時＝木曜は17時閉店</span></div>
+<section class="sim" id="sim">
+ <div class="wrap">
+  <div class="rv"><div class="kick">Size Guide</div><h2 class="h-ed">人数から選ぶデコレーション</h2><p class="lead">人数を選ぶと、ぴったりの号数と大きさがケーキの絵でわかります。</p></div>
+  <div class="simgrid">
+   <div class="stage rv" style="--i:1">
+    <svg id="plate" viewBox="0 0 320 380" role="img" aria-label="ケーキの大きさのイメージ図"></svg>
    </div>
-   <div class="panel">
+   <div class="rv" style="--i:2">
+    <div class="szs" id="szs" role="group" aria-label="人数を選ぶ"></div>
+    <div class="read" aria-live="polite">
+     <div class="go"><span id="r-go">5</span><small>号</small></div>
+     <dl>
+      <dt>大きさ</dt><dd>直径 <strong id="r-d">約15cm</strong></dd>
+      <dt>人数の目安</dt><dd><strong id="r-n">4〜6名</strong></dd>
+      <dt>生クリーム</dt><dd><strong id="r-p1">5,200円</strong></dd>
+      <dt>チョコクリーム</dt><dd><strong id="r-p2">5,700円</strong></dd>
+      <dt>ご予約</dt><dd id="r-l">前日までに</dd>
+     </dl>
+     <p class="fine">※ 価格は2026年クリスマスケーキの税込価格です。人数は一般的な目安です。8号（生クリームのみ・5日前までにご予約）はお店にご相談ください。</p>
+     <button class="btn pri" id="consult" type="button">この大きさで相談する</button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="xmas" id="xmas">
+ <div class="wrap">
+  <div class="kick rv">Christmas Cake 2026</div>
+  <h2 class="rv" style="--i:1"><em>Noël</em> 2026</h2>
+  <div class="ribban rv" style="--i:2">ご予約締切 12月14日（月）まで</div>
+  <p class="lead rv" style="--i:3"><b>ご予約は店頭受付のみ</b>とさせていただきます。人員体制の都合により、<b>お電話でのご予約は承っておりません</b>。ご不便をおかけしますが、よろしくお願いいたします。ご予約がいっぱいになり次第、締切日前でも終了とさせていただくことがございます。</p>
+  <h3 class="xsub rv">クリスマスケーキ<small>価格は税込</small></h3>
+  <div class="xg">
+   <article class="xc rv " style="--i:0"><div class="mat"><img src="img/xmas-nama.jpg" alt="① 生クリーム"></div><div class="xb"><h4>① 生クリーム</h4><p>ふんわり白スポンジの間に、苺と最高級の濃厚な生クリームをたっぷり使用しています。</p><ul class="pr"><li><span>4号（約12cm）</span><strong>4,000円</strong></li><li><span>5号（約15cm）</span><strong>5,200円</strong></li><li><span>6号（約18cm）</span><strong>6,300円</strong></li><li><span>7号（約21cm）</span><strong>8,800円</strong></li></ul></div></article>
+<article class="xc rv " style="--i:1"><div class="mat"><img src="img/xmas-choco.jpg" alt="② チョコクリーム"></div><div class="xb"><h4>② チョコクリーム</h4><p>ふわふわ白スポンジの間に、苺とチョコクリームをサンドしました。フランス産のチョコレートを使用したドーム型のケーキです。</p><ul class="pr"><li><span>4号（約12cm）</span><strong>4,200円</strong></li><li><span>5号（約15cm）</span><strong>5,700円</strong></li><li><span>6号（約18cm）</span><strong>6,700円</strong></li></ul></div></article>
+  </div>
+  <h3 class="xsub rv">☆ 限定ケーキ<small>12月24日・25日のみのお受け渡し／限定数がなくなり次第終了</small></h3>
+  <div class="xg l3">
+   <article class="xc rv ltd" style="--i:0"><div class="mat"><span class="tag">12/24・25限定</span><img src="img/xmas-wakuri.jpg" alt="③ 和栗のケーキ"></div><div class="xb"><h4>③ 和栗のケーキ</h4><p>栗の入ったバタースポンジの上に、熊本産の和栗のクリームをのせたケーキです。</p><ul class="pr"><li><span>4号（約12cm）</span><strong>4,500円</strong></li></ul></div></article>
+<article class="xc rv ltd" style="--i:1"><div class="mat"><span class="tag">12/24・25限定</span><img src="img/xmas-noel.jpg" alt="④ ノエル"></div><div class="xb"><h4>④ ノエル</h4><p>ふわふわチョコスポンジで、ベルギー産とフランス産のチョコクリームをロールしました。</p><ul class="pr"><li><span>約15.5cm</span><strong>4,900円</strong></li></ul></div></article>
+<article class="xc rv ltd" style="--i:2"><div class="mat"><span class="tag">12/24・25限定</span><img src="img/xmas-gateau.jpg" alt="⑤ ガトーショコラ"></div><div class="xb"><h4>⑤ ガトーショコラ</h4><p>ヘーゼルナッツ風味のチョコクリームと、濃厚なチョコバタースポンジを重ねたケーキです。</p><ul class="pr"><li><span>4号（約12cm）</span><strong>4,600円</strong></li></ul></div></article>
+  </div>
+  <div class="papers rv">
+   <h3>ご予約・お受け取りについて</h3>
+   <ol><li>店頭でのご予約のみとなります。電話予約はお受けしておりません。</li><li>クリスマスケーキはご予約が優先です。クリスマス当日にご予約なしでご来店いただいた場合、ご希望の商品をご購入いただけない場合もございますので、事前のご予約をお願いいたします。</li><li>クリスマス期間は小物のケーキのお取り置きは、ご遠慮いただいております。</li><li>お誕生日ケーキはご予約のみです。クリスマスケーキの上にメッセージをお付けする場合もご予約のみで、当日のご依頼はお受けしておりません。</li><li>お支払いはお引き渡し当日で統一。現金・PayPay・新座市プラスクーポンのみご利用いただけます。</li><li>12月24日・25日は、店の前の駐車場はご利用いただけません。</li><li>混雑時はご予約のお時間を過ぎてもお待たせしてしまう可能性がございます。スタッフ一同精一杯対応いたしますので、ご理解いただけますようお願いいたします。</li><li>ケーキの飾りは見本と異なる場合もございます。</li><li>年末年始も営業いたします。</li></ol>
+  </div>
+  <a class="xposter rv" href="img/xmas-poster.jpg" target="_blank" rel="noopener"><img src="img/xmas-poster.jpg" alt="2026クリスマスケーキ案内チラシ"><div><b>ご案内チラシ（画像）を見る</b><span>2026年クリスマスケーキの案内（画像）が開きます</span></div></a>
+ </div>
+</section>
+
+<section class="cals" id="cals">
+ <div class="wrap">
+  <div class="rv"><div class="kick">December 2026</div><h2 class="h-ed">12月の営業カレンダー</h2></div>
+  <div class="two">
+   <div class="panel calp rv" style="--i:1">
+    <h4>2026年12月</h4>
+    <div class="cal"><div class="cal-h sun">日</div><div class="cal-h">月</div><div class="cal-h">火</div><div class="cal-h">水</div><div class="cal-h">木</div><div class="cal-h">金</div><div class="cal-h sat">土</div><div class="cal-d empty"></div><div class="cal-d empty"></div><div class="cal-d closed"><b>1</b><small>休</small></div><div class="cal-d closed"><b>2</b><small>休</small></div><div class="cal-d thu"><b>3</b><small>17時</small></div><div class="cal-d"><b>4</b></div><div class="cal-d sat"><b>5</b></div><div class="cal-d sun"><b>6</b></div><div class="cal-d"><b>7</b></div><div class="cal-d closed"><b>8</b><small>休</small></div><div class="cal-d closed"><b>9</b><small>休</small></div><div class="cal-d thu"><b>10</b><small>17時</small></div><div class="cal-d"><b>11</b></div><div class="cal-d sat"><b>12</b></div><div class="cal-d sun"><b>13</b></div><div class="cal-d"><b>14</b></div><div class="cal-d closed"><b>15</b><small>休</small></div><div class="cal-d closed"><b>16</b><small>休</small></div><div class="cal-d thu"><b>17</b><small>17時</small></div><div class="cal-d"><b>18</b></div><div class="cal-d sat"><b>19</b></div><div class="cal-d sun"><b>20</b></div><div class="cal-d"><b>21</b></div><div class="cal-d closed"><b>22</b><small>休</small></div><div class="cal-d"><b>23</b></div><div class="cal-d lim"><b>24</b><small>限定</small></div><div class="cal-d lim"><b>25</b><small>限定</small></div><div class="cal-d closed sat"><b>26</b><small>休</small></div><div class="cal-d closed sun"><b>27</b><small>休</small></div><div class="cal-d"><b>28</b></div><div class="cal-d"><b>29</b></div><div class="cal-d"><b>30</b></div><div class="cal-d thu"><b>31</b><small>17時</small></div></div>
+    <div class="legend"><span><i style="background:#FBDDE4;box-shadow:inset 0 0 0 2px #D93F5E"></i>お休み</span><span><i style="background:#FFF3D9;box-shadow:inset 0 0 0 2px #C99A5B"></i>限定ケーキお渡し日</span><span>17時＝木曜は17時閉店</span></div>
+   </div>
+   <div class="panel rv" style="--i:2">
     <h4>営業時間のお知らせ</h4>
     <table class="hours">
      <tr><th>通常</th><td>11:00 〜 19:00</td></tr>
@@ -371,136 +559,54 @@ footer b::before{content:"🍰 "}
     <p class="note">人手不足のため、当面の間、木曜日の営業時間を変更しています。日によっては通常どおり19時まで営業している場合もありますので、その都度お問い合わせください。12月24日は木曜日にあたります。</p>
    </div>
   </div>
-
-  <a class="poster" href="img/xmas-poster.jpg" target="_blank" rel="noopener">
-   <img src="img/xmas-poster.jpg" alt="2026クリスマスケーキ案内チラシ">
-   <div><b>ご案内チラシ（画像）を見る</b><span>2026年クリスマスケーキの案内（画像）が開きます</span></div>
-  </a>
  </div>
 </section>
 
-<section id="menu">
+<section class="slipsec" id="slip">
  <div class="wrap">
-  <div class="eyebrow">Cakes &amp; Sweets</div>
-  <h2 class="sec-title">ケーキ・メニュー</h2>
-  <p class="sec-lead">毎日のお菓子から、特別な日のデコレーションまで。すべて手づくりです。</p>
-
-  <div class="tabs" role="tablist" aria-label="メニューカテゴリ">
-   <button class="tab" role="tab" aria-selected="true" aria-controls="p-deco" id="t-deco">デコレーション</button>
-   <button class="tab" role="tab" aria-selected="false" aria-controls="p-nama" id="t-nama">生ケーキ</button>
-   <button class="tab" role="tab" aria-selected="false" aria-controls="p-baked" id="t-baked">焼き菓子</button>
-   <button class="tab" role="tab" aria-selected="false" aria-controls="p-gift" id="t-gift">詰め合わせ・ラッピング</button>
-  </div>
-
-  <div class="panelx on" id="p-deco" role="tabpanel" aria-labelledby="t-deco">
-   <div class="callout"><b>ご予約の目安</b><br>4・5・6号サイズ：前日までに ／ 7号サイズ：2日前までに ／ 8号サイズ（生クリームのみ）：5日前までにご予約ください。<br>※人手不足のため、ご希望に添えない場合もございます。</div>
-   <div class="mgrid">
-    <figure class="mcard"><img src="img/deco-nama.jpg" alt="生クリームケーキ" loading="lazy"><figcaption><h4>生クリームケーキ</h4><p>こだわりの高級生クリームを使った手作りのケーキです。4〜8号サイズ。</p></figcaption></figure>
-    <figure class="mcard"><img src="img/deco-choco.jpg" alt="チョコクリームケーキ" loading="lazy"><figcaption><h4>チョコクリームケーキ</h4><p>生クリームに高級チョコレートをたっぷり加えて作りました。4〜7号サイズ。</p></figcaption></figure>
+  <div class="rv"><div class="kick">Order Slip</div><h2 class="h-ed">ご予約・お問い合わせ</h2><p class="lead">デコレーションケーキ・焼き菓子の詰め合わせなどのご相談伝票です（デモ表示）。</p></div>
+  <div class="warn rv">🎄 <b>クリスマスケーキのご予約は店頭受付のみ</b>（12月14日(月)締切）です。このフォームでは承れません。</div>
+  <form class="slip rv" id="demoForm" novalidate>
+   <div class="shd"><div><h3>ご相談伝票</h3><small>Cake House C·C — order slip (demo)</small></div><div class="stamp">DEMO</div></div>
+   <div class="fld"><label for="f-name">お名前<span class="req">必須</span></label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="例）新座 花子"></div>
+   <div class="fld"><label for="f-tel">お電話番号<span class="req">必須</span></label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）090-0000-0000"></div>
+   <div class="frow two2">
+    <div class="fld"><label for="f-date">ご希望のお受け取り日</label><input id="f-date" name="date" type="date"></div>
+    <div class="fld"><label for="f-topic">ご用件<span class="req">必須</span></label><select id="f-topic" name="topic"><option value="">選択してください</option><option>誕生日ケーキ・デコレーションケーキのご相談</option><option>焼き菓子・詰め合わせのご相談</option><option>ラッピング・ギフトのご相談</option><option>営業日・営業時間の確認</option><option>その他</option></select></div>
    </div>
-  </div>
-
-  <div class="panelx" id="p-nama" role="tabpanel" aria-labelledby="t-nama">
-   <div class="mgrid">
-    <figure class="mcard"><img src="img/shortcake.jpg" alt="ショートケーキ" loading="lazy"><figcaption><h4>ショートケーキ</h4></figcaption></figure><figure class="mcard"><img src="img/chococake.jpg" alt="チョコケーキ" loading="lazy"><figcaption><h4>チョコケーキ</h4></figcaption></figure><figure class="mcard"><img src="img/montblanc.jpg" alt="モンブラン" loading="lazy"><figcaption><h4>モンブラン</h4></figcaption></figure><figure class="mcard"><img src="img/rarecheese.jpg" alt="レアチーズケーキ" loading="lazy"><figcaption><h4>レアチーズケーキ</h4></figcaption></figure>
-    <figure class="mcard wide"><img src="img/showcase.jpg" alt="店頭のショーケース" loading="lazy"><figcaption><h4>店頭のショーケース</h4></figcaption></figure><figure class="mcard"><img src="img/tarts.jpg" alt="店頭のケースから" loading="lazy"><figcaption><h4>店頭のケースから</h4><p>店頭ケースの様子。</p></figcaption></figure><figure class="mcard"><img src="img/fruitcups.jpg" alt="フルーツいっぱい" loading="lazy"><figcaption><h4>フルーツいっぱい</h4><p>フルーツのデザート。</p></figcaption></figure>
-   </div>
-   <p class="noprice">※ 品ぞろえは日によって異なります。営業日・在庫はお店にお問い合わせください。</p>
-  </div>
-
-  <div class="panelx" id="p-baked" role="tabpanel" aria-labelledby="t-baked">
-   <div class="mgrid">
-    <figure class="mcard"><img src="img/madeleine.jpg" alt="マドレーヌ" loading="lazy"><figcaption><h4>マドレーヌ</h4><p>新鮮な卵とバターとはちみつを使って作りました。</p></figcaption></figure>
-    <figure class="mcard"><img src="img/financier.jpg" alt="フィナンシェ" loading="lazy"><figcaption><h4>フィナンシェ</h4><p>焦がしバターとアーモンドの香りをお楽しみください。</p></figcaption></figure>
-    <figure class="mcard"><img src="img/choux.jpg" alt="シュークリーム" loading="lazy"><figcaption><h4>シュークリーム</h4><p>さっくりと焼き上げたシューの中に、濃厚なカスタードクリームが入っています。</p></figcaption></figure>
-    <figure class="mcard"><img src="img/cookie-tea.jpg" alt="クッキー 紅茶" loading="lazy"><figcaption><h4>クッキー 紅茶</h4></figcaption></figure><figure class="mcard"><img src="img/cookie-plain.jpg" alt="クッキー プレーン" loading="lazy"><figcaption><h4>クッキー プレーン</h4></figcaption></figure><figure class="mcard"><img src="img/cookie-matcha.jpg" alt="クッキー 抹茶" loading="lazy"><figcaption><h4>クッキー 抹茶</h4></figcaption></figure>
-   </div>
-  </div>
-
-  <div class="panelx" id="p-gift" role="tabpanel" aria-labelledby="t-gift">
-   <div class="callout"><b>クッキー＆焼き菓子の詰め合わせ</b>　焼き菓子6個入り／20個入りなど、予算に合わせて自由に組み合わせることができます。<br><b>ラッピング</b>　化粧箱、オリジナルイラスト入りの袋、かごなど、ご希望に応じてアレンジいたします。</div>
-   <div class="mgrid">
-    <figure class="mcard"><img src="img/set1.jpg" alt="詰め合わせ（一例）" loading="lazy"><figcaption><h4>詰め合わせ（一例）</h4></figcaption></figure><figure class="mcard"><img src="img/set2.jpg" alt="詰め合わせ（一例）" loading="lazy"><figcaption><h4>詰め合わせ（一例）</h4></figcaption></figure><figure class="mcard"><img src="img/set3.jpg" alt="詰め合わせ（一例）" loading="lazy"><figcaption><h4>詰め合わせ（一例）</h4></figcaption></figure><figure class="mcard"><img src="img/set4.jpg" alt="詰め合わせ（一例）" loading="lazy"><figcaption><h4>詰め合わせ（一例）</h4></figcaption></figure><figure class="mcard"><img src="img/giftbox.jpg" alt="ギフトボックス" loading="lazy"><figcaption><h4>ギフトボックス</h4></figcaption></figure><figure class="mcard"><img src="img/gifts.jpg" alt="店内のギフト" loading="lazy"><figcaption><h4>店内のギフト</h4></figcaption></figure>
-   </div>
-  </div>
-  <p class="noprice">※ クリスマスケーキ以外の価格は掲載していません。ご注文の際はお店でご確認ください。</p>
- </div>
-</section>
-
-<section class="craft">
- <div class="wrap">
-  <div class="eyebrow">Our Craft</div>
-  <h2>ひとつひとつ、手仕事で。</h2>
-  <p>最高の素材で、すべて私どもが心を込めてお創りしております。<br>みなさまにいつまでも愛されるお菓子をお届けできますように。</p>
- </div>
-</section>
-
-<section id="contact">
- <div class="wrap" style="max-width:720px">
-  <div class="eyebrow">Contact</div>
-  <h2 class="sec-title">ご予約・お問い合わせ<span class="demo-tag">DEMO</span></h2>
-  <p class="sec-lead">デコレーションケーキ・焼き菓子の詰め合わせなどのご相談フォームです（デモ表示）。</p>
-  <div class="warn">🎄 <b>クリスマスケーキのご予約は店頭受付のみ</b>（12月14日(月)締切）です。このフォームでは承れません。</div>
-
-  <form id="demoForm" novalidate>
-   <div class="field"><label for="f-name">お名前<span class="req">必須</span></label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="例）新座 花子" required></div>
-   <div class="field"><label for="f-tel">お電話番号<span class="req">必須</span></label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）090-0000-0000" required></div>
-   <div class="two">
-    <div class="field"><label for="f-date">ご希望のお受け取り日</label><input id="f-date" name="date" type="date" style="width:100%;max-width:100%;min-width:0;box-sizing:border-box"></div>
-    <div class="field"><label for="f-topic">ご用件<span class="req">必須</span></label>
-     <select id="f-topic" name="topic" required>
-      <option value="">選択してください</option>
-      <option>誕生日ケーキ・デコレーションケーキのご相談</option>
-      <option>焼き菓子・詰め合わせのご相談</option>
-      <option>ラッピング・ギフトのご相談</option>
-      <option>営業日・営業時間の確認</option>
-      <option>その他</option>
-     </select></div>
-   </div>
-   <div class="field"><label for="f-size">ケーキのサイズ（デコレーションの場合）</label>
-    <select id="f-size" name="size"><option value="">指定なし</option><option>4号</option><option>5号</option><option>6号</option><option>7号</option><option>8号（生クリームのみ）</option></select></div>
-   <div class="field"><label for="f-msg">ご要望・メッセージ</label><textarea id="f-msg" name="msg" placeholder="プレートのメッセージ、アレルギーのご相談など"></textarea></div>
-   <p class="note" style="margin:0 0 16px">※ デコレーションは前日（7号は2日前・8号は5日前）までのご予約が目安です。人手不足のためご希望に添えない場合もございます。</p>
-   <p id="err" role="alert" style="color:var(--berry-d);font-weight:700;font-size:13.5px;display:none;margin:0 0 12px">お名前・お電話番号・ご用件をご入力ください。</p>
-   <button class="btn primary" type="submit" style="width:100%">送信する（デモ）</button>
+   <div class="fld"><label for="f-size">ケーキのサイズ（デコレーションの場合）</label><select id="f-size" name="size"><option value="">指定なし</option><option>4号</option><option>5号</option><option>6号</option><option>7号</option><option>8号（生クリームのみ）</option></select></div>
+   <div class="fld"><label for="f-msg">ご要望・メッセージ</label><textarea id="f-msg" name="msg" placeholder="プレートのメッセージ、アレルギーのご相談など"></textarea></div>
+   <p class="fine">※ デコレーションは前日（7号は2日前・8号は5日前）までのご予約が目安です。人手不足のためご希望に添えない場合もございます。</p>
+   <p id="err" role="alert">お名前・お電話番号・ご用件をご入力ください。</p>
+   <button class="btn pri" type="submit">伝票を送る（デモ）</button>
   </form>
-
-  <div id="thanks" role="status" aria-live="polite">
-   <div class="ok">✓</div>
-   <h3>ありがとうございます！</h3>
-   <p style="margin:0">これはリニューアルのデモ画面のため、実際には送信されていません。<br>本番ではこのように、やさしくご案内メッセージが表示されます。</p>
-   <dl id="summary"></dl>
-   <button class="btn ghost" type="button" id="again">もう一度入力する</button>
-  </div>
  </div>
 </section>
 
-<section id="access">
+<section class="acc" id="acc">
  <div class="wrap">
-  <div class="eyebrow">Shop Information</div>
-  <h2 class="sec-title">店舗情報・アクセス</h2>
-  <p class="sec-lead">新座市野火止の、手づくりケーキのお店です。</p>
-  <div class="acc">
-   <div class="info panel">
-    <dl>
+  <div class="rv"><div class="kick">Shop Information</div><h2 class="h-ed">店舗情報・アクセス</h2><p class="lead">新座市野火止の、手づくりケーキのお店です。</p></div>
+  <div class="accg">
+   <div class="panel rv" style="--i:1">
+    <dl style="margin:0">
      <div class="row"><dt>店名</dt><dd>ケーキハウス C・C（Cake House CC）</dd></div>
      <div class="row"><dt>住所</dt><dd>〒352-0011<br>埼玉県新座市野火止7-4-28</dd></div>
      <div class="row"><dt>電話</dt><dd><a href="tel:0484771515"><b>048-477-1515</b></a></dd></div>
      <div class="row"><dt>営業時間</dt><dd>11:00〜19:00<br>木曜日のみ 11:00〜17:00（ご予約の受取りは16:30まで）<br><span style="font-size:12.5px;color:var(--cocoa2)">日によって19時まで営業の場合もあります。お問い合わせください。</span></dd></div>
      <div class="row"><dt>定休日</dt><dd>火曜日（不定休）<br><span style="font-size:12.5px;color:var(--cocoa2)">営業日はカレンダーでご確認ください。</span></dd></div>
-     <div class="row"><dt>駐車場</dt><dd>店の裏にございます（下の案内図）。12/24・25は店の前の駐車場はご利用いただけません。</dd></div>
+     <div class="row"><dt>駐車場</dt><dd>店の裏にございます（右の案内図）。12/24・25は店の前の駐車場はご利用いただけません。</dd></div>
      <div class="row"><dt>お支払い</dt><dd>クリスマスケーキのお引き渡し時は 現金・PayPay・新座市プラスクーポンのみ</dd></div>
     </dl>
-    <div class="linkrow">
-     <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%96%B0%E5%BA%A7%E5%B8%82%E9%87%8E%E7%81%AB%E6%AD%A2%EF%BC%97%E4%B8%81%E7%9B%AE%EF%BC%94%E2%88%92%EF%BC%92%EF%BC%98" target="_blank" rel="noopener">Googleマップで見る</a>
-     <a class="btn ghost" href="https://www.instagram.com/cakehouse_cc/" target="_blank" rel="noopener">Instagram @cakehouse_cc</a>
+    <div class="links">
+     <a class="btn pri" href="https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%96%B0%E5%BA%A7%E5%B8%82%E9%87%8E%E7%81%AB%E6%AD%A2%EF%BC%97%E4%B8%81%E7%9B%AE%EF%BC%94%E2%88%92%EF%BC%92%EF%BC%98" target="_blank" rel="noopener">Googleマップで見る</a>
+     <a class="btn gh" href="https://www.instagram.com/cakehouse_cc/" target="_blank" rel="noopener">Instagram @cakehouse_cc</a>
     </div>
    </div>
-   <div>
-    <div class="map"><iframe title="ケーキハウス C・C の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=35.800701,139.561881&z=17&output=embed"></iframe></div>
+   <div class="rv" style="--i:2">
+    <div class="mapb"><iframe title="ケーキハウス C・C の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=35.800701,139.561881&z=17&output=embed"></iframe></div>
     <div class="maps2">
-     <figure><img src="img/map.jpg" alt="周辺の案内図" loading="lazy">周辺の案内図</figure>
-     <figure><img src="img/parking.jpg" alt="駐車場のご案内図" loading="lazy">駐車場のご案内（店の裏）</figure>
+     <figure><div class="mat"><img src="img/map.jpg" alt="周辺の案内図"></div>周辺の案内図</figure>
+     <figure><div class="mat"><img src="img/parking.jpg" alt="駐車場のご案内図"></div>駐車場のご案内（店の裏）</figure>
     </div>
    </div>
   </div>
@@ -509,30 +615,106 @@ footer b::before{content:"🍰 "}
 </main>
 
 <footer>
- <div class="wrap">
-  <b>ケーキハウス C・C</b>
-  埼玉県新座市野火止7-4-28 ／ TEL 048-477-1515<br>11:00〜19:00（木曜は17時閉店）・火曜定休（不定休）
-  <small>※ このページはウェブサイトのリニューアル提案用デモです。掲載内容は公開情報をもとに作成しており、最新の営業情報はお店にご確認ください。</small>
- </div>
+ <div class="lg">ケーキハウス C・C</div>
+ <p style="margin-top:8px">埼玉県新座市野火止7-4-28 ／ TEL <a href="tel:0484771515">048-477-1515</a><br>11:00〜19:00（木曜は17時閉店）・火曜定休（不定休）<br><a href="https://www.instagram.com/cakehouse_cc/" target="_blank" rel="noopener">Instagram @cakehouse_cc</a></p>
+ <small>※ このページはウェブサイトのリニューアル提案用デモです。掲載内容は公開情報をもとに作成しており、最新の営業情報はお店にご確認ください。</small>
 </footer>
 
-<div class="fixbar">
- <a class="btn primary" href="tel:0484771515">お電話</a>
- <a class="btn ghost" href="#news">クリスマス</a>
- <a class="btn ghost" href="#access">アクセス</a>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+ <div class="mcard">
+  <div class="ok">✓</div>
+  <h3 id="mt">ありがとうございます！</h3>
+  <p style="margin:0;font-size:14px">これはリニューアルのデモ画面のため、実際には送信されていません。<br>本番ではこのように、やさしくご案内メッセージが表示されます。</p>
+  <dl id="summary"></dl>
+  <button class="btn gh" type="button" id="mclose" style="width:100%">閉じる</button>
+ </div>
 </div>
 
 <script>
 (function(){
- var b=document.getElementById('burger'),n=document.getElementById('mnav');
- b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');});
- n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
- var tabs=[].slice.call(document.querySelectorAll('.tab'));
- tabs.forEach(function(t){t.addEventListener('click',function(){
-  tabs.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false');document.getElementById(x.getAttribute('aria-controls')).classList.toggle('on',x===t);});
- });});
- var f=document.getElementById('demoForm'),th=document.getElementById('thanks'),er=document.getElementById('err');
+ var root=document.documentElement, $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ /* ---- opening reveal ---- */
+ var intro=$('#intro'), done=false;
+ function reveal(){ if(root.classList.contains('revealed'))return; root.classList.add('revealed'); }
+ function finish(){ if(done)return; done=true; root.classList.remove('introing'); reveal(); if(intro){ intro.style.display='none'; } }
+ if(reduce){ finish(); }
+ else{
+  setTimeout(reveal,1250);
+  setTimeout(finish,2250);
+  function skip(){ if(done)return; intro.classList.add('skipped'); reveal(); setTimeout(finish,360); }
+  intro.addEventListener('click',skip);
+  intro.addEventListener('touchstart',skip,{passive:true});
+  intro.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '||e.key==='Escape'){e.preventDefault();skip();} });
+  try{intro.focus({preventScroll:true});}catch(e){}
+ }
+ /* ---- sparkles & sugar snow (transform/opacity only) ---- */
+ var sp=$('#sparks'), h='', i, cols=['#E3B063','#F27A92','#E3B063','#fff'];
+ var n=reduce?0:(window.innerWidth<700?9:14);
+ for(i=0;i<n;i++){ h+='<i class="sp" style="--x:'+(4+Math.round((i*37)%92))+'%;--y:'+(6+Math.round((i*53)%78))+'%;--s:'+(10+(i*7)%14)+'px;--t:'+(3.4+(i%5)*.9)+'s;--d:'+((i*.47)%4).toFixed(2)+'s;--c:'+cols[i%4]+'">✦</i>'; }
+ var m=reduce?0:(window.innerWidth<700?10:16);
+ for(i=0;i<m;i++){ h+='<i class="fk" style="--x:'+(Math.round((i*61)%100))+'%;--s:'+(3+(i%4))+'px;--t:'+(13+(i%6)*2.4)+'s;--d:-'+((i*1.7)%13).toFixed(1)+'s;--dx:'+((i%2?1:-1)*(20+(i*9)%60))+'px"></i>'; }
+ sp.innerHTML=h;
+ var hero=$('#top');
+ if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ hero.classList.toggle('paused',!es[0].isIntersecting); }).observe(hero); }
+ /* ---- parallax polaroids ---- */
+ var pfs=$$('.pf'), tick=false;
+ function par(){ tick=false; var y=window.pageYOffset||0; if(y>window.innerHeight*1.3)return; pfs.forEach(function(el){ el.style.transform='translate3d(0,'+(-y*parseFloat(el.getAttribute('data-sp'))).toFixed(1)+'px,0)'; }); }
+ window.addEventListener('scroll',function(){ if(!tick&&!reduce){tick=true;requestAnimationFrame(par);} },{passive:true});
+ /* ---- drawer ---- */
+ var mb=$('#menuBtn'), dr=$('#drawer');
+ function tog(o){ dr.classList.toggle('open',o); mb.setAttribute('aria-expanded',o?'true':'false'); mb.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く'); document.body.style.overflow=o?'hidden':''; }
+ mb.addEventListener('click',function(){ tog(!dr.classList.contains('open')); });
+ dr.addEventListener('click',function(e){ if(e.target.closest&&e.target.closest('a'))tog(false); });
+ document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ tog(false); closeModal(); } });
+ /* ---- scroll reveal choreography ---- */
+ var rvs=$$('.rv');
+ if('IntersectionObserver' in window&&!reduce){
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  rvs.forEach(function(el){io.observe(el)});
+ } else rvs.forEach(function(el){el.classList.add('in')});
+ /* ---- showcase ---- */
+ var track=$('#track'), slides=$$('.slide',track), tabs=$$('.tab'), cur='nama';
+ function vis(){ return slides.filter(function(s){return !s.hidden}); }
+ function upd(){ var v=vis(), x=track.scrollLeft, best=0, bd=1e9; v.forEach(function(s,k){ var d=Math.abs(s.offsetLeft-track.offsetLeft-x-24); if(d<bd){bd=d;best=k;} }); if(track.scrollLeft+track.clientWidth>=track.scrollWidth-4)best=v.length-1; $('#cn').textContent=('0'+(best+1)).slice(-2); $('#ct').textContent=('0'+v.length).slice(-2); }
+ function setCat(c){ cur=c; slides.forEach(function(s){ s.hidden=s.getAttribute('data-cat')!==c; }); track.scrollLeft=0; tabs.forEach(function(t){ t.setAttribute('aria-selected',t.getAttribute('data-cat')===c?'true':'false'); }); upd(); }
+ tabs.forEach(function(t){ t.addEventListener('click',function(){ setCat(t.getAttribute('data-cat')); }); });
+ function step(d){ var s=vis()[0]; if(!s)return; track.scrollBy({left:d*(s.offsetWidth+18),behavior:reduce?'auto':'smooth'}); }
+ $('#prev').addEventListener('click',function(){step(-1)}); $('#next').addEventListener('click',function(){step(1)});
+ track.addEventListener('scroll',function(){ requestAnimationFrame(upd); },{passive:true});
+ track.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){step(1);e.preventDefault();} if(e.key==='ArrowLeft'){step(-1);e.preventDefault();} });
+ setCat('nama');
+ /* ---- size simulator (real sizes & Christmas prices only) ---- */
+ var SZ=[{go:4,d:12,who:'2〜3名',nama:'4,000円',choco:'4,200円',lead:'前日までに'},{go:5,d:15,who:'4〜6名',nama:'5,200円',choco:'5,700円',lead:'前日までに'},{go:6,d:18,who:'6〜8名',nama:'6,300円',choco:'6,700円',lead:'前日までに'},{go:7,d:21,who:'8〜10名',nama:'8,800円',choco:'クリスマス期間は4〜6号',lead:'2日前までに'}];
+ var szs=$('#szs'), plate=$('#plate'), sel=1, curR=0, PX=5.33, raf=0, NS='http://www.w3.org/2000/svg';
+ szs.innerHTML=SZ.map(function(s,k){ return '<button type="button" class="sz" aria-pressed="'+(k===sel)+'" data-k="'+k+'"><b>'+s.who+'</b><small>'+s.go+'号・約'+s.d+'cm</small></button>'; }).join('');
+ function drawCake(r,cm){
+  var cx=160,cy=160,s='';
+  s+='<circle cx="160" cy="160" r="150" fill="#fff" stroke="#F7BFCB" stroke-width="2"/><circle cx="160" cy="160" r="132" fill="none" stroke="#F7BFCB" stroke-width="1" stroke-dasharray="2 6"/>';
+  s+='<circle cx="'+cx+'" cy="'+(cy+5)+'" r="'+(r+3)+'" fill="rgba(176,42,72,.16)"/>';
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="#FFE9CC" stroke="#E8C89A" stroke-width="2"/>';
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+(r-6)+'" fill="#FFFDF8" stroke="#F7BFCB" stroke-width="1.5"/>';
+  var k=Math.max(10,Math.round(2*Math.PI*(r-6)/15)),a,x,y;
+  for(a=0;a<k;a++){ var t=a/k*Math.PI*2; x=cx+Math.cos(t)*(r-12); y=cy+Math.sin(t)*(r-12); s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.6" fill="#fff" stroke="#F7BFCB" stroke-width="1.2"/>'; }
+  var nb=Math.max(4,Math.round(r/13)); 
+  for(a=0;a<nb;a++){ var u=a/nb*Math.PI*2-Math.PI/2; x=cx+Math.cos(u)*(r*.56); y=cy+Math.sin(u)*(r*.56); s+='<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><path d="M0 9C-9 4 -9 -6 -3 -7Q0 -5 3 -7C9 -6 9 4 0 9Z" fill="#D93F5E" stroke="#B02A48" stroke-width="1.3"/><path d="M-3 -7Q0 -12 3 -7" stroke="#5E8C5A" stroke-width="2" fill="none"/></g>'; }
+  s+='<g transform="translate(160 160)"><rect x="-26" y="-11" width="52" height="22" rx="11" fill="#fff" stroke="#E8C89A" stroke-width="1.3"/><text x="0" y="5" text-anchor="middle" font-size="11" font-family="Shippori Mincho,serif" font-weight="700" fill="#B02A48" letter-spacing="1">C·C</text></g>';
+  var L=cx-r, R=cx+r, y2=338;
+  s+='<g stroke="#B02A48" stroke-width="1.6" fill="none"><path d="M'+L+' '+y2+'H'+R+'M'+L+' '+(y2-7)+'V'+(y2+7)+'M'+R+' '+(y2-7)+'V'+(y2+7)+'"/></g>';
+  s+='<text x="160" y="366" text-anchor="middle" font-size="15" font-weight="700" font-family="Shippori Mincho,serif" fill="#B02A48">約'+cm+'cm</text>';
+  plate.innerHTML=s;
+ }
+ function anim(to,cm){ cancelAnimationFrame(raf); var from=curR||to, t0=performance.now(), dur=reduce?1:620; (function f(now){ var p=Math.min(1,(now-t0)/dur), e=1+2.2*Math.pow(p-1,3)+1.2*Math.pow(p-1,2); curR=from+(to-from)*e; drawCake(curR,cm); if(p<1)raf=requestAnimationFrame(f); else {curR=to;drawCake(to,cm);} })(t0); }
+ function pick(k,first){ sel=k; var s=SZ[k]; $$('.sz').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-k')==k?'true':'false')});
+  $('#r-go').textContent=s.go; $('#r-d').textContent='約'+s.d+'cm'; $('#r-n').textContent=s.who+'（目安）'; $('#r-p1').textContent=s.nama; $('#r-p2').textContent=s.choco; $('#r-l').textContent=s.lead;
+  if(first){curR=s.d*PX;drawCake(curR,s.d);} else anim(s.d*PX,s.d); }
+ szs.addEventListener('click',function(e){ var b=e.target.closest&&e.target.closest('.sz'); if(b)pick(+b.getAttribute('data-k')); });
+ pick(1,true);
+ $('#consult').addEventListener('click',function(){ var v=SZ[sel].go+'号'; var f=$('#f-size'); for(var o=0;o<f.options.length;o++){ if(f.options[o].text===v){f.selectedIndex=o;} } var t=$('#f-topic'); t.selectedIndex=1; $('#slip').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}); });
+ /* ---- order slip (stays in page) ---- */
+ var f=$('#demoForm'), er=$('#err'), md=$('#modal'), lastFocus=null;
  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+ function closeModal(){ if(!md.classList.contains('show'))return; md.classList.remove('show'); f.reset(); if(lastFocus){try{lastFocus.focus();}catch(e){}} }
  f.addEventListener('submit',function(e){
   e.preventDefault();
   var v=function(id){return document.getElementById(id).value.trim();};
@@ -542,11 +724,11 @@ footer b::before{content:"🍰 "}
   if(v('f-date'))rows.push(['ご希望のお受け取り日',v('f-date')]);
   if(v('f-size'))rows.push(['サイズ',v('f-size')]);
   if(v('f-msg'))rows.push(['ご要望',v('f-msg')]);
-  document.getElementById('summary').innerHTML=rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>';}).join('');
-  f.style.display='none';th.classList.add('show');
-  th.scrollIntoView({behavior:'smooth',block:'center'});
+  $('#summary').innerHTML=rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>';}).join('');
+  lastFocus=document.activeElement; md.classList.add('show'); $('#mclose').focus();
  });
- document.getElementById('again').addEventListener('click',function(){th.classList.remove('show');f.reset();f.style.display='block';f.scrollIntoView({behavior:'smooth',block:'start'});});
+ $('#mclose').addEventListener('click',closeModal);
+ md.addEventListener('click',function(e){ if(e.target===md)closeModal(); });
 })();
 </script>
 </body>
