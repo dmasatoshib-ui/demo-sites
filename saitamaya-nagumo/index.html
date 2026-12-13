@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>和の心 和菓子 埼玉屋南雲｜三郷の手づくり和菓子・上生菓子・お祝い菓子</title>
+<meta name="description" content="埼玉県三郷市中央の和菓子店「埼玉屋南雲」。季節の上生菓子、三郷どら焼「鳰鳥の詩」、におどり酒まんじゅう、お赤飯や紅白まんじゅうなどお祝い・仏事の和菓子を手づくりでご用意しています。">
+<meta name="theme-color" content="#faf4e8">
+<link rel="icon" href="data:,">
+<style>
+:root{--kaishi:#faf4e8;--sage:#edf1e4;--matcha:#466345;--matcha2:#5d7d5b;--koubai:#c65a52;--azuki:#5a392c;--yuzu:#c4943a;--ink:#3d2a22;--paper:#fffdf8;--line:#e6dcc8;
+--min:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif CJK JP","Noto Serif JP","IPAexMincho",serif;
+--goth:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","YuGothic","Noto Sans CJK JP","Noto Sans JP",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--kaishi);color:var(--ink);font-family:var(--goth);font-size:15px;line-height:1.85;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1120px,100% - 32px);margin:0 auto}
+.min{font-family:var(--min)}
+/* ===== intro ===== */
+#intro{position:fixed;inset:0;z-index:200;background:radial-gradient(120% 90% at 50% 35%,#fffaf0 0%,#f6eedd 60%,#efe4cc 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:56px 16px 24px;transition:opacity .55s ease,visibility .55s}
+#intro.out{opacity:0}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#intro .stage{width:min(80vw,46vh,360px);aspect-ratio:320/300;flex:none}
+#intro .stage svg{width:100%;height:100%;display:block;overflow:hidden}
+.intro-txt{text-align:center;flex:none;max-width:92vw}
+.intro-txt .tag{display:inline-block;font-size:12px;letter-spacing:.32em;color:var(--matcha);opacity:0;animation:fadeIn .7s .55s forwards;margin-bottom:6px}
+.intro-txt h1{margin:8px 0 0;font-family:var(--min);font-weight:600;font-size:clamp(26px,7.6vw,38px);letter-spacing:.2em;color:var(--azuki);line-height:1.3}
+.intro-txt h1 span{display:inline-block;opacity:0;animation:fadeIn .6s forwards}
+.intro-txt .sub{display:inline-block;margin-top:14px;font-family:var(--min);font-size:13px;letter-spacing:.12em;color:#7a5a48;opacity:0;animation:fadeIn .7s 1.5s forwards}
+#skip{position:fixed;top:14px;right:14px;z-index:210;background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:12.5px;color:var(--azuki);letter-spacing:.08em;box-shadow:0 2px 8px rgba(90,57,44,.08)}
+#intro.gone~#skip,#skip.hide{display:none}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.k-paper{transform-origin:160px 150px;animation:paperIn .7s cubic-bezier(.2,.8,.2,1) both}
+.k-fold{animation:foldIn .8s .15s cubic-bezier(.2,.8,.2,1) both;transform-origin:160px 150px}
+@keyframes paperIn{from{opacity:0;transform:scale(.92) rotate(-3deg)}to{opacity:1;transform:none}}
+@keyframes foldIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.mz{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.35s .35s cubic-bezier(.45,.1,.3,1) forwards}
+.mz.w2{animation-delay:.5s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.kw{opacity:0;transform-box:fill-box;transform-origin:center;animation:bloom .65s cubic-bezier(.2,1.4,.4,1) forwards}
+.kw.c1{animation-delay:1.25s}.kw.c2{animation-delay:1.45s}.kw.c3{animation-delay:1.65s}.kw.c4{animation-delay:1.85s}
+@keyframes bloom{from{opacity:0;transform:scale(.3) rotate(-25deg)}to{opacity:1;transform:none}}
+.k-glow{opacity:0;animation:glow 1.2s 1.9s ease forwards}
+@keyframes glow{to{opacity:.9}}
+@media (prefers-reduced-motion:reduce){.mz{animation-duration:.01s;animation-delay:0s}.kw,.k-glow,.intro-txt *{animation-duration:.01s!important;animation-delay:0s!important}}
+/* ===== header ===== */
+#hdr{position:sticky;top:0;z-index:60;background:rgba(250,244,232,.94);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+#hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand .mk{width:36px;height:36px;border-radius:50%;background:var(--koubai);color:#fff;font-family:var(--min);font-size:15px;display:grid;place-items:center;flex:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.brand b{font-family:var(--min);font-size:18px;letter-spacing:.12em;color:var(--azuki);white-space:nowrap;font-weight:600}
+.brand small{display:block;font-size:10.5px;letter-spacing:.2em;color:var(--matcha);line-height:1.2}
+#gnav{display:flex;gap:4px}
+#gnav a{text-decoration:none;font-size:13.5px;padding:8px 10px;border-radius:999px;color:var(--azuki);letter-spacing:.06em}
+#gnav a:hover{background:var(--sage)}
+#gnav a.cta{background:var(--matcha);color:#fff}
+#menuBtn{display:none;width:44px;height:44px;border:0;background:var(--sage);border-radius:12px;position:relative}
+#menuBtn i{position:absolute;left:12px;right:12px;height:2px;background:var(--azuki);border-radius:2px;transition:.3s}
+#menuBtn i:nth-child(1){top:15px}#menuBtn i:nth-child(2){top:21px}#menuBtn i:nth-child(3){top:27px}
+.navopen #menuBtn i:nth-child(1){top:21px;transform:rotate(45deg)}.navopen #menuBtn i:nth-child(2){opacity:0}.navopen #menuBtn i:nth-child(3){top:21px;transform:rotate(-45deg)}
+@media (max-width:900px){
+ #menuBtn{display:block}
+ #gnav{position:fixed;top:60px;left:0;right:0;bottom:0;background:var(--kaishi);flex-direction:column;padding:18px 20px 40px;gap:6px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:.3s;overflow:auto}
+ .navopen #gnav{opacity:1;visibility:visible;transform:none}
+ #gnav a{font-size:16px;padding:13px 16px;background:var(--paper);border:1px solid var(--line);border-radius:14px;font-family:var(--min)}
+ #gnav a.cta{text-align:center}
+}
+/* ===== common ===== */
+section{padding:64px 0}
+.sec-h{text-align:center;margin-bottom:30px}
+.sec-h .en{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.3em;color:var(--koubai)}
+.sec-h .en::before,.sec-h .en::after{content:"";width:22px;height:5px;border-top:1px solid var(--yuzu);border-bottom:1px solid var(--yuzu)}
+.sec-h h2{margin:6px 0 0;font-family:var(--min);font-weight:600;font-size:clamp(22px,5.4vw,30px);letter-spacing:.14em;color:var(--azuki);line-height:1.5}
+.sec-h p{margin:8px auto 0;max-width:640px;font-size:14px;color:#6d5446}
+.alt{background:var(--sage)}
+.card{background:var(--paper);border-radius:20px;box-shadow:0 6px 22px rgba(90,57,44,.07);border:1px solid #efe6d4}
+.mizuhiki{height:7px;border-top:1.5px solid var(--koubai);border-bottom:1.5px solid var(--yuzu);opacity:.85}
+.chip{display:inline-block;font-size:11.5px;padding:2px 10px;border-radius:999px;background:var(--sage);color:var(--matcha);letter-spacing:.04em;line-height:1.7}
+.chip.k{background:#f8e3df;color:#a8443d}.chip.y{background:#f6ecd5;color:#8a6420}.chip.a{background:#efe4dc;color:var(--azuki)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:999px;padding:12px 22px;font-size:14.5px;text-decoration:none;letter-spacing:.06em;font-weight:600}
+.btn.g{background:var(--matcha);color:#fff}.btn.r{background:var(--koubai);color:#fff}.btn.o{background:var(--paper);color:var(--azuki);border:1.5px solid var(--azuki)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+/* ===== hero ===== */
+#top{padding:22px 0 56px;background:linear-gradient(180deg,var(--kaishi) 0%,var(--kaishi) 60%,var(--sage) 100%)}
+.kake{position:relative;padding:0;overflow:hidden}
+.kake .band{position:relative;background:linear-gradient(90deg,#f4ead2,#fbf3e1 50%,#f4ead2);padding:12px 18px;display:flex;align-items:center;justify-content:center;gap:12px}
+.kake .band::before,.kake .band::after{content:"";flex:1;height:6px;border-top:1.5px solid var(--koubai);border-bottom:1.5px solid var(--yuzu)}
+.kake .band span{font-family:var(--min);font-size:13px;letter-spacing:.3em;color:var(--koubai);white-space:nowrap}
+.hero-in{display:grid;grid-template-columns:1.05fr 1fr;gap:0}
+.hero-txt{padding:34px 34px 30px;display:flex;flex-direction:column;justify-content:center}
+.hero-txt .kicker{font-size:12.5px;letter-spacing:.28em;color:var(--matcha)}
+.hero-txt h1{font-family:var(--min);font-weight:600;font-size:clamp(28px,4vw,42px);line-height:1.45;letter-spacing:.1em;color:var(--azuki);margin:8px 0 12px}
+.hero-txt h1 em{font-style:normal;color:var(--koubai)}
+.hero-txt p{margin:0 0 18px;font-size:14.5px;color:#5f4a3e}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero-ph{position:relative;margin:16px 16px 16px 0;border-radius:16px;overflow:hidden;min-height:300px}
+.hero-ph img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.hero-ph figcaption{position:absolute;left:12px;right:auto;bottom:12px;background:rgba(255,253,248,.93);border-radius:12px;padding:6px 12px;font-size:12px;line-height:1.6;max-width:calc(100% - 24px)}
+.status{margin-top:18px;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--sage)}
+.status .dot{width:12px;height:12px;border-radius:50%;background:var(--matcha);flex:none;box-shadow:0 0 0 5px rgba(70,99,69,.15)}
+.status.closed .dot{background:var(--koubai);box-shadow:0 0 0 5px rgba(198,90,82,.15)}
+.status.warn .dot{background:var(--yuzu);box-shadow:0 0 0 5px rgba(196,148,58,.18)}
+#statusTxt{font-weight:700;color:var(--azuki);font-size:14.5px;line-height:1.5}
+#statusSub{font-size:12.5px;color:#6d5446;line-height:1.6}
+.hero-sub{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.hero-sub .card{padding:14px 16px;display:flex;gap:12px;align-items:center}
+.hero-sub .ic{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none;font-family:var(--min);color:#fff;font-size:15px}
+.hero-sub b{display:block;font-size:13.5px;color:var(--azuki)}
+.hero-sub span{font-size:12.5px;color:#6d5446;line-height:1.55;display:block}
+@media (max-width:860px){.hero-in{grid-template-columns:1fr}.hero-ph{order:-1;margin:14px 14px 0!important;min-height:0;aspect-ratio:16/9}.hero-ph figcaption{font-size:11px;padding:4px 10px;left:8px;bottom:8px}.hero-txt{padding:22px 20px 18px}.hero-sub{grid-template-columns:1fr}}
+/* ===== news ===== */
+.news-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:start}
+#nlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+#nlist li{background:var(--paper);border:1px solid #efe6d4;border-radius:16px;overflow:hidden}
+#nlist .q{width:100%;text-align:left;background:none;border:0;padding:14px 46px 14px 16px;position:relative;color:var(--ink);font-size:14.5px;line-height:1.6}
+#nlist .q small{display:block;font-size:11.5px;color:var(--matcha);letter-spacing:.06em}
+#nlist .q::after{content:"";position:absolute;right:18px;top:50%;width:9px;height:9px;border-right:2px solid var(--koubai);border-bottom:2px solid var(--koubai);transform:translateY(-70%) rotate(45deg);transition:.3s}
+#nlist li.open .q::after{transform:translateY(-30%) rotate(-135deg)}
+#nlist .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+#nlist li.open .a{grid-template-rows:1fr}
+#nlist .a>div{overflow:hidden;padding:0 16px;font-size:14px;color:#5a463b}
+#nlist li.open .a>div{padding-bottom:16px}
+.nyt{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:3px;margin:8px 0;text-align:center;font-size:11px}
+.nyt div{border-radius:8px;padding:5px 0;background:var(--sage);line-height:1.35}
+.nyt div b{display:block;font-size:13.5px}
+.nyt .x{background:#f6d9d5;color:#a8443d}.nyt .s{background:#f6ecd5;color:#7a5617}.nyt .t{background:#efe4dc}
+.cal{padding:18px}
+.cal-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.cal-h h3{margin:0;font-family:var(--min);font-size:18px;color:var(--azuki);letter-spacing:.1em}
+.cal-h button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--azuki);font-size:16px}
+.cal-h button:disabled{opacity:.3;cursor:default}
+#calGrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+#calGrid .w{font-size:11.5px;color:#8a7466;padding:2px 0}
+#calGrid .w:first-child{color:var(--koubai)}#calGrid .w:last-child{color:#4a6a8a}
+#calGrid .d{border-radius:10px;padding:6px 0 4px;font-size:14px;background:#fbf8f1;line-height:1.2;min-height:46px;display:flex;flex-direction:column;align-items:center;gap:2px}
+#calGrid .d small{font-size:9.5px;line-height:1.2;white-space:nowrap}
+#calGrid .d.x{background:var(--koubai);color:#fff}
+#calGrid .d.c{background:repeating-linear-gradient(45deg,#f6ecd5 0 6px,#efdcae 6px 12px);color:#6e4c10}
+#calGrid .d.s{background:#e2ead6;color:var(--matcha)}
+#calGrid .d.o{box-shadow:inset 0 0 0 2px var(--matcha)}
+#calGrid .d.today{outline:2px solid var(--azuki);outline-offset:-2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12px;color:#6d5446}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:4px}
+.cal-note{font-size:12px;color:#6d5446;margin:10px 0 0;line-height:1.7}
+@media (max-width:860px){.news-grid{grid-template-columns:1fr}.nyt{font-size:10px}.nyt div b{font-size:12px}}
+/* ===== seasonal nama ===== */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:18px}
+.tabs button{border:1.5px solid var(--line);background:var(--paper);color:var(--azuki);border-radius:999px;padding:8px 16px;font-size:13.5px;letter-spacing:.04em;line-height:1.4}
+.tabs button.on{background:var(--matcha);border-color:var(--matcha);color:#fff}
+#namaGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.nm{padding:14px 12px 14px;text-align:center}
+.nm .ph{width:min(150px,100%);aspect-ratio:1;margin:0 auto 8px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:0 0 0 6px #f4ecdb}
+.nm .ph img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.nm h3{margin:4px 0 0;font-family:var(--min);font-size:16px;color:var(--azuki);letter-spacing:.08em;line-height:1.5}
+.nm .ro{font-size:10.5px;letter-spacing:.14em;color:#9a8474}
+.nm p{margin:6px 0 0;font-size:12.5px;color:#6d5446;line-height:1.65}
+.nama-note{text-align:center;font-size:12.5px;color:#6d5446;margin-top:14px}
+.strip-h{margin:34px 0 12px;text-align:center;font-family:var(--min);color:var(--azuki);font-size:17px;letter-spacing:.12em}
+#strip{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+#strip figure{margin:0;flex:0 0 auto;width:170px;scroll-snap-align:start;text-align:center}
+#strip img{width:170px;height:140px;object-fit:cover;border-radius:16px;cursor:zoom-in;border:4px solid #fff;box-shadow:0 4px 12px rgba(90,57,44,.1)}
+#strip figcaption{font-size:12.5px;margin-top:4px;color:var(--azuki);font-family:var(--min)}
+@media (max-width:860px){#namaGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.nm .ph{width:min(124px,100%)}}
+/* ===== menu ===== */
+.filters{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.frow{display:flex;gap:8px;align-items:center;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.frow::-webkit-scrollbar{display:none}
+.frow .lbl{font-size:12px;color:#8a7466;flex:none;letter-spacing:.08em;width:52px}
+.frow button{flex:none;border:1.5px solid var(--line);background:var(--paper);color:var(--azuki);border-radius:999px;padding:7px 14px;font-size:13px;line-height:1.4}
+.frow button.on{background:var(--azuki);border-color:var(--azuki);color:#fff}
+#fSeason button.on[data-v="spring"]{background:#d9828e;border-color:#d9828e}
+#fSeason button.on[data-v="summer"]{background:var(--matcha2);border-color:var(--matcha2)}
+#fSeason button.on[data-v="autumn"]{background:var(--yuzu);border-color:var(--yuzu)}
+#fSeason button.on[data-v="winter"]{background:var(--koubai);border-color:var(--koubai)}
+#gCount{font-size:13px;color:#6d5446;margin:0 0 12px}
+#gGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gitem{overflow:hidden;display:flex;flex-direction:column}
+.gitem.hide{display:none}
+.gitem .ph{aspect-ratio:4/3;overflow:hidden;background:#fff;cursor:zoom-in}
+.gitem .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gitem:hover .ph img{transform:scale(1.04)}
+.gitem .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.gitem h3{margin:0;font-family:var(--min);font-size:16px;line-height:1.45;color:var(--azuki);letter-spacing:.04em}
+.gitem .tg{display:flex;flex-wrap:wrap;gap:4px}
+.gitem p{margin:0;font-size:12.8px;line-height:1.7;color:#5f4a3e}
+.gitem .pr{font-size:12.8px;color:var(--koubai);font-weight:700}
+.gitem .ask{margin-top:auto;align-self:flex-start;border:0;background:none;color:var(--matcha);font-size:12.5px;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+#gEmpty{display:none;text-align:center;padding:30px;color:#6d5446}
+.menu-note{font-size:12.5px;color:#6d5446;margin-top:14px;text-align:center}
+@media (max-width:1000px){#gGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){#gGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gitem .bd{padding:10px 11px 12px}.gitem h3{font-size:14.5px}.gitem p{font-size:12px}}
+/* ===== gift ===== */
+.gift{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+#giftTabs{display:flex;flex-direction:column;gap:8px}
+#giftTabs button{text-align:left;border:1.5px solid var(--line);background:var(--paper);border-radius:16px;padding:12px 16px;color:var(--azuki);font-size:14.5px;font-family:var(--min);letter-spacing:.06em;display:flex;gap:10px;align-items:center}
+#giftTabs button i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12px;color:#fff;background:var(--koubai);flex:none;font-family:var(--goth)}
+#giftTabs button.on{background:var(--azuki);color:#fff;border-color:var(--azuki)}
+#giftTabs button.on i{background:var(--yuzu)}
+#giftPanel{padding:22px}
+#giftPanel h3{margin:0 0 4px;font-family:var(--min);font-size:20px;color:var(--azuki);letter-spacing:.1em}
+.ev{display:grid;gap:8px;margin:12px 0}
+.ev div{display:grid;grid-template-columns:7.5em 1fr;gap:10px;padding:9px 12px;border-radius:12px;background:#fbf6ea;font-size:14px}
+.ev b{color:var(--matcha);font-weight:700}
+.gp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.gp figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;border:1px solid #efe6d4}
+.gp img{width:100%;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in}
+.gp figcaption{padding:8px 10px;font-size:12.5px;line-height:1.6}
+.gp figcaption b{display:block;color:var(--azuki);font-family:var(--min);font-size:14px}
+.gnote{font-size:12.5px;color:#6d5446;margin-top:10px}
+@media (max-width:860px){.gift{grid-template-columns:1fr}#giftTabs{flex-direction:row;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}#giftTabs::-webkit-scrollbar{display:none}#giftTabs button{flex:none;padding:9px 14px;font-size:13.5px}.gp{grid-template-columns:repeat(2,minmax(0,1fr))}.ev div{grid-template-columns:6.5em 1fr;font-size:13.5px}#giftPanel{padding:18px 14px}}
+/* ===== kodawari ===== */
+.kd{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.kd-q{padding:28px 30px;position:relative;background:linear-gradient(180deg,#fffdf8,#fbf4e4)}
+.kd-q h3{font-family:var(--min);font-size:22px;color:var(--koubai);letter-spacing:.3em;margin:0 0 10px}
+.kd-q p{font-family:var(--min);font-size:15px;line-height:2.1;margin:0;color:var(--azuki)}
+.kd-pts{display:grid;gap:10px}
+.kd-pts>div{padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.kd-pts .n{width:30px;height:30px;border-radius:50%;background:var(--matcha);color:#fff;display:grid;place-items:center;font-size:13px;flex:none;font-family:var(--min)}
+.kd-pts b{display:block;color:var(--azuki);font-size:14.5px}
+.kd-pts span{font-size:13px;color:#5f4a3e;line-height:1.7;display:block}
+.proc{margin-top:26px;padding:20px}
+.proc h3{margin:0 0 12px;font-family:var(--min);color:var(--azuki);font-size:18px;letter-spacing:.1em;text-align:center}
+#procTabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+#procTabs button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:var(--paper);color:var(--azuki);font-size:14px}
+#procTabs button.on{background:var(--yuzu);border-color:var(--yuzu);color:#fff}
+#procBody{display:grid;grid-template-columns:240px 1fr;gap:16px;align-items:center;max-width:640px;margin:0 auto}
+#procBody img{width:100%;aspect-ratio:1.15;object-fit:cover;border-radius:16px;cursor:zoom-in}
+#procBody h4{margin:0;font-family:var(--min);color:var(--azuki);font-size:17px}
+#procBody p{margin:4px 0 0;font-size:14px}
+@media (max-width:860px){.kd{grid-template-columns:1fr}.kd-q{padding:22px 20px}#procBody{grid-template-columns:1fr;text-align:center}#procBody img{max-width:260px;margin:0 auto}}
+/* ===== order ===== */
+.od{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.od .card{padding:18px}
+.od h3{margin:0 0 8px;font-family:var(--min);color:var(--azuki);font-size:17px;letter-spacing:.08em;display:flex;align-items:center;gap:8px}
+.od h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--koubai);box-shadow:12px 0 0 var(--yuzu);margin-right:12px}
+.od ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.8}
+.od li{margin-bottom:3px}
+.pay{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ship{margin-top:16px;padding:18px;overflow:hidden}
+.ship h3{margin:0 0 8px;font-family:var(--min);color:var(--azuki);font-size:16px}
+.ship-t{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;font-size:12.5px;text-align:center}
+.ship-t div{background:#fbf6ea;border-radius:10px;padding:6px 2px;line-height:1.5}
+.ship-t b{display:block;color:var(--azuki)}
+@media (max-width:860px){.od{grid-template-columns:1fr}.ship-t{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* ===== access ===== */
+.ac{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.ac-ph{display:grid;grid-template-columns:1.4fr 1fr;gap:10px}
+.ac-ph img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;cursor:zoom-in}
+.info{padding:20px;margin-top:14px}
+.info dl{margin:0;display:grid;grid-template-columns:6.2em 1fr;gap:8px 12px;font-size:14px}
+.info dt{color:var(--matcha);font-weight:700}
+.info dd{margin:0;line-height:1.7;overflow-wrap:anywhere}
+.map{padding:14px}
+.map svg{width:100%;height:auto;display:block}
+.map p{font-size:12.5px;color:#6d5446;margin:8px 4px 0}
+.walk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.walk div{background:var(--paper);border:1px solid #efe6d4;border-radius:14px;padding:10px 6px;text-align:center;font-size:12px;line-height:1.5}
+.walk b{display:block;font-size:20px;color:var(--koubai);font-family:var(--min)}
+@media (max-width:860px){.ac{grid-template-columns:1fr}.info dl{grid-template-columns:5.6em 1fr;font-size:13.5px}}
+/* ===== form ===== */
+.rf{max-width:760px;margin:0 auto;padding:26px}
+.demo{background:#f8e3df;color:#8d3a33;border-radius:12px;padding:10px 14px;font-size:13px;margin-bottom:16px;line-height:1.7}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;font-weight:700;color:var(--azuki)}
+.field label em{font-style:normal;color:#fff;background:var(--koubai);font-size:10.5px;padding:1px 7px;border-radius:999px;margin-left:6px;font-weight:600}
+.field input,.field select,.field textarea{width:100%;max-width:100%;min-width:0;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:11px 12px;font-size:16px;font-family:inherit;color:var(--ink);line-height:1.4}
+.field textarea{min-height:110px;resize:vertical}
+.field input[type="date"]{-webkit-appearance:none;appearance:none;display:block;min-height:46px;text-align:left}
+.field input[type="date"]::-webkit-date-and-time-value{text-align:left}
+.field input[type="date"]::-webkit-calendar-picker-indicator{margin-left:0}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--matcha);box-shadow:0 0 0 3px rgba(70,99,69,.15)}
+.field .err{display:none;font-size:12px;color:var(--koubai)}
+.field.bad input,.field.bad select,.field.bad textarea{border-color:var(--koubai)}
+.field.bad .err{display:block}
+.hint{font-size:12px;color:var(--matcha);min-height:1em}
+.rf .sub{margin-top:18px;text-align:center}
+.rf .sub .btn{min-width:240px}
+#done{display:none;text-align:center;padding:10px 0}
+#done.show{display:block}
+#done h3{font-family:var(--min);color:var(--matcha);font-size:20px;margin:6px 0}
+#doneList{list-style:none;padding:12px 16px;margin:12px auto;max-width:460px;text-align:left;background:#fbf6ea;border-radius:12px;font-size:13.5px}
+#doneList li{padding:3px 0;border-bottom:1px dashed var(--line);overflow-wrap:anywhere}
+@media (max-width:700px){.fg{grid-template-columns:1fr}.rf{padding:20px 16px}}
+/* ===== footer / bbar / lb ===== */
+footer{background:var(--azuki);color:#f4e9da;padding:40px 0 110px;font-size:13px}
+footer .fb{font-family:var(--min);font-size:20px;letter-spacing:.16em;color:#fff}
+footer .fl{display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0}
+footer .fl a{text-decoration:none;color:#f4e9da}
+footer small{display:block;opacity:.75;margin-top:10px;line-height:1.7}
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;grid-template-columns:repeat(3,1fr);gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,253,248,.96);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(90,57,44,.08);transform:translateY(110%);transition:transform .35s}
+#bbar.show{transform:none}
+#bbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-size:12px;font-weight:700;border-radius:12px;padding:7px 4px;line-height:1.3;color:var(--azuki);background:var(--sage)}
+#bbar a span{font-size:16px;font-family:var(--min)}
+#bbar a.r{background:var(--koubai);color:#fff}
+@media (max-width:900px){#bbar{display:grid}}
+#lb{position:fixed;inset:0;z-index:150;background:rgba(40,26,20,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 12px 24px;opacity:0;visibility:hidden;transition:.3s}
+#lb.show{opacity:1;visibility:visible}
+#lbImg{max-width:min(92vw,900px);max-height:70vh;border-radius:12px;background:#fff;object-fit:contain}
+#lbCap{color:#fff;font-size:14px;margin-top:12px;text-align:center;font-family:var(--min);letter-spacing:.06em;max-width:92vw}
+#lbCnt{color:#d8c8b4;font-size:12px;margin-top:2px}
+#lb button{position:absolute;border:0;background:rgba(255,253,248,.15);color:#fff;border-radius:50%;width:46px;height:46px;font-size:20px}
+#lb .cl{top:12px;right:12px}
+#lb .pv{left:10px;top:50%;transform:translateY(-50%)}
+#lb .nx{right:10px;top:50%;transform:translateY(-50%)}
+@media (max-width:700px){#lb .pv,#lb .nx{top:auto;bottom:18px;transform:none}#lb .pv{left:calc(50% - 60px)}#lb .nx{right:calc(50% - 60px)}#lbImg{max-height:62vh}}
+</style>
+<meta property="og:title" content="埼玉屋南雲" />
+<meta property="og:description" content="埼玉県三郷市にある手づくり和菓子店。季節の上生菓子や三郷どら焼など、伝統とこだわりを大切にした和菓子をご用意しています。" />
+<meta property="og:url" content="https://summit-timber-422c.here.now/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://here.now/og/summit-timber-422c.jpg" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta name="twitter:image" content="https://here.now/og/summit-timber-422c.jpg" />
+<meta name="twitter:card" content="summary_large_image" /></head>
+<body>
+<div id="intro" role="dialog" aria-label="オープニング">
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="162" cy="266" rx="112" ry="9" fill="#5a392c" opacity=".10"/>
+      <g class="k-paper">
+        <polygon points="52,46 272,40 280,252 44,258" fill="#fffdf8" stroke="#e6d8bd" stroke-width="1.2"/>
+        <polygon points="60,54 264,49 271,244 52,249" fill="none" stroke="#f1e7d3" stroke-width="1"/>
+      </g>
+      <g class="k-fold">
+        <polygon points="52,46 272,40 166,118" fill="#f6eddb" stroke="#e6d8bd" stroke-width="1.2"/>
+        <path d="M60 50 L166 116 L264 45" fill="none" stroke="#fff" stroke-width="1" opacity=".8"/>
+      </g>
+      <g>
+        <path class="mz" pathLength="1" stroke="#c65a52" stroke-width="4.2" d="M50 160 C90 160 120 158 140 150 C175 136 218 112 234 138 C250 164 214 186 186 168 C160 152 146 128 120 128 C94 128 78 160 104 174 C126 186 158 172 180 160 C204 148 240 160 270 160"/>
+        <path class="mz w2" pathLength="1" stroke="#d9cdb8" stroke-width="4.6" d="M50 168 C90 168 120 166 140 158 C175 144 222 120 240 146 C254 170 214 194 184 176 C160 160 146 136 120 136 C98 136 84 164 106 180 C128 194 158 180 180 168 C204 156 240 168 270 168"/>
+        <path class="mz w2" pathLength="1" stroke="#ffffff" stroke-width="2.6" d="M50 168 C90 168 120 166 140 158 C175 144 222 120 240 146 C254 170 214 194 184 176 C160 160 146 136 120 136 C98 136 84 164 106 180 C128 194 158 180 180 168 C204 156 240 168 270 168"/>
+        <path class="mz" pathLength="1" stroke="#c65a52" stroke-width="4.2" d="M152 176 C144 196 134 210 118 226"/>
+        <path class="mz w2" pathLength="1" stroke="#d9cdb8" stroke-width="4.6" d="M168 176 C176 196 186 210 202 226"/>
+        <path class="mz w2" pathLength="1" stroke="#ffffff" stroke-width="2.6" d="M168 176 C176 196 186 210 202 226"/>
+      </g>
+      <g class="k-glow" fill="#c4943a">
+        <circle cx="96" cy="86" r="1.8"/><circle cx="232" cy="92" r="1.5"/><circle cx="84" cy="214" r="1.5"/><circle cx="238" cy="216" r="1.8"/><circle cx="160" cy="236" r="1.4"/>
+      </g>
+      <g transform="translate(40,38)"><g class="kw c1">
+        <circle r="25" fill="#fbe6e9" stroke="#f3c9cf"/>
+        <g fill="#efaab6"><path d="M0 -2 C-7 -10 -6 -19 0 -16 C6 -19 7 -10 0 -2Z"/><path transform="rotate(72)" d="M0 -2 C-7 -10 -6 -19 0 -16 C6 -19 7 -10 0 -2Z"/><path transform="rotate(144)" d="M0 -2 C-7 -10 -6 -19 0 -16 C6 -19 7 -10 0 -2Z"/><path transform="rotate(216)" d="M0 -2 C-7 -10 -6 -19 0 -16 C6 -19 7 -10 0 -2Z"/><path transform="rotate(288)" d="M0 -2 C-7 -10 -6 -19 0 -16 C6 -19 7 -10 0 -2Z"/></g>
+        <circle r="3.2" fill="#c65a52"/>
+      </g></g>
+      <g transform="translate(280,38)"><g class="kw c2">
+        <circle r="25" fill="#e5eed9" stroke="#cbdcb8"/>
+        <path d="M0 -17 L4 -7 L14 -11 L8 -1 L16 6 L5 5 L1 15 L0 5 L-1 15 L-5 5 L-16 6 L-8 -1 L-14 -11 L-4 -7Z" fill="#6f9a5c"/>
+        <path d="M0 -12 L0 12" stroke="#4f7a43" stroke-width="1"/>
+      </g></g>
+      <g transform="translate(40,262)"><g class="kw c3">
+        <circle r="25" fill="#f7edd4" stroke="#ead8a9"/>
+        <path d="M0 15 L-2 5 C-14 1 -18 -9 -14 -15 C-6 -11 6 -11 14 -15 C18 -9 14 1 2 5 Z" fill="#d9ab4a"/>
+        <path d="M0 -12 L0 2" stroke="#f7edd4" stroke-width="1.6"/>
+      </g></g>
+      <g transform="translate(280,262)"><g class="kw c4">
+        <circle r="25" fill="#f9e2de" stroke="#efc3bd"/>
+        <ellipse cx="-12" cy="10" rx="9" ry="4.5" transform="rotate(-30 -12 10)" fill="#5d7d5b"/>
+        <g fill="#c65a52"><circle cx="0" cy="-8" r="7.5"/><circle cx="7.6" cy="-2.5" r="7.5"/><circle cx="4.7" cy="6.5" r="7.5"/><circle cx="-4.7" cy="6.5" r="7.5"/><circle cx="-7.6" cy="-2.5" r="7.5"/></g>
+        <circle r="4.6" fill="#f2d27a"/>
+      </g></g>
+    </svg>
+  </div>
+  <div class="intro-txt">
+    <span class="tag">和の心　和菓子</span>
+    <h1><span style="animation-delay:.75s">埼</span><span style="animation-delay:.85s">玉</span><span style="animation-delay:.95s">屋</span><span style="animation-delay:1.05s">南</span><span style="animation-delay:1.15s">雲</span></h1>
+    <span class="sub">三郷の四季を、手づくりの和菓子で</span>
+  </div>
+</div>
+<button id="skip" type="button" aria-label="オープニングをスキップ">スキップ ›</button>
+
+<header id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mk">南雲</span><span><small>和の心　和菓子</small><b>埼玉屋南雲</b></span></a>
+    <nav id="gnav" aria-label="メインメニュー">
+      <a href="#news">お知らせ</a><a href="#season">季節の上生</a><a href="#menu">お品書き</a><a href="#gift">お祝い・仏事</a><a href="#kodawari">こだわり</a><a href="#order">お取り寄せ</a><a href="#access">店舗案内</a><a class="cta" href="#reserve">お取り置き相談</a>
+    </nav>
+    <button id="menuBtn" type="button" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+<section id="top">
+  <div class="wrap">
+    <div class="card kake reveal">
+      <div class="band"><span>師走のおすすめ</span></div>
+      <div class="hero-in">
+        <div class="hero-txt">
+          <span class="kicker">埼玉県三郷市中央　手づくり和菓子</span>
+          <h1>和の心を、<br><em>ひとつずつ</em><br>手づくりで。</h1>
+          <p>当店は手作りの和菓子を製造販売しているお店です。伝統製法の和菓子から新製法の和菓子まで、他のお店にはないオリジナリティー豊かな和菓子を是非お楽しみ下さい。</p>
+          <div class="hero-cta"><a class="btn g" href="#menu">お品書きを見る</a><a class="btn o" href="#reserve">お取り置き・ご相談</a></div>
+          <div class="status" id="status" aria-live="polite"><span class="dot"></span><div><div id="statusTxt">本日の営業状況</div><div id="statusSub">営業時間 9:00〜18:30／毎週火曜日・第3月曜日定休</div></div></div>
+        </div>
+        <figure class="hero-ph" style="margin-bottom:16px">
+          <img src="img/hero-xmas.jpg" alt="クリスマス上生菓子の6個入り箱" data-lb data-g="hero" data-cap="クリスマス上生菓子（6個入り箱）" width="1295" height="729">
+          <figcaption><b>クリスマス上生菓子</b><br>4個入り箱 920円／6個入り箱 1,380円</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="hero-sub">
+      <div class="card reveal"><span class="ic" style="background:var(--matcha)">時</span><div><b>営業時間 9:00〜18:30</b><span>定休日：毎週火曜日・第3月曜日</span></div></div>
+      <div class="card reveal"><span class="ic" style="background:var(--koubai)">祝</span><div><b>お祝い・仏事のご注文</b><span>紅白まんじゅう・お赤飯・誕生餅など</span></div></div>
+      <div class="card reveal"><span class="ic" style="background:var(--yuzu)">払</span><div><b>キャッシュレス対応</b><span>PayPay・au PAY・クレジットカード</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">NEWS</span><h2>お知らせ・お休みカレンダー</h2></div>
+    <div class="news-grid">
+      <ul id="nlist" class="reveal">
+        <li class="open"><button class="q" type="button"><small>年末年始</small>年末年始の営業時間のお知らせ</button>
+          <div class="a"><div>
+            <p style="margin:0 0 4px">12月31日（木）まで営業し、<b>1月1日（金）のみ休業</b>いたします。2027年は1月2日（土）から営業、2日（土）・3日（日）は16時30分閉店予定です。以降は通常営業になります。</p>
+            <div class="nyt"><div><b>26</b>土<br>通常</div><div><b>27</b>日<br>通常</div><div><b>28</b>月<br>通常</div><div><b>29</b>火<br>通常</div><div><b>30</b>水<br>通常</div><div><b>31</b>木<br>通常</div><div class="x"><b>1</b>金<br>休業</div><div class="s"><b>2</b>土<br>時短</div><div class="s"><b>3</b>日<br>時短</div><div><b>4</b>月<br>通常</div><div class="t"><b>5</b>火<br>定休</div></div>
+            <p style="margin:0;font-size:12.5px">通常営業時間 9時〜18時30分／時短営業時間 9時〜16時30分</p>
+          </div></div></li>
+        <li><button class="q" type="button"><small>12月</small>12月のお休み</button>
+          <div class="a"><div><p style="margin:0">お休みカレンダーでは<b>12月1日・8日・15日・22日（火）と21日（月）</b>が定休日、29日（火）は臨時営業です。<br>なお、店頭掲示用のお知らせでは「14日（月）・15日（火）連休」と記載されており、<b>14日・21日（月）は掲載に差異</b>があるため、ご来店前にお電話（048-952-4611）でご確認ください。</p></div></div></li>
+        <li><button class="q" type="button"><small>1月</small>2027年1月のお休み</button>
+          <div class="a"><div><p style="margin:0">1月1日（金）休業、5日・12日・19日・26日（火）と18日（月）が定休日、20日（水）・21日（木）は正月代休です。</p></div></div></li>
+        <li><button class="q" type="button"><small>配送</small>市内配送有料のお知らせ</button>
+          <div class="a"><div><p style="margin:0">人件費高騰と人手不足により、令和7年4月より市内配送は一律900円（税込990円）頂く事になりました。市外当日配送は近隣市のみ対応で1,800円（税込1,980円）、それ以外の地域はヤマト運輸の宅急便で対応いたします。繁忙時期によっては配送出来ない場合も御座います。都度お問い合わせ下さい。</p></div></div></li>
+        <li><button class="q" type="button"><small>お支払い</small>PayPay・au PAY・クレジットカードがご利用いただけます</button>
+          <div class="a"><div><p style="margin:0">PayPay、au PAY、クレジットカード（VISA、Mastercard）がご利用できるようになりました。クレジットカードは1回払いのみ、1,000円以上のお買い物でご利用出来ます。</p></div></div></li>
+        <li><button class="q" type="button"><small>ご注文</small>お取り寄せ・ご注文は電話・FAX・メールで承ります</button>
+          <div class="a"><div><p style="margin:0">ネットショップ「手作り和菓子ショップ」は当面の間休業しております。お取り寄せ、ご注文等は電話・FAX・メールでのみのお取り扱いになります。詳細はお電話にてご確認くださいますようお願い致します。</p></div></div></li>
+      </ul>
+      <div class="card cal reveal" id="cal">
+        <div class="cal-h"><button type="button" id="calPrev" aria-label="前の月">‹</button><h3 id="calTitle">2026年12月</h3><button type="button" id="calNext" aria-label="次の月">›</button></div>
+        <div id="calGrid"></div>
+        <div class="legend"><span><i style="background:var(--koubai)"></i>定休日・休業</span><span><i style="background:#efdcae"></i>要確認</span><span><i style="background:#e2ead6"></i>時短営業</span><span><i style="box-shadow:inset 0 0 0 2px var(--matcha)"></i>臨時営業</span></div>
+        <p class="cal-note">通常 毎週火曜日・第3月曜日定休／営業時間 9時〜18時30分。公式のお休みカレンダー（2026年12月・2027年1月）をもとに表示しています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="season" class="alt">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">JOU-NAMAGASHI</span><h2>季節の上生菓子</h2><p>季節に合わせ当店の職人が一つ一つ心を込めて作った伝統の和菓子です。お茶席にはもちろん、大事なお客様のおもてなしにも。</p></div>
+    <div class="tabs" id="namaTabs"><button type="button" class="on" data-m="12">12月の上生菓子</button><button type="button" data-m="1">1月の上生菓子</button></div>
+    <div id="namaGrid"></div>
+    <p class="nama-note">※年によって作る物が変わります。あくまでも目安で変更になる場合が御座います。</p>
+    <h3 class="strip-h">月替わりの上生菓子</h3>
+    <div id="strip">
+      <figure><img src="img/m03.jpg" alt="3月の上生菓子" data-lb data-g="strip" data-cap="3月の上生菓子" loading="lazy"><figcaption>3月</figcaption></figure>
+      <figure><img src="img/m04.jpg" alt="4月の上生菓子" data-lb data-g="strip" data-cap="4月の上生菓子" loading="lazy"><figcaption>4月</figcaption></figure>
+      <figure><img src="img/m05.jpg" alt="5月の上生菓子" data-lb data-g="strip" data-cap="5月の上生菓子" loading="lazy"><figcaption>5月</figcaption></figure>
+      <figure><img src="img/m06.jpg" alt="6月の上生菓子" data-lb data-g="strip" data-cap="6月の上生菓子" loading="lazy"><figcaption>6月</figcaption></figure>
+      <figure><img src="img/m07.jpg" alt="7月の上生菓子" data-lb data-g="strip" data-cap="7月の上生菓子" loading="lazy"><figcaption>7月</figcaption></figure>
+      <figure><img src="img/m08.jpg" alt="8月の上生菓子" data-lb data-g="strip" data-cap="8月の上生菓子" loading="lazy"><figcaption>8月</figcaption></figure>
+      <figure><img src="img/m09.jpg" alt="9月の上生菓子" data-lb data-g="strip" data-cap="9月の上生菓子" loading="lazy"><figcaption>9月</figcaption></figure>
+      <figure><img src="img/m10.jpg" alt="10月の上生菓子" data-lb data-g="strip" data-cap="10月の上生菓子" loading="lazy"><figcaption>10月</figcaption></figure>
+      <figure><img src="img/m11.jpg" alt="11月の上生菓子" data-lb data-g="strip" data-cap="11月の上生菓子" loading="lazy"><figcaption>11月</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">OSHINAGAKI</span><h2>お品書き</h2><p>三郷どら焼「鳰鳥の詩」や三郷市のお酒を使った「におどり酒まんじゅう」、朝搗きのお餅の大福、ご飯物まで。季節と種類で絞り込めます。</p></div>
+    <div class="filters">
+      <div class="frow" id="fSeason"><span class="lbl">季節</span><button type="button" class="on" data-v="all">すべて</button><button type="button" data-v="year">通年</button><button type="button" data-v="spring">春</button><button type="button" data-v="summer">夏</button><button type="button" data-v="autumn">秋</button><button type="button" data-v="winter">冬・お正月</button></div>
+      <div class="frow" id="fCat"><span class="lbl">種類</span><button type="button" class="on" data-v="all">すべて</button><button type="button" data-v="nama">生菓子</button><button type="button" data-v="dora">どら焼・饅頭</button><button type="button" data-v="yaki">焼菓子・最中・ゼリー</button><button type="button" data-v="asa">朝生・大福</button><button type="button" data-v="gohan">ご飯物</button><button type="button" data-v="iwai">お祝い・仏事・お餅</button></div>
+    </div>
+    <p id="gCount"></p>
+    <div id="gGrid"></div>
+    <div id="gEmpty">この組み合わせの和菓子は掲載がありません。季節または種類を切り替えてください。</div>
+    <p class="menu-note">※季節限定品は販売時期が年により前後します。価格は公式サイトに記載のある商品のみ掲載しています。詳しくはお問い合わせ下さい。</p>
+  </div>
+</section>
+
+<section id="gift" class="alt">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">OIWAI &amp; BUTSUJI</span><h2>人の一生と和菓子</h2><p>どのイベントにどの和菓子が使われるか、用途別にご案内します。名入れのご相談も承ります。</p></div>
+    <div class="gift">
+      <div id="giftTabs"></div>
+      <div class="card" id="giftPanel"></div>
+    </div>
+  </div>
+</section>
+
+<section id="kodawari">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">KODAWARI</span><h2>埼玉屋南雲のこだわり</h2></div>
+    <div class="kd">
+      <div class="card kd-q reveal"><div class="mizuhiki" style="margin-bottom:16px"></div><h3>和の心</h3><p>いつの時代にも新しい物は生まれてきます。それは時代の流れであり時代の進化でもあると考えています。和菓子の世界でもそれは例外ではありません。<br>しかし忘れてはいけない物があると思います。新しい物を求めつつ、先人達が築いて来た伝統、文化、日本人の味を大事にしたい。それが「和の心」埼玉屋南雲の信条です。</p></div>
+      <div class="kd-pts">
+        <div class="card reveal"><span class="n">壱</span><div><b>毎朝搗くお餅</b><span>豆多大福は国産もち米を毎朝搗いて餅生地を作り、塩を軽く打った赤えんどう豆を通常の2倍（当社比）混ぜ込んでいます。</span></div></div>
+        <div class="card reveal"><span class="n">弐</span><div><b>北海道産小豆のあん</b><span>大福やにおどり酒まんじゅう、三郷インター最中には北海道産小豆で炊いたさっぱりとしたあんを使っています。</span></div></div>
+        <div class="card reveal"><span class="n">参</span><div><b>三郷の恵みを和菓子に</b><span>三郷産の小松菜を練り込んだ「小松菜カステラ」、三郷産枝豆を一粒ずつ手で剥く「ずんだあん団子」、三郷市のお酒「におどり」と酒粕の酒まんじゅう。</span></div></div>
+        <div class="card reveal"><span class="n">四</span><div><b>開業以来の味</b><span>のり巻きやおいなりさんは、開業以来味の変わらない人気の品。油揚げは開業以来使い続けてきたタレで煮込んでいます。</span></div></div>
+      </div>
+    </div>
+    <div class="card proc reveal">
+      <h3>秋の栗きんとんができるまで</h3>
+      <div id="procTabs"></div>
+      <div id="procBody"></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="alt">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">ORDER</span><h2>お取り寄せ・配送・お支払い</h2><p>ネットショップは当面の間休業中のため、お取り寄せ・ご注文はお電話・FAX・メールで承ります。</p></div>
+    <div class="od">
+      <div class="card reveal"><h3>ご注文方法</h3><ul><li>電話・FAX（048-952-4611）・メールでご注文ください。</li><li>メール・FAXの場合は、商品名・数量のほかにご住所・お名前・お電話番号もお書き添えください。確認のお電話又はメールを差し上げます。</li><li>商品によりお取り寄せ出来ない物、時間の掛かる物も御座います。</li><li>日本国内のみのご注文販売です。</li></ul></div>
+      <div class="card reveal"><h3>配送について</h3><ul><li>三郷市内配送：一律900円（税込990円）</li><li>市外当日配送：近隣市のみ 1,800円（税込1,980円）</li><li>それ以外の地域：ヤマト運輸の宅急便</li><li>冷凍・冷蔵商品のクール便利用料は1件に付き220円</li><li>商品金額15,000円以上（お届け先一箇所の場合）は送料を当店で負担</li><li>定休日（火曜日）や繁忙期、時間帯により配送出来ない場合も御座います。</li></ul></div>
+      <div class="card reveal"><h3>お支払い</h3><ul><li>店頭：現金・PayPay・au PAY・クレジットカード（VISA・Mastercard／1回払いのみ・1,000円以上）</li><li>お取り寄せ：銀行振込のみ（入金確認後の発送）。QRコード決済はご利用出来ません。</li><li>市内配送：代金引換払い</li></ul><div class="pay"><span class="chip">PayPay</span><span class="chip k">au PAY</span><span class="chip y">VISA</span><span class="chip a">Mastercard</span></div></div>
+    </div>
+    <div class="card ship reveal">
+      <h3>宅急便 80サイズの基本料金（特定商取引法に関する事項より）</h3>
+      <div class="ship-t"><div><b>北海道</b>1,555円</div><div><b>北東北</b>1,231円</div><div><b>南東北</b>1,123円</div><div><b>関東</b>1,123円</div><div><b>信越</b>1,123円</div><div><b>北陸</b>1,123円</div><div><b>中部</b>1,123円</div><div><b>関西</b>1,231円</div><div><b>中国</b>1,339円</div><div><b>四国</b>1,339円</div><div><b>九州</b>1,555円</div><div><b>沖縄</b>1,879円</div></div>
+      <p class="gnote">大きさや重さにより金額は変更になります。最新の送料は電話・メールでご確認下さい。</p>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">ACCESS</span><h2>店舗案内</h2></div>
+    <div class="ac">
+      <div class="reveal">
+        <div class="ac-ph"><img src="img/shop-front.jpg" alt="和菓子 埼玉屋南雲の店舗外観" data-lb data-g="shop" data-cap="埼玉屋南雲 店舗外観" loading="lazy"><img src="img/shop-inside.jpg" alt="店内のショーケース" data-lb data-g="shop" data-cap="店内のショーケース" loading="lazy"></div>
+        <div class="card info"><dl>
+          <dt>店名</dt><dd>和菓子 埼玉屋南雲（有限会社 埼玉屋南雲）</dd>
+          <dt>所在地</dt><dd>〒341-0038<br>埼玉県三郷市中央5-26-4</dd>
+          <dt>TEL・FAX</dt><dd><a href="tel:0489524611">048-952-4611</a></dd>
+          <dt>メール</dt><dd>saitamaya@mbp.nifty.com</dd>
+          <dt>営業時間</dt><dd>9:00〜18:30</dd>
+          <dt>定休日</dt><dd>毎週火曜日、第3月曜日<br><small>※営業日はお休みカレンダーをご参照ください</small></dd>
+          <dt>目印</dt><dd>三郷中央総合病院通り、パチンコやすだ・セブンイレブン隣</dd>
+        </dl></div>
+      </div>
+      <div class="reveal">
+        <div class="card map">
+          <svg viewBox="0 0 400 300" role="img" aria-label="埼玉屋南雲 周辺の簡易地図">
+            <rect width="400" height="300" rx="16" fill="#f3efe2"/>
+            <path d="M352 0 C340 70 362 130 344 200 C332 250 346 280 340 300" stroke="#a9c4d6" stroke-width="16" fill="none"/>
+            <text x="366" y="150" font-size="12" fill="#5d7f96" writing-mode="tb">江戸川</text>
+            <path d="M262 0 C252 60 236 110 216 150 C196 190 178 240 172 300" stroke="#fff" stroke-width="11" fill="none"/>
+            <path d="M262 0 C252 60 236 110 216 150 C196 190 178 240 172 300" stroke="#e3d7bf" stroke-width="1" fill="none"/>
+            <path d="M40 186 C110 176 160 170 214 154 C250 144 290 128 330 104" stroke="#fff" stroke-width="9" fill="none"/>
+            <text x="44" y="176" font-size="11" fill="#8a7466">三郷中央総合病院通り</text>
+            <path d="M300 30 L300 70" stroke="#5a392c" stroke-width="4" stroke-dasharray="6 4"/>
+            <circle cx="300" cy="50" r="7" fill="#5a392c"/><text x="244" y="54" font-size="12" fill="#5a392c">三郷駅</text>
+            <circle cx="176" cy="262" r="7" fill="#5a392c"/><text x="190" y="266" font-size="12" fill="#5a392c">三郷中央駅</text>
+            <rect x="120" y="200" width="44" height="24" rx="6" fill="#e2ead6"/><text x="124" y="216" font-size="10.5" fill="#466345">市役所</text>
+            <rect x="226" y="186" width="96" height="22" rx="6" fill="#efe4dc"/><text x="230" y="201" font-size="10" fill="#5a392c">三郷中央総合病院</text>
+            <rect x="232" y="114" width="62" height="20" rx="6" fill="#fff"/><text x="236" y="128" font-size="10" fill="#6d5446">セブンイレブン</text>
+            <g transform="translate(214,146)"><path d="M0 0 C-12 -16 -14 -22 -14 -28 A14 14 0 1 1 14 -28 C14 -22 12 -16 0 0Z" fill="#c65a52"/><circle cy="-28" r="5.5" fill="#fff"/></g>
+            <rect x="94" y="96" width="98" height="28" rx="14" fill="#c65a52"/><text x="106" y="115" font-size="13" fill="#fff" font-weight="700">埼玉屋南雲</text>
+            <path d="M192 112 L204 122" stroke="#c65a52" stroke-width="2"/>
+            <text x="20" y="34" font-size="11" fill="#8a7466">↑ 至 吉川</text><text x="20" y="286" font-size="11" fill="#8a7466">↓ 至 秋葉原</text>
+          </svg>
+          <p>※公式サイト掲載の案内図をもとにした簡易地図です（縮尺は正確ではありません）。</p>
+        </div>
+        <div class="walk"><div><b>徒歩8分</b>三郷中央駅より</div><div><b>徒歩15分</b>三郷駅より</div><div><b>徒歩1分</b>岩野木バス停より</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reserve" class="alt">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="en">RESERVE</span><h2>お取り置き・ご予約・お問い合わせ</h2><p>紅白まんじゅうやお赤飯などのご注文、上生菓子のお取り置き、お取り寄せのご相談はこちらから。</p></div>
+    <div class="card rf">
+      <div class="demo">これはリニューアル見本サイトのデモフォームです。入力内容はどこにも送信されません。実際のご注文・ご予約はお電話（048-952-4611）でお願いいたします。</div>
+      <form id="cform" novalidate>
+        <div class="fg">
+          <div class="field"><label for="ftype">ご用件<em>必須</em></label><select id="ftype"><option value="">選択してください</option><option>お取り置き・ご予約</option><option>お祝い・仏事のご注文相談</option><option>お取り寄せ・配送のご相談</option><option>その他のお問い合わせ</option></select><span class="err">ご用件を選択してください</span></div>
+          <div class="field"><label for="fitem">商品名<em>必須</em></label><input id="fitem" type="text" placeholder="例：紅白まんじゅう"><span class="err">商品名をご入力ください</span></div>
+          <div class="field"><label for="fqty">個数・数量</label><input id="fqty" type="text" inputmode="numeric" placeholder="例：20個"></div>
+          <div class="field"><label for="fdate">ご来店・お受け取り日<em>必須</em></label><input id="fdate" type="date" min="2026-12-01"><span class="err" id="dErr">日付をご入力ください</span><span class="hint" id="dHint"></span></div>
+          <div class="field"><label for="ftime">ご来店時間の目安</label><select id="ftime"><option value="">指定なし</option><option>9時〜11時</option><option>11時〜13時</option><option>13時〜15時</option><option>15時〜17時</option><option>17時〜18時30分</option></select></div>
+          <div class="field"><label for="fname">お名前<em>必須</em></label><input id="fname" type="text" autocomplete="name" placeholder="例：三郷 花子"><span class="err">お名前をご入力ください</span></div>
+          <div class="field"><label for="ftel">お電話番号<em>必須</em></label><input id="ftel" type="tel" autocomplete="tel" placeholder="例：090-1234-5678"><span class="err">お電話番号を正しくご入力ください</span></div>
+          <div class="field"><label for="fmail">メールアドレス</label><input id="fmail" type="email" autocomplete="email" placeholder="例：example@mail.jp"><span class="err">メールアドレスの形式をご確認ください</span></div>
+          <div class="field full"><label for="fmsg">ご要望・お名入れなど</label><textarea id="fmsg" placeholder="例：名入れ「祝」でお願いします"></textarea></div>
+        </div>
+        <div class="sub"><button class="btn r" type="submit">内容を確認して送信（デモ）</button></div>
+      </form>
+      <div id="done" aria-live="polite"><div class="mizuhiki" style="max-width:200px;margin:0 auto"></div><h3>ありがとうございました（デモ）</h3><p style="margin:0;font-size:13.5px">以下の内容で受け付けました。実際の送信は行われていません。</p><ul id="doneList"></ul><button class="btn o" type="button" id="again">フォームに戻る</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fb">和の心　和菓子　埼玉屋南雲</div>
+    <p style="margin:8px 0 0">〒341-0038 埼玉県三郷市中央5-26-4／TEL・FAX 048-952-4611<br>営業時間 9:00〜18:30／定休日 毎週火曜日・第3月曜日</p>
+    <div class="fl"><a href="#news">お知らせ</a><a href="#season">季節の上生菓子</a><a href="#menu">お品書き</a><a href="#gift">お祝い・仏事</a><a href="#order">お取り寄せ</a><a href="#access">店舗案内</a><a href="#reserve">お問い合わせ</a></div>
+    <small>※本サイトはホームページリニューアルのご提案用見本です。掲載内容は2026年12月13日時点の公式サイトの情報をもとに作成しています。フォームは送信されません。<br>All Rights Reserved. Copyright (C) 2005 埼玉屋南雲</small>
+  </div>
+</footer>
+
+<nav id="bbar" aria-label="クイックメニュー"><a href="tel:0489524611"><span>☎</span>電話する</a><a href="#access"><span>◎</span>アクセス</a><a class="r" href="#reserve"><span>✉</span>お取り置き相談</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="写真拡大">
+  <button class="cl" type="button" aria-label="閉じる">×</button>
+  <button class="pv" type="button" aria-label="前の写真">‹</button>
+  <img id="lbImg" alt="">
+  <div id="lbCap"></div><div id="lbCnt"></div>
+  <button class="nx" type="button" aria-label="次の写真">›</button>
+</div>
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]})}
+/* ---------- intro ---------- */
+var intro=$("#intro"),skip=$("#skip"),ended=false;
+document.body.classList.add("lock");
+function endIntro(){if(ended)return;ended=true;intro.classList.add("gone");skip.classList.add("hide");document.body.classList.remove("lock");}
+var introTimer=setTimeout(endIntro,3200);
+skip.addEventListener("click",function(e){e.stopPropagation();endIntro();});
+intro.addEventListener("click",endIntro);
+document.addEventListener("keydown",function(e){if(!ended&&(e.key==="Escape"||e.key==="Enter"||e.key===" ")){e.preventDefault();endIntro();}});
+/* ---------- business days (JST) ---------- */
+var WD=["日","月","火","水","木","金","土"];
+var SPECIAL={"2026-12-14":["c","要確認"],"2026-12-21":["c","要確認"],"2026-12-29":["o","臨時営業"],"2027-01-01":["x","休業"],"2027-01-02":["s","〜16:30"],"2027-01-03":["s","〜16:30"],"2027-01-20":["x","正月代休"],"2027-01-21":["x","正月代休"]};
+function pad(n){return (n<10?"0":"")+n}
+function key(y,m,d){return y+"-"+pad(m)+"-"+pad(d)}
+function wday(y,m,d){return new Date(Date.UTC(y,m-1,d)).getUTCDay()}
+function info(y,m,d){var k=key(y,m,d);if(SPECIAL[k])return {t:SPECIAL[k][0],l:SPECIAL[k][1]};var w=wday(y,m,d);if(w===2)return {t:"x",l:"定休日"};if(w===1&&d>=15&&d<=21)return {t:"x",l:"定休日"};return {t:"n",l:""};}
+function addDay(y,m,d,n){var t=new Date(Date.UTC(y,m-1,d+n));return [t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate()]}
+function fmt(y,m,d){return m+"月"+d+"日("+WD[wday(y,m,d)]+")"}
+function nowJST(){var n=new Date(Date.now()+9*3600000);return {y:n.getUTCFullYear(),m:n.getUTCMonth()+1,d:n.getUTCDate(),min:n.getUTCHours()*60+n.getUTCMinutes()}}
+function closeMin(i){return i.t==="s"?990:1110}
+function nextOpen(y,m,d){var notes=[];for(var i=1;i<40;i++){var a=addDay(y,m,d,i),f=info(a[0],a[1],a[2]);if(f.t==="c"){notes.push(fmt(a[0],a[1],a[2]));continue}if(f.t!=="x")return {s:fmt(a[0],a[1],a[2])+(f.t==="s"?"（9:00〜16:30）":"（9:00〜18:30）"),n:notes}}return {s:"",n:notes}}
+function renderStatus(){
+  var n=nowJST(),f=info(n.y,n.m,n.d),box=$("#status"),t=$("#statusTxt"),s=$("#statusSub"),nx=nextOpen(n.y,n.m,n.d);
+  var nn=nx.n.length?("※"+nx.n.join("・")+"は休業日の掲載に差異があるためお電話でご確認ください。"):"";
+  box.className="status";
+  if(f.t==="c"){box.classList.add("warn");t.textContent="本日（"+fmt(n.y,n.m,n.d)+"）は営業日をお電話でご確認ください";s.textContent="公式のお休みカレンダーと店頭のお知らせで記載が異なります。TEL 048-952-4611";return}
+  if(f.t==="x"){box.classList.add("closed");t.textContent="本日（"+fmt(n.y,n.m,n.d)+"）は"+(f.l==="定休日"?"定休日":"お休み")+"です";s.textContent="次の営業日："+nx.s+" "+nn;return}
+  var cm=closeMin(f),ct=f.t==="s"?"16:30":"18:30";
+  if(n.min<540){t.textContent="本日（"+fmt(n.y,n.m,n.d)+"）は9:00開店です";s.textContent="本日の営業 9:00〜"+ct+(f.t==="o"?"（臨時営業日）":"");return}
+  if(n.min<cm){t.textContent="ただいま営業中です（"+ct+"まで）";s.textContent=fmt(n.y,n.m,n.d)+" 営業 9:00〜"+ct+(f.t==="o"?"・臨時営業日":"")+(f.t==="s"?"・時短営業":"");return}
+  box.classList.add("closed");t.textContent="本日の営業は終了しました";s.textContent="次の営業日："+nx.s+" "+nn;
+}
+renderStatus();setInterval(renderStatus,60000);
+/* ---------- calendar ---------- */
+var MONTHS=[[2026,12],[2027,1]],mi=0;(function(){var n=nowJST();if(n.y===2027)mi=1})();
+function renderCal(){
+  var y=MONTHS[mi][0],m=MONTHS[mi][1],n=nowJST(),h="";
+  $("#calTitle").textContent=y+"年"+m+"月";
+  WD.forEach(function(w){h+='<div class="w">'+w+"</div>"});
+  var first=wday(y,m,1),days=new Date(Date.UTC(y,m,0)).getUTCDate();
+  for(var i=0;i<first;i++)h+="<div></div>";
+  for(var d=1;d<=days;d++){var f=info(y,m,d),c=f.t==="n"?"":f.t;var td=(n.y===y&&n.m===m&&n.d===d)?" today":"";h+='<div class="d '+c+td+'" data-d="'+key(y,m,d)+'">'+d+(f.l?"<small>"+f.l+"</small>":"")+"</div>"}
+  $("#calGrid").innerHTML=h;$("#calPrev").disabled=mi===0;$("#calNext").disabled=mi===MONTHS.length-1;
+}
+$("#calPrev").addEventListener("click",function(){if(mi>0){mi--;renderCal()}});
+$("#calNext").addEventListener("click",function(){if(mi<MONTHS.length-1){mi++;renderCal()}});
+renderCal();
+/* ---------- news accordion ---------- */
+$$("#nlist .q").forEach(function(q){q.addEventListener("click",function(){var li=q.parentNode;li.classList.toggle("open");q.setAttribute("aria-expanded",li.classList.contains("open"))})});
+/* ---------- nama ---------- */
+var NAMA={"12":[["冬椿","fuyutsubaki","n12-fuyutsubaki.jpg","練り切り製・貼りぼかし。中あん 小豆こしあん、しべ 練り切り、葉 羊羹製"],["寒牡丹","kanbotan","n12-kanbotan.jpg","練り切り製・包みぼかし。中あん 小豆こしあん、葉 羊羹製"],["紫芋きんとん","murasakiimokinton","n12-murasakiimo.jpg","紫芋きんとんあんの箸つけ。中あん 小豆こしあん、蔦 練り切り製"],["枯露柿","korogaki","n12-korogaki.jpg","求肥製。中あん こしあん、へた 羊羹製、凍り餅付き"],["紫式部","murasakisikibu","n12-murasakishikibu.jpg","12月の羊羹まき。紫式部のイメージ。中あん 白並みあん"],["栗蒸羊羹","kurimushiyoukan","n12-kurimushi.jpg","バラのタイプ（栗蒸羊羹はバラと竿の2種類）"],["黄味時雨","kimishigure","n12-kimishigure.jpg","黄味あん。中あん 小豆こしあん"],["鹿の子","kanoko","n12-kanoko.jpg","大納言かのこ豆使用。中あん 小豆こしあん"]],
+"1":[["乙女椿","otometsubaki","n01-otometsubaki.jpg","練り切り製。中あん 小豆あん、葉 羊羹製"],["福寿草","fukujusou","n01-fukujusou.jpg","きんとん製。花 煉り切り製、中あん こしあん、うぐいす豆付"],["水仙","suisen","n01-suisen.jpg","1月の羊羹巻き。花 練り切り製、中あん 白並みあん"],["花びら餅","hanabiramochi","n01-hanabiramochi.jpg","求肥製・牛蒡甘露煮入り。中あん みそあん"],["京桜","kyouzakura","n01-kyouzakura.jpg","大手亡かのこ。中あん 桜あん、桜茶（桜の花塩漬）天付け"],["黄味時雨","kimishigure","n12-kimishigure.jpg","黄味あん。中あん 小豆こしあん"],["鹿の子","kanoko","n12-kanoko.jpg","大納言かのこ豆使用。中あん 小豆こしあん"]]};
+function renderNama(m){$("#namaGrid").innerHTML=NAMA[m].map(function(a){return '<div class="card nm"><div class="ph"><img src="img/'+a[2]+'" alt="'+esc(a[0])+'" data-lb data-g="nama" data-cap="'+esc(m+"月の上生菓子「"+a[0]+"」")+'" loading="lazy"></div><span class="ro">'+a[1]+'</span><h3>'+esc(a[0])+'</h3><p>'+esc(a[3])+"</p></div>"}).join("")}
+$$("#namaTabs button").forEach(function(b){b.addEventListener("click",function(){$$("#namaTabs button").forEach(function(x){x.classList.toggle("on",x===b)});renderNama(b.dataset.m)})});
+renderNama("12");
+/* ---------- menu ---------- */
+var SN={year:"通年",spring:"春",summer:"夏",autumn:"秋",winter:"冬・お正月"},CN={nama:"生菓子",dora:"どら焼・饅頭",yaki:"焼菓子・最中・ゼリー",asa:"朝生・大福",gohan:"ご飯物",iwai:"お祝い・仏事・お餅"};
+var ITEMS=[
+["クリスマス上生菓子","xmas-set.jpg","nama","winter","トナカイ（ココア求肥）・雪だるま（雪平）・ポインセチア（練切）・ホワイトクリスマス（羊羹巻）・クリスマスツリー（きんとん）・サンタクロース（練切）。","4個入り箱 920円／6個入り箱 1,380円"],
+["のしもち","noshimochi.jpg","iwai","winter","こがねもちを使いその日の朝に蒸かし搗いた伸し餅。12月28日〜31日は搗き上がり1kg（小）・2kg（中）・2.5kg（大）。数に限りがあるため注文も承ります。",""],
+["恵方巻き","ehomaki.jpg","gohan","winter","かんぴょう・卵・キュウリ・鳥そぼろ・あなご・しいたけ・油揚げの七種入り。当店で煮た具材で作る節分限定販売。ご予約お待ちしております。","400円"],
+["鳰鳥の詩（三郷どら焼）","dora.jpg","dora","year","三郷市の鳥・カイツブリ（鳰鳥）にちなんだどら焼。手焼き製法でふっくら柔らかく。定番・栗入り・虎皮黒糖の三種類。",""],
+["三郷うさぎ","usagi.jpg","dora","year","満月でうさぎが遊ぶ様子を表したミルク風味の白い洋風どら焼。カスタードクリームとやわらかこしあんの二種類。三郷市の推奨品です。",""],
+["モンブラン生どら焼","montblanc-dora.jpg","dora","year","刻み栗を入れたモンブラン風クリームをどら焼の皮でサンド。通年販売商品です。",""],
+["抹茶生どら焼","matcha-dora.jpg","dora","year","虎皮焼のどら焼に、大納言鹿子豆を散らした抹茶クリームをサンドした贅沢な生どら焼。",""],
+["におどり酒まんじゅう","niodori.jpg","dora","year","三郷市のお酒「におどり」とその酒粕を使用。日本酒の香ともっちりさが特徴の当店の自信作。北海道産小豆のこしあん入り。",""],
+["ミニ黒糖饅頭","mini-kokuto.gif","dora","year","田舎饅頭の弟になるミニ黒糖饅頭。こしあんを包みソフトに仕上げています。",""],
+["三郷インター最中","monaka.jpg","yaki","year","北海道産小豆を甘さ控えめに炊き上げ、大きな求肥餅を挟んだ最中（小倉・白あん）。三郷名産品店会共同で作られた商品です。",""],
+["小松菜カステラ","komatsuna.jpg","yaki","year","三郷産の小松菜を練り込み、レモンを加えて焼き上げたカステラ。プレーン・抹茶・シナモンの3種類。",""],
+["紅茶の栗まんじゅう","kuriman.jpg","yaki","year","渋皮付きの栗を白あんで包み、アールグレーティーを練り込んだミルク生地で包んだ香り豊かな焼き菓子。",""],
+["みさと友歩道","yuhodou.jpg","yaki","year","バター生地のパイ饅頭。りんご・青梅・おぐらの三種。三郷市の特産品に選ばれています。",""],
+["みさとのチーズ工房","cheese.gif","yaki","year","乳菓生地の中にクリームチーズとカスタードクリーム。大人の味ラムレーズンもプラスしました。",""],
+["みさとのまごころ","magokoro.gif","yaki","year","黄味あんの中に生クリームを贅沢に使い焼き上げたミルク饅頭。名前はお客様からの応募で決まりました。",""],
+["みさと小梅・三郷小町・栗かのこ","koume.jpg","yaki","year","20年以上売れ続けている小袋入りゼリー。青梅（みさと小梅）・杏（三郷小町）・栗と鹿の子豆（栗かのこ）。",""],
+["豆多大福","mamedaifuku.jpg","asa","year","国産もち米を毎朝搗いた餅生地に、赤えんどう豆を通常の2倍（当社比）。北海道産小豆のつぶあん入りの人気商品。",""],
+["焼き団子（甘辛醤油）","yakidango.jpg","asa","year","山形産「はえぬき」を主原料とした柔らかく腰のある新粉餅で調製。",""],
+["あん団子","andango.jpg","asa","year","なめらかなこしあんの団子。柔らかく腰のある新粉餅です。",""],
+["わらび餅（黒糖蜜付）","warabi.jpg","asa","year","コシを出すため手練でじっくり練った本格わらび餅。きな粉に黒糖蜜をかけても違う風味で。",""],
+["白玉黒蜜プリン・白玉抹茶プリン","purin.jpg","asa","year","大きな白玉2個と大納言鹿子豆入りの当店オリジナル和風プリン。黒蜜付きの大人気商品です。",""],
+["カフェオレ大福","cafeole.jpg","asa","year","生クリームと独自のコーヒー餡を高級白玉粉のお餅で包んだ洋風の大福。冷凍販売です。",""],
+["のり巻き","norimaki.jpg","gohan","year","開業以来味の変わらない人気ののり巻き。かんぴょう・たまご・おしんこの3種類（3本切）。",""],
+["おいなりさん","inari.jpg","gohan","year","柔らかな油揚げを開業以来使い続けてきたタレで煮込み、ご飯を多めに。昔からファンの多い商品です。",""],
+["お赤飯（270g）","sekihan.jpg","gohan","year","こがねもちと大粒ささげで作ったお赤飯。色はささげの煮汁による自然な色出しです。",""],
+["鶏ひき肉入り五目おこわ（270g）","gomoku.jpg","gohan","year","「三郷マルシェ」で好評だったおこわ。鶏ひき肉・椎茸・山菜・人参・メンマ・油揚げ・蒟蒻の7目入り。",""],
+["紅白まんじゅう","kouhaku.jpg","iwai","year","白皮に黒こしあん、赤皮に白あん。硬くなりにくいフワッとした仕上がり。名入れサービス。1週間前までにご注文ください。",""],
+["仏用茶白まんじゅう","butsuyou.jpg","iwai","year","白皮に黒こしあん、抹茶皮に白あん。2個入・6個入・12個入。名前入れサービス。1週間前までにご注文ください。",""],
+["三つ目のぼたもち","mitsume.jpg","iwai","year","出産3日目の内祝いに。こしあん・つぶあん・きな粉の3種類で、おはぎより大きく作ります。3日前までにご注文ください。",""],
+["お赤飯折り詰め","sekihan-ori.jpg","iwai","year","笹折（450g・550g）、お重（800g・1,100g・1,500g）。お使いになる日の3日前までにご注文ください。",""],
+["誕生餅（一生餅）","tanjou.jpg","iwai","year","お子様の1歳の誕生日に。1,800g（2個・3個に分けることも可）。3日前までにご注文ください。",""],
+["鳥の子餅","torinoko.jpg","iwai","year","紅白のお餅でおめでたい時に使うお餅。900g×2個・化粧箱入り。3日前までにご注文ください。",""],
+["角餅","kadomochi.jpg","iwai","year","上棟式に使うお餅。800gが4個に1升のお供えが1組。3日前までにご注文ください。",""],
+["四十九日餅","mochi49.jpg","iwai","year","55gの小さいお餅49個・90gの十三仏のお餅13個・450gのお餅1個。3日前までにご注文ください。",""],
+["大粒苺入いちご大福","ichigodaifuku.jpg","asa","spring","厳選した大粒苺をこしあんで包んだ春限定の苺大福。",""],
+["さくらもち","sakuramochi.jpg","asa","spring","関東風の焼皮（こしあん）と、関西風の道明寺の2種類。春の節句にかかせないお菓子です。",""],
+["柏餅","kashiwa.jpg","asa","spring","高級上新粉で作る職人手作りの柏餅。こしあん・蓬入りの草柏（つぶあん）・京風みそあんの3種類。",""],
+["草団子","kusadango.jpg","asa","spring","高級上新粉と茨城県産の蓬で作った草団子（10粒入）。加糖きな粉付き。よもぎ100％・無着色。",""],
+["いちごの生どら焼","ichigo-dora.jpg","dora","spring","国産とちおとめを自家練りした苺ソースと生クリーム・白あんをホイップしてどら焼に。春の人気商品です。",""],
+["出世鯉","koi.jpg","nama","spring","九州熊本で端午の節句に使われてきた生菓子を当店なりにアレンジした限定品。お子様の健やかな成長を願って。",""],
+["母の日セット","hahanohi.jpg","nama","spring","カーネーションのねりきりあんとバラのねりきりあんのセット。母の日限定商品です。",""],
+["白玉あんみつ","anmitsu.jpg","asa","summer","高級白玉粉と風味の良い寒天で。波照間黒糖100％の黒糖蜜をかけてお召し上がりください。",""],
+["冷やしゴマちゃん","hiyagoma.jpg","asa","summer","冷やして食べる大福の中に自家製黒胡麻餡。可愛くて美味しい夏の和菓子です。",""],
+["ふまんじゅう","fumanju.jpg","nama","summer","青海苔とふもち粉を使ったコシのあるツルッとした食感。冷やしてお召し上がりください。",""],
+["水まんじゅう","mizumanju.jpg","nama","summer","こしあんのスタンダードな水まんじゅう。人気商品です。",""],
+["ぷるるん水ようかん","pururun.jpg","yaki","summer","ご進物に最適な夏の定番。こしあん・コーヒー・白桃・マンゴーの4種類。",""],
+["特にこだわった！水ようかん","mizuyoukan.jpg","yaki","summer","こしあんを晒しぬいた超サッパリの水羊羹。高級糸寒天を使用。",""],
+["鮎焼","ayu.jpg","yaki","summer","大きい求肥と柔らかいこしあん入りの初夏の和菓子。毎年鮎解禁に合わせて販売。",""],
+["ぶどう大福","budou.jpg","asa","autumn","みずみずしい種なし高級マスカットを白あんで包んだ大福。溢れだす葡萄汁が美味しい季節限定品。",""],
+["栗きんとん","kuri-5.jpg","nama","autumn","茨城県産の生栗を使い、主原料を栗と砂糖だけで作った本格栗きんとん。秋限定。",""],
+["はさみ菊","hasamigiku.jpg","nama","autumn","練り切り餡を細かくはさみで切って作る職人技の上生菓子。11月限定ですが注文でもお作りします。",""],
+["おさつまんじゅう","osatsu.jpg","dora","autumn","茨城県産の紅東をつぶあんで包んだボリューム満点のおまんじゅう。季節限定。",""],
+["ゾンビ饅頭","zombie.jpg","dora","autumn","ハロウィン用パロディ饅頭。お化けカボチャ饅頭や魔女ネコどら焼などもあり（年により変更あり）。","各150円"],
+["かぼちゃのマロングラッセパイ","kabocha.jpg","yaki","autumn","裏ごししたかぼちゃ餡と自家製マロングラッセ風栗を包んだパイまんじゅう。",""],
+["芋ようかん","imoyoukan.jpg","yaki","autumn","丁寧に裏ごしをかけた筋のない芋ようかん。",""]
+];
+var grid=$("#gGrid");
+grid.innerHTML=ITEMS.map(function(a,i){var sc=a[3]==="winter"?"k":a[3]==="autumn"?"y":a[3]==="year"?"a":"";return '<article class="card gitem" data-s="'+a[3]+'" data-c="'+a[2]+'"><div class="ph"><img src="img/'+a[1]+'" alt="'+esc(a[0])+'" data-lb data-g="menu" data-cap="'+esc(a[0])+'" loading="lazy"></div><div class="bd"><div class="tg"><span class="chip '+sc+'">'+SN[a[3]]+'</span><span class="chip">'+CN[a[2]]+'</span></div><h3>'+esc(a[0])+"</h3><p>"+esc(a[4])+"</p>"+(a[5]?'<span class="pr">'+esc(a[5])+"</span>":"")+'<button class="ask" type="button" data-ask="'+esc(a[0])+'" data-cat="'+a[2]+'">この和菓子を相談する ›</button></div></article>'}).join("");
+var fs="all",fc="all";
+function applyF(){var n=0;$$(".gitem",grid).forEach(function(el){var ok=(fs==="all"||el.dataset.s===fs)&&(fc==="all"||el.dataset.c===fc);el.classList.toggle("hide",!ok);if(ok)n++});$("#gCount").textContent=(fs==="all"?"すべての季節":SN[fs])+"／"+(fc==="all"?"すべての種類":CN[fc])+"："+n+"品";$("#gEmpty").style.display=n?"none":"block"}
+function bindF(id,set){$$("#"+id+" button").forEach(function(b){b.addEventListener("click",function(){$$("#"+id+" button").forEach(function(x){x.classList.toggle("on",x===b)});set(b.dataset.v);applyF()})})}
+bindF("fSeason",function(v){fs=v});bindF("fCat",function(v){fc=v});applyF();
+/* ---------- gift guide ---------- */
+var GIFT=[
+["誕","出産・お誕生",[["出産祝","みつめのぼたもち（おはぎ）"],["お七夜（命名）","赤飯、鶴の子餅"],["お宮参り","紅白饅頭、鶴の子餅"],["お食い初め","赤飯、紅白大福"],["満一歳","誕生餅（一生餅）"]],[["mitsume.jpg","三つ目のぼたもち","3日前までにご注文"],["tanjou.jpg","誕生餅（1,800g）","2個・3個に分けることも可"],["kouhaku.jpg","紅白まんじゅう","名入れサービス・1週間前までに"]]],
+["節","節句・七五三・入学",[["初節句","柏餅、桜餅"],["七・五・三","千歳飴、赤飯、鳥の子餅"],["入学式・卒業式","赤飯、紅白饅頭"],["成人式","赤飯、紅白饅頭"]],[["kashiwa.jpg","柏餅","春限定・3種類"],["sekihan-ori.jpg","お赤飯折り詰め","笹折・お重／3日前までに"],["torinoko.jpg","鳥の子餅","900g×2個・化粧箱入り"]]],
+["寿","結婚・長寿のお祝い",[["結婚式","お赤飯、引き菓子"],["還暦・古希・喜寿","赤飯、鳥の子、引き菓子"],["米寿・白寿","赤飯、鳥の子、引き菓子"]],[["sekihan-ori.jpg","お赤飯折り詰め","800g〜1,500gのお重も"],["torinoko.jpg","鳥の子餅","紅白のおめでたいお餅"],["kouhaku.jpg","紅白まんじゅう","大きさで金額のご相談可"]]],
+["棟","上棟式・新築",[["上棟式","角餅、投げ餅、赤飯"]],[["kadomochi.jpg","角餅","800g×4個＋1升のお供え1組"],["sekihan.jpg","お赤飯（270g）","こがねもちと大粒ささげ"],["sekihan-ori.jpg","お赤飯折り詰め","笹折・お重／3日前までに"]]],
+["仏","仏事・法要",[["仏事","春日饅頭、茶白饅頭"],["四十九日","四十九日餅"]],[["butsuyou.jpg","仏用茶白まんじゅう","2個・6個・12個入／名前入れ可"],["mochi49.jpg","四十九日餅","55g×49個・90g×13個・450g×1個"],["monaka.jpg","最中などの仏用詰め合わせ","内容はお問い合わせ下さい"]]],
+["正","お正月",[["年末（12/28〜31）","のしもち（小・中・大）"],["12/30〜31","お供え（1号〜1斗／店頭販売・それ以外は3日前までに注文）"],["1月","花びら餅などお正月の上生菓子"]],[["noshimochi.jpg","のしもち","搗き上がり1kg・2kg・2.5kg"],["n01-hanabiramochi.jpg","花びら餅","求肥製・牛蒡甘露煮入り"],["n01-fukujusou.jpg","福寿草","1月の上生菓子"]]]
+];
+$("#giftTabs").innerHTML=GIFT.map(function(g,i){return '<button type="button" data-i="'+i+'"'+(i===0?' class="on"':"")+"><i>"+g[0]+"</i>"+g[1]+"</button>"}).join("");
+function renderGift(i){var g=GIFT[i];$("#giftPanel").innerHTML="<h3>"+g[1]+'</h3><div class="mizuhiki" style="max-width:120px"></div><div class="ev">'+g[2].map(function(e){return "<div><b>"+e[0]+"</b><span>"+e[1]+"</span></div>"}).join("")+'</div><div class="gp">'+g[3].map(function(p){return '<figure><img src="img/'+p[0]+'" alt="'+esc(p[1])+'" data-lb data-g="gift" data-cap="'+esc(p[1])+'" loading="lazy"><figcaption><b>'+esc(p[1])+"</b>"+esc(p[2])+"</figcaption></figure>"}).join("")+'</div><p class="gnote">※当店で扱っていない商品も御座います。お問い合わせ下さい。卒業・卒園時期（3月など）は込み合うため、お早めにご注文ください。</p><button class="btn g" type="button" data-ask="'+esc(g[1]+"のお菓子")+'" data-cat="iwai" style="margin-top:6px">'+esc(g[1])+"のお菓子を相談する</button>"}
+$$("#giftTabs button").forEach(function(b){b.addEventListener("click",function(){$$("#giftTabs button").forEach(function(x){x.classList.toggle("on",x===b)});renderGift(+b.dataset.i)})});
+renderGift(0);
+/* ---------- kinton process ---------- */
+var PROC=[["kuri-1.jpg","茨城県産の生栗","主原料は栗と砂糖だけ。茨城県産の生栗を使います。"],["kuri-2.jpg","蒸かして潰す","蒸篭に入れてよく蒸かしてから、ミキサーで潰します。"],["kuri-3.jpg","水分を飛ばす","鍋で軽く水分を飛ばします。"],["kuri-4.jpg","切り分ける","規定の大きさに切り分けます。"],["kuri-5.jpg","手で絞って完成","ひとつずつ手で絞って、本格栗きんとんの完成です。"]];
+$("#procTabs").innerHTML=PROC.map(function(p,i){return '<button type="button" data-i="'+i+'"'+(i===0?' class="on"':"")+' aria-label="工程'+(i+1)+'">'+(i+1)+"</button>"}).join("");
+function renderProc(i){var p=PROC[i];$("#procBody").innerHTML='<img src="img/'+p[0]+'" alt="'+esc(p[1])+'" data-lb data-g="proc" data-cap="'+esc("栗きんとん 工程"+(i+1)+"："+p[1])+'"><div><span class="chip y">工程 '+(i+1)+" / "+PROC.length+"</span><h4>"+esc(p[1])+"</h4><p>"+esc(p[2])+"</p></div>"}
+$$("#procTabs button").forEach(function(b){b.addEventListener("click",function(){$$("#procTabs button").forEach(function(x){x.classList.toggle("on",x===b)});renderProc(+b.dataset.i)})});
+renderProc(0);
+/* ---------- lightbox ---------- */
+var lb=$("#lb"),lbImg=$("#lbImg"),list=[],li=0;
+function visible(el){return !!(el.offsetWidth||el.offsetHeight||el.getClientRects().length)}
+function showLb(){var el=list[li];lbImg.src=el.getAttribute("src");lbImg.alt=el.alt;$("#lbCap").textContent=el.dataset.cap||el.alt;$("#lbCnt").textContent=(li+1)+" / "+list.length}
+function openLb(el){list=$$('img[data-lb][data-g="'+el.dataset.g+'"]').filter(visible);li=Math.max(0,list.indexOf(el));showLb();lb.classList.add("show");document.body.classList.add("lock")}
+function closeLb(){lb.classList.remove("show");document.body.classList.remove("lock")}
+function step(d){if(!list.length)return;li=(li+d+list.length)%list.length;showLb()}
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("img[data-lb]");if(t&&!lb.contains(t)){openLb(t)}});
+$("#lb .cl").addEventListener("click",closeLb);$("#lb .pv").addEventListener("click",function(e){e.stopPropagation();step(-1)});$("#lb .nx").addEventListener("click",function(e){e.stopPropagation();step(1)});
+lb.addEventListener("click",function(e){if(e.target===lb)closeLb()});
+document.addEventListener("keydown",function(e){if(!lb.classList.contains("show"))return;if(e.key==="Escape")closeLb();else if(e.key==="ArrowRight")step(1);else if(e.key==="ArrowLeft")step(-1)});
+var sx=null;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)step(dx<0?1:-1);sx=null});
+/* ---------- form ---------- */
+var form=$("#cform"),fdate=$("#fdate");
+(function(){var n=nowJST();fdate.min=key(n.y,n.m,n.d)})();
+function fld(id){return $("#"+id).closest(".field")}
+function checkDate(){var v=fdate.value,f=fld("fdate"),h=$("#dHint"),e=$("#dErr");h.textContent="";f.classList.remove("bad");if(!v){e.textContent="日付をご入力ください";return false}
+  var p=v.split("-").map(Number),n=nowJST();if(key(p[0],p[1],p[2])<key(n.y,n.m,n.d)){e.textContent="本日以降の日付をご指定ください";f.classList.add("bad");return false}
+  var i=info(p[0],p[1],p[2]);if(i.t==="x"){e.textContent=fmt(p[0],p[1],p[2])+"は"+(i.l==="定休日"?"定休日":i.l)+"のためお受け取りいただけません";f.classList.add("bad");return false}
+  if(i.t==="c")h.textContent=fmt(p[0],p[1],p[2])+"は休業日の掲載に差異があります。お電話でご確認ください。";else if(i.t==="s")h.textContent=fmt(p[0],p[1],p[2])+"は時短営業（9:00〜16:30）です。";else if(i.t==="o")h.textContent=fmt(p[0],p[1],p[2])+"は臨時営業日です（9:00〜18:30）。";else h.textContent=fmt(p[0],p[1],p[2])+"は営業日です（9:00〜18:30）。";return true}
+fdate.addEventListener("change",checkDate);fdate.addEventListener("input",checkDate);
+form.addEventListener("submit",function(e){e.preventDefault();var ok=true;
+  [["ftype",function(v){return !!v}],["fitem",function(v){return v.trim().length>0}],["fname",function(v){return v.trim().length>0}],["ftel",function(v){return /^[0-9\-－ ]{10,14}$/.test(v.trim())}],["fmail",function(v){return !v||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)}]].forEach(function(r){var good=r[1]($("#"+r[0]).value);fld(r[0]).classList.toggle("bad",!good);if(!good)ok=false});
+  if(!checkDate()){fld("fdate").classList.add("bad");ok=false}
+  if(!ok){var b=$("#cform .field.bad");if(b)b.scrollIntoView({block:"center",behavior:"smooth"});return}
+  var rows=[["ご用件","ftype"],["商品名","fitem"],["数量","fqty"],["受取日","fdate"],["時間","ftime"],["お名前","fname"],["電話","ftel"],["メール","fmail"],["ご要望","fmsg"]];
+  $("#doneList").innerHTML=rows.filter(function(r){return $("#"+r[1]).value}).map(function(r){return "<li><b>"+r[0]+"：</b>"+esc($("#"+r[1]).value)+"</li>"}).join("");
+  form.style.display="none";$("#done").classList.add("show");$("#done").scrollIntoView({block:"center",behavior:"smooth"})});
+$("#again").addEventListener("click",function(){form.reset();$$("#cform .field").forEach(function(f){f.classList.remove("bad")});$("#dHint").textContent="";form.style.display="";$("#done").classList.remove("show")});
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-ask]");if(!b)return;$("#ftype").value=b.dataset.cat==="iwai"?"お祝い・仏事のご注文相談":"お取り置き・ご予約";$("#fitem").value=b.dataset.ask;fld("ftype").classList.remove("bad");fld("fitem").classList.remove("bad");$("#reserve").scrollIntoView({behavior:"smooth"})});
+/* ---------- nav / bbar / reveal ---------- */
+var root=document.documentElement,mb=$("#menuBtn");
+mb.addEventListener("click",function(){var o=root.classList.toggle("navopen");document.body.classList.toggle("lock",o);mb.setAttribute("aria-expanded",o)});
+$$("#gnav a").forEach(function(a){a.addEventListener("click",function(){root.classList.remove("navopen");document.body.classList.remove("lock");mb.setAttribute("aria-expanded","false")})});
+var bbar=$("#bbar");function onScroll(){bbar.classList.toggle("show",window.scrollY>480)}window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{rootMargin:"0px 0px -8% 0px"});$$(".reveal").forEach(function(el){io.observe(el)})}else{$$(".reveal").forEach(function(el){el.classList.add("in")})}
+})();
+</script>
+</body>
+</html>
