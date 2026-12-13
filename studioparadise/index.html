@@ -5,397 +5,531 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>STUDIO PARADISE｜新座・志木・富士見・ふじみ野のダンススタジオ（リニューアル見本）</title>
 <meta name="description" content="新座市東北のダンススタジオ「スタジオパラダイス」。3歳から大人まで、初心者歓迎。新規メンバー募集中です。（デザイン確認用の見本サイト）">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#ff4d8d">
+<script>(function(){var h=document.documentElement;h.classList.add("js");if(!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)){h.classList.add("intro-on","lock")}})();</script>
 <style>
-:root{
-  --coral:#ff8fa3; --coral-d:#f0627f; --coral-l:#ffe3e8;
-  --cream:#fff8f0; --cream2:#fff1e3;
-  --mint:#bfeedd; --mint-d:#3fb596; --mint-l:#e4f8f1;
-  --lav:#d9ccff; --lav-d:#8b74e0; --lav-l:#f0eaff;
-  --sun:#ffe9a8; --sun-d:#e0a41b; --sun-l:#fff6d6;
-  --ink:#4a3f4f; --ink2:#7b6f80; --line:#f3dfe3;
-  --r:24px; --shadow:0 10px 28px rgba(240,98,127,.14);
-  --font:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
-}
+:root{--coral:#ff4d8d;--coral-d:#e0206b;--coral-l:#ffe1ec;--cyan:#2cc4f0;--cyan-d:#0a86b8;--cyan-l:#dcf6ff;--lilac:#a98bff;--lilac-d:#6a45d6;--lilac-l:#efe8ff;--gold:#ffc42e;--gold-d:#c98a00;--gold-l:#fff1c4;--cream:#fff8f1;--ink:#2b1d55;--ink2:#5b4d86;--r:22px;
+--sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic","Meiryo",system-ui,-apple-system,sans-serif;
+--disp:"Avenir Next","Helvetica Neue",Arial,"Hiragino Sans",sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
-body{font-family:var(--font);color:var(--ink);background:var(--cream);line-height:1.8;font-size:16px;overflow-x:hidden;overflow-wrap:anywhere;line-break:strict;padding-bottom:76px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.75;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html.lock,html.lock body{overflow:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
-button{font:inherit;color:inherit;cursor:pointer}
-h1,h2,h3,h4{line-height:1.4;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
-.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
-.en{font-family:"Fredoka",var(--font);letter-spacing:.04em}
-.kp{word-break:normal;line-break:strict;overflow-wrap:anywhere}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--cyan-d);outline-offset:3px;border-radius:8px}
+.kp{word-break:auto-phrase;line-break:strict}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-/* header */
-.hd{position:sticky;top:0;z-index:50;background:rgba(255,248,240,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px dashed var(--line)}
-.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
-.logo i{flex:none;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--coral),#ffb98a);display:grid;place-items:center;font-style:normal;font-size:20px;box-shadow:0 4px 10px rgba(240,98,127,.3)}
-.logo b{display:block;font-family:"Fredoka",var(--font);font-size:18px;line-height:1.1;color:var(--coral-d);letter-spacing:.05em;white-space:nowrap}
-.logo small{display:block;font-size:10.5px;color:var(--ink2);font-weight:700;white-space:nowrap}
-.nav{display:none;gap:2px;align-items:center}
-.nav a{text-decoration:none;font-weight:700;font-size:14px;padding:8px 11px;border-radius:99px;white-space:nowrap;word-break:keep-all}
-.nav a:hover{background:var(--coral-l)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:99px;padding:14px 26px;font-weight:900;font-size:16px;text-decoration:none;transition:.2s;line-height:1.3;word-break:keep-all}
-.btn-pink{background:var(--coral-d);color:#fff;box-shadow:0 6px 0 #c94865}
-.btn-pink:hover{transform:translateY(2px);box-shadow:0 4px 0 #c94865}
-.btn-line{background:#fff;color:var(--coral-d);border:2.5px solid var(--coral)}
-.btn-line:hover{background:var(--coral-l)}
-.btn-sm{padding:9px 16px;font-size:14px;box-shadow:0 4px 0 #c94865}
-.hd .btn-sm{display:none}
-.burger{width:46px;height:46px;border-radius:50%;border:2.5px solid var(--coral);background:#fff;display:grid;place-items:center;flex:none}
-.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2.5px;background:var(--coral-d);border-radius:3px;position:relative;content:""}
-.burger span::before{position:absolute;top:-7px}.burger span::after{position:absolute;top:7px}
-/* drawer */
-.dr-bg{position:fixed;inset:0;background:rgba(74,63,79,.45);z-index:90;opacity:0;visibility:hidden;transition:.25s}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(86vw,340px);background:var(--cream);z-index:100;transform:translateX(105%);transition:transform .3s;padding:18px 20px 28px;overflow-y:auto;border-radius:28px 0 0 28px;box-shadow:-10px 0 30px rgba(0,0,0,.15)}
-body.menu .drawer{transform:none}body.menu .dr-bg{opacity:1;visibility:visible}
-.drawer .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.close{width:48px;height:48px;border-radius:50%;border:0;background:var(--coral-d);color:#fff;font-size:30px;line-height:1;display:grid;place-items:center;box-shadow:0 4px 0 #c94865}
-.drawer a.lk{display:flex;align-items:center;gap:10px;padding:13px 14px;margin:6px 0;background:#fff;border-radius:18px;text-decoration:none;font-weight:700;border:2px solid var(--line)}
-.drawer a.lk span{font-size:20px}
-.drawer .btn{width:100%;margin-top:14px}
+/* ===== INTRO ===== */
+.intro{display:none}
+html.intro-on .intro{display:block;position:fixed;inset:0;z-index:1000;overflow:hidden;cursor:pointer;touch-action:none;transition:opacity .25s}
+.intro.skip{opacity:0}
+.cur{position:absolute;top:0;bottom:0;width:50.4%;z-index:1;
+ background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.22) 0 5px,transparent 5px 30px,rgba(120,0,60,.2) 30px 46px,transparent 46px 64px),
+  linear-gradient(180deg,#ff6fa3 0%,#ff3b86 55%,#d81b69 100%);
+ animation-duration:.75s;animation-timing-function:cubic-bezier(.7,0,.25,1);animation-fill-mode:both;animation-delay:1.45s}
+.cur.l{left:0;transform-origin:0 50%;border-right:7px solid var(--gold);box-shadow:8px 0 30px rgba(120,0,60,.25);animation-name:curL}
+.cur.r{right:0;transform-origin:100% 50%;border-left:7px solid var(--gold);box-shadow:-8px 0 30px rgba(120,0,60,.25);animation-name:curR}
+@keyframes curL{to{transform:translateX(-104%) scaleX(.55)}}
+@keyframes curR{to{transform:translateX(104%) scaleX(.55)}}
+.val{position:absolute;left:0;right:0;top:0;height:clamp(54px,10vh,92px);z-index:3;background:linear-gradient(#c8145c,#e0206b);border-bottom:5px solid var(--gold);animation:val .5s ease-in 1.55s both}
+.val::after{content:"";position:absolute;left:0;right:0;top:100%;height:18px;background:radial-gradient(circle at 50% 0,var(--gold) 0 9px,transparent 10px) 0 0/36px 18px repeat-x;margin-top:4px}
+@keyframes val{to{transform:translateY(-130%)}}
+.beam{position:absolute;top:-4%;left:50%;width:90vmax;height:130vmax;margin-left:-45vmax;z-index:2;pointer-events:none;transform-origin:50% 0;mix-blend-mode:screen;opacity:.0;
+ clip-path:polygon(47.5% 0,52.5% 0,100% 100%,0 100%);animation:sweep 1.7s ease-in-out both}
+.beam.b1{background:linear-gradient(180deg,rgba(255,225,120,.95),rgba(255,225,120,0) 75%);--a:-38deg;--b:32deg}
+.beam.b2{background:linear-gradient(180deg,rgba(120,225,255,.95),rgba(120,225,255,0) 75%);--a:40deg;--b:-30deg;animation-delay:.12s}
+.beam.b3{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,0) 70%);--a:-6deg;--b:8deg;animation-delay:.25s}
+@keyframes sweep{0%{opacity:0;transform:rotate(var(--a))}12%{opacity:.5}88%{opacity:.5}100%{opacity:0;transform:rotate(var(--b))}}
+.in-c{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3vh,28px);text-align:center;color:#fff;animation:inOut .3s ease-in 1.5s both}
+@keyframes inOut{to{opacity:0;transform:scale(1.08)}}
+.in-n{display:flex;gap:clamp(10px,3.2vw,34px);align-items:center;font-family:var(--disp);font-weight:900;font-style:italic;line-height:1}
+.in-n span{font-size:clamp(64px,19vw,170px);color:rgba(255,255,255,.28);-webkit-text-stroke:2px rgba(255,255,255,.55);animation:beat .4s cubic-bezier(.2,1.8,.4,1) both;animation-delay:calc(.15s + var(--k)*.4s)}
+.in-n i{font-style:normal;font-size:clamp(26px,6vw,52px);color:var(--gold);align-self:center}
+@keyframes beat{0%{transform:scale(.6);color:rgba(255,255,255,.28)}45%{transform:scale(1.35) rotate(-4deg);color:#fff;-webkit-text-stroke:2px var(--gold);text-shadow:0 0 34px #fff,0 0 70px var(--gold)}100%{transform:scale(1);color:#fff;-webkit-text-stroke:2px var(--gold);text-shadow:0 0 28px rgba(255,226,120,.9)}}
+.in-t{font-family:var(--disp);font-weight:900;font-style:italic;letter-spacing:.12em;font-size:clamp(15px,3.8vw,30px);color:#fff;text-shadow:0 2px 0 rgba(160,0,80,.6),0 0 18px rgba(255,196,46,.9);animation:titleIn .5s ease-out .1s both}
+@keyframes titleIn{from{opacity:0;letter-spacing:.5em}}
+.in-skip{position:absolute;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:6;padding:8px 16px;border-radius:99px;background:rgba(255,255,255,.9);color:var(--coral-d);font-weight:900;font-size:13px;letter-spacing:.08em}
 
-/* hero */
-.hero{position:relative;padding:34px 0 60px;background:linear-gradient(180deg,var(--coral-l),var(--cream) 90%);overflow:hidden}
-.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.7;pointer-events:none}
-.b1{width:180px;height:180px;background:var(--mint);top:-60px;left:-50px}
-.b2{width:130px;height:130px;background:var(--sun);bottom:30px;right:-40px}
-.b3{width:90px;height:90px;background:var(--lav);top:40%;left:-30px}
-.hero .wrap{position:relative;display:grid;gap:28px}
-.pill{display:inline-block;background:#fff;border:2px solid var(--coral);color:var(--coral-d);font-weight:900;font-size:13px;padding:4px 14px;border-radius:99px;margin-bottom:14px}
-.hero h1{font-size:clamp(28px,8.2vw,46px);font-weight:900;color:var(--ink);line-height:1.35}
-.hero h1 em{font-style:normal;color:var(--coral-d);background:linear-gradient(transparent 62%,var(--sun) 62%)}
-.hero p.lead{margin:14px 0 22px;font-size:15.5px;font-weight:500}
-.hero .cta{display:flex;flex-direction:column;gap:12px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chip{background:#fff;border-radius:99px;padding:6px 14px;font-size:13px;font-weight:700;border:2px solid var(--line);word-break:keep-all}
-.chip:nth-child(1){border-color:var(--mint)}.chip:nth-child(2){border-color:var(--lav)}.chip:nth-child(3){border-color:var(--sun)}.chip:nth-child(4){border-color:var(--coral)}
-.photo{position:relative}
-.photo .frame{border-radius:46% 54% 50% 50%/ 38% 42% 58% 62%;overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow);aspect-ratio:4/3.3;background:var(--coral-l)}
-.photo .frame img{width:100%;height:100%;object-fit:cover}
-.sticker{position:absolute;background:var(--sun);color:#8a5a00;font-weight:900;border-radius:50%;width:92px;height:92px;display:grid;place-items:center;text-align:center;font-size:13px;line-height:1.3;right:-4px;bottom:-14px;transform:rotate(10deg);border:4px solid #fff;box-shadow:0 6px 14px rgba(0,0,0,.12)}
-.wave{display:block;width:100%;height:36px;margin-top:-1px}
+/* ===== MENU BUTTON & DRAWER ===== */
+.mbtn{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:170;width:58px;height:58px;border-radius:50%;background:var(--coral-d);box-shadow:0 6px 0 #a3104d,0 12px 26px rgba(224,32,107,.35);display:grid;place-items:center;transition:transform .2s}
+.mbtn:active{transform:translateY(4px);box-shadow:0 2px 0 #a3104d}
+.mbtn span{display:block;width:24px;height:3px;border-radius:3px;background:#fff;position:relative;transition:.3s}
+.mbtn span::before,.mbtn span::after{content:"";position:absolute;left:0;width:24px;height:3px;border-radius:3px;background:#fff;transition:.3s}
+.mbtn span::before{top:-8px}.mbtn span::after{top:8px}
+.menu-open .mbtn span{background:transparent}
+.menu-open .mbtn span::before{top:0;transform:rotate(45deg)}
+.menu-open .mbtn span::after{top:0;transform:rotate(-45deg)}
+.mbtn small{position:absolute;bottom:-18px;font-size:10px;font-weight:900;letter-spacing:.1em;color:var(--coral-d)}
+.smenu{position:fixed;inset:0;z-index:150;visibility:hidden;transition:visibility 0s .6s}
+.menu-open .smenu{visibility:visible;transition:none}
+.smenu .mp{position:absolute;top:0;bottom:0;width:50.4%;background:repeating-linear-gradient(90deg,rgba(255,255,255,.2) 0 5px,transparent 5px 30px,rgba(120,0,60,.2) 30px 46px,transparent 46px 64px),linear-gradient(180deg,#ff6fa3,#e0206b);transition:transform .55s cubic-bezier(.7,0,.25,1)}
+.smenu .mp.l{left:0;transform:translateX(-101%);border-right:6px solid var(--gold)}
+.smenu .mp.r{right:0;transform:translateX(101%);border-left:6px solid var(--gold)}
+.menu-open .smenu .mp{transform:none}
+.smenu nav{position:absolute;inset:0;z-index:2;overflow-y:auto;padding:84px 24px 40px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;opacity:0;transition:opacity .25s}
+.menu-open .smenu nav{opacity:1;transition:opacity .35s .35s}
+.smenu nav a.ml{display:flex;align-items:baseline;gap:14px;width:min(520px,100%);padding:7px 4px;color:#fff;text-decoration:none;font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(26px,6.4vw,44px);line-height:1.1;text-shadow:0 2px 0 rgba(150,0,70,.45);transform:translateY(16px);opacity:0;transition:transform .4s,opacity .4s,color .2s}
+.menu-open .smenu nav a.ml{transform:none;opacity:1;transition-delay:calc(.35s + var(--i)*45ms)}
+.smenu nav a.ml small{font-family:var(--sans);font-style:normal;font-size:13px;font-weight:700;color:var(--gold-l);letter-spacing:.04em}
+.smenu nav a.ml b{font-size:12px;color:var(--gold);font-style:normal;width:22px}
+.smenu nav a.ml:hover{color:var(--gold)}
+.smenu .mcta{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 
-/* sections */
-section{padding:60px 0;position:relative}
-.sec-h{text-align:center;margin-bottom:30px}
-.sec-h .en{display:block;color:var(--coral);font-size:14px;font-weight:700;letter-spacing:.18em}
-.sec-h h2{font-size:clamp(24px,6.4vw,34px);font-weight:900;display:inline-block;position:relative;padding:0 6px}
-.sec-h h2::after{content:"";display:block;height:10px;margin-top:-10px;background:var(--sun);border-radius:99px;position:relative;z-index:-1}
-.sec-h p{margin-top:12px;color:var(--ink2);font-size:14.5px}
-.bg-w{background:#fff}.bg-mint{background:var(--mint-l)}.bg-lav{background:var(--lav-l)}.bg-sun{background:var(--sun-l)}.bg-pink{background:var(--coral-l)}
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:99px;font-weight:900;font-size:15.5px;text-decoration:none;letter-spacing:.02em;transition:transform .15s,box-shadow .15s}
+.btn-p{background:var(--coral-d);color:#fff;box-shadow:0 5px 0 #a3104d,0 14px 24px rgba(224,32,107,.3)}
+.btn-p:active{transform:translateY(4px);box-shadow:0 1px 0 #a3104d}
+.btn-w{background:#fff;color:var(--coral-d);box-shadow:0 5px 0 rgba(0,0,0,.14)}
+.btn-l{background:#fff;color:var(--ink);border:2.5px solid var(--ink);box-shadow:0 4px 0 var(--ink)}
+.btn-l:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.btn-s{min-height:44px;padding:0 18px;font-size:13.5px}
 
-.grid{display:grid;gap:16px}
-.card{background:#fff;border-radius:var(--r);padding:22px;border:2.5px solid var(--line);box-shadow:var(--shadow)}
-.feat{text-align:center}
-.feat .ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:30px;margin:0 auto 10px}
-.feat:nth-child(1) .ic{background:var(--coral-l)}.feat:nth-child(2) .ic{background:var(--mint-l)}.feat:nth-child(3) .ic{background:var(--lav-l)}.feat:nth-child(4) .ic{background:var(--sun-l)}
-.feat h3{font-size:17px;margin-bottom:6px}.feat p{font-size:14px;color:var(--ink2)}
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100svh;height:100svh;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;
+ background:radial-gradient(120% 70% at 80% 0,#fff2c4 0,transparent 55%),linear-gradient(165deg,#fff4e8 0%,#ffe3f0 45%,#d9f4ff 100%)}
+.cone{position:absolute;top:-6%;width:70vmax;height:120vmax;left:50%;margin-left:-35vmax;transform-origin:50% 0;z-index:-1;clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);opacity:.32;animation:conesw 7s ease-in-out infinite alternate}
+.cone.c1{background:linear-gradient(180deg,#ffd84d,transparent 70%);--a:-30deg;--b:-12deg}
+.cone.c2{background:linear-gradient(180deg,#5fd6ff,transparent 70%);--a:26deg;--b:10deg;animation-delay:-2s}
+.cone.c3{background:linear-gradient(180deg,#c9b2ff,transparent 70%);--a:-4deg;--b:12deg;animation-delay:-4s}
+@keyframes conesw{from{transform:rotate(var(--a))}to{transform:rotate(var(--b))}}
+.hp{position:absolute;z-index:-1;right:0;top:0;bottom:0;width:48%;clip-path:polygon(18% 0,100% 0,100% 100%,0 100%)}
+.hp img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hp::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,77,141,.5),rgba(44,196,240,.12) 55%,transparent)}
+.hs{position:absolute;z-index:-1;right:46%;top:0;bottom:0;width:6%;background:linear-gradient(90deg,var(--gold),var(--coral));clip-path:polygon(70% 0,100% 0,30% 100%,0 100%);margin-right:-3%}
+.brand{position:absolute;left:20px;top:max(20px,env(safe-area-inset-top));text-decoration:none;font-family:var(--disp);font-weight:900;font-style:italic;letter-spacing:.1em;font-size:13px;color:var(--ink);background:rgba(255,255,255,.85);padding:8px 14px;border-radius:99px}
+.brand b{color:var(--coral-d)}
+.hin{margin:auto 0;padding:64px max(20px,calc((100% - 1120px)/2)) 84px;width:100%;max-width:100%}
+.hin>*{max-width:min(540px,100%)}
+.kick{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:99px;padding:5px 16px 5px 12px;font-weight:900;font-size:13px;letter-spacing:.04em}
+.eq{display:inline-flex;align-items:flex-end;gap:2px;height:16px}
+.eq i{display:block;width:4px;background:var(--gold);border-radius:2px;height:100%;transform-origin:50% 100%;animation:eq .9s ease-in-out infinite alternate}
+.eq i:nth-child(2){animation-delay:-.3s;background:var(--cyan)}.eq i:nth-child(3){animation-delay:-.6s;background:var(--coral)}.eq i:nth-child(4){animation-delay:-.15s;background:var(--lilac)}.eq i:nth-child(5){animation-delay:-.45s}
+@keyframes eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+h1{margin:14px 0 10px;line-height:.98}
+.e1,.e2{display:block;font-family:var(--disp);font-weight:900;font-style:italic;letter-spacing:-.01em;text-transform:uppercase}
+.e1{font-size:clamp(34px,7.2vw,60px);color:var(--ink)}
+.e2{white-space:nowrap;font-size:clamp(40px,12.8vw,88px);color:var(--coral-d);text-shadow:0 5px 0 rgba(43,29,85,.14);padding-right:.08em}
+.jp{display:block;margin-top:10px;font-size:clamp(20px,3.2vw,34px);font-weight:900;line-height:1.3;color:var(--ink)}
+.jp em{font-style:normal;color:var(--cyan-d);background:linear-gradient(transparent 62%,var(--gold) 62% 92%,transparent 92%)}
+.ch{display:inline-block}
+.lead{font-size:clamp(13px,1.5vw,16px);color:var(--ink2);margin:10px 0 18px;font-weight:500}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chips span{font-size:12.5px;font-weight:900;padding:4px 12px;border-radius:99px;background:#fff;border:2px solid var(--ink)}
+html.js .hr{opacity:0;transform:translateY(24px)}
+html.js body.go .hr{opacity:1;transform:none;transition:opacity .6s ease-out,transform .7s cubic-bezier(.2,1.2,.4,1);transition-delay:calc(var(--d,0)*1ms)}
+html.js .ch{opacity:0}
+body.go .ch{animation:pop .75s cubic-bezier(.2,1.7,.4,1) both;animation-delay:calc(var(--i)*38ms + 150ms)}
+@keyframes pop{0%{opacity:0;transform:translateY(60px) rotate(8deg) scale(.6)}100%{opacity:1;transform:none}}
+.badge{position:absolute;z-index:5;right:clamp(12px,6vw,90px);bottom:clamp(88px,18vh,170px);width:clamp(112px,13vw,150px);aspect-ratio:1;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;text-decoration:none;box-shadow:0 8px 0 var(--gold-d),0 18px 30px rgba(0,0,0,.2);animation:fl 3.2s ease-in-out infinite;text-align:center;font-weight:900;line-height:1.25}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 14s linear infinite}
+.badge svg text{font-size:10.4px;font-weight:900;letter-spacing:.06em;fill:var(--ink);font-family:var(--sans)}
+.badge b{position:relative;font-size:clamp(13px,1.5vw,16px);display:block}
+.badge b small{display:block;font-size:11px;color:var(--coral-d)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-12px) rotate(6deg)}}
+.hmq{position:absolute;left:0;right:0;bottom:0;z-index:4;background:var(--ink);color:#fff;border-top:4px solid var(--gold);padding:10px 0;overflow:hidden}
+.wave{position:absolute;left:0;right:0;bottom:46px;height:44px;display:flex;align-items:flex-end;gap:5px;padding:0 6px;z-index:3;pointer-events:none;opacity:.8}
+.wave i{flex:1;min-width:3px;border-radius:4px 4px 0 0;background:linear-gradient(var(--cyan),var(--lilac));height:100%;transform-origin:50% 100%;animation:eq 1s ease-in-out infinite alternate;animation-delay:calc(var(--w)*-.13s)}
+.wave i:nth-child(3n){background:linear-gradient(var(--coral),var(--gold))}
+.mq{overflow:hidden}
+.mq-t{display:flex;width:max-content;animation:mq var(--sp,30s) linear infinite}
+.mq-t>*{flex:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+.gp{display:inline-block;margin:0 7px;padding:3px 16px;border-radius:99px;font-weight:900;font-size:14px;letter-spacing:.04em;color:var(--ink);background:var(--gold)}
+.gp:nth-child(4n+2){background:var(--cyan)}.gp:nth-child(4n+3){background:var(--coral);color:#fff}.gp:nth-child(4n+4){background:var(--lilac)}
 
-/* genre cards */
-.gcard{display:flex;flex-direction:column;gap:8px;border-radius:var(--r);padding:20px;background:#fff;border:2.5px solid var(--line);position:relative;overflow:hidden}
-.gcard::before{content:"";position:absolute;right:-26px;top:-26px;width:90px;height:90px;border-radius:50%;background:var(--c,var(--coral-l));opacity:.7}
-.gcard>*{position:relative}
-.gcard .e{font-size:30px}
-.gcard h3{font-size:19px}
-.gcard .tg{font-size:13px;font-weight:700;color:var(--coral-d)}
-.gcard ul{list-style:none;font-size:13.5px;color:var(--ink2)}
-.gcard li{padding-left:1.2em;position:relative}.gcard li b{color:var(--ink);margin-right:.4em}
-.gcard li::before{content:"♪";position:absolute;left:0;color:var(--coral)}
-.gcard .btn{margin-top:auto;align-self:flex-start}
+/* ===== SECTIONS ===== */
+.sec{overflow-x:clip;position:relative;padding:clamp(76px,11vw,128px) 0;isolation:isolate;--cut:clamp(20px,4vw,56px)}
+.sec::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--bg,transparent);clip-path:polygon(0 var(--cut),100% 0,100% calc(100% - var(--cut)),0 100%)}
+.sh{margin-bottom:clamp(28px,5vw,48px);position:relative}
+.sh .en{display:block;font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(46px,11vw,112px);line-height:.9;letter-spacing:-.01em;color:transparent;-webkit-text-stroke:2px var(--ec,var(--coral));opacity:.9}
+.sh h2{font-size:clamp(24px,4.4vw,40px);font-weight:900;line-height:1.3;margin-top:-.3em;position:relative}
+.sh h2::after{content:"";display:block;width:68px;height:7px;border-radius:7px;margin-top:10px;background:linear-gradient(90deg,var(--coral),var(--gold),var(--cyan))}
+.sh p{margin-top:12px;color:var(--ink2);font-weight:500;max-width:640px}
+.rv{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s ease-out,transform .8s cubic-bezier(.2,1,.3,1);transition-delay:calc(var(--i,0)*80ms)}
+.rv.in{opacity:1;transform:none}
+html:not(.js) .rv{opacity:1;transform:none}
+
+/* about */
+.why{display:grid;gap:14px;counter-reset:w}
+.wy{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center;padding:18px 20px;border-radius:var(--r);background:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--wc,var(--coral))}
+.wy .n{grid-row:span 2;font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(44px,8vw,70px);line-height:1;color:var(--wc,var(--coral))}
+.wy h3{font-size:clamp(17px,2.4vw,22px);font-weight:900;line-height:1.35}
+.wy p{font-size:14px;color:var(--ink2)}
+.wy:nth-child(2){--wc:var(--cyan)}.wy:nth-child(3){--wc:var(--gold)}.wy:nth-child(4){--wc:var(--lilac)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px}
+.stat{text-align:center;padding:16px 4px;border-radius:var(--r);background:var(--ink);color:#fff}
+.stat b{display:block;font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(30px,6vw,56px);line-height:1;color:var(--gold)}
+.stat span{font-size:10.5px;font-weight:700;letter-spacing:.04em}
+@media(min-width:900px){.why{grid-template-columns:1fr 1fr}.wy:nth-child(even){transform:translateY(26px)}.wy.rv.in:nth-child(even){transform:translateY(26px)}}
+
+/* genres */
+.gstrip{display:flex;gap:10px;overflow-x:auto;padding:36px 4px 14px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gstrip::-webkit-scrollbar{display:none}
+.gs{flex:1 0 96px;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 4px;position:relative;font-weight:900;font-size:13px;text-align:center;line-height:1.3}
+.gs .gc{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;font-size:36px;background:#fff;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);position:relative;transition:transform .25s cubic-bezier(.2,1.6,.4,1),background .2s}
+.gs[aria-pressed=true] .gc{background:var(--gc);transform:translateY(-8px) scale(1.12)}
+.gs::before{content:"";position:absolute;top:-38px;left:50%;width:150px;height:140px;margin-left:-75px;background:linear-gradient(180deg,var(--gc),transparent);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);opacity:0;transition:opacity .3s;pointer-events:none}
+.gs[aria-pressed=true]::before{opacity:.75}
+.gpanel{margin-top:10px;padding:clamp(20px,4vw,34px);border-radius:28px;background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--gc,var(--coral));animation:swapin .45s cubic-bezier(.2,1,.3,1)}
+@keyframes swapin{from{opacity:0;transform:translateY(16px)}}
+.gpanel h3{font-size:clamp(22px,4vw,32px);font-weight:900;line-height:1.25}
+.gpanel .tgt{font-weight:700;color:var(--ink2);font-size:14px;margin:4px 0 14px}
+.gl{display:grid;gap:8px}
+.gl li{list-style:none;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:var(--cream);font-weight:700;flex-wrap:wrap}
+.gl li b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;flex:none}
+.gl li span{flex:1;min-width:150px;font-size:14px}
+.sel-card{margin-top:22px;padding:22px;border-radius:var(--r);background:linear-gradient(120deg,var(--gold-l),#fff);border:3px dashed var(--gold-d)}
+.sel-card h3{font-size:18px;font-weight:900}
+.sel-card .nm{font-weight:900;color:var(--coral-d);margin-top:6px}
 
 /* timetable */
-.tt-tools{display:grid;gap:12px;margin-bottom:22px}
-.tabs{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
-.tab{border:2.5px solid var(--line);background:#fff;border-radius:16px;padding:10px 0;font-weight:900;font-size:15px;text-align:center;line-height:1.2}
-.tab small{display:block;font-size:9.5px;font-weight:700;color:var(--ink2);margin-top:2px}
-.tab[aria-selected=true]{background:var(--coral-d);border-color:var(--coral-d);color:#fff}
-.tab[aria-selected=true] small{color:#ffe3e8}
-.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
-.filters b{font-size:13px;color:var(--ink2)}
-.fl{border:2px solid var(--line);background:#fff;border-radius:99px;padding:7px 15px;font-weight:700;font-size:14px;word-break:keep-all}
-.fl[aria-pressed=true]{background:var(--mint-d);border-color:var(--mint-d);color:#fff}
-.day-h{display:flex;align-items:center;gap:10px;margin:22px 0 10px;font-size:19px;font-weight:900}
-.day-h span{background:var(--coral-d);color:#fff;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:16px}
-.cl{display:grid;gap:10px;margin-bottom:6px}
-.row{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;background:#fff;border:2.5px solid var(--line);border-radius:20px;padding:14px 16px}
-.row .tm{grid-row:1/3;font-family:"Fredoka",var(--font);font-weight:600;font-size:15px;line-height:1.3;text-align:center;border-radius:16px;padding:8px 10px;background:var(--sun-l);color:#7a5200;min-width:84px}
-.row .tm small{display:block;font-size:11px;color:#a8801a}
-.row h4{font-size:16px}
-.row .tgt{font-size:13px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.tag{font-size:11.5px;font-weight:900;padding:1px 9px;border-radius:99px;word-break:keep-all}
-.t-kids{background:var(--coral-l);color:var(--coral-d)}.t-gen{background:var(--lav-l);color:var(--lav-d)}
-.row .btn{grid-column:1/3;margin-top:6px;width:100%}
-.note{font-size:13px;color:var(--ink2);text-align:center;margin-top:18px}
-.empty{text-align:center;padding:30px;color:var(--ink2);background:#fff;border-radius:20px;border:2px dashed var(--line)}
+#timetable{--bg:#fff;--ec:var(--cyan)}
+.tt-t{display:grid;gap:14px;margin-bottom:22px}
+.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 10px}
+.pills::-webkit-scrollbar{display:none}
+.pill{flex:1 0 62px;min-height:62px;border-radius:18px;background:#fff;border:3px solid var(--ink);font-weight:900;font-size:22px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 4px 0 var(--ink);transition:transform .2s cubic-bezier(.2,1.6,.4,1),background .2s,color .2s}
+.pill small{font-family:var(--disp);font-size:10px;letter-spacing:.1em;font-style:italic}
+.pill[aria-selected=true]{background:var(--coral-d);color:#fff;transform:translateY(-5px);box-shadow:0 9px 0 var(--ink)}
+.flt{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.flt b{font-size:13px;color:var(--ink2)}
+.fl{padding:9px 18px;min-height:44px;border-radius:99px;border:2.5px solid var(--ink);font-weight:900;font-size:13.5px;background:#fff;transition:.2s}
+.fl[aria-pressed=true]{background:var(--ink);color:#fff}
+.cnt{font-size:13px;font-weight:900;color:var(--cyan-d);margin-left:auto}
+.dg{margin-bottom:20px;display:grid;gap:10px;animation:swapin .5s cubic-bezier(.2,1,.3,1) both;animation-delay:calc(var(--g,0)*70ms)}
+.dh{display:flex;align-items:center;gap:12px}
+.dh b{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--dc);color:#fff;font-size:26px;font-weight:900;transform:rotate(-5deg);box-shadow:3px 3px 0 var(--ink)}
+.dh span{font-family:var(--disp);font-weight:900;font-style:italic;font-size:13px;line-height:1.3;color:var(--ink2);letter-spacing:.06em}
+.row{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center;padding:14px 16px;border-radius:20px;background:var(--cream);border:2.5px solid var(--ink);border-left:12px solid var(--dc);animation:rowin .5s cubic-bezier(.2,1.2,.4,1) both;animation-delay:calc(var(--i)*55ms + var(--g,0)*70ms)}
+@keyframes rowin{from{opacity:0;transform:translateX(-26px)}}
+.tm{font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(20px,3.4vw,28px);line-height:1;white-space:nowrap}
+.tm i{font-style:normal;color:var(--dc);margin:0 3px}
+.info h4{font-size:17px;font-weight:900;line-height:1.35}
+.info .tg{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--ink2);font-weight:500}
+.tag{font-size:11px;font-weight:900;padding:1px 9px;border-radius:99px;color:#fff;background:var(--coral-d)}
+.tag.g{background:var(--cyan-d)}
+.book{grid-column:1/-1;min-height:46px;padding:0 18px;border-radius:99px;background:var(--coral-d);color:#fff;font-weight:900;font-size:14px;box-shadow:0 4px 0 #a3104d;transition:transform .15s}
+.book:active{transform:translateY(3px);box-shadow:0 1px 0 #a3104d}
+.empty{padding:34px 16px;text-align:center;font-weight:700;color:var(--ink2);border:3px dashed var(--lilac);border-radius:var(--r)}
+.note{font-size:12.5px;color:var(--ink2);margin-top:8px}
+@media(min-width:760px){.row{grid-template-columns:200px 1fr auto;gap:6px 22px}.book{grid-column:auto}}
 
 /* teachers */
-.tcard{background:#fff;border-radius:var(--r);border:2.5px solid var(--line);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
-.tcard .ph{aspect-ratio:4/4.4;background:var(--lav-l);overflow:hidden;position:relative}
-.tcard .ph img{width:100%;height:100%;object-fit:cover;object-position:top}
-.tcard .ph .off{position:absolute;left:10px;top:10px;background:var(--ink);color:#fff;font-size:12px;font-weight:900;padding:2px 10px;border-radius:99px}
-.tcard .bd{padding:12px 14px 16px;display:flex;flex-direction:column;gap:3px;flex:1}
-.tcard h3{font-size:16px;line-height:1.35}
-.tcard .gen{font-size:12.5px;font-weight:700;color:var(--lav-d)}
-.tcard .cls{font-size:12.5px;color:var(--ink2)}
-.tcard .more{margin-top:8px;border:2px solid var(--lav);background:var(--lav-l);border-radius:99px;padding:6px 10px;font-weight:900;font-size:13px;color:var(--lav-d)}
-.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#teachers{--bg:linear-gradient(160deg,var(--lilac-l),#ffe9f2 60%,var(--cyan-l));--ec:var(--lilac)}
+.dk-w{position:relative}
+.deck{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px max(20px,calc((100% - 1120px)/2)) 26px;-webkit-overflow-scrolling:touch;scrollbar-width:none;cursor:grab}
+.deck::-webkit-scrollbar{display:none}
+.deck.drag{cursor:grabbing;scroll-snap-type:none}
+.tc{flex:0 0 min(256px,72vw);scroll-snap-align:center;border-radius:26px;background:#fff;border:3px solid var(--ink);box-shadow:7px 7px 0 var(--tc,var(--coral));overflow:hidden;display:flex;flex-direction:column;user-select:none}
+.tc:nth-child(4n+2){--tc:var(--cyan)}.tc:nth-child(4n+3){--tc:var(--gold)}.tc:nth-child(4n+4){--tc:var(--lilac)}
+.tc .ph{position:relative;aspect-ratio:4/5;background:linear-gradient(180deg,var(--tc),#fff);overflow:hidden}
+.tc .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;-webkit-user-drag:none;pointer-events:none}
+.tc .ph .no{position:absolute;left:10px;top:8px;font-family:var(--disp);font-weight:900;font-style:italic;font-size:30px;color:#fff;text-shadow:0 2px 0 var(--ink);-webkit-text-stroke:1px var(--ink)}
+.tc .off{position:absolute;right:10px;top:10px;background:var(--ink);color:#fff;font-size:11px;font-weight:900;padding:2px 10px;border-radius:99px}
+.tc .bd{padding:14px 16px 18px;display:flex;flex-direction:column;gap:3px;flex:1}
+.tc h3{font-size:19px;font-weight:900;line-height:1.3}
+.tc .sb{font-size:11.5px;color:var(--ink2);line-height:1.5}
+.tc .gn{font-weight:900;color:var(--coral-d);font-size:14px;margin-top:4px}
+.tc .cl{font-size:12.5px;font-weight:700;color:var(--ink2)}
+.tc .more{margin-top:auto;align-self:flex-start;padding:7px 16px;border-radius:99px;border:2.5px solid var(--ink);font-weight:900;font-size:12.5px;margin-top:10px;min-height:40px;background:#fff}
+.dk-c{display:flex;align-items:center;gap:14px;justify-content:center}
+.ar{width:54px;height:54px;border-radius:50%;background:var(--ink);color:#fff;font-size:22px;font-weight:900;box-shadow:0 4px 0 rgba(43,29,85,.35);transition:.2s}
+.ar:disabled{opacity:.3;cursor:default}
+.ar:not(:disabled):active{transform:translateY(3px)}
+.dk-p{flex:0 1 220px;height:8px;border-radius:8px;background:rgba(43,29,85,.15);overflow:hidden}
+.dk-p i{display:block;height:100%;width:9%;background:linear-gradient(90deg,var(--coral),var(--gold));border-radius:8px;transition:width .2s}
+.dk-n{font-family:var(--disp);font-weight:900;font-style:italic;font-size:15px;min-width:58px;text-align:center}
 
-/* steps / info */
-.steps{display:grid;gap:14px;counter-reset:s}
-.step{background:#fff;border-radius:var(--r);padding:20px 20px 20px 74px;position:relative;border:2.5px solid var(--line)}
-.step::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:var(--coral-d);color:#fff;font-family:"Fredoka";font-weight:700;font-size:22px;display:grid;place-items:center}
-.step h3{font-size:16.5px}.step p{font-size:14px;color:var(--ink2)}
-.list{list-style:none;display:grid;gap:8px}
-.list li{background:var(--cream);border-radius:14px;padding:9px 14px 9px 38px;position:relative;font-weight:500;word-break:keep-all}
-.list li::before{content:"✿";position:absolute;left:13px;color:var(--coral)}
-.box-h{font-size:17px;font-weight:900;margin-bottom:12px;display:flex;align-items:center;gap:8px}
-.fee{background:linear-gradient(135deg,#fff,var(--sun-l));border:3px dashed var(--sun-d);border-radius:var(--r);padding:22px;text-align:center}
-.fee h3{font-size:18px;margin-bottom:6px}.fee p{font-size:14px;color:var(--ink2)}
-.tel{font-family:"Fredoka",var(--font);font-weight:700;font-size:26px;color:var(--coral-d);text-decoration:none;display:inline-block;margin:6px 0}
-
-/* news */
+/* records */
+#records{--bg:linear-gradient(135deg,#ff5a98,#e0206b 55%,#c2185b);color:#fff;--ec:var(--gold)}
+#records .sh p{color:#ffe9f1}
+#records .sh h2::after{background:var(--gold)}
+.tick{background:var(--gold);color:var(--ink);border-block:4px solid var(--ink);transform:rotate(-1.4deg);margin:0 -10px 34px;padding:12px 0}
+.tick span{display:inline-block;margin:0 22px;font-weight:900;font-size:15px}
+.tick span::before{content:"★";color:var(--coral-d);margin-right:10px}
+.rg{display:grid;gap:10px;margin-bottom:30px}
+.rr{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:14px 16px;border-radius:18px;background:#fff;color:var(--ink);align-items:center}
+.rr time{font-family:var(--disp);font-weight:900;font-style:italic;font-size:15px;color:var(--ink2)}
+.rr .rk{justify-self:end;font-weight:900;font-size:14px;padding:3px 14px;border-radius:99px;background:var(--cyan-l);color:var(--cyan-d);text-align:center}
+.rr .rk.w{background:var(--gold);color:var(--ink)}
+.rr p{grid-column:1/-1;font-size:13.5px;font-weight:700;line-height:1.5}
+.sub-h{font-size:20px;font-weight:900;margin:28px 0 12px;display:flex;align-items:center;gap:10px}
+.sub-h::before{content:"";width:34px;height:6px;border-radius:6px;background:var(--gold)}
+.ev{display:grid;gap:8px}
+.ev div{display:flex;gap:12px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.18);font-size:14px;font-weight:700;align-items:baseline}
+.ev time{font-family:var(--disp);font-weight:900;font-style:italic;color:var(--gold);flex:none;min-width:84px;font-size:14px}
+.phs{display:grid;gap:14px;margin-top:8px}
+.phs figure{position:relative;border-radius:26px;overflow:hidden;border:4px solid #fff;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.phs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.phs figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 10px;background:linear-gradient(transparent,rgba(43,29,85,.85));font-size:12.5px;font-weight:700}
 .news{display:grid;gap:10px}
-.nw{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start;background:#fff;border-radius:18px;padding:14px 16px;border:2.5px solid var(--line)}
-.nw time{font-family:"Fredoka",var(--font);font-weight:600;color:var(--coral-d);font-size:14px;background:var(--coral-l);border-radius:99px;padding:1px 12px;white-space:nowrap}
-.nw p{font-size:14.5px;font-weight:500}
-.nw.pin{border-color:var(--coral);background:var(--coral-l)}
-.nw .b{grid-column:1/3;font-size:13.5px;color:var(--ink2)}
-.sub-h{font-size:18px;font-weight:900;margin:34px 0 12px;display:flex;align-items:center;gap:8px}
-.photos{display:grid;gap:12px}
-.photos figure{border-radius:22px;overflow:hidden;border:5px solid #fff;box-shadow:var(--shadow);background:#fff}
-.photos img{width:100%;height:auto}
-.photos figcaption{font-size:12.5px;color:var(--ink2);padding:8px 12px;background:#fff}
-.res{display:grid;gap:8px}
-.res div{background:#fff;border-radius:16px;padding:10px 14px;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:14px;border:2px solid var(--line)}
-.res time{font-family:"Fredoka",var(--font);font-weight:600;color:var(--lav-d)}
-.res b{display:inline-block;background:var(--sun);color:#7a5200;border-radius:99px;padding:0 10px;font-size:12.5px;margin-top:2px}
-.more-btn{display:block;margin:14px auto 0}
-.hidden{display:none!important}
+.nw{padding:14px 16px;border-radius:18px;background:#fff;color:var(--ink);display:grid;gap:4px}
+.nw time{font-family:var(--disp);font-weight:900;font-style:italic;color:var(--coral-d);font-size:13px}
+.nw.pin{border:3px solid var(--gold);background:var(--gold-l)}
+.nw .b{font-size:14px;color:var(--ink2)}
+.covid{margin-top:12px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.16);font-size:13.5px}
+@media(min-width:860px){.rg{grid-template-columns:1fr 1fr}.ev{grid-template-columns:1fr 1fr}.phs{grid-template-columns:1.2fr 1fr}.rr{grid-template-columns:auto 1fr auto}.rr p{grid-column:auto}}
+
+/* join */
+#join{--ec:var(--gold)}
+.steps{display:grid;gap:0;position:relative}
+.stp{display:grid;grid-template-columns:64px 1fr;gap:16px;padding-bottom:26px;position:relative}
+.stp:not(:last-child)::before{content:"";position:absolute;left:30px;top:60px;bottom:4px;width:4px;border-radius:4px;background:repeating-linear-gradient(var(--ink) 0 8px,transparent 8px 16px)}
+.stp .no{width:60px;height:60px;border-radius:50%;background:var(--sc,var(--coral-d));color:#fff;display:grid;place-items:center;font-family:var(--disp);font-weight:900;font-style:italic;font-size:26px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.stp:nth-child(2){--sc:var(--cyan-d)}.stp:nth-child(3){--sc:var(--lilac-d)}.stp:nth-child(4){--sc:var(--gold-d)}
+.stp h3{font-size:18px;font-weight:900;line-height:1.4;padding-top:4px}
+.stp p,.stp li{font-size:14px;color:var(--ink2)}
+.stp ul{margin:4px 0 0 18px}
+.jbox{display:grid;gap:14px;margin-top:6px}
+.cardx{padding:20px;border-radius:var(--r);background:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--cc,var(--cyan))}
+.cardx h3{font-size:16.5px;font-weight:900;margin-bottom:6px}
+.cardx ul{margin-left:20px;font-size:14px;color:var(--ink2)}
+.fee{background:var(--ink);color:#fff;border-color:var(--ink);--cc:var(--gold)}
+.fee p{font-size:14px;color:#e9e3ff}
+.tel{display:block;font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(26px,5vw,34px);color:var(--gold);text-decoration:none;margin:6px 0;white-space:nowrap}
+@media(min-width:860px){.jbox{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(2,1fr);column-gap:30px}}
+
+/* trial pass */
+#trial{--bg:linear-gradient(160deg,var(--cyan-l),#fff3d6 60%,var(--coral-l));--ec:var(--coral)}
+.pass{position:relative;display:grid;border-radius:30px;background:#fff;border:4px solid var(--ink);box-shadow:10px 10px 0 var(--ink);transition:box-shadow .3s,transform .3s}
+.pass.flash{animation:flash 1.1s ease-out}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(255,196,46,.95),10px 10px 0 var(--ink)}60%{box-shadow:0 0 0 22px rgba(255,196,46,0),10px 10px 0 var(--ink)}}
+.stub{position:relative;padding:22px 22px 26px;color:#fff;border-radius:26px 26px 0 0;background:linear-gradient(135deg,var(--coral-d),#ff7a50 50%,var(--gold));overflow:hidden}
+.stub::after{content:"";position:absolute;left:0;right:0;bottom:0;border-bottom:4px dashed rgba(255,255,255,.85)}
+.stub .vip{font-family:var(--disp);font-weight:900;font-style:italic;font-size:13px;letter-spacing:.2em;opacity:.95}
+.stub h3{font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(26px,6vw,40px);line-height:1;margin:4px 0 12px;text-shadow:0 3px 0 rgba(120,0,50,.35)}
+.stub dl{display:grid;gap:8px;font-size:14px}
+.stub dt{font-size:10.5px;font-weight:900;letter-spacing:.14em;opacity:.9}
+.stub dd{font-weight:900;font-size:16px;line-height:1.35}
+.stub .none{font-weight:700;opacity:.95}
+.stub .bar{margin-top:16px;height:38px;border-radius:6px;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 5px,#fff 5px 6px,transparent 6px 10px,#fff 10px 13px,transparent 13px 15px);opacity:.75}
+.stub .tt{margin-top:10px;font-size:12.5px;font-weight:700}
+.stub .tt a{color:#fff;font-weight:900}
+.notch{position:absolute;width:30px;height:30px;border-radius:50%;background:var(--cream);border:4px solid var(--ink);z-index:2}
+.notch.a{left:-19px;top:var(--ny,0)}.notch.b{right:-19px;top:var(--ny,0)}
+.pform{padding:24px 22px 28px}
+.pform .t{font-weight:900;font-size:19px;margin-bottom:2px}
+.pform .s{font-size:13px;color:var(--ink2);margin-bottom:16px}
+.fd{margin-bottom:16px}
+.fd label,.fd .lb{display:flex;align-items:center;gap:8px;font-weight:900;font-size:14px;margin-bottom:6px}
+.fd label em,.fd .lb em{font-style:normal;font-size:10.5px;padding:1px 8px;border-radius:99px;background:var(--coral-d);color:#fff}
+.fd label em.o,.fd .lb em.o{background:var(--ink2)}
+.fd input[type=text],.fd input[type=date],.fd input[type=number],.fd select,.fd textarea{width:100%;max-width:100%;min-width:0;min-height:50px;padding:10px 14px;border-radius:14px;border:3px solid var(--ink);background:var(--cream);font:inherit;font-size:16px;color:var(--ink);-webkit-appearance:none;appearance:none}
+.fd select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px}
+.fd textarea{min-height:92px;resize:vertical}
+.fd input:focus,.fd select:focus,.fd textarea:focus{outline:none;border-color:var(--coral-d);box-shadow:0 0 0 4px rgba(255,77,141,.25)}
+.hint{font-size:12.5px;color:var(--cyan-d);font-weight:700;margin-top:4px}
+.err{display:none;font-size:12.5px;font-weight:900;color:var(--coral-d);margin-top:4px}
+.fd.bad .err{display:block}.fd.bad input,.fd.bad select{border-color:var(--coral-d)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rad{display:flex;gap:10px;margin-bottom:8px}
+.rad label{margin:0;padding:8px 18px;border-radius:99px;border:2.5px solid var(--ink);min-height:44px;font-weight:900;cursor:pointer}
+.rad input{position:absolute;opacity:0;pointer-events:none}
+.rad label:has(input:checked){background:var(--ink);color:#fff}
+.dnote{font-size:12px;font-weight:700;color:var(--ink2);margin-top:10px;text-align:center}
+@media(min-width:900px){
+ .pass{grid-template-columns:340px 1fr}
+ .stub{border-radius:26px 0 0 26px;padding:30px 28px}
+ .stub::after{left:auto;top:0;right:0;bottom:0;border-bottom:0;border-right:4px dashed rgba(255,255,255,.85)}
+ .pform{padding:30px 34px}
+ .notch.a,.notch.b{left:326px;right:auto}
+ .notch.a{top:-19px}.notch.b{top:auto;bottom:-19px}
+}
+@media(max-width:899px){.notch{top:var(--ny,0)}}
 
 /* faq */
-.faq-g{font-weight:900;margin:24px 0 10px;font-size:17px;color:var(--coral-d)}
-details{background:#fff;border-radius:20px;border:2.5px solid var(--line);margin-bottom:10px;overflow:hidden}
-summary{list-style:none;cursor:pointer;padding:15px 52px 15px 54px;font-weight:700;position:relative;word-break:keep-all;overflow-wrap:anywhere}
-summary::-webkit-details-marker{display:none}
-summary::before{content:"Q";position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--coral-d);color:#fff;font-family:"Fredoka";display:grid;place-items:center;font-size:15px}
-summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--coral-d);font-weight:700;transition:.2s}
-details[open] summary::after{content:"−"}
-details .a{padding:0 18px 16px 54px;position:relative;font-size:14.5px;color:var(--ink2)}
-details .a::before{content:"A";position:absolute;left:14px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--mint-d);color:#fff;font-family:"Fredoka";display:grid;place-items:center;font-size:15px}
+#faq{--ec:var(--cyan)}
+.fg{font-weight:900;color:var(--coral-d);margin:22px 0 8px;font-size:15px}
+.qa{margin-bottom:10px;border-radius:18px;background:#fff;border:3px solid var(--ink);overflow:hidden;transition:box-shadow .25s,transform .25s}
+.qa.open{box-shadow:5px 5px 0 var(--cyan);transform:translate(-2px,-2px)}
+.qq{width:100%;display:flex;align-items:center;gap:12px;padding:14px 16px;text-align:left;font-weight:900;font-size:15px;line-height:1.5;min-height:56px}
+.qq::before{content:"Q";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--coral-d);color:#fff;font-family:var(--disp);font-style:italic}
+.qq::after{content:"+";margin-left:auto;font-size:26px;line-height:1;color:var(--coral-d);transition:transform .3s}
+.qa.open .qq::after{transform:rotate(135deg)}
+.qb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease;visibility:hidden}
+.qa.open .qb{grid-template-rows:1fr;visibility:visible}
+.qb>div{overflow:hidden}
+.qb p{padding:0 18px 18px 58px;font-size:14.5px;color:var(--ink2)}
+.callbox{margin-top:26px;padding:24px 18px;border-radius:26px;background:var(--ink);color:#fff;text-align:center}
+.callbox h3{font-size:17px;font-weight:900}
+.callbox p{font-size:13px;color:#e9e3ff}
+.callbox .tel+p{margin-bottom:10px}
 
 /* access */
-.ac{display:grid;gap:18px}
-.map{border-radius:var(--r);overflow:hidden;border:5px solid #fff;box-shadow:var(--shadow);aspect-ratio:4/3;background:#eee}
-.map iframe{width:100%;height:100%;border:0}
+#access{--bg:linear-gradient(180deg,var(--gold-l),#fff);--ec:var(--gold-d)}
+.acc{display:grid;gap:20px}
+.map{border-radius:26px;overflow:hidden;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--cyan);aspect-ratio:4/3;background:var(--cyan-l)}
+.map iframe{width:100%;height:100%;border:0;display:block}
 .dl{display:grid;gap:10px}
-.dl div{display:grid;grid-template-columns:96px 1fr;gap:10px;background:#fff;border-radius:16px;padding:12px 14px;border:2px solid var(--line)}
-.dl dt{font-weight:900;color:var(--coral-d);font-size:14px}.dl dd{font-size:14.5px;font-weight:500}
+.dl>div{padding:12px 16px;border-radius:16px;background:#fff;border:2.5px solid var(--ink)}
+.dl dt{font-weight:900;font-size:13px;color:var(--coral-d)}
+.dl dd{font-weight:700;font-size:15px}
+.dl a{color:var(--cyan-d);font-weight:900}
+@media(min-width:860px){.acc{grid-template-columns:1.25fr 1fr;align-items:start}}
 
-/* contact band */
-.band{background:linear-gradient(135deg,var(--coral),#ffb98a);border-radius:32px;padding:34px 22px;text-align:center;color:#fff;position:relative;overflow:hidden}
-.band h2{font-size:clamp(22px,6vw,30px);font-weight:900;margin-bottom:8px}
-.band p{font-size:14.5px;margin-bottom:18px}
-.band .btn-pink{background:#fff;color:var(--coral-d);box-shadow:0 6px 0 rgba(0,0,0,.12)}
-.band .tel{color:#fff;display:block;margin:12px 0 0}
-.band small{display:block;margin-top:2px;font-size:12.5px;opacity:.95}
+.fin{margin-top:50px;padding:clamp(34px,6vw,60px) 22px;border-radius:34px;text-align:center;color:#fff;background:linear-gradient(120deg,var(--coral-d),#ff7a50,var(--gold));position:relative;overflow:hidden}
+.fin h2{font-size:clamp(24px,5vw,42px);font-weight:900;line-height:1.35;text-shadow:0 3px 0 rgba(120,0,50,.3)}
+.fin p{margin:8px 0 18px;font-weight:700}
+.fin .tel{color:#fff;margin-top:14px}
+.fin small{font-weight:700}
+footer{background:var(--ink);color:#e9e3ff;padding:46px 0 calc(100px + env(safe-area-inset-bottom));text-align:center;font-size:13px}
+footer .lg{font-family:var(--disp);font-weight:900;font-style:italic;font-size:24px;color:var(--gold);letter-spacing:.1em}
+footer p{margin-top:8px}
+footer .demo{font-size:11.5px;opacity:.85;max-width:620px;margin-inline:auto}
+.dock{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));z-index:80;transform:translate(-50%,160%);transition:transform .45s cubic-bezier(.2,1.3,.4,1);display:flex;gap:6px;padding:7px;border-radius:99px;background:var(--ink);box-shadow:0 10px 30px rgba(43,29,85,.35)}
+.dock.on{transform:translate(-50%,0)}
+.dock a,.dock button{display:flex;align-items:center;gap:6px;min-height:46px;padding:0 16px;border-radius:99px;font-weight:900;font-size:13.5px;color:#fff;text-decoration:none;white-space:nowrap}
+.dock .m{background:var(--coral-d)}
+@media(min-width:900px){.dock{display:none}footer{padding-bottom:46px}}
 
-footer{background:var(--ink);color:#f3e9ef;padding:40px 0 30px;font-size:13.5px}
-footer .en{font-size:20px;color:#fff;font-weight:700}
-footer p{margin-top:6px;color:#d8cad2}
-footer .demo{margin-top:18px;padding-top:16px;border-top:1px dashed #7b6f80;font-size:12.5px;color:#cdbec8}
-
-/* bottom bar */
-.bb{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,248,240,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:2px dashed var(--line);display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.bb a,.bb button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;border-radius:18px;padding:7px 4px;font-weight:900;font-size:12.5px;text-decoration:none;border:2.5px solid var(--coral);background:#fff;color:var(--coral-d);line-height:1.25;word-break:keep-all;min-width:0}
-.bb .main{background:var(--coral-d);color:#fff;border-color:var(--coral-d)}
-.bb span{font-size:18px;line-height:1.2}
-
-/* modal */
-.md{position:fixed;inset:0;z-index:200;display:none;align-items:flex-end;justify-content:center;background:rgba(74,63,79,.55)}
+/* modals */
+.md{position:fixed;inset:0;z-index:300;display:none;align-items:flex-end;justify-content:center;background:rgba(43,29,85,.62);padding:0}
 .md.on{display:flex}
-.sheet{background:var(--cream);width:100%;max-width:640px;max-height:94vh;max-height:94dvh;overflow-y:auto;border-radius:30px 30px 0 0;padding:22px 20px calc(28px + env(safe-area-inset-bottom));position:relative;animation:up .3s}
-@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
-.sheet .close{position:absolute;right:14px;top:14px;width:42px;height:42px;font-size:26px}
-.sheet h2{font-size:21px;font-weight:900;padding-right:50px;margin-bottom:4px}
-.sheet .sub{font-size:13px;color:var(--ink2);margin-bottom:14px}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#fff;border-radius:99px;padding:5px;border:2px solid var(--line);margin-bottom:16px}
-.seg button{border:0;background:transparent;border-radius:99px;padding:9px 6px;font-weight:900;font-size:14px;word-break:keep-all}
-.seg button[aria-pressed=true]{background:var(--coral-d);color:#fff}
-.fd{margin-bottom:14px;min-width:0}
-.fd label,.fd .lb{display:block;font-weight:900;font-size:14px;margin-bottom:5px}
-.req{background:var(--coral-d);color:#fff;font-size:10.5px;padding:1px 7px;border-radius:99px;margin-left:6px;vertical-align:middle}
-.opt{background:#ddd;color:#666;font-size:10.5px;padding:1px 7px;border-radius:99px;margin-left:6px;vertical-align:middle}
-input[type=text],input[type=tel],input[type=email],input[type=number],input[type=date],select,textarea{width:100%;max-width:100%;min-width:0;border:2.5px solid var(--line);border-radius:16px;padding:12px 14px;font:inherit;font-size:16px;background:#fff;color:var(--ink);-webkit-appearance:none;appearance:none;display:block}
-input[type=date]{min-height:50px;width:100%;max-width:100%;min-width:0;-webkit-appearance:none;appearance:none}
-select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23f0627f' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
-textarea{min-height:90px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--coral-d)}
-.two{display:grid;grid-template-columns:minmax(0,1fr);gap:0 12px}
-.hint{font-size:12.5px;color:var(--coral-d);margin-top:4px;font-weight:700}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.opts label{display:flex;align-items:center;gap:8px;background:#fff;border:2.5px solid var(--line);border-radius:14px;padding:10px 12px;font-weight:700;font-size:14px;margin:0;word-break:keep-all}
-.opts input{accent-color:var(--coral-d);width:18px;height:18px;flex:none}
-.opts label:has(input:checked){border-color:var(--coral-d);background:var(--coral-l)}
-.demo-note{background:var(--sun-l);border:2px dashed var(--sun-d);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:700;color:#7a5200;margin-bottom:14px}
-.sheet .btn{width:100%}
-.err{color:#d12b4d;font-size:12.5px;font-weight:700;margin-top:4px;display:none}
-.bad .err{display:block}.bad input,.bad select{border-color:#d12b4d}
+.sheet{position:relative;width:min(560px,100%);max-height:92svh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:#fff;border-radius:28px 28px 0 0;padding:26px 22px calc(24px + env(safe-area-inset-bottom));animation:sheetin .4s cubic-bezier(.2,1.1,.4,1)}
+@keyframes sheetin{from{transform:translateY(60px);opacity:0}}
+@media(min-width:700px){.md{align-items:center;padding:20px}.sheet{border-radius:28px;border:4px solid var(--ink)}}
+.xx{position:absolute;right:12px;top:12px;width:46px;height:46px;border-radius:50%;background:var(--cream);border:2.5px solid var(--ink);font-size:24px;line-height:1;font-weight:900}
+.sheet h2{font-size:22px;font-weight:900;padding-right:50px;line-height:1.35}
+.sheet .sbt{font-size:12.5px;color:var(--ink2);margin-top:2px}
+.tp{display:grid;grid-template-columns:130px 1fr;gap:16px;margin-top:14px}
+.tp img{border-radius:18px;border:3px solid var(--ink);aspect-ratio:4/5;object-fit:cover;width:100%}
+.bio p{font-size:14px;color:var(--ink2);margin-bottom:8px}
 .done{text-align:center}
-.done .big{font-size:56px;line-height:1.1}
-.done h2{padding:0;margin:6px 0;font-size:24px;color:var(--coral-d)}
-.sum{text-align:left;background:#fff;border-radius:20px;border:2.5px solid var(--line);padding:6px 16px;margin:16px 0}
-.sum div{display:grid;grid-template-columns:92px 1fr;gap:8px;padding:9px 0;border-bottom:1.5px dashed var(--line);font-size:14px}
-.sum div:last-child{border:0}
-.sum dt{font-weight:900;color:var(--coral-d)}.sum dd{font-weight:500;white-space:pre-wrap}
-.tprof h2{margin-bottom:2px}
-.tprof .tp{display:grid;gap:14px}
-.tprof img{border-radius:22px;width:100%;max-width:240px;margin:6px auto 0;border:5px solid #fff;box-shadow:var(--shadow)}
-.tprof .bio{font-size:14.5px;background:#fff;border-radius:18px;padding:14px 16px;border:2px solid var(--line)}
-.tprof .bio li{margin-left:1.2em}
+.done .big{font-size:56px;line-height:1.2}
+.done .tk{margin:14px 0;padding:18px;border-radius:20px;background:linear-gradient(135deg,var(--coral-d),#ff7a50 55%,var(--gold));color:#fff;text-align:left;border:3px dashed #fff;outline:3px solid var(--ink)}
+.done .tk dl{display:grid;gap:7px;font-size:14px}
+.done .tk dt{font-size:10.5px;font-weight:900;letter-spacing:.12em;opacity:.9}
+.done .tk dd{font-weight:900;word-break:break-all}
+.done p{font-size:13px;color:var(--ink2)}
 
-@media(min-width:700px){
-  body{padding-bottom:0}
-  .bb{display:none}
-  .wrap{padding:0 28px}
-  .hero{padding:56px 0 80px}
-  .hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center;gap:44px}
-  .hero .cta{flex-direction:row;flex-wrap:wrap}
-  .grid.c2{grid-template-columns:repeat(2,1fr)}
-  .grid.c3{grid-template-columns:repeat(2,1fr)}
-  .grid.c4{grid-template-columns:repeat(2,1fr)}
-  .tgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-  .cl{grid-template-columns:repeat(2,1fr)}
-  .row .btn{width:auto;justify-self:start}
-  .md{align-items:center}
-  .sheet{border-radius:30px;padding:30px 30px 30px;max-height:90vh}
-  .two{grid-template-columns:1fr 1fr}
-  .photos{grid-template-columns:1fr 1fr}
-  .ac{grid-template-columns:1fr 1fr;align-items:start}
-  .steps{grid-template-columns:repeat(3,1fr)}
-  .step{padding:70px 20px 22px;text-align:center}
-  .step::before{left:50%;top:18px;transform:translateX(-50%)}
-  .tprof .tp{grid-template-columns:200px 1fr;align-items:start}
-  .tprof img{margin:0}
+@media(max-width:899px){
+ .hp{width:100%;height:38%;bottom:auto;clip-path:polygon(0 0,100% 0,100% 80%,0 100%)}
+ .hp::after{background:linear-gradient(180deg,rgba(255,77,141,.28),rgba(44,196,240,.1),transparent)}
+ .hs{display:none}
+ .hin{margin-top:auto;margin-bottom:0;padding-top:0;padding-bottom:74px}.chips{display:none}
+ .brand{background:rgba(255,255,255,.9)}
+ .badge{top:calc(38% - 76px);bottom:auto;right:14px;width:100px}
+ .wave{bottom:44px;height:26px}
+ .cta .btn{flex:1 1 auto;min-height:50px;padding:0 18px}
 }
-@media(min-width:960px){
-  .nav{display:flex}
-  .burger{display:none}
-  .hd .btn-sm{display:inline-flex}
-  .grid.c3{grid-template-columns:repeat(3,1fr)}
-  .grid.c4{grid-template-columns:repeat(4,1fr)}
-  .tgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .logo b{font-size:21px}
+@media(max-width:380px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-height:700px) and (max-width:899px){.chips{display:none}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.001ms!important;transition-delay:0s!important}
+ .mq-t{animation:none!important;flex-wrap:wrap;width:auto}
+ .rv,html.js .hr,html.js .ch{opacity:1!important;transform:none!important}
 }
-@media(max-width:360px){.logo small{display:none}.tab{font-size:14px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.dup{display:flex}@media(prefers-reduced-motion:reduce){.mq-t .dup{display:none!important}}
+.pass .stub{overflow:hidden}
 </style>
 <meta property="og:title" content="STUDIO PARADISE" />
-<meta property="og:description" content="新座市にある初心者歓迎のダンススタジオで3歳から大人まで幅広いクラスを提供しています" />
-<meta property="og:url" content="https://mighty-finch-d2jd.here.now/" />
+<meta property="og:description" content="新座市にあるダンススタジオの紹介サイト。3歳から大人まで初心者歓迎のクラスや講師陣、体験レッスンの案内を掲載しています。" />
+<meta property="og:url" content="https://dmasatoshib-ui.github.io/demo-sites/studioparadise/" />
 <meta property="og:type" content="website" />
-<meta property="og:image" content="https://here.now/og/mighty-finch-d2jd.jpg" />
-<meta property="og:image:width" content="1280" />
-<meta property="og:image:height" content="720" />
-<meta name="twitter:image" content="https://here.now/og/mighty-finch-d2jd.jpg" />
-<meta name="twitter:card" content="summary_large_image" /></head>
+<meta name="twitter:card" content="summary" /></head>
 <body>
 
-<header class="hd">
-  <div class="wrap">
-    <a href="#top" class="logo" aria-label="STUDIO PARADISE トップへ">
-      <i aria-hidden="true">🌈</i>
-      <span><b>STUDIO PARADISE</b><small>スタジオパラダイス｜新座市のダンススタジオ</small></span>
-    </a>
-    <nav class="nav" aria-label="メインメニュー">
-      <a href="#classes">クラス</a><a href="#timetable">タイムテーブル</a><a href="#teachers">講師紹介</a><a href="#join">ご入会</a><a href="#news">お知らせ</a><a href="#faq">FAQ</a><a href="#access">アクセス</a>
-    </nav>
-    <button class="btn btn-pink btn-sm" data-open="trial" type="button">体験レッスン予約</button>
-    <button class="burger" id="burger" type="button" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
+<div class="intro" id="intro" role="dialog" aria-label="オープニング演出（タップでスキップ）">
+  <div class="cur l"></div><div class="cur r"></div>
+  <div class="val"></div>
+  <i class="beam b1"></i><i class="beam b2"></i><i class="beam b3"></i>
+  <div class="in-c">
+    <div class="in-n" aria-label="5 6 7 8"><span style="--k:0">5</span><i>·</i><span style="--k:1">6</span><i>·</i><span style="--k:2">7</span><i>·</i><span style="--k:3">8</span></div>
+    <div class="in-t">STUDIO PARADISE</div>
   </div>
-</header>
-
-<div class="dr-bg" id="drbg"></div>
-<aside class="drawer" id="drawer" aria-label="メニュー" aria-hidden="true">
-  <div class="top"><b class="en" style="color:var(--coral-d);font-size:18px">MENU</b>
-    <button class="close" id="drclose" type="button" aria-label="メニューを閉じる">×</button></div>
-  <a class="lk" href="#top"><span>🏠</span>HOME</a>
-  <a class="lk" href="#classes"><span>🎀</span>クラス紹介</a>
-  <a class="lk" href="#timetable"><span>🗓️</span>タイムテーブル</a>
-  <a class="lk" href="#teachers"><span>⭐</span>インストラクター</a>
-  <a class="lk" href="#join"><span>🌸</span>ご入会について</a>
-  <a class="lk" href="#trial"><span>🎵</span>体験レッスン</a>
-  <a class="lk" href="#news"><span>📣</span>お知らせ・実績</a>
-  <a class="lk" href="#faq"><span>💬</span>お問い合わせ・FAQ</a>
-  <a class="lk" href="#access"><span>📍</span>アクセス</a>
-  <button class="btn btn-pink" data-open="trial" type="button">体験レッスンを予約する</button>
-</aside>
-
-<main id="top">
-<!-- HERO -->
-<div class="hero">
-  <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
-  <div class="wrap">
-    <div>
-      <span class="pill">✨ 新規メンバー募集中！</span>
-      <h1>ダンスって、<br><em>たのしい</em>が一番♪</h1>
-      <p class="lead kp">新座・志木・富士見・ふじみ野市周辺で活動中のダンススタジオです。3歳以上の初心者から上級者まで、子供から大人まで幅広いジャンルと充実の活動で、期待を上回る、ここはダンスの「パラダイス」。</p>
-      <div class="cta">
-        <button class="btn btn-pink" data-open="trial" type="button">🎵 体験レッスンを予約する</button>
-        <a class="btn btn-line" href="#timetable">🗓️ タイムテーブルを見る</a>
-      </div>
-      <div class="chips"><span class="chip">3歳〜OK</span><span class="chip">初心者歓迎</span><span class="chip">平日・土曜クラス</span><span class="chip">志木駅 徒歩7分</span></div>
-    </div>
-    <div class="photo">
-      <div class="frame"><img src="img/studio.jpg" alt="ピンクの衣装でステージで踊るスタジオパラダイスの子どもたち" width="1000" height="666"></div>
-      <div class="sticker">発表会は<br>2年に1度<br>くらい♪</div>
-    </div>
-  </div>
+  <button class="in-skip" id="inskip" type="button">SKIP ▸</button>
 </div>
-<svg class="wave" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C150 36 300 36 450 18 S750 0 900 18 S1100 36 1200 12 V36 H0Z" fill="#fff"/></svg>
 
-<!-- FEATURES -->
-<section class="bg-w" style="padding-top:34px">
+<button class="mbtn" id="mbtn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="smenu"><span></span><small class="sr">MENU</small></button>
+<div class="smenu" id="smenu" aria-hidden="true">
+  <i class="mp l"></i><i class="mp r"></i>
+  <nav aria-label="メインメニュー">
+    <a class="ml" style="--i:0" href="#top"><b>01</b>HOME<small>トップ</small></a>
+    <a class="ml" style="--i:1" href="#about"><b>02</b>ABOUT<small>スタジオ紹介</small></a>
+    <a class="ml" style="--i:2" href="#genre"><b>03</b>GENRE<small>クラス紹介</small></a>
+    <a class="ml" style="--i:3" href="#timetable"><b>04</b>TIMETABLE<small>時間割</small></a>
+    <a class="ml" style="--i:4" href="#teachers"><b>05</b>INSTRUCTORS<small>講師陣 11名</small></a>
+    <a class="ml" style="--i:5" href="#records"><b>06</b>RECORDS<small>お知らせ・実績</small></a>
+    <a class="ml" style="--i:6" href="#join"><b>07</b>JOIN<small>ご入会について</small></a>
+    <a class="ml" style="--i:7" href="#trial"><b>08</b>TRIAL PASS<small>体験レッスン</small></a>
+    <a class="ml" style="--i:8" href="#faq"><b>09</b>FAQ<small>よくある質問</small></a>
+    <a class="ml" style="--i:9" href="#access"><b>10</b>ACCESS<small>アクセス</small></a>
+    <div class="mcta"><a class="btn btn-w" href="#trial">🎵 体験レッスンを予約</a><a class="btn btn-w" href="tel:0484734576">📞 048-473-4576</a></div>
+  </nav>
+</div>
+
+<main>
+<section class="hero" id="top">
+  <div class="cone c1"></div><div class="cone c2"></div><div class="cone c3"></div>
+  <div class="hp"><img src="img/studio.jpg" alt="ピンクの衣装でステージで踊るスタジオパラダイスの子どもたち" width="1000" height="666" fetchpriority="high"></div>
+  <div class="hs"></div>
+  <a class="brand" href="#top" aria-label="STUDIO PARADISE トップへ">STUDIO <b>PARADISE</b></a>
+  <div class="hin">
+    <p class="hr kick" style="--d:0">新規メンバー募集中！ <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+    <h1><span class="e1" data-split>STUDIO</span><span class="e2" data-split>PARADISE</span><span class="jp" data-split>ダンスって、<br><em>たのしい</em>が一番♪</span></h1>
+    <p class="hr lead kp" style="--d:700">新座・志木・富士見・ふじみ野市周辺で活動中のダンススタジオです。3歳以上の初心者から上級者まで、子供から大人まで幅広いジャンルと充実の活動で、期待を上回る、ここはダンスの「パラダイス」。</p>
+    <div class="hr cta" style="--d:850"><a class="btn btn-p" href="#trial">🎵 体験レッスンを予約する</a><a class="btn btn-l" href="#timetable">🗓️ 時間割を見る</a></div>
+    <div class="hr chips" style="--d:950"><span>3歳〜OK</span><span>初心者歓迎</span><span>平日・土曜クラス</span><span>志木駅 徒歩7分</span></div>
+  </div>
+  <a class="badge hr" style="--d:1000" href="#trial" aria-label="体験レッスン予約へ">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="cp" d="M50,50 m-39,0 a39,39 0 1,1 78,0 a39,39 0 1,1 -78,0"/></defs><text><textPath href="#cp" textLength="240" lengthAdjust="spacing">TRIAL LESSON ・ 体験レッスン ・</textPath></text></svg>
+    <b>体験<small>予約はこちら</small></b>
+  </a>
+  <div class="wave" aria-hidden="true" id="wave"></div>
+  <div class="hmq" aria-label="ジャンル一覧"><div class="mq"><div class="mq-t" id="hmq" style="--sp:26s"></div></div></div>
+</section>
+
+<section class="sec" id="about" style="--bg:#fff">
   <div class="wrap">
-    <div class="sec-h"><span class="en">ABOUT</span><h2>スタジオ紹介</h2><p class="kp">HIPHOP、JAZZ、Lockin、etc…。平日と土曜日にクラスがあります。</p></div>
-    <div class="grid c4">
-      <div class="card feat"><div class="ic">🐣</div><h3>3歳から大人まで</h3><p>3歳以上の初心者から上級者まで、子供から大人まで幅広いジャンル。</p></div>
-      <div class="card feat"><div class="ic">🌟</div><h3>本格派の講師陣</h3><p>いずれのクラスもTV・舞台・コンサート等で活躍する講師陣のレッスンが受けられます。</p></div>
-      <div class="card feat"><div class="ic">🎈</div><h3>楽しくのびのび</h3><p>各クラスのムードは楽しくのびのび。とても気軽に通えるアットホームなスクールです。</p></div>
-      <div class="card feat"><div class="ic">🎀</div><h3>まずは体験から</h3><p>まずは体験レッスンのご予約を。初心者の方も基礎から丁寧にレッスンします。</p></div>
+    <div class="sh rv"><span class="en" aria-hidden="true">ABOUT</span><h2>スタジオ紹介</h2><p class="kp">HIPHOP、JAZZ、Lockin、etc…。平日と土曜日にクラスがあります。</p></div>
+    <div class="why">
+      <div class="wy rv" style="--i:0"><span class="n">01</span><h3>3歳から大人まで</h3><p class="kp">3歳以上の初心者から上級者まで、子供から大人まで幅広いジャンル。</p></div>
+      <div class="wy rv" style="--i:1"><span class="n">02</span><h3>本格派の講師陣</h3><p class="kp">いずれのクラスもTV・舞台・コンサート等で活躍する講師陣のレッスンが受けられます。</p></div>
+      <div class="wy rv" style="--i:2"><span class="n">03</span><h3>楽しくのびのび</h3><p class="kp">各クラスのムードは楽しくのびのび。とても気軽に通えるアットホームなスクールです。</p></div>
+      <div class="wy rv" style="--i:3"><span class="n">04</span><h3>まずは体験から</h3><p class="kp">まずは体験レッスンのご予約を。初心者の方も基礎から丁寧にレッスンします。</p></div>
+    </div>
+    <div class="stats rv" id="stats">
+      <div class="stat"><b data-n="8">0</b><span>ジャンル</span></div>
+      <div class="stat"><b data-n="17">0</b><span>週のクラス数</span></div>
+      <div class="stat"><b data-n="11">0</b><span>インストラクター</span></div>
+      <div class="stat"><b data-n="3" data-s="歳〜">0</b><span>入会できる年齢</span></div>
     </div>
   </div>
 </section>
 
-<!-- CLASSES -->
-<section id="classes" class="bg-pink">
+<section class="sec" id="genre" style="--bg:linear-gradient(180deg,#fff3f8,#fff8f1);--ec:var(--lilac)">
   <div class="wrap">
-    <div class="sec-h"><span class="en">CLASS</span><h2>クラス紹介</h2><p class="kp">気になるクラスをタップすると、そのクラスで体験レッスンの予約ができます。</p></div>
-    <div class="grid c3" id="genres"></div>
-    <div class="card" style="margin-top:20px;border-color:var(--sun-d);background:var(--sun-l)">
-      <div class="box-h">🏆 選抜クラス</div>
-      <p class="kp" style="font-size:14.5px">各種団体主催のKid'sダンスコンテストで上位入賞を目指す特別クラス（ランクアップクラス）です。</p>
-      <p style="margin-top:8px;font-weight:900;color:var(--coral-d)">PARADISE D☆ll&amp;Angel <span style="font-weight:500;color:var(--ink2);font-size:13px">（パラダイス ドールアンドエンジェル）</span></p>
-      <p style="font-size:13px;color:var(--ink2);margin-top:6px">※基本時間帯は下のタイムテーブルをご参照ください。<br>他、コンテスト、イベントに向けた特別チームやユニットが編成されることがあります。</p>
+    <div class="sh rv"><span class="en" aria-hidden="true">GENRE</span><h2>クラス紹介</h2><p class="kp">気になるジャンルをタップ。スポットライトがあたるクラスから、そのまま体験予約できます。</p></div>
+    <div class="gstrip rv" id="gstrip" role="group" aria-label="ジャンル"></div>
+    <div id="gpanel" aria-live="polite"></div>
+    <div class="sel-card rv">
+      <h3>🏆 選抜クラス</h3>
+      <p class="kp" style="font-size:14.5px;margin-top:4px">各種団体主催のKid'sダンスコンテストで上位入賞を目指す特別クラス（ランクアップクラス）です。</p>
+      <p class="nm">PARADISE D☆ll&amp;Angel <span style="font-weight:500;color:var(--ink2);font-size:13px">（パラダイス ドールアンドエンジェル）</span></p>
+      <p style="font-size:13px;color:var(--ink2);margin-top:6px" class="kp">※基本時間帯は下の時間割をご参照ください。他、コンテスト、イベントに向けた特別チームやユニットが編成されることがあります。</p>
     </div>
   </div>
 </section>
 
-<!-- TIMETABLE -->
-<section id="timetable">
+<section class="sec" id="timetable">
   <div class="wrap">
-    <div class="sec-h"><span class="en">TIMETABLE</span><h2>クラス・タイムテーブル</h2><p class="kp">曜日と対象で絞り込めます。気になるクラスは「体験予約」から！</p></div>
-    <div class="tt-tools">
-      <div class="tabs" id="tabs" role="tablist" aria-label="曜日"></div>
-      <div class="filters" id="filters"><b>対象：</b>
+    <div class="sh rv"><span class="en" aria-hidden="true">TIMETABLE</span><h2>曜日・キッズ／大人で探す時間割</h2><p class="kp">曜日と対象で絞り込めます。気になるクラスは「このクラスを体験予約」で、予約パスに自動入力！</p></div>
+    <div class="tt-t">
+      <div class="pills" id="pills" role="tablist" aria-label="曜日"></div>
+      <div class="flt" id="flt"><b>対象：</b>
         <button class="fl" type="button" data-f="all" aria-pressed="true">すべて</button>
         <button class="fl" type="button" data-f="kids" aria-pressed="false">🎀 キッズ（〜小学生）</button>
         <button class="fl" type="button" data-f="gen" aria-pressed="false">⭐ 中学生〜大人</button>
+        <span class="cnt" id="cnt" aria-live="polite"></span>
       </div>
     </div>
     <div id="ttout" aria-live="polite"></div>
@@ -403,153 +537,138 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--coral-d)
   </div>
 </section>
 
-<!-- TEACHERS -->
-<section id="teachers" class="bg-lav">
+<section class="sec" id="teachers">
   <div class="wrap">
-    <div class="sec-h"><span class="en">INSTRUCTORS</span><h2>インストラクター</h2><p class="kp">TV・舞台・コンサート等で活躍する講師陣です。「プロフィール」で詳細が見られます。</p></div>
-    <div class="tgrid" id="tgrid"></div>
+    <div class="sh rv"><span class="en" aria-hidden="true">INSTRUCTORS</span><h2>講師陣 11名</h2><p class="kp">TV・舞台・コンサート等で活躍する講師陣です。横にスワイプして、「プロフィール」で詳細が見られます。</p></div>
   </div>
-</section>
-
-<!-- JOIN -->
-<section id="join">
-  <div class="wrap">
-    <div class="sec-h"><span class="en">JOIN US</span><h2>ご入会について</h2></div>
-    <div class="steps">
-      <div class="step"><h3>クラスを決める</h3><p>ご入会したいクラスやジャンルを決めていただきます。</p></div>
-      <div class="step"><h3>入会申込書を記入</h3><p>入会申込書に記入していただき、ご了承のサイン（印鑑）をいただきます。</p></div>
-      <div class="step"><h3>入会金・お月謝のお支払い</h3><p>入会金、入会月のレッスン料（お月謝）をお支払いしていただきます。</p></div>
-    </div>
-    <div class="grid c3" style="margin-top:22px">
-      <div class="card"><div class="box-h">📝 ご入会手続きでご用意いただくもの</div>
-        <ul class="list"><li>印鑑</li><li>入会金</li><li>入会月のレッスン料（お月謝）</li></ul></div>
-      <div class="card"><div class="box-h">👟 入会当日にレッスンの場合</div>
-        <ul class="list"><li>動きやすい服装（飾りがないシャツ、パンツ）</li><li>室内履き（スニーカー等の動きやすいシューズ）</li><li>タオル</li><li>お飲物</li></ul></div>
-      <div class="fee"><h3>💴 入会金・お月謝について</h3>
-        <p class="kp">金額は公式サイトに掲載がありません。<br>詳しくはお電話でお問い合わせください。</p>
-        <a class="tel" href="tel:0484734576">048-473-4576</a>
-        <p style="font-size:12.5px">受付時間 12:00〜20:00（休日は不定期です）</p></div>
+  <div class="dk-w">
+    <div class="deck" id="deck" tabindex="0" aria-label="インストラクター一覧（横スクロール）"></div>
+    <div class="dk-c">
+      <button class="ar" id="prev" type="button" aria-label="前の講師へ">◀</button>
+      <div class="dk-p"><i id="dkp"></i></div>
+      <div class="dk-n" id="dkn">1 / 11</div>
+      <button class="ar" id="next" type="button" aria-label="次の講師へ">▶</button>
     </div>
   </div>
 </section>
 
-<!-- TRIAL -->
-<section id="trial" class="bg-mint">
+<section class="sec" id="records">
   <div class="wrap">
-    <div class="sec-h"><span class="en">TRIAL LESSON</span><h2>体験レッスン</h2><p class="kp">まずは気軽に体験してみましょう♪ 体験レッスンは基本的に予約制です。</p></div>
-    <div class="grid c2">
-      <div class="card"><div class="box-h">🎵 お申し込み方法</div>
-        <p class="kp" style="font-size:14.5px">スタジオに直接お電話にてご予約をお願いします。</p>
-        <a class="tel" href="tel:0484734576">TEL 048-473-4576</a>
-        <p style="font-size:13px;color:var(--ink2)">ご連絡いただければ、ご要望に応じたレッスンをお勧めできると思います。</p>
-        <button class="btn btn-pink" data-open="trial" type="button" style="margin-top:14px;width:100%">フォームで予約する（見本）</button>
-      </div>
-      <div class="card"><div class="box-h">🎒 ご用意いただくもの</div>
-        <p class="kp" style="font-size:14px;color:var(--ink2);margin-bottom:10px">下記のものを忘れずにお持ちいただき、開始時間の少し前にお越しください。</p>
-        <ul class="list"><li>動きやすい服装（飾りがないシャツ、パンツ）</li><li>室内履き（スニーカー等の動きやすいシューズ）</li><li>タオル</li><li>お飲物</li></ul></div>
-    </div>
+    <div class="sh rv"><span class="en" aria-hidden="true">RECORDS</span><h2>お知らせ・活動実績</h2></div>
   </div>
-</section>
-
-<!-- NEWS -->
-<section id="news">
+  <div class="tick" aria-hidden="true"><div class="mq"><div class="mq-t" id="tick" style="--sp:60s"></div></div></div>
   <div class="wrap">
-    <div class="sec-h"><span class="en">NEWS</span><h2>お知らせ・活動実績</h2></div>
+    <h3 class="sub-h rv">📣 お知らせ</h3>
     <div class="news">
-      <div class="nw pin"><time>お知らせ</time><p><b>パラダイスK-POPクラス開講！（10月〜）</b></p>
+      <div class="nw pin rv"><time>お知らせ</time><b>パラダイスK-POPクラス開講！（10月〜）</b>
         <div class="b kp">パラダイスで定番になりつつあるK-POPクラスを開講します。優しく丁寧に教えます！まずは楽しく体験してみましょう♪<br>毎週土曜日 16:30〜17:30／体験されたい方は電話でご連絡ください。</div></div>
-      <div class="nw"><time>2024/09/01</time><p>イベント出演更新しました。</p></div>
-      <div class="nw"><time>2022/11/22</time><p>お知らせ更新しました。</p></div>
-      <div class="nw"><time>2022/05/09</time><p>Hip Hop Paradise 10th stage（発表会）大成功に終わりました。<br><span style="font-size:13px;color:var(--ink2)">ゲストの方々、ご来場のお客様、お越しいただき誠にありがとうございました。</span></p></div>
-      <div class="nw"><time>2021/12/03</time><p>お知らせ・スタジオ紹介を更新しました。</p></div>
-      <div class="nw"><time>2019/09/01</time><p>Hip Hop Paradise 9th stage（発表会）大成功に終わりました。</p></div>
+      <div class="nw rv"><time>2024/09/01</time><span>イベント出演更新しました。</span></div>
+      <div class="nw rv"><time>2022/11/22</time><span>お知らせ更新しました。</span></div>
+      <div class="nw rv"><time>2022/05/09</time><span>Hip Hop Paradise 10th stage（発表会）大成功に終わりました。<br><span style="font-size:13px;color:var(--ink2)">ゲストの方々、ご来場のお客様、お越しいただき誠にありがとうございました。</span></span></div>
+      <div class="nw rv"><time>2021/12/03</time><span>お知らせ・スタジオ紹介を更新しました。</span></div>
+      <div class="nw rv"><time>2019/09/01</time><span>Hip Hop Paradise 9th stage（発表会）大成功に終わりました。</span></div>
     </div>
-    <div class="card" style="margin-top:14px;background:var(--mint-l);border-color:var(--mint)">
-      <b>🌿 新型コロナウイルス感染症に伴うスタジオの対応について</b>
-      <p class="kp" style="font-size:14px;color:var(--ink2);margin-top:4px">保護者及び受講者の皆様におかれましては、新型コロナウイルス感染拡大防止に向けた取組に引き続きご理解・ご協力をいただきますようお願い申し上げます。詳細については各受講レッスン連絡網でご確認願います。</p></div>
+    <div class="covid kp rv"><b>🌿 新型コロナウイルス感染症に伴うスタジオの対応について</b><br>保護者及び受講者の皆様におかれましては、新型コロナウイルス感染拡大防止に向けた取組に引き続きご理解・ご協力をいただきますようお願い申し上げます。詳細については各受講レッスン連絡網でご確認願います。</div>
 
-    <h3 class="sub-h">🎪 出演イベント（公式サイト掲載）</h3>
-    <div class="res">
-      <div><time>2024/09/15</time><span>新座快適みらい都市 第9回大江戸新座祭り</span></div>
-      <div><time>2024/05/12</time><span>Hip Hop Paradise 発表会</span></div>
-      <div><time>令和6年度</time><span>新座快適未来都市 市民まつり 商工祭</span></div>
-      <div><time>2023/10/08</time><span>令和5年度 新座快適未来都市 市民まつり 商工祭</span></div>
-      <div><time>2023/07/16</time><span>新座快適みらい都市 第8回大江戸新座祭り</span></div>
-      <div><time>2023/03/26</time><span>第6回志木さくらフェスタ</span></div>
-      <div><time>2022/10/09</time><span>令和4年度 新座快適未来都市 市民まつり</span></div>
-      <div><time>2022/07/16</time><span>新座快適みらい都市 第7回大江戸新座祭り</span></div>
-      <div><time>2022/05/08</time><span>Hip Hop Paradise 20周年記念発表会</span></div>
-      <div><time>2021/11/06</time><span>Autumn Dance Festival</span></div>
+    <h3 class="sub-h rv">🏆 コンテスト実績</h3>
+    <div class="rg" id="rg"></div>
+
+    <h3 class="sub-h rv">🎪 出演イベント</h3>
+    <div class="ev" id="ev"></div>
+
+    <h3 class="sub-h rv">📸 イベント・発表会</h3>
+    <div class="phs">
+      <figure class="rv"><img src="img/event1.jpg" alt="HipHopParadise 7th stage のステージ" width="1000" height="562"><figcaption>HipHopParadise 7th stage（2015/08）より</figcaption></figure>
+      <figure class="rv" style="--i:1"><img src="img/event2.jpg" alt="新座阿波踊りでオープニングアクトを務めるメンバー" width="800" height="369"><figcaption>新座阿波踊り オープニングアクト（2012/08 新座中央通り）</figcaption></figure>
     </div>
-
-    <h3 class="sub-h">📸 イベント・発表会</h3>
-    <div class="photos">
-      <figure><img src="img/event1.jpg" alt="HipHopParadise 7th stage のステージ" loading="lazy" width="1000" height="562"><figcaption>HipHopParadise 7th stage（2015/08）より</figcaption></figure>
-      <figure><img src="img/event2.jpg" alt="新座阿波踊りでオープニングアクトを務めるメンバー" loading="lazy" width="800" height="369"><figcaption>新座阿波踊り オープニングアクト（2012/08 新座中央通り）</figcaption></figure>
-    </div>
-
-    <h3 class="sub-h">🏆 コンテスト実績</h3>
-    <div class="res" id="res"></div>
-    <button class="btn btn-line btn-sm more-btn" id="resmore" type="button" style="box-shadow:none">もっと見る</button>
+    <p class="rv" style="margin-top:14px;font-weight:900;color:var(--gold)">発表会は2年に1度くらい開催♪</p>
   </div>
 </section>
 
-<!-- FAQ -->
-<section id="faq" class="bg-sun">
-  <div class="wrap" style="max-width:820px">
-    <div class="sec-h"><span class="en">FAQ</span><h2>お問い合わせ・FAQ</h2><p class="kp">スタジオに多く寄せられるお問い合わせです。</p></div>
-
-    <div class="faq-g">🌸 ご入会に関すること</div>
-    <details><summary>全くの初心者なのですが大丈夫ですか？</summary><div class="a kp">もちろん、初心者の方でも大丈夫です。基礎から丁寧にレッスンを行いますのでご安心ください。</div></details>
-    <details><summary>入会に必要なものはなんですか？</summary><div class="a kp">「ご入会について」をご覧ください。（印鑑・入会金・入会月のレッスン料（お月謝）が必要です）</div></details>
-    <details><summary>何歳から入会できますか？</summary><div class="a kp">3歳から入会できます。</div></details>
-
-    <div class="faq-g">🎵 体験レッスンのこと</div>
-    <details><summary>体験レッスンは予約制ですか？</summary><div class="a kp">体験レッスンは基本的に予約制です。ご連絡いただければ、ご要望に応じたレッスンをお勧めできると思います。</div></details>
-    <details><summary>体験レッスンの時にどのような服装が好ましいでしょうか？</summary><div class="a kp">室内シューズ、上がTシャツ、下がジャージのような服装、タオル等です。お飾り（金具類：チェックやボタン等）が付いていないジャージです。</div></details>
-    <details><summary>体験レッスンに行きたいのですが、1人だと心細いです。そんな場合はどうしたら良いですか？</summary><div class="a kp">1人で来る人も多いですが、最初はみんな来づらいですよね。でも、受付スタッフがしっかりと担当の先生に紹介しますのでご安心ください。お友達とご一緒に体験するのも大歓迎です。</div></details>
-
-    <div class="faq-g">🎪 イベントや発表会のこと</div>
-    <details><summary>イベントや発表会はありますか？</summary><div class="a kp">はい、ございます。発表会の開催時期はその年によって変わりますが、2年に1度を目処に開催しております。また、イベントも新座・志木・ふじみ野を中心に活動しております。</div></details>
-
-    <div class="card" style="margin-top:26px;text-align:center">
-      <div class="box-h" style="justify-content:center">📞 お電話でのお問い合わせ</div>
-      <p style="font-weight:900">固定電話</p>
-      <a class="tel" href="tel:0484734576">048-473-4576</a>
-      <p style="font-size:13px;color:var(--ink2)">受付時間 12:00〜20:00／休日は不定期です</p>
-      <p style="font-weight:900;margin-top:10px">携帯電話</p>
-      <a class="tel" href="tel:09048363787">090-4836-3787</a>
-      <p style="font-size:13px;color:var(--ink2)">お急ぎの方はこちらへご連絡ください</p>
-      <button class="btn btn-line" data-open="inq" type="button" style="margin-top:14px">✉️ お問い合わせフォーム（見本）</button>
-    </div>
-  </div>
-</section>
-
-<!-- ACCESS -->
-<section id="access">
+<section class="sec" id="join" style="--bg:#fff">
   <div class="wrap">
-    <div class="sec-h"><span class="en">ACCESS</span><h2>アクセス</h2></div>
-    <div class="ac">
-      <div class="map"><iframe title="スタジオパラダイスの地図（新座市東北2-15-21付近）" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=139.5653%2C35.8145%2C139.5773%2C35.8213&amp;layer=mapnik&amp;marker=35.8179134%2C139.571293"></iframe></div>
-      <div>
+    <div class="sh rv"><span class="en" aria-hidden="true">JOIN</span><h2>ご入会・体験レッスンの流れ</h2><p class="kp">体験レッスンは基本的に予約制。ご連絡いただければ、ご要望に応じたレッスンをお勧めできると思います。</p></div>
+    <div class="steps">
+      <div class="stp rv"><span class="no">1</span><div><h3>体験レッスンを予約する</h3><p class="kp">スタジオに直接お電話にてご予約をお願いします。（この見本ではフォームでも予約の流れを体験できます）</p></div></div>
+      <div class="stp rv" style="--i:1"><span class="no">2</span><div><h3>持ち物を準備して来場</h3><ul><li>動きやすい服装（飾りがないシャツ、パンツ）</li><li>室内履き（スニーカー等の動きやすいシューズ）</li><li>タオル</li><li>お飲物</li></ul><p class="kp" style="margin-top:4px">開始時間の少し前にお越しください。</p></div></div>
+      <div class="stp rv" style="--i:2"><span class="no">3</span><div><h3>受付スタッフがご案内</h3><p class="kp">受付スタッフがしっかりと担当の先生に紹介しますのでご安心ください。お友達とご一緒に体験するのも大歓迎です。</p></div></div>
+      <div class="stp rv" style="--i:3"><span class="no">4</span><div><h3>ご入会</h3><p class="kp">ご入会したいクラスやジャンルを決め、入会申込書に記入（ご了承のサイン（印鑑））。入会金、入会月のレッスン料（お月謝）をお支払いします。</p></div></div>
+    </div>
+    <div class="jbox">
+      <div class="cardx rv"><h3>📝 ご入会手続きでご用意いただくもの</h3><ul><li>印鑑</li><li>入会金</li><li>入会月のレッスン料（お月謝）</li></ul></div>
+      <div class="cardx rv" style="--i:1;--cc:var(--gold)"><h3>👟 入会当日にレッスンの場合</h3><ul><li>動きやすい服装（飾りがないシャツ、パンツ）</li><li>室内履き（スニーカー等の動きやすいシューズ）</li><li>タオル</li><li>お飲物</li></ul></div>
+      <div class="cardx fee rv" style="--i:2"><h3>💴 入会金・お月謝について</h3><p class="kp">金額は公式サイトに掲載がありません。詳しくはお電話でお問い合わせください。</p><a class="tel" href="tel:0484734576">048-473-4576</a><p>受付時間 12:00〜20:00（休日は不定期です）</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="trial">
+  <div class="wrap" style="max-width:1020px">
+    <div class="sh rv"><span class="en" aria-hidden="true">TRIAL PASS</span><h2>体験レッスン予約フォーム</h2><p class="kp">VIP体験パスを発行する気分で、クラスとご連絡先を選んでね。時間割の「体験予約」を押すと、クラスが自動で入ります。</p></div>
+    <div class="pass rv" id="pass">
+      <span class="notch a" id="na"></span><span class="notch b" id="nb"></span>
+      <aside class="stub" aria-live="polite">
+        <div class="vip">★ VIP TRIAL PASS ★</div>
+        <h3>STUDIO<br>PARADISE</h3>
+        <dl id="stubdl"></dl>
+        <div class="bar" aria-hidden="true"></div>
+        <p class="tt">お電話でも受付：<a href="tel:0484734576">048-473-4576</a>（12:00〜20:00）</p>
+      </aside>
+      <div class="pform">
+        <p class="t">🎫 パスに書き込む</p>
+        <p class="s">見本フォームです。送信はされません。</p>
+        <form id="form" novalidate>
+          <div class="fd" id="f-class"><label for="fclass">希望クラス<em>必須</em></label><select id="fclass" name="class"></select><div class="err">希望クラスを選んでください</div></div>
+          <div class="fd" id="f-date"><label for="fdate">希望日<em class="o">任意</em></label><input type="date" id="fdate" name="date"><div class="hint" id="dhint" hidden></div><div class="err" id="derr">選んだクラスの曜日と日付が合っていません</div></div>
+          <div class="fd" id="f-name"><label for="fname">参加者のお名前<em>必須</em></label><input type="text" id="fname" name="name" placeholder="例）ぱらだい はなこ" autocomplete="off"><div class="err">お名前を入力してください</div></div>
+          <div class="two">
+            <div class="fd" id="f-group"><label for="fgroup">区分<em>必須</em></label><select id="fgroup" name="group"></select><div class="hint" id="ghint" hidden></div><div class="err">区分を選んでください</div></div>
+            <div class="fd"><label for="fage">年齢<em class="o">任意</em></label><input type="number" id="fage" name="age" inputmode="numeric" min="3" max="99" placeholder="例）8"></div>
+          </div>
+          <div class="fd"><label for="fguard">保護者の方のお名前<em class="o">任意</em></label><input type="text" id="fguard" name="guard" placeholder="お子さまの場合"></div>
+          <div class="fd" id="f-contact"><div class="lb">ご連絡先<em>必須</em></div>
+            <div class="rad"><label><input type="radio" name="ctype" value="電話" checked>電話</label><label><input type="radio" name="ctype" value="メール">メール</label></div>
+            <input type="text" id="fcontact" name="contact" inputmode="tel" placeholder="例）090-0000-0000" autocomplete="off" aria-label="ご連絡先"><div class="err" id="cerr">ご連絡先を入力してください</div></div>
+          <div class="fd"><label for="fmsg">ご質問・ご要望<em class="o">任意</em></label><textarea id="fmsg" name="msg" placeholder="初めてなので不安…、お友達と一緒に参加したい、など"></textarea></div>
+          <button class="btn btn-p" type="submit" style="width:100%">🎟️ 体験パスを申し込む（見本）</button>
+          <p class="dnote">※デザイン確認用の見本フォームです。実際の予約やメール送信は行われません。</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="--bg:linear-gradient(180deg,#fff,var(--cyan-l))">
+  <div class="wrap" style="max-width:820px">
+    <div class="sh rv"><span class="en" aria-hidden="true">FAQ</span><h2>お問い合わせ・FAQ</h2><p class="kp">スタジオに多く寄せられるお問い合わせです。</p></div>
+    <div id="faqs"></div>
+    <div class="callbox rv">
+      <h3>📞 お電話でのお問い合わせ</h3>
+      <p style="margin-top:8px">固定電話</p><a class="tel" href="tel:0484734576">048-473-4576</a><p>受付時間 12:00〜20:00／休日は不定期です</p>
+      <p style="margin-top:10px">携帯電話</p><a class="tel" href="tel:09048363787">090-4836-3787</a><p>お急ぎの方はこちらへご連絡ください</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="access">
+  <div class="wrap">
+    <div class="sh rv"><span class="en" aria-hidden="true">ACCESS</span><h2>アクセス</h2></div>
+    <div class="acc">
+      <div class="map rv"><iframe title="スタジオパラダイスの地図（新座市東北2-15-21付近）" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=139.5653%2C35.8145%2C139.5773%2C35.8213&amp;layer=mapnik&amp;marker=35.8179134%2C139.571293"></iframe></div>
+      <div class="rv" style="--i:1">
         <dl class="dl">
           <div><dt>📍 住所</dt><dd>新座市東北2-15-21</dd></div>
           <div><dt>🚃 最寄駅</dt><dd>東武東上線 志木駅 徒歩7分</dd></div>
           <div><dt>🚗 駐車場</dt><dd>3台あり</dd></div>
           <div><dt>📞 電話</dt><dd><a href="tel:0484734576">048-473-4576</a>（12:00〜20:00／休日は不定期）<br><a href="tel:09048363787">090-4836-3787</a>（お急ぎの方）</dd></div>
         </dl>
-        <a class="btn btn-line btn-sm" style="margin-top:14px;box-shadow:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=35.8179134,139.571293">🗺️ Googleマップで開く</a>
+        <a class="btn btn-l btn-s" style="margin-top:14px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=35.8179134,139.571293">🗺️ Googleマップで開く</a>
       </div>
     </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="band">
+    <div class="fin rv">
       <h2>さあ、いっしょに踊ろう！💃🕺</h2>
       <p class="kp">体験レッスンは基本的に予約制。まずは気軽にご連絡ください。</p>
-      <button class="btn btn-pink" data-open="trial" type="button">🎵 体験レッスンを予約する</button>
+      <a class="btn btn-w" href="#trial">🎵 体験レッスンを予約する</a>
       <a class="tel" href="tel:0484734576">TEL 048-473-4576</a>
       <small>受付 12:00〜20:00（休日は不定期）</small>
     </div>
@@ -559,73 +678,52 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--coral-d)
 
 <footer>
   <div class="wrap">
-    <div class="en">STUDIO PARADISE</div>
+    <div class="lg">STUDIO PARADISE</div>
     <p>スタジオパラダイス（ヒップホップパラダイス）<br>新座市東北2-15-21／東武東上線 志木駅 徒歩7分／駐車場3台</p>
     <p>TEL 048-473-4576（12:00〜20:00）／090-4836-3787</p>
-    <p class="demo">※本ページはリニューアルのデザイン確認用の見本です。掲載内容は公式サイト（studioparadise.jp）の情報をもとにしています。実際の予約やメール送信は行われません。</p>
+    <p class="demo">※本ページはリニューアルのデザイン確認用の見本です。掲載内容はスタジオ公式の公開情報をもとにしています。実際の予約やメール送信は行われません。</p>
   </div>
 </footer>
 
-<div class="bb" aria-label="クイックメニュー">
-  <a href="tel:0484734576"><span>📞</span>電話する</a>
-  <button class="main" type="button" data-open="trial"><span>🎵</span>体験予約</button>
-  <a href="#timetable"><span>🗓️</span>時間割</a>
+<div class="dock" id="dock" aria-label="クイックメニュー">
+  <a href="tel:0484734576">📞 電話</a>
+  <a class="m" href="#trial">🎵 体験予約</a>
+  <a href="#timetable">🗓️ 時間割</a>
 </div>
 
-<!-- MODAL: form -->
-<div class="md" id="md" role="dialog" aria-modal="true" aria-labelledby="mdtitle">
-  <div class="sheet" id="sheet">
-    <button class="close" type="button" data-close aria-label="閉じる">×</button>
-    <div id="formview">
-      <h2 id="mdtitle">体験レッスン予約・お問い合わせ</h2>
-      <p class="sub">見本フォームです。送信はされません。</p>
-      <div class="seg" role="group" aria-label="種別">
-        <button type="button" data-kind="trial" aria-pressed="true">🎵 体験レッスン予約</button>
-        <button type="button" data-kind="inq" aria-pressed="false">✉️ お問い合わせ</button>
-      </div>
-      <div class="demo-note">※デザイン確認用の見本フォームです。実際の予約やメール送信は行われません。</div>
-      <form id="form" novalidate>
-        <div class="fd" id="f-date"><label for="fdate">希望日<span class="req">必須</span></label><input type="date" id="fdate" name="date" style="width:100%;max-width:100%;min-width:0;-webkit-appearance:none;appearance:none"><div class="hint" id="dhint" hidden></div><div class="err">希望日を選んでください</div></div>
-        <div class="fd" id="f-class"><label for="fclass">希望クラス<span class="req">必須</span></label><select id="fclass" name="class"></select><div class="hint" id="chint" hidden></div><div class="err">希望クラスを選んでください</div></div>
-        <div class="fd" id="f-name"><label for="fname">参加者のお名前<span class="req">必須</span></label><input type="text" id="fname" name="name" placeholder="例）ぱらだい はなこ" autocomplete="off"><div class="err">お名前を入力してください</div></div>
-        <div class="two">
-          <div class="fd" id="f-group"><label for="fgroup">区分<span class="req">必須</span></label>
-            <select id="fgroup" name="group"><option value="">選択してください</option><option>3歳〜小学低学年</option><option>小学生</option><option>中学生</option><option>高校生</option><option>大人</option></select><div class="hint" id="ghint" hidden></div><div class="err">区分を選んでください</div></div>
-          <div class="fd"><label for="fage">年齢<span class="opt">任意</span></label><input type="number" id="fage" name="age" inputmode="numeric" min="3" max="99" placeholder="例）8"></div>
-        </div>
-        <div class="fd"><label for="fguard">保護者の方のお名前<span class="opt">任意</span></label><input type="text" id="fguard" name="guard" placeholder="お子さまの場合"></div>
-        <div class="fd" id="f-contact"><div class="lb">ご連絡先<span class="req">必須</span></div>
-          <div class="opts" style="margin-bottom:8px"><label><input type="radio" name="ctype" value="電話" checked>電話</label><label><input type="radio" name="ctype" value="メール">メール</label></div>
-          <input type="text" id="fcontact" name="contact" inputmode="tel" placeholder="例）090-0000-0000" autocomplete="off"><div class="err">ご連絡先を入力してください</div></div>
-        <div class="fd"><label for="fmsg" id="msglb">ご質問・ご要望<span class="opt">任意</span></label><textarea id="fmsg" name="msg" placeholder="初めてなので不安…、お友達と一緒に参加したい、など"></textarea></div>
-        <button class="btn btn-pink" type="submit" id="submitbtn">申し込む（見本）</button>
-      </form>
-    </div>
-    <div id="doneview" class="done" hidden>
-      <div class="big">🎉</div>
-      <h2>受付完了（見本）</h2>
-      <p class="kp" style="font-size:14px;color:var(--ink2)">ありがとうございます！下記の内容で受け付けた想定の見本画面です。</p>
-      <dl class="sum" id="sum"></dl>
-      <div class="demo-note">※デザイン確認用の見本画面です。実際の予約やメール送信は行われていません。</div>
-      <button class="btn btn-pink" type="button" data-close>とじる</button>
-    </div>
+<div class="md" id="md" role="dialog" aria-modal="true" aria-labelledby="mdt">
+  <div class="sheet done">
+    <button class="xx" type="button" data-close aria-label="閉じる">×</button>
+    <div class="big">🎉</div>
+    <h2 id="mdt" style="padding:0">体験パス受付完了（見本）</h2>
+    <p class="kp" style="margin-top:6px">ありがとうございます！下記の内容で受け付けた想定の見本画面です。</p>
+    <div class="tk"><dl id="sum"></dl></div>
+    <p class="kp">※デザイン確認用の見本画面です。実際の予約やメール送信は行われていません。ご予約は <a href="tel:0484734576" style="font-weight:900">048-473-4576</a> までお電話ください。</p>
+    <button class="btn btn-p" type="button" data-close style="margin-top:14px;width:100%">とじる</button>
   </div>
 </div>
 
-<!-- MODAL: teacher -->
 <div class="md" id="tmd" role="dialog" aria-modal="true" aria-labelledby="tname">
-  <div class="sheet tprof">
-    <button class="close" type="button" data-close aria-label="閉じる">×</button>
+  <div class="sheet">
+    <button class="xx" type="button" data-close aria-label="閉じる">×</button>
     <h2 id="tname"></h2>
-    <p class="sub" id="tsub"></p>
-    <div class="tp"><img id="timg" alt="" width="240" height="300"><div class="bio" id="tbio"></div></div>
-    <button class="btn btn-pink" type="button" id="tbook" style="margin-top:16px">体験レッスンを予約する</button>
+    <p class="sbt" id="tsub"></p>
+    <div class="tp"><img id="timg" src="img/mori.jpg" alt="" width="240" height="300"><div class="bio" id="tbio"></div></div>
+    <button class="btn btn-p" type="button" id="tbook" style="margin-top:16px;width:100%">体験レッスンを予約する</button>
   </div>
 </div>
 
 <script>
 (function(){
-var DAYS=["月","火","水","木","金","土"], DFULL=["月曜日","火曜日","水曜日","木曜日","金曜日","土曜日"];
+"use strict";
+var D=document,H=D.documentElement,B=D.body;
+function $(s,r){return (r||D).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s))}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var DAYS=["月","火","水","木","金","土"],DFULL=["月曜日","火曜日","水曜日","木曜日","金曜日","土曜日"],DEN=["MON","TUE","WED","THU","FRI","SAT"];
+var DCOL=["#e0206b","#0a86b8","#6a45d6","#c98a00","#e0206b","#0a86b8"];
+DCOL=["#e0206b","#0a86b8","#6a45d6","#d17a00","#d4195f","#0b7ea8"];
 var CLASSES=[
  {d:0,n:"HIP HOP",s:"19:00",e:"20:00",t:"小学生初心者",g:"hiphop",k:["kids"]},
  {d:0,n:"バレエ（基礎）",s:"17:30",e:"19:00",t:"小学生",g:"ballet",k:["kids"]},
@@ -645,52 +743,17 @@ var CLASSES=[
  {d:5,n:"FREE STYLE",s:"19:00",e:"20:30",t:"中学生〜大人",g:"free",k:["gen"]},
  {d:5,n:"JAZZクラス",s:"20:30",e:"22:00",t:"小学高学年〜大人（中〜上級者）",g:"jazz",k:["kids","gen"]}
 ];
-CLASSES.forEach(function(c,i){c.id=i;c.time=c.s+"〜"+c.e;c.label=DAYS[c.d]+"曜 "+c.time+"｜"+c.n+"（"+c.t+"）";});
+CLASSES.forEach(function(c,i){c.id=i;c.time=c.s+"〜"+c.e});
 var GENRES=[
- {k:"little",e:"🐣",n:"リトルクラス",tg:"3歳〜小学低学年",c:"var(--sun)"},
- {k:"hiphop",e:"🎤",n:"HIP HOP",tg:"小学生〜大人（レベル別）",c:"var(--coral-l)"},
- {k:"lockin",e:"🕺",n:"FREE STYLE Lockin'",tg:"小学生／中学生〜大人",c:"var(--lav)"},
- {k:"free",e:"🌈",n:"FREE STYLE",tg:"小学生／中学生〜大人",c:"var(--mint)"},
- {k:"rnb",e:"🎧",n:"R&B",tg:"中学生〜大人",c:"var(--lav)"},
- {k:"jazz",e:"🎷",n:"JAZZクラス",tg:"小学高学年〜大人（中〜上級者）",c:"var(--sun)"},
- {k:"kpop",e:"💖",n:"K-POPクラス",tg:"小学3年生〜中学3年生",c:"var(--coral-l)"},
- {k:"ballet",e:"🩰",n:"バレエ（基礎）",tg:"小学生",c:"var(--mint)"}
+ {k:"little",e:"🐣",n:"リトルクラス",tg:"3歳〜小学低学年",c:"#ffc42e"},
+ {k:"hiphop",e:"🎤",n:"HIP HOP",tg:"小学生〜大人（レベル別）",c:"#ff7aa8"},
+ {k:"lockin",e:"🕺",n:"FREE STYLE Lockin'",tg:"小学生／中学生〜大人",c:"#b9a3ff"},
+ {k:"free",e:"🌈",n:"FREE STYLE",tg:"小学生／中学生〜大人",c:"#6fd9ff"},
+ {k:"rnb",e:"🎧",n:"R&B",tg:"中学生〜大人",c:"#b9a3ff"},
+ {k:"jazz",e:"🎷",n:"JAZZクラス",tg:"小学高学年〜大人（中〜上級者）",c:"#ffc42e"},
+ {k:"kpop",e:"💖",n:"K-POPクラス",tg:"小学3年生〜中学3年生",c:"#ff7aa8"},
+ {k:"ballet",e:"🩰",n:"バレエ（基礎）",tg:"小学生",c:"#6fd9ff"}
 ];
-function $(s,r){return (r||document).querySelector(s)}
-function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
-
-/* genres */
-var gh="";
-GENRES.forEach(function(g){
-  var list=CLASSES.filter(function(c){return c.g===g.k}).map(function(c){return "<li><b>"+DAYS[c.d]+"</b>"+c.time+"　"+c.t+"</li>"}).join("");
-  gh+='<div class="gcard" style="--c:'+g.c+'"><div class="e">'+g.e+'</div><h3>'+g.n+'</h3><div class="tg">対象：'+g.tg+'</div><ul>'+list+'</ul><button class="btn btn-pink btn-sm" type="button" data-genre="'+g.k+'">体験予約</button></div>';
-});
-$("#genres").innerHTML=gh;
-
-/* timetable */
-var curDay="all",curF="all";
-var tabs=$("#tabs"),th='<button class="tab" role="tab" type="button" data-day="all" aria-selected="true">全部<small>ALL</small></button>';
-DAYS.forEach(function(d,i){th+='<button class="tab" role="tab" type="button" data-day="'+i+'" aria-selected="false">'+d+'<small>'+["MON","TUE","WED","THU","FRI","SAT"][i]+'</small></button>'});
-tabs.innerHTML=th;
-function rowHTML(c){
-  var tags=c.k.map(function(k){return '<span class="tag '+(k==="kids"?"t-kids":"t-gen")+'">'+(k==="kids"?"キッズ":"中学生〜大人")+'</span>'}).join("");
-  return '<div class="row"><div class="tm">'+c.s+'<small>〜</small>'+c.e+'</div><h4 class="kp">'+c.n.replace(/&/g,"&amp;")+'</h4><div class="tgt">'+tags+'<span class="kp">'+c.t+'</span></div><button class="btn btn-pink btn-sm" type="button" data-class="'+c.id+'">体験予約</button></div>';
-}
-function renderTT(){
-  var out="",n=0;
-  for(var d=0;d<6;d++){
-    if(curDay!=="all"&&+curDay!==d)continue;
-    var cs=CLASSES.filter(function(c){return c.d===d&&(curF==="all"||c.k.indexOf(curF)>-1)});
-    if(!cs.length)continue; n+=cs.length;
-    out+='<div class="day-h"><span>'+DAYS[d]+'</span>毎週'+DFULL[d]+'</div><div class="cl">'+cs.map(rowHTML).join("")+'</div>';
-  }
-  $("#ttout").innerHTML=n?out:'<div class="empty">🍀 この条件のクラスはありません。<br>別の曜日や対象を選んでみてくださいね。</div>';
-}
-tabs.addEventListener("click",function(e){var b=e.target.closest(".tab");if(!b)return;curDay=b.dataset.day;$$(".tab").forEach(function(t){t.setAttribute("aria-selected",t===b)});renderTT()});
-$("#filters").addEventListener("click",function(e){var b=e.target.closest(".fl");if(!b)return;curF=b.dataset.f;$$(".fl").forEach(function(t){t.setAttribute("aria-pressed",t===b)});renderTT()});
-renderTT();
-
-/* teachers */
 var T=[
  {n:"森 新吾",im:"mori",g:"HIPHOP",c:"Jr〜",bio:null},
  {n:"YUSUKE（U3）",sub:"5IGNAL、ゆ〜すけ二乗",im:"yusuke",g:"Lockin",c:"キッズ〜大人",bio:["振付師・プロデューサー・映像クリエイター・トラックメイカー・実業家。","主に振付師として活動し、数々のアーティストやアイドル、舞台の監修やステージングを手掛ける。","ダンス指導ではDANCE@LIVE RIZE優勝やスーパーキッズダンスコンテスト本選出場など、数々のコンテストで優勝、入賞など優秀な成績を収める。"]},
@@ -704,13 +767,6 @@ var T=[
  {n:"天音",im:"amane",g:"HIPHOP",c:"キッズ〜",off:1,bio:["2017年 99LEAGUE決勝優勝。2020年 #virtual オンラインコンテスト優勝。","アーティスト振り付けアシスタント、コレオグラファー、ダンサーとして活動中。"]},
  {n:"HAYA",sub:"上野 隼",im:"haya",g:"HIPHOP",c:"キッズ〜",bio:["Los Angeles：World Of Dance 10 Anniversary 参加、Carnival（King Mosi piece 4回参加）、King Mosi WS in Las Vegas アシスタント など。","Japan：Chimera A side 北海道予選 2位、「ザ・マスクド・シンガー」SP役出演 など。"]}
 ];
-var tg="";
-T.forEach(function(t,i){
-  tg+='<article class="tcard"><div class="ph"><img src="img/'+t.im+'.jpg" alt="'+t.n+'" loading="lazy">'+(t.off?'<span class="off">休講中</span>':'')+'</div><div class="bd"><h3 class="kp">'+t.n+'</h3><div class="gen">'+t.g+'</div><div class="cls">対象：'+t.c+'</div>'+(t.bio?'<button class="more" type="button" data-t="'+i+'">プロフィール</button>':'')+'</div></article>';
-});
-$("#tgrid").innerHTML=tg;
-
-/* results */
 var R=[
  ["2019/01","Birthday 2018年シリーズ決勝大会　Rapid Progress from PARADISE","小学生部門 準優勝"],
  ["2018/03","Soulm8 DANCE CONTEST 2018 FINAL　Rapid Progress from PARADISE","U-12部門 5位入賞"],
@@ -724,24 +780,160 @@ var R=[
  ["2015/01","Birthday 2014年シリーズ決勝大会　PARADISE D☆ll&Angel","小学生部門 3位入賞"],
  ["2015/01","ALL JAPAN SUPER KIDS DANCE CONTEST 2014 FINAL　PARADISE D☆ll&Angel","総エントリー数のべ487組中 5位入賞"]
 ];
-function resHTML(n){return R.slice(0,n).map(function(r){return '<div><time>'+r[0]+'</time><span class="kp">'+r[1].replace(/&/g,"&amp;")+'<br><b>'+r[2]+'</b></span></div>'}).join("")}
-var shown=4;$("#res").innerHTML=resHTML(shown);
-$("#resmore").addEventListener("click",function(){shown=shown>4?4:R.length;$("#res").innerHTML=resHTML(shown);this.textContent=shown>4?"閉じる":"もっと見る"});
+var EV=[
+ ["2024/09/15","新座快適みらい都市 第9回大江戸新座祭り"],["2024/05/12","Hip Hop Paradise 発表会"],["令和6年度","新座快適未来都市 市民まつり 商工祭"],
+ ["2023/10/08","令和5年度 新座快適未来都市 市民まつり 商工祭"],["2023/07/16","新座快適みらい都市 第8回大江戸新座祭り"],["2023/03/26","第6回志木さくらフェスタ"],
+ ["2022/10/09","令和4年度 新座快適未来都市 市民まつり"],["2022/07/16","新座快適みらい都市 第7回大江戸新座祭り"],["2022/05/08","Hip Hop Paradise 20周年記念発表会"],["2021/11/06","Autumn Dance Festival"]
+];
+var FAQ=[
+ ["🌸 ご入会に関すること",[
+  ["全くの初心者なのですが大丈夫ですか？","もちろん、初心者の方でも大丈夫です。基礎から丁寧にレッスンを行いますのでご安心ください。"],
+  ["入会に必要なものはなんですか？","「ご入会について」をご覧ください。（印鑑・入会金・入会月のレッスン料（お月謝）が必要です）"],
+  ["何歳から入会できますか？","3歳から入会できます。"]]],
+ ["🎵 体験レッスンのこと",[
+  ["体験レッスンは予約制ですか？","体験レッスンは基本的に予約制です。ご連絡いただければ、ご要望に応じたレッスンをお勧めできると思います。"],
+  ["体験レッスンの時にどのような服装が好ましいでしょうか？","室内シューズ、上がTシャツ、下がジャージのような服装、タオル等です。お飾り（金具類：チェックやボタン等）が付いていないジャージです。"],
+  ["体験レッスンに行きたいのですが、1人だと心細いです。そんな場合はどうしたら良いですか？","1人で来る人も多いですが、最初はみんな来づらいですよね。でも、受付スタッフがしっかりと担当の先生に紹介しますのでご安心ください。お友達とご一緒に体験するのも大歓迎です。"]]],
+ ["🎪 イベントや発表会のこと",[
+  ["イベントや発表会はありますか？","はい、ございます。発表会の開催時期はその年によって変わりますが、2年に1度を目処に開催しております。また、イベントも新座・志木・ふじみ野を中心に活動しております。"]]]
+];
 
-/* drawer */
-function menu(o){document.body.classList.toggle("menu",o);$("#burger").setAttribute("aria-expanded",o);$("#drawer").setAttribute("aria-hidden",!o)}
-$("#burger").addEventListener("click",function(){menu(true)});
-$("#drclose").addEventListener("click",function(){menu(false)});
-$("#drbg").addEventListener("click",function(){menu(false)});
-$$("#drawer a").forEach(function(a){a.addEventListener("click",function(){menu(false)})});
+/* ---------- intro ---------- */
+var intro=$("#intro"),introDone=false,goDone=false;
+function go(){if(goDone)return;goDone=true;B.classList.add("go")}
+function endIntro(fast){
+  if(introDone)return;introDone=true;
+  if(fast){intro.classList.add("skip");go()}
+  setTimeout(function(){H.classList.remove("intro-on","lock");go()},fast?260:0);
+}
+if(H.classList.contains("intro-on")&&intro){
+  intro.addEventListener("click",function(){endIntro(true)});
+  D.addEventListener("keydown",function(e){
+    if(introDone)return;
+    if(e.key==="Enter"||e.key===" "||e.key==="Escape"||e.key==="Spacebar"){e.preventDefault();endIntro(true)}
+  });
+  setTimeout(go,1560);
+  setTimeout(function(){endIntro(false)},2250);
+}else{go();introDone=true}
 
-/* modal */
-var kind="trial",lastFocus=null;
-var sel=$("#fclass");
+/* ---------- letters ---------- */
+var LC=["#e0206b","#ff4d8d","#0a86b8","#6a45d6","#e0206b","#ff7a30","#0a86b8","#d4195f"];
+(function(){
+  var idx=0;
+  function split(node,pal){
+    Array.prototype.slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType===3){
+        var f=D.createDocumentFragment();
+        Array.prototype.slice.call(n.textContent).forEach(function(ch,k){
+          var s=D.createElement("span");s.className="ch";s.textContent=ch;s.style.setProperty("--i",idx++);
+          if(pal)s.style.color=LC[k%LC.length];
+          f.appendChild(s);
+        });
+        n.parentNode.replaceChild(f,n);
+      }else if(n.nodeType===1&&n.tagName!=="BR"){split(n,pal)}
+    });
+  }
+  var h=$("h1");h.setAttribute("aria-label","STUDIO PARADISE ダンスって、たのしいが一番");
+  $$("[data-split]",h).forEach(function(e){split(e,e.classList.contains("e2"))});
+})();
+
+/* ---------- marquee / wave ---------- */
+function mq(el,html){var g='<span style="display:flex">'+html+html+'</span>';el.innerHTML=g+g.replace('<span ','<span class="dup" aria-hidden="true" ')}
+mq($("#hmq"),["HIP HOP","FREE STYLE Lockin'","FREE STYLE","R&amp;B","JAZZ","K-POP","BALLET","LITTLE CLASS"].map(function(g){return '<span class="gp">'+g+'</span>'}).join(""));
+mq($("#tick"),R.map(function(r){return "<span>"+r[0]+"　"+esc(r[1])+"　"+esc(r[2])+"</span>"}).join(""));
+var wv="";for(var w=0;w<56;w++)wv+='<i style="--w:'+(w%11)+'"></i>';$("#wave").innerHTML=wv;
+
+/* ---------- menu ---------- */
+function menu(o){B.classList.toggle("menu-open",o);var b=$("#mbtn");b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");$("#smenu").setAttribute("aria-hidden",!o);H.classList.toggle("lock",o||$(".md.on")!==null)}
+$("#mbtn").addEventListener("click",function(){menu(!B.classList.contains("menu-open"))});
+$$("#smenu a").forEach(function(a){a.addEventListener("click",function(){menu(false)})});
+
+/* ---------- genres ---------- */
+var gstrip=$("#gstrip"),gh="";
+GENRES.forEach(function(g){gh+='<button class="gs" type="button" data-g="'+g.k+'" style="--gc:'+g.c+'" aria-pressed="false"><span class="gc">'+g.e+'</span>'+esc(g.n)+'</button>'});
+gstrip.innerHTML=gh;
+function showGenre(k){
+  var g=GENRES.filter(function(x){return x.k===k})[0];
+  $$(".gs").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.g===k)});
+  var list=CLASSES.filter(function(c){return c.g===k}).map(function(c){return '<li><b>'+DAYS[c.d]+'</b><span class="kp">'+c.time+'　'+esc(c.n)+'（'+esc(c.t)+'）</span><button class="btn btn-p btn-s" type="button" data-class="'+c.id+'">体験予約</button></li>'}).join("");
+  var p=$("#gpanel");p.innerHTML='<div class="gpanel" style="--gc:'+g.c+'"><h3>'+g.e+' '+esc(g.n)+'</h3><p class="tgt">対象：'+esc(g.tg)+'</p><ul class="gl">'+list+'</ul></div>';
+}
+gstrip.addEventListener("click",function(e){var b=e.target.closest(".gs");if(b)showGenre(b.dataset.g)});
+showGenre("hiphop");
+
+/* ---------- timetable ---------- */
+var curDay="all",curF="all";
+var ph='<button class="pill" role="tab" type="button" data-day="all" aria-selected="true">全部<small>ALL</small></button>';
+DAYS.forEach(function(d,i){ph+='<button class="pill" role="tab" type="button" data-day="'+i+'" aria-selected="false">'+d+'<small>'+DEN[i]+'</small></button>'});
+$("#pills").innerHTML=ph;
+function rowHTML(c,i){
+  var tags=c.k.map(function(k){return '<span class="tag '+(k==="kids"?"":"g")+'">'+(k==="kids"?"キッズ":"中学生〜大人")+'</span>'}).join("");
+  return '<article class="row" style="--i:'+i+'"><div class="tm">'+c.s+'<i>–</i>'+c.e+'</div><div class="info"><h4 class="kp">'+esc(c.n)+'</h4><div class="tg">'+tags+'<span class="kp">'+esc(c.t)+'</span></div></div><button class="book" type="button" data-class="'+c.id+'">このクラスを体験予約 ▸</button></article>';
+}
+function renderTT(){
+  var out="",n=0,g=0;
+  for(var d=0;d<6;d++){
+    if(curDay!=="all"&&+curDay!==d)continue;
+    var cs=CLASSES.filter(function(c){return c.d===d&&(curF==="all"||c.k.indexOf(curF)>-1)});
+    if(!cs.length)continue;n+=cs.length;
+    out+='<section class="dg" style="--dc:'+DCOL[d]+';--g:'+g+'"><div class="dh"><b>'+DAYS[d]+'</b><span>'+DEN[d]+'<br>毎週'+DFULL[d]+'</span></div>'+cs.map(function(c,i){return rowHTML(c,i)}).join("")+'</section>';g++;
+  }
+  $("#ttout").innerHTML=n?out:'<div class="empty">🍀 この条件のクラスはありません。<br>別の曜日や対象を選んでみてくださいね。</div>';
+  $("#cnt").textContent="表示中 "+n+" / "+CLASSES.length+" クラス";
+}
+$("#pills").addEventListener("click",function(e){var b=e.target.closest(".pill");if(!b)return;curDay=b.dataset.day;$$(".pill").forEach(function(t){t.setAttribute("aria-selected",t===b)});renderTT()});
+$("#flt").addEventListener("click",function(e){var b=e.target.closest(".fl");if(!b)return;curF=b.dataset.f;$$(".fl").forEach(function(t){t.setAttribute("aria-pressed",t===b)});renderTT()});
+renderTT();
+
+/* ---------- instructors ---------- */
+var deck=$("#deck"),dh="";
+T.forEach(function(t,i){
+  dh+='<article class="tc"><div class="ph"><img src="img/'+t.im+'.jpg" alt="'+esc(t.n)+'" width="300" height="375" draggable="false"><span class="no">'+(i<9?"0":"")+(i+1)+'</span>'+(t.off?'<span class="off">休講中</span>':'')+'</div><div class="bd"><h3 class="kp">'+esc(t.n)+'</h3>'+(t.sub?'<div class="sb">'+esc(t.sub)+'</div>':'')+'<div class="gn">'+esc(t.g)+'</div><div class="cl">対象：'+esc(t.c)+'</div>'+(t.bio?'<button class="more" type="button" data-t="'+i+'">プロフィール</button>':'')+'</div></article>';
+});
+deck.innerHTML=dh;
+var stepW=function(){var c=deck.firstElementChild;return c?c.offsetWidth+16:260};
+function deckUpd(){
+  var s=stepW(),max=deck.scrollWidth-deck.clientWidth,i=Math.round(deck.scrollLeft/s);
+  if(deck.scrollLeft>=max-4)i=T.length-1;
+  i=Math.max(0,Math.min(T.length-1,i));
+  $("#dkn").textContent=(i+1)+" / "+T.length;$("#dkp").style.width=((i+1)/T.length*100)+"%";
+  $("#prev").disabled=deck.scrollLeft<=2;$("#next").disabled=deck.scrollLeft>=max-4;
+}
+deck.addEventListener("scroll",deckUpd,{passive:true});window.addEventListener("resize",deckUpd);
+$("#prev").addEventListener("click",function(){deck.scrollBy({left:-stepW(),behavior:reduce?"auto":"smooth"})});
+$("#next").addEventListener("click",function(){deck.scrollBy({left:stepW(),behavior:reduce?"auto":"smooth"})});
+deck.addEventListener("keydown",function(e){if(e.key==="ArrowRight"){e.preventDefault();$("#next").click()}if(e.key==="ArrowLeft"){e.preventDefault();$("#prev").click()}});
+(function(){
+  var down=false,sx=0,sl=0,moved=false;
+  deck.addEventListener("mousedown",function(e){down=true;moved=false;sx=e.clientX;sl=deck.scrollLeft});
+  window.addEventListener("mousemove",function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>5){moved=true;deck.classList.add("drag")}if(moved)deck.scrollLeft=sl-dx});
+  window.addEventListener("mouseup",function(){if(!down)return;down=false;deck.classList.remove("drag")});
+  deck.addEventListener("click",function(e){if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
+})();
+deckUpd();
+
+/* ---------- records ---------- */
+$("#rg").innerHTML=R.map(function(r,i){var win=r[2].indexOf("優勝")>-1&&r[2].indexOf("準")<0;return '<div class="rr rv" style="--i:'+(i%2)+'"><time>'+r[0]+'</time><span class="rk kp'+(win?' w':'')+'">'+(win?"🏆 ":"")+esc(r[2])+'</span><p class="kp">'+esc(r[1])+'</p></div>'}).join("");
+$("#ev").innerHTML=EV.map(function(e,i){return '<div class="rv" style="--i:'+(i%2)+'"><time>'+e[0]+'</time><span class="kp">'+esc(e[1])+'</span></div>'}).join("");
+
+/* ---------- faq ---------- */
+var fh="",qn=0;
+FAQ.forEach(function(gp){
+  fh+='<div class="fg rv">'+gp[0]+'</div>';
+  gp[1].forEach(function(q){qn++;fh+='<div class="qa rv"><button class="qq kp" type="button" aria-expanded="false" aria-controls="qa'+qn+'">'+esc(q[0])+'</button><div class="qb" id="qa'+qn+'" role="region"><div><p class="kp">'+esc(q[1])+'</p></div></div></div>'});
+});
+$("#faqs").innerHTML=fh;
+$("#faqs").addEventListener("click",function(e){var b=e.target.closest(".qq");if(!b)return;var qa=b.parentNode,o=!qa.classList.contains("open");qa.classList.toggle("open",o);b.setAttribute("aria-expanded",o)});
+
+/* ---------- trial pass form ---------- */
+var sel=$("#fclass"),gsel=$("#fgroup"),pass=$("#pass");
 var ALL_GROUPS=["3歳〜小学低学年","小学生","中学生","高校生","大人"];
-function groupsForClass(c){
-  if(!c)return ALL_GROUPS;
-  var t=c.t||"";
+var oh='<option value="">クラスを選んでください</option>';
+for(var d=0;d<6;d++){oh+='<optgroup label="'+DFULL[d]+'">'+CLASSES.filter(function(c){return c.d===d}).map(function(c){return '<option value="'+c.id+'">'+c.time+"｜"+esc(c.n)+"（"+esc(c.t)+"）</option>"}).join("")+'</optgroup>'}
+sel.innerHTML=oh;
+function curClass(){return sel.value!==""?CLASSES[+sel.value]:null}
+function groupsFor(c){
+  if(!c)return ALL_GROUPS;var t=c.t;
   if(t.indexOf("3歳")>-1)return ["3歳〜小学低学年"];
   if(t.indexOf("小学3年生〜中学3年生")>-1)return ["小学生","中学生"];
   if(t.indexOf("小学高学年〜大人")>-1)return ["小学生","中学生","高校生","大人"];
@@ -752,151 +944,100 @@ function groupsForClass(c){
   return ALL_GROUPS;
 }
 function syncGroup(){
-  var gsel=$("#fgroup"),gh=$("#ghint");
-  var c=(sel.value!==""&&sel.value!=="__none")?CLASSES[+sel.value]:null;
-  var keep=gsel.value;
-  var opts=groupsForClass(c);
+  var c=curClass(),keep=gsel.value,opts=groupsFor(c),gh=$("#ghint");
   if(c){
     gsel.innerHTML=opts.map(function(o){return '<option value="'+o+'">'+o+'</option>'}).join("");
     gsel.value=opts.indexOf(keep)>-1?keep:opts[0];
-    gh.textContent="対象："+c.t+"（クラスに合わせて自動反映）";
-    gh.hidden=false;
-    $("#f-group").classList.remove("bad");
+    gh.textContent="対象："+c.t+"（クラスに合わせて自動反映）";gh.hidden=false;$("#f-group").classList.remove("bad");
   }else{
     gsel.innerHTML='<option value="">選択してください</option>'+ALL_GROUPS.map(function(o){return '<option value="'+o+'">'+o+'</option>'}).join("");
-    if(keep&&ALL_GROUPS.indexOf(keep)>-1)gsel.value=keep;
-    gh.hidden=true;
+    if(ALL_GROUPS.indexOf(keep)>-1)gsel.value=keep;gh.hidden=true;
   }
 }
-function nextDateForDay(dIdx){
-  var t=new Date();t.setHours(0,0,0,0);
-  var targetWd=(dIdx+1)%7;
-  var diff=(targetWd-t.getDay()+7)%7;
-  if(diff===0)diff=7;
-  t.setDate(t.getDate()+diff);
-  var y=t.getFullYear(),m=("0"+(t.getMonth()+1)).slice(-2),dd=("0"+t.getDate()).slice(-2);
-  return y+"-"+m+"-"+dd;
+function row(dl,k,v,cls){var dt=D.createElement("dt");dt.textContent=k;var dd=D.createElement("dd");dd.textContent=v;if(cls)dd.className=cls;dl.appendChild(dt);dl.appendChild(dd)}
+function updStub(){
+  var dl=$("#stubdl"),c=curClass();dl.innerHTML="";
+  if(c){row(dl,"CLASS",c.n);row(dl,"DAY / TIME",DFULL[c.d]+" "+c.time);row(dl,"FOR",c.t)}
+  else row(dl,"CLASS","↓ クラスを選ぶか、時間割の「体験予約」を押してね","none");
+  placeNotch();
 }
-function buildSel(preferId){
-  var v=$("#fdate").value;
-  var dh=$("#dhint"),ch=$("#chint");
-  var keep=preferId!=null?String(preferId):sel.value;
-  if(v){
-    var wd=new Date(v+"T00:00:00").getDay();
-    if(wd===0){
-      var h0='<option value="">日曜日は通常レッスンがお休みです</option>';
-      if(kind==="inq")h0='<option value="__none">特に決まっていない／クラス以外のこと</option>'+h0;
-      sel.innerHTML=h0;
-      dh.textContent="日曜日は通常レッスンがお休みです。月〜土曜日の日付をお選びください。";dh.hidden=false;
-      ch.hidden=true;
-      syncGroup();
-      return;
-    }
-    var idx=wd-1;
-    var list=CLASSES.filter(function(c){return c.d===idx});
-    var h='';
-    if(kind==="inq")h+='<option value="__none">特に決まっていない／クラス以外のこと</option>';
-    h+=list.map(function(c){return '<option value="'+c.id+'">'+c.time+"｜"+c.n.replace(/&/g,"&amp;")+"（"+c.t+"）</option>"}).join("");
-    sel.innerHTML=h;
-    if(list.some(function(c){return String(c.id)===keep})){
-      sel.value=keep;
-    }else if(kind==="inq"&&keep==="__none"){
-      sel.value="__none";
-    }else if(list.length){
-      sel.value=String(list[0].id);
-    }
-    dh.hidden=true;
-    ch.textContent=DFULL[idx]+"に開催しているクラス（"+list.length+"件）を自動表示しています。";
-    ch.hidden=false;
-    syncGroup();
-    return;
-  }
-  var h='<option value="">先に希望日を選ぶか、クラスを選択してください</option>';
-  if(kind==="inq")h+='<option value="__none">特に決まっていない／クラス以外のこと</option>';
-  for(var d=0;d<6;d++){h+='<optgroup label="'+DFULL[d]+'">'+CLASSES.filter(function(c){return c.d===d}).map(function(c){return '<option value="'+c.id+'">'+c.time+"｜"+c.n.replace(/&/g,"&amp;")+"（"+c.t+"）</option>"}).join("")+'</optgroup>'}
-  sel.innerHTML=h;
-  if(keep)sel.value=keep;
-  dh.hidden=true;ch.hidden=true;
-  syncGroup();
+function placeNotch(){
+  var st=$(".stub"),y=st.offsetHeight-15;
+  if(window.innerWidth<900){pass.style.setProperty("--ny",y+"px")}else pass.style.removeProperty("--ny");
 }
-function setKind(k){
-  kind=k;$$(".seg button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.kind===k)});
-  var keep=sel.value;buildSel(keep);
-  var inq=k==="inq";
-  $("#f-class label").innerHTML=(inq?"気になるクラス":"希望クラス")+'<span class="'+(inq?"opt":"req")+'">'+(inq?"任意":"必須")+'</span>';
-  $("#f-date label").innerHTML=(inq?"ご希望の日":"希望日")+'<span class="'+(inq?"opt":"req")+'">'+(inq?"任意":"必須")+'</span>';
-  $("#msglb").innerHTML=(inq?"お問い合わせ内容":"ご質問・ご要望")+'<span class="'+(inq?"req":"opt")+'">'+(inq?"必須":"任意")+'</span>';
-  $("#mdtitle").textContent=inq?"お問い合わせ（見本）":"体験レッスン予約（見本）";
-  $("#submitbtn").textContent=inq?"送信する（見本）":"申し込む（見本）";
-  $("#fmsg").placeholder=inq?"お問い合わせ内容をご記入ください":"初めてなので不安…、お友達と一緒に参加したい、など";
+function checkDate(){
+  var v=$("#fdate").value,c=curClass(),h=$("#dhint"),f=$("#f-date");f.classList.remove("bad");
+  if(!v){h.hidden=true;return true}
+  var wd=new Date(v+"T00:00:00").getDay();
+  if(wd===0){h.hidden=true;$("#derr").textContent="日曜日は通常レッスンがお休みです。月〜土曜日を選んでください";f.classList.add("bad");return false}
+  h.textContent="選んだ日は"+DFULL[wd-1]+"です";h.hidden=false;
+  if(c&&c.d!==wd-1){$("#derr").textContent="このクラスは毎週"+DFULL[c.d]+"です。日付を合わせてください";f.classList.add("bad");return false}
+  return true;
 }
-function openM(k,cid){
-  lastFocus=document.activeElement;
-  $("#formview").hidden=false;$("#doneview").hidden=true;
-  var t=new Date();t.setMinutes(t.getMinutes()-t.getTimezoneOffset());
-  $("#fdate").min=t.toISOString().slice(0,10);
-  if(cid!=null&&cid!==""&&CLASSES[+cid]){
-    $("#fdate").value=nextDateForDay(CLASSES[+cid].d);
-  }
-  setKind(k||"trial");
-  if(cid!=null&&cid!==""){buildSel(String(cid))}
-  $$(".fd.bad").forEach(function(f){f.classList.remove("bad")});
-  $("#md").classList.add("on");document.body.style.overflow="hidden";$("#sheet").scrollTop=0;
+function setClass(id){sel.value=String(id);$("#f-class").classList.remove("bad");syncGroup();updStub();checkDate()}
+sel.addEventListener("change",function(){$("#f-class").classList.remove("bad");syncGroup();updStub();checkDate()});
+$("#fdate").addEventListener("change",checkDate);
+gsel.addEventListener("change",function(){$("#f-group").classList.remove("bad")});
+$("#fname").addEventListener("input",function(){$("#f-name").classList.remove("bad")});
+$("#fcontact").addEventListener("input",function(){$("#f-contact").classList.remove("bad")});
+$$("input[name=ctype]").forEach(function(r){r.addEventListener("change",function(){var m=r.value==="メール"&&r.checked;var f=$("#fcontact");f.placeholder=m?"例）example@mail.com":"例）090-0000-0000";f.inputMode=m?"email":"tel";$("#f-contact").classList.remove("bad")})});
+syncGroup();updStub();window.addEventListener("resize",placeNotch);
+function toPass(){
+  var y=pass.getBoundingClientRect().top+window.pageYOffset-70;
+  window.scrollTo({top:y,behavior:reduce?"auto":"smooth"});
+  pass.classList.remove("flash");void pass.offsetWidth;pass.classList.add("flash");
 }
-function closeAll(){$$(".md").forEach(function(m){m.classList.remove("on")});document.body.style.overflow="";if(lastFocus&&lastFocus.focus)try{lastFocus.focus()}catch(e){}}
-function onDateChange(){
-  buildSel();
-  $("#f-class").classList.remove("bad");
-}
-$("#fdate").addEventListener("change",onDateChange);
-$("#fdate").addEventListener("input",onDateChange);
-sel.addEventListener("change",syncGroup);
-document.addEventListener("click",function(e){
-  var o=e.target.closest("[data-open]");
-  if(o){e.preventDefault();menu(false);openM(o.dataset.open);return}
-  var c=e.target.closest("[data-class]");
-  if(c){openM("trial",c.dataset.class);return}
-  var g=e.target.closest("[data-genre]");
-  if(g){var f=CLASSES.filter(function(x){return x.g===g.dataset.genre})[0];openM("trial",f.id);return}
-  var t=e.target.closest("[data-t]");
-  if(t){openT(+t.dataset.t);return}
-  if(e.target.closest("[data-close]")||e.target.classList.contains("md")){closeAll()}
-});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeAll();menu(false)}});
-$$(".seg button").forEach(function(b){b.addEventListener("click",function(){setKind(b.dataset.kind)})});
-$$('input[name=ctype]').forEach(function(r){r.addEventListener("change",function(){var m=r.value==="メール"&&r.checked;var f=$("#fcontact");if(r.checked){f.placeholder=m?"例）example@example.com":"例）090-0000-0000";f.inputMode=m?"email":"tel"}})});
-
+function book(id){setClass(id);toPass()}
+D.addEventListener("click",function(e){var b=e.target.closest("[data-class]");if(b){book(+b.dataset.class)}});
 $("#form").addEventListener("submit",function(e){
-  e.preventDefault();
-  var inq=kind==="inq",ok=true;
-  function chk(id,bad){var f=$(id);f.classList.toggle("bad",bad);if(bad&&ok){ok=false;f.scrollIntoView({block:"center",behavior:"smooth"})}}
-  chk("#f-class",!inq&&!sel.value);
-  chk("#f-date",!inq&&!$("#fdate").value);
-  chk("#f-name",!$("#fname").value.trim());
-  chk("#f-group",!$("#fgroup").value);
-  chk("#f-contact",!$("#fcontact").value.trim());
-  if(!ok)return;
-  var c=CLASSES[+sel.value],d=$("#fdate").value,dd="未定";
-  if(d){var x=new Date(d+"T00:00:00");dd=x.getFullYear()+"年"+(x.getMonth()+1)+"月"+x.getDate()+"日（"+"日月火水木金土"[x.getDay()]+"）"}
-  var rows=[["種別",inq?"お問い合わせ":"体験レッスン予約"],["クラス",c?c.label:"指定なし"],[inq?"ご希望の日":"希望日",dd],["お名前",$("#fname").value.trim()+" 様"],["区分／年齢",$("#fgroup").value+($("#fage").value?"／"+$("#fage").value+"歳":"")]];
-  if($("#fguard").value.trim())rows.push(["保護者",$("#fguard").value.trim()+" 様"]);
-  rows.push(["ご連絡先",document.querySelector("input[name=ctype]:checked").value+"："+$("#fcontact").value.trim()]);
-  if($("#fmsg").value.trim())rows.push([inq?"内容":"ご要望",$("#fmsg").value.trim()]);
-  $("#sum").innerHTML=rows.map(function(r){var a=document.createElement("div"),b=document.createElement("dt"),c2=document.createElement("dd");b.textContent=r[0];c2.textContent=r[1];a.appendChild(b);a.appendChild(c2);return a.outerHTML}).join("");
-  $("#formview").hidden=true;$("#doneview").hidden=false;$("#sheet").scrollTop=0;
+  e.preventDefault();var ok=true;
+  function bad(id){$(id).classList.add("bad");ok=false}
+  if(sel.value==="")bad("#f-class");
+  if(!$("#fname").value.trim())bad("#f-name");
+  if(!gsel.value)bad("#f-group");
+  var ct=$("input[name=ctype]:checked").value,cv=$("#fcontact").value.trim();
+  if(ct==="メール"?!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cv):cv.replace(/\D/g,"").length<10){$("#cerr").textContent=ct==="メール"?"メールアドレスの形式を確認してください":"電話番号（10桁以上）を入力してください";bad("#f-contact")}
+  if(!checkDate())ok=false;
+  if(!ok){var f=$(".fd.bad");if(f)f.scrollIntoView({block:"center",behavior:reduce?"auto":"smooth"});return}
+  var c=curClass(),dl=$("#sum");dl.innerHTML="";
+  row(dl,"CLASS",c.n+"（"+DFULL[c.d]+" "+c.time+"）");
+  if($("#fdate").value)row(dl,"希望日",$("#fdate").value.replace(/-/g,"/"));
+  row(dl,"お名前",$("#fname").value.trim());
+  row(dl,"区分／年齢",gsel.value+($("#fage").value?"／"+$("#fage").value+"歳":""));
+  if($("#fguard").value.trim())row(dl,"保護者",$("#fguard").value.trim());
+  row(dl,"ご連絡先（"+ct+"）",cv);
+  if($("#fmsg").value.trim())row(dl,"ご質問・ご要望",$("#fmsg").value.trim());
+  openM($("#md"));
 });
-$$(".fd input,.fd select").forEach(function(i){i.addEventListener("input",function(){var f=i.closest(".fd");if(f)f.classList.remove("bad")})});
 
-function openT(i){
-  var t=T[i];lastFocus=document.activeElement;
-  $("#tname").textContent=t.n;$("#tsub").textContent=(t.sub?t.sub+"｜":"")+"ジャンル："+t.g+"｜対象："+t.c+(t.off?"｜休講中":"");
+/* ---------- modals ---------- */
+var lastF=null;
+function openM(m){lastF=D.activeElement;m.classList.add("on");H.classList.add("lock");var c=$(".xx",m);if(c)c.focus({preventScroll:true})}
+function closeM(){$$(".md.on").forEach(function(m){m.classList.remove("on")});H.classList.toggle("lock",B.classList.contains("menu-open"));if(lastF&&lastF.focus)try{lastF.focus({preventScroll:true})}catch(x){}}
+$$(".md").forEach(function(m){m.addEventListener("click",function(e){if(e.target===m||e.target.closest("[data-close]"))closeM()})});
+D.addEventListener("keydown",function(e){if(e.key==="Escape"){if($(".md.on"))closeM();else if(B.classList.contains("menu-open"))menu(false)}});
+var curT=0;
+deck.addEventListener("click",function(e){
+  var b=e.target.closest(".more");if(!b)return;curT=+b.dataset.t;var t=T[curT];
+  $("#tname").textContent=t.n;$("#tsub").textContent=(t.sub?t.sub+"／":"")+t.g+"／対象："+t.c;
   var im=$("#timg");im.src="img/"+t.im+".jpg";im.alt=t.n;
-  $("#tbio").innerHTML="<ul>"+t.bio.map(function(b){return "<li>"+b+"</li>"}).join("")+"</ul>";
-  var gm={"HIPHOP":"hiphop","Lockin":"lockin"};
-  $("#tbook").hidden=!!t.off;
-  $("#tbook").onclick=function(){closeAll();openM("trial")};
-  $("#tmd").classList.add("on");document.body.style.overflow="hidden";
-}
+  $("#tbio").innerHTML=t.bio.map(function(p){return '<p class="kp">'+esc(p)+'</p>'}).join("");
+  openM($("#tmd"));
+});
+$("#tbook").addEventListener("click",function(){closeM();toPass()});
+
+/* ---------- reveal / counters / dock ---------- */
+var dock=$("#dock"),hero=$(".hero");
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{threshold:.12,rootMargin:"0px 0px -5% 0px"});
+  $$(".rv").forEach(function(el){io.observe(el)});
+  new IntersectionObserver(function(es){dock.classList.toggle("on",!es[0].isIntersecting)},{threshold:.05}).observe(hero);
+  var cio=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;cio.unobserve(en.target);$$("b[data-n]",en.target).forEach(function(b){
+    var n=+b.dataset.n,s=b.dataset.s||"",t0=performance.now(),du=reduce?1:1100;
+    (function tick(t){var p=Math.min(1,(t-t0)/du);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(tick)})(t0);
+  })})},{threshold:.4});
+  cio.observe($("#stats"));
+}else{$$(".rv").forEach(function(el){el.classList.add("in")});dock.classList.add("on");$$("b[data-n]").forEach(function(b){b.textContent=b.dataset.n+(b.dataset.s||"")})}
 })();
 </script>
 </body>
