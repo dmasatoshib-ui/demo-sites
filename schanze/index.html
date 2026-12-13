@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>栂池高原 プチホテル シャンツェ｜自家製酵母パンの宿・白馬山麓</title>
+<meta name="description" content="白馬山麓・栂池高原のプチホテル シャンツェ。地粉と自家製酵母で焼き上げたパンの朝食、手打ち10割蕎麦の夕食。ゲレンデまで徒歩7分ほど、栂池温泉まで徒歩2分。">
+<meta name="theme-color" content="#2f6fa8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6fa8'/%3E%3Cpath d='M6 46 L22 24 L30 33 L40 16 L58 46 Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<meta property="og:title" content="Petit Hotel Schanze" />
+<meta property="og:description" content="A cozy hotel in Tsugaike Kogen, Hakuba, featuring homemade sourdough bread, handmade soba noodles, and seasonal local cuisine." />
+<meta property="og:url" content="https://astral-lodge-cn92.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="is-intro">
+
+<!-- ========== Opening ========== -->
+<div id="intro" class="intro" role="dialog" aria-label="オープニング" tabindex="-1">
+  <canvas class="intro__snow" id="snow" aria-hidden="true"></canvas>
+  <div class="intro__stage" aria-hidden="true">
+    <svg class="intro__ridge" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <radialGradient id="sunG" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff6dc"/>
+          <stop offset="40%" stop-color="#ffd98a" stop-opacity=".9"/>
+          <stop offset="100%" stop-color="#ffc56b" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="snowG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity=".9"/>
+          <stop offset="55%" stop-color="#dbe9f6" stop-opacity=".45"/>
+          <stop offset="100%" stop-color="#dbe9f6" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="skyClip"><path d="M0 0 H1200 V254 L1200 254 L1100 248 L1000 240 L970 228 L930 204 L880 172 L836 140 L800 108 L772 78 L752 50 L736 34 L720 46 L696 72 L674 82 L656 64 L640 52 L620 66 L598 84 L578 92 L560 74 L546 58 L532 72 L514 96 L490 128 L462 150 L440 160 L410 178 L370 200 L320 218 L260 236 L200 250 L100 254 L0 256 Z"/></clipPath>
+      </defs>
+      <g clip-path="url(#skyClip)"><circle class="intro__sun" cx="650" cy="140" r="130" fill="url(#sunG)"/></g>
+      <path class="intro__fill" d="M0 256 L100 254 L200 250 L260 236 L320 218 L370 200 L410 178 L440 160 L462 150 L490 128 L514 96 L532 72 L546 58 L560 74 L578 92 L598 84 L620 66 L640 52 L656 64 L674 82 L696 72 L720 46 L736 34 L752 50 L772 78 L800 108 L836 140 L880 172 L930 204 L970 228 L1000 240 L1100 248 L1200 254 V260 H0 Z" fill="url(#snowG)"/>
+      <path class="intro__line" pathLength="1" d="M0 256 L100 254 L200 250 L260 236 L320 218 L370 200 L410 178 L440 160 L462 150 L490 128 L514 96 L532 72 L546 58 L560 74 L578 92 L598 84 L620 66 L640 52 L656 64 L674 82 L696 72 L720 46 L736 34 L752 50 L772 78 L800 108 L836 140 L880 172 L930 204 L970 228 L1000 240 L1100 248 L1200 254"/>
+      <path class="intro__line intro__line--far" pathLength="1" d="M60 240 L170 220 L270 200 L330 182 L380 160 L422 138 L450 148 L480 126"/>
+      <path class="intro__line intro__line--far" pathLength="1" d="M810 112 L850 92 L884 106 L916 86 L952 104 L1000 122 L1060 150 L1140 196"/>
+    </svg>
+  </div>
+  <div class="intro__text">
+    <p class="intro__kicker">白馬山麓　栂池高原</p>
+    <h1 class="intro__name"><span class="intro__small">プチホテル</span><span class="intro__big">シャンツェ</span></h1>
+    <p class="intro__sub">Petit Hotel Schanze ・ 自家製酵母パンの宿</p>
+  </div>
+  <div class="intro__foot"><button type="button" class="intro__skip" id="skipBtn">スキップ <span aria-hidden="true">›</span></button></div>
+</div>
+
+<!-- ========== Header ========== -->
+<header class="hd" id="hd">
+  <a class="hd__logo" href="#top" aria-label="プチホテル シャンツェ トップへ">
+    <svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 26 L13 10 L19 17 L27 4 L38 26 Z" fill="currentColor"/><path d="M24 9 L27 4 L30 9 L27 8 Z" fill="#fff"/></svg>
+    <span class="hd__name"><small>栂池高原</small>プチホテル シャンツェ</span>
+  </a>
+  <nav class="hd__nav" aria-label="メインメニュー">
+    <a href="#about">宿のこと</a><a href="#season">季節の楽しみ</a><a href="#food">お食事</a><a href="#rooms">客室・館内</a><a href="#price">料金</a><a href="#access">アクセス</a><a class="hd__cta" href="#reserve">ご予約</a>
+  </nav>
+  <button class="hd__menu" id="menuBtn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="スマホメニュー">
+    <a href="#about">宿のこと</a><a href="#season">季節の楽しみ</a><a href="#food">お食事</a><a href="#rooms">客室・館内</a><a href="#price">料金・プラン</a><a href="#album">栂池アルバム</a><a href="#reserve">ご予約</a><a href="#access">アクセス</a>
+  </nav>
+  <p class="drawer__tel"><a href="tel:0261832421">TEL 0261-83-2421</a><small>受付 8:00〜22:00（18:00〜20:00を除く）</small></p>
+</div>
+
+<main id="top">
+<!-- ========== Hero ========== -->
+<section class="hero">
+  <div class="hero__sky" aria-hidden="true"><span class="hero__flake"></span><span class="hero__flake"></span><span class="hero__flake"></span><span class="hero__flake"></span><span class="hero__flake"></span><span class="hero__flake"></span></div>
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="hero__kicker"><span>白馬山麓</span><span>栂池高原</span></p>
+      <h2 class="hero__title">北アルプスの麓、<br>自家製酵母パンの宿。</h2>
+      <p class="hero__lead">地元信州の食材でおもてなししている手作りの宿です。朝食には、地粉と自家製酵母で焼き上げたパンを。夕食は手打ち10割蕎麦をはじめ、季節のお料理をご用意しております。</p>
+      <div class="hero__btns">
+        <a class="btn btn--sky" href="#price">料金・プランを見る</a>
+        <a class="btn btn--line" href="#reserve">ご予約・お問い合わせ</a>
+      </div>
+    </div>
+    <div class="hero__cards">
+      <figure class="pc pc--main"><img src="./img/hakuba-from-shizenen.jpg" alt="栂池自然園から望む白馬岳" width="425" height="319"><figcaption class="pc__tag">栂池自然園から白馬岳</figcaption></figure>
+      <figure class="pc pc--a"><img src="./img/exterior-winter.jpg" alt="雪に包まれたシャンツェの外観" width="250" height="167"><figcaption>冬のシャンツェ</figcaption></figure>
+      <figure class="pc pc--b"><img src="./img/bread-basket.jpg" alt="天然酵母と信州産小麦のパン" width="255" height="191"><figcaption>自家製酵母のパン</figcaption></figure>
+      <span class="pc__stamp" aria-hidden="true">TSUGAIKE<br>KOGEN</span>
+    </div>
+  </div>
+  <ul class="ribbon">
+    <li><b>全8室</b><span>バス・トイレ付</span></li>
+    <li><b>徒歩7分</b><span>ゲレンデまで</span></li>
+    <li><b>徒歩2分</b><span>栂池温泉まで</span></li>
+    <li><b>IN 15:00</b><span>OUT 10:00</span></li>
+    <li><b>全館</b><span>禁煙・Wi-Fi</span></li>
+  </ul>
+</section>
+
+<!-- ========== About ========== -->
+<section class="sec about" id="about">
+  <div class="wrap about__grid">
+    <div class="about__win reveal">
+      <div class="win"><img src="./img/window-view.jpg" alt="窓越しに広がる雪の白馬の山並み" width="425" height="319" loading="lazy"></div>
+    </div>
+    <div class="about__txt reveal">
+      <p class="eyebrow">ABOUT</p>
+      <h2 class="h2">素晴らしい眺望と、<br>手作りのおもてなし。</h2>
+      <p>北アルプスの栂池高原の素晴らしい眺望、吹き抜けのダイニング、ゆったりした客室。くつろぎの時間も大切にしたい方のために、素材から手作りするお料理で皆様におもてなししております。</p>
+      <p>安心な素材にこだわった手作りの料理と、快適な空間をリーズナブルな価格でご利用いただけるように心がけています。</p>
+      <ul class="chips">
+        <li>信州産果物の手作りジャム</li><li>天然酵母と信州産小麦のパン</li><li>地元産放牧豚・信州黄金シャモ</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Season ========== -->
+<section class="sec season" id="season">
+  <div class="wrap">
+    <p class="eyebrow reveal">SEASONS</p>
+    <h2 class="h2 reveal">季節ごとの、栂池の楽しみ。</h2>
+    <div class="stabs reveal" role="tablist" aria-label="季節を選ぶ">
+      <button role="tab" aria-selected="true" aria-controls="s-winter" id="t-winter" class="is-on">冬・スキー</button>
+      <button role="tab" aria-selected="false" aria-controls="s-green" id="t-green" tabindex="-1">春〜秋・自然園</button>
+      <button role="tab" aria-selected="false" aria-controls="s-walk" id="t-walk" tabindex="-1">塩の道・森</button>
+    </div>
+    <div class="spanel is-on" id="s-winter" role="tabpanel" aria-labelledby="t-winter">
+      <div class="spanel__img"><figure class="pc"><img src="./img/shizenen-snowfield.jpg" alt="雪原の栂池自然園を歩く人たち" width="425" height="319" loading="lazy"><figcaption>雪の栂池自然園（3月）</figcaption></figure></div>
+      <div class="spanel__txt">
+        <h3>ゲレンデまで徒歩7分ほど</h3>
+        <p>シャンツェからゲレンデまでは徒歩で7分ほど。平日や週末の手の空いている時間帯にはゲレンデまでお送りいたしております。お帰りは、すぐ近くまで滑って戻って来られます。</p>
+        <ul class="ticks"><li><b>スキーリフト券割引</b>お得なリフト券を当日選んで購入することが出来ます。</li><li><b>栂池温泉</b>徒歩2分ほどの所に栂池温泉。お土産屋・食堂のあるところへも至近の距離です。</li></ul>
+      </div>
+    </div>
+    <div class="spanel" id="s-green" role="tabpanel" aria-labelledby="t-green" hidden>
+      <div class="spanel__img"><figure class="pc"><img src="./img/mizubasho.jpg" alt="見頃を迎えた栂池自然園の水芭蕉" width="425" height="319" loading="lazy"><figcaption>見頃を迎えた栂池自然園の水芭蕉</figcaption></figure></div>
+      <div class="spanel__txt">
+        <h3>栂池自然園・白馬大池へ</h3>
+        <p>春から夏、秋の栂池自然園や白馬大池までのトレッキングなど、白馬山麓の自然がお楽しみいただけます。5月から7月初旬頃は地元産の山菜のお料理がご用意できます。</p>
+        <ul class="ticks"><li><b>栂池自然園トレッキングパック</b>トレッキング用の割引チケットを販売しています。白馬大池や白馬乗鞍岳へのトレッキングにもご利用いただけます。</li><li><b>おむすびのサービス</b>チケット購入者におむすびを無料でご用意しています。</li></ul>
+      </div>
+    </div>
+    <div class="spanel" id="s-walk" role="tabpanel" aria-labelledby="t-walk" hidden>
+      <div class="spanel__img"><figure class="pc"><img src="./img/shizenen-autumn.jpg" alt="紅葉の始まった栂池自然園の木道" width="425" height="319" loading="lazy"><figcaption>紅葉の始まった栂池自然園</figcaption></figure></div>
+      <div class="spanel__txt">
+        <h3>塩の道散策と森林セラピー</h3>
+        <p>当館すぐ横は塩の道「千国越えコース」です。牛方宿までの散策に最適です。その他のコースのご説明も出来ます。お気軽にご相談下さい。</p>
+        <ul class="ticks"><li><b>小谷村の森林セラピー</b>ガイドをご紹介いたします。</li><li><b>塩の道の探索</b>春から秋にかけて、白馬山麓の古道歩きをお楽しみいただけます。</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Food ========== -->
+<section class="sec food" id="food">
+  <div class="wrap">
+    <p class="eyebrow reveal">CUISINE</p>
+    <h2 class="h2 reveal">朝は焼きたてのパン、<br>夜は手打ちの10割蕎麦。</h2>
+    <div class="meal">
+      <article class="meal__card reveal">
+        <figure class="pc pc--tilt-l"><img src="./img/bread-dutchoven.jpg" alt="ダッチオーブンで焼き上げた天然酵母パン" width="227" height="170" loading="lazy"></figure>
+        <div><p class="meal__tag">BREAKFAST</p><h3>朝食｜自家製酵母のパン</h3>
+        <p>自家製の天然酵母と国内産の小麦粉を使ったパンをお出ししています。かむほどに味の出るおいしさです。自家製手作りジャム、無添加のハムやオーガニックコーヒー、自然海塩、平飼い卵など安心素材を使用しています。</p></div>
+      </article>
+      <article class="meal__card reveal">
+        <figure class="pc pc--tilt-r"><img src="./img/soba-ishiusu.jpg" alt="手回しの石臼で挽く蕎麦の実" width="354" height="266" loading="lazy"></figure>
+        <div><p class="meal__tag">SOBA</p><h3>石臼挽き、そば粉10割の手打ち蕎麦</h3>
+        <p>昔ながらの手回しの石臼を使い、時間をかけてそばの実を挽いた全粒粉の10割蕎麦。1キログラムのむき実を挽き、篩に掛けて粉にするまで約1時間。少し緑がかった薫り高いお蕎麦です。</p>
+        <p class="small">そばつゆは2年物本枯れ節と羅臼産天然真昆布の出汁に、三河本みりんと丸大豆醤油を寝かしたかえし。薬味に地元産のねぎと辛味大根、善光寺門前の七味唐辛子を。</p></div>
+      </article>
+      <article class="meal__card reveal">
+        <figure class="pc pc--tilt-l"><img src="./img/dinner.jpg" alt="和洋をとり混ぜた夕食のテーブル" width="198" height="149" loading="lazy"></figure>
+        <div><p class="meal__tag">DINNER</p><h3>夕食｜地元素材の和洋のお料理</h3>
+        <p>地元産の放牧豚や地鶏など地元の素材を中心に、手作りのチーズや燻製、そば粉10割の手打ち蕎麦など和洋をとり混ぜたお食事をご用意しております。自家製の山葡萄ジュースやカクテルも人気です。</p></div>
+      </article>
+    </div>
+    <div class="strip reveal" aria-label="料理とお酒の写真">
+      <figure><img src="./img/meatroll.jpg" alt="ダッチオーブンで作るミートロール牛肉巻き" width="148" height="161" loading="lazy"><figcaption>ダッチオーブン料理</figcaption></figure>
+      <figure><img src="./img/smoked-chicken.jpg" alt="鳥の胸肉のスモーク" width="198" height="149" loading="lazy"><figcaption>手作りの燻製</figcaption></figure>
+      <figure><img src="./img/cheese.jpg" alt="チーズ" width="319" height="239" loading="lazy"><figcaption>チーズ</figcaption></figure>
+      <figure><img src="./img/sake-local.jpg" alt="信州の地酒" width="255" height="232" loading="lazy"><figcaption>お酒</figcaption></figure>
+      <figure><img src="./img/wine.jpg" alt="ワイン" width="198" height="188" loading="lazy"><figcaption>ワイン</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Rooms ========== -->
+<section class="sec rooms" id="rooms">
+  <div class="wrap">
+    <p class="eyebrow reveal">ROOMS &amp; FACILITIES</p>
+    <h2 class="h2 reveal">全8室、<br>すべてバス・トイレ付。</h2>
+    <div class="rooms__grid">
+      <div class="rooms__photo reveal"><figure class="pc pc--tilt-r"><img src="./img/room.jpg" alt="シングルベッドの並ぶ客室" width="200" height="133" loading="lazy"><figcaption>ゆったりした客室</figcaption></figure></div>
+      <div class="rtype reveal">
+        <div class="rtype__card"><p class="rtype__n">4<small>室</small></p><h3>洋室（バス・トイレ付）</h3><p>シングルベッドが3〜4台入っています。1名様から4名様までご使用いただけます。</p></div>
+        <div class="rtype__card"><p class="rtype__n">4<small>室</small></p><h3>和洋室（バス・トイレ付）</h3><p>シングルベッドが2台と、畳の敷いてある部分等が7畳ほど。布団で2名様、4名様までご利用いただけます。</p></div>
+      </div>
+    </div>
+    <div class="fac reveal">
+      <div class="fac__item"><h3>お部屋の備品</h3><p>タオル、バスタオル、歯ブラシ、ドライヤーをご用意しています。パジャマなどはご持参下さい。</p></div>
+      <div class="fac__item"><h3>お風呂</h3><p>男女別のジェットバス。深夜と掃除時間を除いて自由にお入りいただけます。浴室には太陽油脂のパックスシリーズ「人と環境にやさしい石鹸」をご用意しています。</p></div>
+      <div class="fac__item"><h3>温泉</h3><p>シャンツェより徒歩2分のところにある栂池温泉が人気です。</p></div>
+      <div class="fac__item"><h3>館内</h3><p>館内は全館禁煙です。無線LAN（Wi-Fi）で全館インターネットに接続出来ます。</p></div>
+    </div>
+    <dl class="inout reveal"><div><dt>チェックイン</dt><dd>15:00</dd></div><div><dt>チェックアウト</dt><dd>10:00</dd></div></dl>
+  </div>
+</section>
+
+<!-- ========== Price ========== -->
+<section class="sec price" id="price">
+  <div class="wrap">
+    <p class="eyebrow reveal">PLAN &amp; PRICE</p>
+    <h2 class="h2 reveal">宿泊料金・プラン</h2>
+    <div class="ptabs reveal" role="tablist" aria-label="プランを選ぶ">
+      <button role="tab" class="is-on" aria-selected="true" aria-controls="p-2" id="pt-2">1泊2食付</button>
+      <button role="tab" aria-selected="false" aria-controls="p-1" id="pt-1" tabindex="-1">1泊朝食付</button>
+      <button role="tab" aria-selected="false" aria-controls="p-tax" id="pt-tax" tabindex="-1">宿泊税</button>
+    </div>
+    <div class="ppanel is-on" id="p-2" role="tabpanel" aria-labelledby="pt-2">
+      <p class="ppanel__lead">大人1名様あたりの1泊2食付きの宿泊料金（消費税込み）</p>
+      <div class="ptable">
+        <div class="ptable__head">B.T付室 2〜3名様<br><small>洋室又は和洋室</small></div>
+        <div class="ptable__row"><span>平日</span><b>15,800<small>円〜</small></b></div>
+        <div class="ptable__row"><span>週末など</span><b>17,800<small>円〜</small></b></div>
+        <div class="ptable__row"><span>連休、お盆など</span><b>18,800<small>円〜</small></b></div>
+      </div>
+      <ul class="notes"><li>大人1名様1室利用は2,000円アップ</li><li>お子様がご一緒の場合はあらかじめご相談ください。</li><li>現地でのお支払いは現金決済をお願いしております。</li></ul>
+    </div>
+    <div class="ppanel" id="p-1" role="tabpanel" aria-labelledby="pt-1" hidden>
+      <div class="plan1">
+        <p class="plan1__off"><small>1泊2食付料金より</small>大人 3,000円引き</p>
+        <div><p>翌日の朝食付の料金になります（特定日は除く）。</p><p>こちらのプランは<b>夜ご到着の方限定</b>のプランとなります。チェックイン時間は19時〜23時です。</p></div>
+      </div>
+    </div>
+    <div class="ppanel" id="p-tax" role="tabpanel" aria-labelledby="pt-tax" hidden>
+      <div class="tax">
+        <p class="tax__badge">2026年6月1日〜</p>
+        <h3>長野県宿泊税について</h3>
+        <p>2026年6月1日より長野県条例に基づき、宿泊税を別途申し受けます。宿泊税は1人1泊あたり以下の金額となります。</p>
+        <div class="tax__row"><span>宿泊料金が6,000円以上</span><b>200円</b></div>
+      </div>
+    </div>
+    <h3 class="h3 reveal">季節ごとのお得なオプション</h3>
+    <div class="opts reveal">
+      <div class="opt"><span class="opt__ic" aria-hidden="true">⛷</span><h4>スキーリフト券割引</h4><p>お得なリフト券を当日選んで購入することが出来ます。</p></div>
+      <div class="opt"><span class="opt__ic" aria-hidden="true">⛰</span><h4>栂池自然園トレッキングパック</h4><p>割引チケットを販売。購入者におむすびを無料でご用意しています。</p></div>
+      <div class="opt"><span class="opt__ic" aria-hidden="true">🍃</span><h4>塩の道散策・森林セラピー</h4><p>当館すぐ横は塩の道「千国越えコース」。小谷村の森林セラピーのガイドもご紹介します。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Album ========== -->
+<section class="sec album" id="album">
+  <div class="wrap">
+    <p class="eyebrow reveal">ALBUM</p>
+    <h2 class="h2 reveal">栂池アルバム</h2>
+    <p class="album__lead reveal">宿のまわりの四季の山々。写真をタップすると大きく表示されます。</p>
+    <ul class="gal" id="gal">
+      <li class="reveal"><button type="button"><img src="./img/hakuba-oike.jpg" alt="白馬大池、小蓮華稜線の秋" width="425" height="319" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/shizenen-koyo.jpg" alt="栂池自然園の紅葉" width="425" height="319" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/happo-ike.jpg" alt="快晴の八方尾根" width="425" height="319" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/late-autumn-peak.jpg" alt="晩秋の栂池自然園から望む雪の峰" width="425" height="319" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/ropeway.jpg" alt="栂池自然園へ向かうロープウェイ" width="425" height="319" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/happo-flowers.jpg" alt="八方尾根の花" width="425" height="319" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/shakushi.jpg" alt="小日向のコル付近からの杓子岳" width="425" height="319" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/sake-tray.jpg" alt="雪の上の酒器" width="170" height="138" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/ski-powder.jpg" alt="栂池高原の雪" width="113" height="105" loading="lazy"></button></li>
+      <li class="reveal"><button type="button"><img src="./img/sunset.jpg" alt="山の夕景" width="113" height="85" loading="lazy"></button></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== Reserve ========== -->
+<section class="sec reserve" id="reserve">
+  <div class="wrap reserve__grid">
+    <div class="reveal">
+      <p class="eyebrow eyebrow--light">RESERVATION</p>
+      <h2 class="h2">ご予約・お問い合わせ</h2>
+      <p>ご予約とお問い合わせは、お電話・メールで承っております。現地でのお支払いは現金決済をお願いしております。</p>
+      <a class="bigtel" href="tel:0261832421"><small>お電話</small>0261-83-2421</a>
+      <p class="small">受付 8:00〜22:00（18:00〜20:00を除く）／FAX 0261-83-2258</p>
+      <a class="btn btn--snow" href="mailto:schanze@mwa.biglobe.ne.jp">メールで問い合わせる</a>
+      <p class="small mail">schanze@mwa.biglobe.ne.jp</p>
+    </div>
+    <div class="memo reveal">
+      <h3>メールでは下の1〜6をお知らせ下さい</h3>
+      <ol>
+        <li>お名前とお電話番号（お問い合わせのみの方も）</li>
+        <li>到着予定日とお帰りまでの宿泊日数（例：2月4日〜6日の2泊）</li>
+        <li>人数・男女別</li>
+        <li>ご希望の部屋タイプと必要な部屋数</li>
+        <li>リフト券・チケット購入予定、観光予定など</li>
+        <li>交通手段とおよその到着時間など</li>
+      </ol>
+      <p class="small">メールアドレスをお間違えないようにお願いいたします。2日以上返信がない場合はご連絡ください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Access ========== -->
+<section class="sec access" id="access">
+  <div class="wrap">
+    <p class="eyebrow reveal">ACCESS</p>
+    <h2 class="h2 reveal">アクセス</h2>
+    <p class="addr reveal">長野県北安曇郡小谷村千国乙470-2</p>
+    <div class="access__grid">
+      <figure class="mapcard reveal"><button type="button" class="mapbtn"><img src="./img/map.gif" alt="シャンツェ周辺のアクセスマップ" width="950" height="917" loading="lazy"></button><figcaption>シャンツェ周辺の地図（タップで拡大）</figcaption></figure>
+      <div class="route reveal">
+        <h3>お車でお越しの場合</h3>
+        <ul>
+          <li>長野道 安曇野ICから大町市経由 約60km</li>
+          <li>上信越道 長野IC・更埴ICから長野白馬ルート経由 約55km</li>
+          <li>北陸道 糸魚川ICから国道148号を約32km。白馬大池駅のすぐ先から山道を3.5kmほど登ってお越しいただけると分かりやすいです。</li>
+          <li>信濃森上セブンイレブン前交差点から、岩岳スキー場前を経由し県道433号栂池バイパス、パノラマ橋を渡るとすぐです。</li>
+        </ul>
+        <p class="warn">冬期は国道406号（鬼無里経由）は道も狭く危険ですので使用しないで下さい。カーナビで指示される場合がありますのでご注意ください。</p>
+        <h3>電車・バスでお越しの場合</h3>
+        <ul>
+          <li>JR大糸線 白馬駅または白馬大池駅下車、バスかタクシーで</li>
+          <li>新幹線 長野駅下車、長野白馬間シャトルバス利用（白馬経由栂池行きと白馬止まりの便があります。時刻表でご確認ください）</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="ft__ridge" aria-hidden="true"><svg viewBox="0 0 1200 80" preserveAspectRatio="none"><path d="M0 80 L0 60 L120 46 L230 30 L300 40 L380 16 L450 34 L540 22 L620 44 L720 26 L800 8 L870 30 L960 38 L1060 24 L1200 50 L1200 80 Z" fill="currentColor"/></svg></div>
+  <div class="wrap ft__in">
+    <p class="ft__name"><small>白馬山麓 栂池高原</small>プチホテル シャンツェ</p>
+    <p>長野県北安曇郡小谷村千国乙470-2</p>
+    <p>TEL <a href="tel:0261832421">0261-83-2421</a>　FAX 0261-83-2258</p>
+    <p>MAIL <a href="mailto:schanze@mwa.biglobe.ne.jp">schanze@mwa.biglobe.ne.jp</a></p>
+    <p class="ft__sns"><a href="https://www.facebook.com/petithotelschanze/" target="_blank" rel="noopener">Facebookで最新情報を見る</a></p>
+    <p class="ft__copy">© Petit Hotel Schanze</p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="クイックメニュー">
+  <a href="tel:0261832421"><span aria-hidden="true">☎</span>電話</a>
+  <a href="mailto:schanze@mwa.biglobe.ne.jp"><span aria-hidden="true">✉</span>メール</a>
+  <a href="#price"><span aria-hidden="true">¥</span>料金</a>
+  <a href="#access"><span aria-hidden="true">📍</span>アクセス</a>
+</nav>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="写真の拡大表示" hidden>
+  <button type="button" class="lb__close" id="lbClose" aria-label="閉じる">×</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>
