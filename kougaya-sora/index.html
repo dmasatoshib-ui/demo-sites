@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>光画屋 空 ～そら～｜埼玉県八潮市の写真スタジオ（七五三・お宮参り・成人式・証明写真）</title>
+<meta name="description" content="埼玉県八潮市南川崎の写真スタジオ「光画屋 空 ～そら～」。七五三・お宮参り・入園入学・成人式の記念撮影、証明・宣材写真、おもしろ写真・コスプレ、商品撮影、お店プリント。営業時間9:30〜19:00、火・金定休。">
+<meta name="theme-color" content="#287ab2">
+<link rel="icon" href="data:,">
+<style>
+:root{--cloud:#fafdff;--pale:#eaf4fc;--sky:#287ab2;--sun:#e5a454;--slate:#23384a;--mint:#4f9580;--line:#d3e5f3;--txt:#23384a;--mut:#5a7186}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Yu Gothic","Meiryo","Noto Sans JP",system-ui,sans-serif;color:var(--txt);background:var(--cloud);line-height:1.8;font-size:15.5px;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--sky)}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* ===== intro ===== */
+#intro{position:fixed;inset:0;z-index:100;background:linear-gradient(180deg,#cfe7f8 0%,#eaf4fc 55%,#fafdff 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:64px 20px 40px;transition:opacity .55s ease,visibility .55s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#skip{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.85);border:1px solid var(--line);color:var(--slate);border-radius:999px;padding:6px 16px;font-size:13px;letter-spacing:.08em}
+.stage{position:relative;width:min(76vw,380px);aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#5aa6dc 0%,#8cc6ec 55%,#d9eefb 100%);box-shadow:0 18px 40px -18px rgba(40,122,178,.55)}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.st-sky{filter:blur(7px);transform:scale(1.08);animation:focusIn .9s cubic-bezier(.3,.7,.2,1) .55s forwards}
+@keyframes focusIn{to{filter:blur(0);transform:scale(1)}}
+.cl1{animation:drift 6s linear infinite}.cl2{animation:drift 8s linear infinite reverse}.cl3{animation:drift 7s linear infinite}
+@keyframes drift{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+.vf{transform-origin:200px 150px;transform:scale(1.22);opacity:.0;animation:vfIn .8s cubic-bezier(.2,.9,.25,1.15) .35s forwards}
+@keyframes vfIn{to{transform:scale(1);opacity:1}}
+.cross{opacity:0;animation:crossOn .3s ease 1.15s forwards}
+@keyframes crossOn{0%{opacity:0}40%{opacity:1}60%{opacity:.3}100%{opacity:1}}
+.cross line{stroke:#fff}.cross circle{stroke:var(--sun)}
+.flare{opacity:0;transform-origin:300px 70px;animation:flare 1.1s ease 1.45s forwards}
+@keyframes flare{0%{opacity:0;transform:scale(.3) rotate(0)}35%{opacity:1;transform:scale(1.15) rotate(25deg)}100%{opacity:.75;transform:scale(1) rotate(45deg)}}
+.glow{opacity:0;animation:glow 1.2s ease 1.45s forwards}
+@keyframes glow{0%{opacity:0}40%{opacity:.9}100%{opacity:.45}}
+.intro-txt{text-align:center;opacity:0;transform:translateY(10px);animation:txtIn .7s ease 1.75s forwards;max-width:92vw}
+@keyframes txtIn{to{opacity:1;transform:none}}
+.intro-txt .tag{display:inline-block;font-size:11px;letter-spacing:.28em;color:var(--sky);margin-bottom:6px}
+.intro-txt h1{font-size:clamp(28px,8vw,44px);letter-spacing:.14em;color:var(--slate);line-height:1.3;font-weight:700}
+.intro-txt h1 span{display:inline-block}
+.intro-txt h1 .so{color:var(--sky);font-size:.62em;letter-spacing:.06em;margin-left:.2em}
+.intro-txt .sub{display:block;margin-top:8px;font-size:13px;color:var(--mut);letter-spacing:.08em}
+/* ===== header ===== */
+header{position:sticky;top:0;z-index:40;background:rgba(250,253,255,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--slate);min-width:0}
+.logo svg{flex:0 0 34px}
+.logo b{font-size:17px;letter-spacing:.1em;white-space:nowrap}
+.logo small{display:block;font-size:10px;color:var(--mut);letter-spacing:.12em;line-height:1.2}
+#gnav{display:flex;gap:4px}
+#gnav a{text-decoration:none;color:var(--slate);font-size:13.5px;padding:7px 11px;border-radius:999px}
+#gnav a:hover{background:var(--pale);color:var(--sky)}
+#menuBtn{display:none;background:var(--pale);border:0;border-radius:12px;width:42px;height:42px;color:var(--slate)}
+@media(max-width:900px){#menuBtn{display:grid;place-items:center}#gnav{position:fixed;top:60px;left:0;right:0;flex-direction:column;background:#fff;padding:10px 16px 18px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(35,56,74,.3);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.25s}#gnav.open{transform:none;opacity:1;visibility:visible}#gnav a{padding:11px 12px;font-size:15px}}
+/* ===== hero ===== */
+.hero{background:linear-gradient(180deg,var(--pale) 0%,var(--cloud) 100%);padding:34px 0 0;position:relative}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:4px 8px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px 6px 10px;font-size:13px;flex-wrap:wrap}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--mut);flex:0 0 10px}
+.status.open i{background:var(--mint);box-shadow:0 0 0 4px rgba(79,149,128,.18)}
+.status.closed i{background:var(--sun)}
+#statusTxt{font-weight:700}
+#statusSub{color:var(--mut);font-size:12px}
+.hero h2{font-size:clamp(27px,5.2vw,46px);line-height:1.45;letter-spacing:.06em;margin:18px 0 14px}
+.hero h2 em{font-style:normal;color:var(--sky);background:linear-gradient(transparent 68%,rgba(229,164,84,.35) 68%)}
+.lead{color:var(--mut);font-size:15px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;padding:12px 22px;font-weight:700;text-decoration:none;border:0;font-size:14.5px}
+.btn.p{background:var(--sky);color:#fff;box-shadow:0 10px 22px -12px rgba(40,122,178,.9)}
+.btn.s{background:#fff;color:var(--sky);border:1.5px solid var(--sky)}
+.btn.sun{background:var(--sun);color:#fff}
+.frame{position:relative;border-radius:28px;padding:14px;background:#fff;box-shadow:0 28px 50px -28px rgba(40,122,178,.55)}
+.frame img{border-radius:18px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.frame .c{position:absolute;width:26px;height:26px;border:3px solid var(--sun)}
+.frame .c.a{top:4px;left:4px;border-right:0;border-bottom:0;border-radius:10px 0 0 0}.frame .c.b{top:4px;right:4px;border-left:0;border-bottom:0;border-radius:0 10px 0 0}.frame .c.d{bottom:4px;left:4px;border-right:0;border-top:0;border-radius:0 0 0 10px}.frame .c.e{bottom:4px;right:4px;border-left:0;border-top:0;border-radius:0 0 10px 0}
+.frame figcaption{font-size:12px;color:var(--mut);padding:8px 6px 0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.facts div{background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:16px;padding:10px 12px;font-size:12.5px;color:var(--mut)}
+.facts b{display:block;color:var(--slate);font-size:14px}
+.cloudline{display:block;width:100%;height:70px;margin-top:40px}
+@media(max-width:820px){.hgrid{grid-template-columns:1fr;gap:26px}.facts{grid-template-columns:1fr 1fr}.facts div:last-child{grid-column:1/-1}}
+/* ===== sections ===== */
+section{padding:66px 0}
+.sec-h{margin-bottom:28px}
+.sec-h .en{font-size:12px;letter-spacing:.3em;color:var(--sky);display:flex;align-items:center;gap:8px}
+.sec-h .en::before{content:"";width:20px;height:2px;background:var(--sun);border-radius:2px}
+.sec-h h2{font-size:clamp(23px,4vw,32px);letter-spacing:.06em;line-height:1.45;margin-top:6px}
+.sec-h p{color:var(--mut);margin-top:8px}
+.bg-pale{background:var(--pale)}
+.wave{display:block;width:100%;height:56px}
+.card{background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 14px 30px -24px rgba(35,56,74,.45)}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.news .card time{font-size:12px;color:var(--sky);font-weight:700;letter-spacing:.06em}
+.news .card h3{font-size:16.5px;margin:4px 0 6px;line-height:1.5}
+.news .card p{font-size:14px;color:var(--mut)}
+.pill{display:inline-block;font-size:11px;border-radius:999px;padding:2px 10px;background:var(--pale);color:var(--sky);font-weight:700;margin-right:6px}
+.pill.sun{background:#fbeedd;color:#a86a1f}.pill.mint{background:#e2f1ec;color:var(--mint)}
+@media(max-width:900px){.news{grid-template-columns:1fr}}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.about .frame img{aspect-ratio:9/4}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.points div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:13.5px}
+.points b{display:block;color:var(--sky);font-size:14.5px}
+@media(max-width:820px){.about{grid-template-columns:1fr}.points{grid-template-columns:1fr}}
+/* tabs */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs button{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;color:var(--slate);border-radius:999px;padding:8px 16px;font-size:14px;white-space:nowrap}
+.tabs button[aria-selected="true"]{background:var(--sky);border-color:var(--sky);color:#fff}
+.panel{display:none}.panel.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.plist{list-style:none}
+.plist li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.plist li span:last-child{font-weight:700;color:var(--sky);white-space:nowrap}
+.plist li small{display:block;color:var(--mut);font-size:12px;font-weight:400}
+.note{font-size:13.5px;color:var(--mut)}
+.note li{margin-left:1.2em;margin-bottom:4px}
+.panel h3{font-size:19px;margin-bottom:6px}
+@media(max-width:820px){.pgrid{grid-template-columns:1fr}}
+/* price table */
+.ptable{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ptable .card h3{font-size:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.ptable .big{font-size:30px;font-weight:700;color:var(--sky);line-height:1.2}
+.ptable .big small{font-size:14px}
+@media(max-width:900px){.ptable{grid-template-columns:1fr}}
+/* simulator */
+.sim{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:start}
+.field{margin-bottom:14px;min-width:0}
+.field label,.field .lb{display:block;font-size:13px;font-weight:700;margin-bottom:5px;color:var(--slate)}
+select,input,textarea{width:100%;max-width:100%;min-width:0;font:inherit;font-size:16px;color:var(--txt);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;display:block}
+input[type="date"]{-webkit-appearance:none;appearance:none;min-height:46px;line-height:1.3;text-align:left}
+input[type="date"]::-webkit-date-and-time-value{text-align:left}
+input[type="date"]::-webkit-calendar-picker-indicator{margin-left:auto}
+select:focus,input:focus,textarea:focus{outline:2px solid rgba(40,122,178,.35);border-color:var(--sky)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chk{display:flex;align-items:center;gap:8px;font-size:14px;margin:4px 0}
+.chk input{width:18px;height:18px;flex:0 0 18px}
+.result{position:sticky;top:76px;background:linear-gradient(160deg,var(--sky),#3f93c9);color:#fff;border-radius:24px;padding:24px}
+.result .sum{font-size:38px;font-weight:700;line-height:1.2;margin:4px 0 8px;word-break:keep-all}
+.result ul{list-style:none;font-size:13.5px;border-top:1px solid rgba(255,255,255,.35);padding-top:10px}
+.result li{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.result .fine{font-size:12px;opacity:.9;margin-top:10px}
+@media(max-width:820px){.sim{grid-template-columns:1fr}.result{position:static}.row2{grid-template-columns:1fr}}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal button{border:0;padding:0;background:#fff;border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 24px -20px rgba(35,56,74,.6);text-align:left}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .4s}
+.gal button:hover img{transform:scale(1.04)}
+.gal span{display:block;font-size:12px;color:var(--mut);padding:7px 10px 9px;line-height:1.45}
+.gal .w2{grid-column:span 2}.gal .w2 img{aspect-ratio:2/1}
+@media(max-width:820px){.gal{grid-template-columns:1fr 1fr}}
+#lb{position:fixed;inset:0;z-index:90;background:rgba(20,36,50,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 14px 24px}
+#lb.show{display:flex}
+#lbImg{max-width:min(94vw,1100px);max-height:72vh;border-radius:12px;object-fit:contain;background:#fff}
+#lbCap{color:#fff;font-size:14px;margin-top:12px;text-align:center}
+#lbCnt{color:#cfe7f8;font-size:12px;margin-top:2px}
+#lb button{position:absolute;background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:22px}
+#lb .cl{top:10px;right:12px}#lb .pv{left:10px;top:50%}#lb .nx{right:10px;top:50%}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:st}
+.flow li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 14px;position:relative}
+.flow li::before{counter-increment:st;content:"STEP " counter(st);font-size:11px;letter-spacing:.16em;color:#fff;background:var(--mint);border-radius:999px;padding:2px 10px;display:inline-block;margin-bottom:8px}
+.flow b{display:block;font-size:15px}
+.flow p{font-size:13px;color:var(--mut)}
+@media(max-width:900px){.flow{grid-template-columns:1fr}}
+/* faq */
+.faq{max-width:860px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:15px 48px 15px 18px;font-weight:700;position:relative;color:var(--slate);font-size:15px;line-height:1.6}
+.qa button::after{content:"+";position:absolute;right:18px;top:12px;font-size:22px;color:var(--sky);transition:transform .25s}
+.qa.open button::after{transform:rotate(45deg)}
+.qa .a{display:none;padding:0 18px 16px;color:var(--mut);font-size:14.5px}
+.qa.open .a{display:block}
+/* access */
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.info{list-style:none}
+.info li{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.info li b{color:var(--sky);font-size:13px}
+.mapimg button{border:0;padding:0;background:none;width:100%}
+.mapimg img{border-radius:18px;border:1px solid var(--line)}
+@media(max-width:820px){.acc{grid-template-columns:1fr}.info li{grid-template-columns:84px 1fr}}
+/* form */
+.fwrap{max-width:820px}
+.err{color:#b9561f;font-size:12.5px;margin-top:4px;min-height:1em}
+#fDone{display:none;text-align:center;padding:30px 18px}
+#fDone.show{display:block}
+.demo{background:#fbeedd;color:#8b5a1c;border-radius:12px;padding:10px 14px;font-size:13px;margin-bottom:16px}
+footer{background:var(--slate);color:#d8e6f1;padding:40px 0 110px;font-size:13px}
+footer b{color:#fff;font-size:16px;letter-spacing:.1em}
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:repeat(3,1fr);background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:6px}
+#bbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-size:11.5px;color:var(--slate);border-radius:12px;padding:5px 0;font-weight:700}
+#bbar a.r{background:var(--sky);color:#fff}
+#bbar svg{width:20px;height:20px;margin-bottom:1px}
+@media(max-width:900px){#bbar{display:grid}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}*{animation-duration:.01s!important}}
+</style><meta property="og:title" content="Kougaya Sora Photo Studio" />
+<meta property="og:description" content="A photography studio in Yashio City, Saitama, offering commemorative portraits, ID photos, cosplay shoots, and product photography." />
+<meta property="og:url" content="https://tropic-vision-2fkq.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body>
+<div id="intro" role="dialog" aria-label="オープニング">
+<button id="skip" type="button">スキップ ›</button>
+<div class="stage" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+<defs><radialGradient id="gl" cx="300" cy="70" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff6e3"/><stop offset=".35" stop-color="#f6cf96" stop-opacity=".55"/><stop offset="1" stop-color="#f6cf96" stop-opacity="0"/></radialGradient></defs>
+<g class="st-sky"><rect width="400" height="300" fill="none"/>
+<g class="cl1" opacity="0.95"><g transform="translate(80 70) scale(1.1)"><ellipse cx="0" cy="10" rx="46" ry="16" fill="#fff"/><circle cx="-16" cy="0" r="18" fill="#fff"/><circle cx="12" cy="-6" r="24" fill="#fff"/><circle cx="34" cy="6" r="14" fill="#fff"/></g></g><g class="cl2" opacity="1"><g transform="translate(250 140) scale(1.5)"><ellipse cx="0" cy="10" rx="46" ry="16" fill="#fff"/><circle cx="-16" cy="0" r="18" fill="#fff"/><circle cx="12" cy="-6" r="24" fill="#fff"/><circle cx="34" cy="6" r="14" fill="#fff"/></g></g><g class="cl3" opacity="0.92"><g transform="translate(120 215) scale(1.25)"><ellipse cx="0" cy="10" rx="46" ry="16" fill="#fff"/><circle cx="-16" cy="0" r="18" fill="#fff"/><circle cx="12" cy="-6" r="24" fill="#fff"/><circle cx="34" cy="6" r="14" fill="#fff"/></g></g><g class="cl1" opacity="0.85"><g transform="translate(345 235) scale(0.9)"><ellipse cx="0" cy="10" rx="46" ry="16" fill="#fff"/><circle cx="-16" cy="0" r="18" fill="#fff"/><circle cx="12" cy="-6" r="24" fill="#fff"/><circle cx="34" cy="6" r="14" fill="#fff"/></g></g><g class="cl3" opacity="0.8"><g transform="translate(330 40) scale(0.6)"><ellipse cx="0" cy="10" rx="46" ry="16" fill="#fff"/><circle cx="-16" cy="0" r="18" fill="#fff"/><circle cx="12" cy="-6" r="24" fill="#fff"/><circle cx="34" cy="6" r="14" fill="#fff"/></g></g>
+</g>
+<rect class="glow" width="400" height="300" fill="url(#gl)"/>
+<g class="flare"><path d="M300 34 L306 64 L336 70 L306 76 L300 106 L294 76 L264 70 L294 64Z" fill="#fff"/><circle cx="300" cy="70" r="7" fill="#fffaf0"/><circle cx="252" cy="118" r="5" fill="#fff" opacity=".7"/><circle cx="228" cy="142" r="9" fill="none" stroke="#fff" stroke-width="1.5" opacity=".6"/></g>
+<g class="vf"><path d="M36 64 L36 30 L70 30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M364 64 L364 30 L330 30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 236 L36 270 L70 270" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M364 236 L364 270 L330 270" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="cross"><line x1="200" y1="136" x2="200" y2="164" stroke-width="2.5" stroke-linecap="round"/><line x1="186" y1="150" x2="214" y2="150" stroke-width="2.5" stroke-linecap="round"/><circle cx="200" cy="150" r="20" fill="none" stroke-width="2.5"/></g>
+</svg></div>
+<div class="intro-txt"><span class="tag">YASHIO · PHOTO STUDIO</span><h1><span>光画屋</span> <span>空</span><span class="so">～そら～</span></h1><span class="sub">日常の中の非日常を撮る、街の写真スタジオ</span></div>
+</div>
+
+<header><div class="wrap hbar">
+<a class="logo" href="#top" aria-label="光画屋 空 トップへ"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="11" fill="#287ab2"/><path d="M9 25c0-3 2.4-5 5.2-5 .8-3.4 3.7-5.6 7-5.6 3.8 0 6.8 2.8 7.1 6.4 2.2.3 3.7 2 3.7 4.2H9z" fill="#fff"/><circle cx="29" cy="12" r="3.2" fill="#e5a454"/></svg><span><b>光画屋 空</b><small>こうがや そら｜八潮の写真スタジオ</small></span></a>
+<nav id="gnav" aria-label="メニュー"><a href="#news">お知らせ</a><a href="#about">スタジオ</a><a href="#menu">撮影メニュー</a><a href="#sim">お見積り</a><a href="#gallery">ギャラリー</a><a href="#faq">よくある質問</a><a href="#access">アクセス</a><a href="#reserve">予約相談</a></nav>
+<button id="menuBtn" type="button" aria-label="メニューを開く" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap hgrid">
+<div>
+<div class="status" id="status"><i></i><span id="statusTxt">本日の営業状況</span><span id="statusSub"></span></div>
+<h2>日常の中の<em>非日常</em>を、<br>空のように自由に撮る。</h2>
+<p class="lead">埼玉県八潮市の「街の写真スタジオ」光画屋 空。七五三・お宮参り・成人式などの記念撮影から、証明・宣材写真、おもしろ写真やコスプレ、商品撮影、お店プリントまで。昔ながらの手書き背景紙とストロボライティングで「その日だけは主役」の一枚を。</p>
+<div class="cta"><a class="btn p" href="#reserve">撮影の予約相談</a><a class="btn s" href="#menu">撮影メニューと料金</a></div>
+<div class="facts"><div><b>9:30〜19:00</b>営業時間</div><div><b>火・金曜日</b>定休日</div><div><b>3台・段差なし</b>駐車場（店前）</div></div>
+</div>
+<figure class="frame"><img src="img/sky-bay.jpg" alt="青空と雲が広がる風景写真（公式サイト掲載のHDR作例）" width="700" height="467"><span class="c a"></span><span class="c b"></span><span class="c d"></span><span class="c e"></span><figcaption>写真は公式サイト掲載の作例（HDR画像作成）</figcaption></figure>
+</div>
+<svg class="cloudline" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V40C60 40 80 16 140 16S230 44 300 44 380 10 470 10 570 40 640 40 730 18 800 18 890 46 980 46 1060 14 1150 14 1250 42 1320 42 1400 30 1440 30V70Z" fill="#fafdff"/></svg>
+</div>
+
+<section id="news"><div class="wrap">
+<div class="sec-h reveal"><span class="en">NEWS</span><h2>お知らせ</h2><p>公式サイトに掲載されている最新の情報です。</p></div>
+<div class="news">
+<article class="card reveal"><time>2026.8 営業案内</time><h3>8月の営業日のお知らせ</h3><p>8月3日は私用のため13:00オープン、8月27日（木）は休業日とさせていただきました。火曜日・金曜日が定休日です。</p><p class="note" style="margin-top:6px"><span class="pill sun">ご確認を</span>12月・年末年始の営業案内は公式サイトに掲載がありません。ご来店前にお電話でご確認ください。</p></article>
+<article class="card reveal"><time>撮影サービス</time><h3><span class="pill">夜も撮れます</span>記念撮影 時間外撮影サービス</h3><p>PM7:00以降の記念撮影を1日1件の完全予約制で。記念撮影 30,000円〜／宣材写真 10,000円〜（閲覧なしのため全データ販売）。</p></article>
+<article class="card reveal"><time>証明写真</time><h3><span class="pill mint">受付中</span>マイナンバーカード証明写真</h3><p>2枚1組 1,500円〜。スピード証明写真は撮影後5〜10分で仕上がります。</p><p class="note" style="margin-top:6px">スタジオ撮影の方は公式「スタジオクーポン」提示でスタジオコラージュプリントのプレゼントも。</p></article>
+</div></div></section>
+
+<svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><rect width="1440" height="56" fill="#eaf4fc"/><path d="M0 0H1440V22C1380 22 1360 44 1300 44S1220 18 1160 18 1080 46 1000 46 900 14 820 14 720 40 640 40 540 16 460 16 360 44 280 44 180 20 110 20 40 38 0 34Z" fill="#fafdff"/></svg>
+<section id="about" class="bg-pale"><div class="wrap about">
+<div class="reveal"><div class="sec-h"><span class="en">ABOUT</span><h2>「光画」と「そら」。<br>名前に込めた、写真の自由さ。</h2></div>
+<p>店名は「こうがや そら」と読みます。光画＝写真。「真実を写す」に縛られず、面白可笑しく撮れたらいいな、と「光画」という言葉を選びました。「そら」は写真の背景に大切なもの、という意味です。</p>
+<div class="points">
+<div><b>手書きの背景紙</b>印刷ではない「昔ながらの手書き」の背景紙。グレー・ピンク・白・宇宙・日本庭園・ログハウス風など</div>
+<div><b>ストロボライティング</b>撮影の約90％はストロボ。位置と光量で、かっこよく・可愛らしく</div>
+<div><b>全写真に美肌修整</b>6切以上のプリントは修整代無料。傷・にきびのデジタルメイクや合成も</div>
+<div><b>ご自分のカメラでもOK</b>撮影後、ポーズを崩さずに正面から撮影いただけます</div>
+</div></div>
+<figure class="frame reveal"><img src="img/studio.jpg" alt="ストロボと背景紙が並ぶスタジオ内観と和風スタジオ" width="900" height="400"><span class="c a"></span><span class="c b"></span><span class="c d"></span><span class="c e"></span><figcaption>スタジオ内観（背景紙・ストロボ・和風スタジオ）</figcaption></figure>
+</div></section>
+<svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><rect width="1440" height="56" fill="#fafdff"/><path d="M0 0H1440V22C1380 22 1360 44 1300 44S1220 18 1160 18 1080 46 1000 46 900 14 820 14 720 40 640 40 540 16 460 16 360 44 280 44 180 20 110 20 40 38 0 34Z" fill="#eaf4fc"/></svg>
+
+<section id="menu"><div class="wrap">
+<div class="sec-h reveal"><span class="en">MENU</span><h2>撮影メニュー・料金</h2><p>公式サイト掲載の内容・価格です。カテゴリをタップして切り替えられます。</p></div>
+<div class="tabs" id="menuTabs" role="tablist"><button type="button" role="tab" data-t="753" aria-selected="true" aria-controls="pn-753">七五三</button><button type="button" role="tab" data-t="miya" aria-selected="false" aria-controls="pn-miya">お宮参り・赤ちゃん</button><button type="button" role="tab" data-t="school" aria-selected="false" aria-controls="pn-school">入園入学・卒園卒業</button><button type="button" role="tab" data-t="seijin" aria-selected="false" aria-controls="pn-seijin">成人式</button><button type="button" role="tab" data-t="id" aria-selected="false" aria-controls="pn-id">証明・宣材・肖像</button><button type="button" role="tab" data-t="fun" aria-selected="false" aria-controls="pn-fun">おもしろ・コスプレ</button><button type="button" role="tab" data-t="biz" aria-selected="false" aria-controls="pn-biz">商品撮影・レンタル</button><button type="button" role="tab" data-t="print" aria-selected="false" aria-controls="pn-print">プリント・その他</button></div><div class="panel on" id="pn-753" role="tabpanel"><div class="pgrid"><div class="card"><h3>七五三（3歳・5歳・7歳）</h3><p class="note">数え年3歳・7歳の女の子、数え年5歳の男の子が対象。7歳は帯の見える角度、5歳は袴姿など、由来を踏まえて撮影します。</p><ul class="plist"><li><span>1ポーズ<small>撮影料＋6切プリント＋台紙＋選択データ1コマ／前日までのご予約で6,000円</small></span><span>8,000円</span></li><li><span>おすすめセット（全データ付）<small>ポーズにかかわらず一連のデータを全てお渡し</small></span><span>30,000円</span></li><li><span>撮影時間の目安<small>3才・5才 約30分／7才 30分〜1時間</small></span><span>30分〜1時間</span></li></ul></div><div class="card"><h3>衣装・着付け</h3><ul class="note"><li>3歳・5歳は当店の衣装を撮影のみなら無料でお貸出し</li><li>3歳・7歳の女の子にドレス、男の子に鎧兜もご用意</li><li>着物の持ち込みOK</li><li>ヘアメイク・着付けは専門の方が予約時間に出張（予約制）</li><li>貸衣装（3泊3日）：3歳被布セット 5,000〜10,000円／5歳男の子着物 15,000〜30,000円／7歳女の子着物 20,000〜35,000円</li></ul></div></div></div>
+<div class="panel" id="pn-miya" role="tabpanel"><div class="pgrid"><div class="card"><h3>お宮参り・赤ちゃん記念撮影</h3><p class="note">男の子は生後31日、女の子は生後32日が目安。前後の天気の良い日でも大丈夫です。</p><ul class="plist"><li><span>1ポーズ<small>1ポーズの受付でご希望のポーズを全て撮影／前日までのご予約で6,000円</small></span><span>8,000円</span></li><li><span>撮影料に含まれるもの<small>6切プリント（台紙付）＋選択データ1コマ</small></span><span>6切＋台紙</span></li><li><span>掛け着・赤ちゃん衣装<small>スタジオ内撮影でのレンタル（事前にご相談ください）</small></span><span>無料</span></li></ul></div><div class="card"><h3>撮影のコツ</h3><ul class="note"><li>「普段起きているであろう時間」での撮影が理想です</li><li>食パンクッション・目玉焼き・恐竜クッションなど小物は無料</li><li>貸衣装（3泊3日）：お宮参り 男女赤ちゃん 8,000〜25,000円（正絹）</li></ul></div></div></div>
+<div class="panel" id="pn-school" role="tabpanel"><div class="pgrid"><div class="card"><h3>入園・入学・卒園・卒業</h3><p class="note">卒園・卒業と入学は（別日でも）1ポーズとして撮影いたします。</p><ul class="plist"><li><span>1ポーズ<small>撮影料＋6切プリント（台紙付）＋選択データ1コマ</small></span><span>8,000円</span></li><li><span>お勧め！全データ買取<small>色々撮ります！エフェクトもかけます</small></span><span>30,000円</span></li></ul></div><div class="card"><h3>お持ち物・小物</h3><ul class="note"><li>卒園・卒業の方は「証書」、入園・入学の方はランドセル・通園バッグ等</li><li>帽子・ウィッグ・傘・屏風など小物の使用は無料</li><li>卒業式 きもの・女袴4点セット（3泊3日）15,000〜20,000円</li></ul></div></div></div>
+<div class="panel" id="pn-seijin" role="tabpanel"><div class="pgrid"><div class="card"><h3>成人式</h3><p class="note">1ポーズ撮影で、お一人のポーズは全て撮影いたします。お友達と一緒の前撮りもご相談ください。</p><ul class="plist"><li><span>成人式 撮影料 1ポーズ<small>6切プリント（台紙付）＋選択データ1コマ／前日までのご予約で6,000円</small></span><span>8,000円</span></li><li><span>男子紋付袴<small>色・サイズ限定。サイズが合えば格安です。一度ご来店ください</small></span><span>要相談</span></li></ul></div><div class="card"><h3>振袖など貸衣装（3泊3日）</h3><ul class="note"><li>振袖 旧柄5点セット：50,000円</li><li>振袖 一般36点フルセット：80,000円</li><li>高級絞りちりめん36点フルセット：130,000円</li><li>出張着付け：5,000円</li></ul></div></div></div>
+<div class="panel" id="pn-id" role="tabpanel"><div class="pgrid"><div class="card"><h3>証明写真</h3><ul class="plist"><li><span>スピード証明写真<small>3.5×4.5cmまで4枚組／6×8.5cmまで2枚組（パスポート用）／12.7×8.9まで1枚。5〜10分仕上げ</small></span><span>1,100円</span></li><li><span>マイナンバーカード証明写真<small>2枚1組</small></span><span>1,500円〜</span></li><li><span>データ付証明写真<small>データ作成（CD）・30分〜1時間仕上げ。焼増 2枚組420円〜</small></span><span>1,575円</span></li><li><span>デジタルメイク証明<small>にきび・しみ・しわを薄く。2〜3時間仕上げ</small></span><span>2,500円</span></li></ul></div><div class="card"><h3>宣材・肖像写真</h3><ul class="plist"><li><span>宣材写真<small>ポーズ数に関係なく2コマ（上半身・全身OK）</small></span><span>3,500円</span></li><li><span>全カット販売プラン<small>全カットお渡し＋後日2カット修整</small></span><span>10,000円</span></li><li><span>終活写真 基本セット<small>撮影料＋2L台紙付＋Lプリント＋データ2コマ</small></span><span>6,000円〜</span></li></ul><p class="note" style="margin-top:8px">オーディション・SNS・名刺用など「自分を宣伝する材料」になる写真です。</p></div></div></div>
+<div class="panel" id="pn-fun" role="tabpanel"><div class="pgrid"><div class="card"><h3>おもしろ写真 & スタジオコラージュ</h3><ul class="plist"><li><span>通常プラン<small>撮影（数ポーズ）＋合成＋2Lプリント1枚付・何人で撮影してもこの価格</small></span><span>3,500円</span></li><li><span>一発勝負プラン<small>1ポーズのみの撮影＋合成＋2Lプリント1枚</small></span><span>2,000円</span></li><li><span>全データ販売<small>お友達とシェアするとお得</small></span><span>10,000円</span></li><li><span>合成料<small>スタジオコラージュ（合成写真）</small></span><span>1,000円〜</span></li><li><span>HERO EFFECT<small>1コマあたり</small></span><span>データ代＋800円</span></li></ul></div><div class="card"><h3>コスプレ撮影</h3><ul class="plist"><li><span>1SET（1時間程度）<small>撮影カットは全てお渡し（CD書き込み代420円別途）</small></span><span>3,500円</span></li></ul><ul class="note" style="margin-top:8px"><li>当店の衣装・小物は自由に使用可（持ち込みも可）</li><li>各種行事（七五三・成人式等）にはご利用できません</li><li>おもしろ写真の無料撮影イベントは4月〜8月ごろ。10月〜4月上旬は通常撮影優先のため受付休止</li></ul></div></div></div>
+<div class="panel" id="pn-biz" role="tabpanel"><div class="pgrid"><div class="card"><h3>商品撮影</h3><p class="note">カタログ用・WEB用・WEBショップ立ち上げの素材作成など。大きなものから小さなものまでご相談ください。</p><ul class="plist"><li><span>基本料金（1カット目）<small>お持ち込み後にライティングをセット</small></span><span>5,000円〜</span></li><li><span>バリエーション<small>同一セッティングでの追加カット</small></span><span>@800円〜</span></li><li><span>例：ミニカー白バック＋アップ・箱付<small>5,000円＋800円×2</small></span><span>6,600円</span></li></ul></div><div class="card"><h3>スタジオレンタル</h3><ul class="plist"><li><span>2時間（人数は何人でも可）<small>ストロボ（モノブロック4灯）も無料</small></span><span>5,000円</span></li><li><span>一眼レフカメラのレンタル</span><span>2,000円〜</span></li><li><span>2時間貸切<small>10:30〜12:30／13:00〜15:00／16:00〜18:00</small></span><span>要相談</span></li></ul></div></div></div>
+<div class="panel" id="pn-print" role="tabpanel"><div class="pgrid"><div class="card"><h3>お店プリント（デジカメデータ・ネガより）</h3><ul class="plist"><li><span>L（89×127）</span><span>25円</span></li><li><span>KG（102×152）</span><span>35円</span></li><li><span>2L（127×178）</span><span>80円</span></li><li><span>6切（203×254）</span><span>400円</span></li><li><span>4切（254×304）</span><span>525円</span></li></ul><p class="note" style="margin-top:6px">SD・CF・CD/DVD・USBメモリー・35mmネガ/ポジに対応。写真・ポジからは別料金。※公式ページにより価格表記が異なるため（L判30円の表記あり）ご来店時にご確認ください。</p></div><div class="card"><h3>写真を楽しむサービス</h3><ul class="plist"><li><span>HDR画像作成<small>プリント前提・30〜60分</small></span><span>500円〜</span></li><li><span>お持ち込み写真の修整<small>データ・フィルム・プリント</small></span><span>1,000円〜</span></li></ul><ul class="note" style="margin-top:8px"><li>コンテスト・写真展用の作品づくりのご相談</li><li>ビデオダビング（昔のテープをDVDに）</li><li>ストラップ・キーホルダー・ステッカー作成</li></ul></div></div></div>
+</div></section>
+
+<section id="price" class="bg-pale" style="padding-top:50px"><div class="wrap">
+<div class="sec-h reveal"><span class="en">PRICE</span><h2>スタジオ撮影プリント価格</h2><p>撮影＋6切プリント（台紙付）＋プリントしたデータが基本。撮った中から選べます。</p></div>
+<div class="ptable">
+<div class="card reveal"><h3><span class="pill">撮影</span>1ポーズ</h3><div class="big">8,000<small>円</small></div><p class="note">ご本人又は1グループは何ポーズでも。前日までのご予約で <b style="color:#a86a1f">6,000円</b></p></div>
+<div class="card reveal"><h3><span class="pill sun">焼増</span>その他の写真</h3><ul class="plist"><li><span>手札（L相当）</span><span>550円</span></li><li><span>キャビネ（2L相当）</span><span>1,980円</span></li><li><span>6切（台紙付）<small>台紙なしは1,000円引</small></span><span>4,000円</span></li><li><span>4切（台紙なし）</span><span>5,000円</span></li></ul></div>
+<div class="card reveal"><h3><span class="pill mint">データ</span>データ販売</h3><ul class="plist"><li><span>1コマ</span><span>1,100円</span></li><li><span>16コマ</span><span>11,000円</span></li><li><span>全データ</span><span>19,800円</span></li></ul><p class="note">プリントのあるデータは修整済・プリントなしのデータは未修整です。6切以上のプリントはデータ付。</p></div>
+</div></div></section>
+
+<section id="sim"><div class="wrap">
+<div class="sec-h reveal"><span class="en">ESTIMATE</span><h2>撮影プラン・お見積り目安シミュレーター</h2><p>公式サイトの料金表のみで計算する目安です。正式なお見積りはお店でご確認ください。</p></div>
+<div class="sim">
+<div class="card">
+<div class="field"><label for="sPlan">撮影プラン</label><select id="sPlan">
+<option value="kinen">記念撮影 1ポーズ（七五三・お宮参り・入園入学・成人式など）8,000円</option>
+<option value="alldata">全データ買取セット（七五三・入園入学・卒園卒業）30,000円</option>
+<option value="night">時間外の記念撮影（PM7:00以降・1日1件）30,000円〜</option>
+<option value="speed">スピード証明写真 1,100円</option>
+<option value="mynumber">マイナンバーカード証明写真 1,500円〜</option>
+<option value="iddata">データ付証明写真 1,575円</option>
+<option value="makeup">デジタルメイク証明 2,500円</option>
+<option value="senzai">宣材写真（2コマ）3,500円</option>
+<option value="allcut">宣材 全カット販売プラン 10,000円</option>
+<option value="fun">おもしろ写真 通常プラン 3,500円</option>
+<option value="fun1">おもしろ写真 一発勝負プラン 2,000円</option>
+<option value="cos">コスプレ撮影 1SET 3,500円</option>
+<option value="rental">スタジオレンタル 2時間 5,000円</option>
+<option value="product">商品撮影 基本5,000円〜＋@800円〜</option>
+</select></div>
+<div id="kinenOpt">
+<div class="row2"><div class="field"><label for="sPose">ポーズ数（ご本人／グループごと）</label><select id="sPose"><option>1</option><option>2</option><option>3</option></select></div>
+<div class="field"><span class="lb">ご予約</span><label class="chk"><input type="checkbox" id="sEarly" checked>前日までに予約（1ポーズ6,000円）</label></div></div>
+</div>
+<div id="prodOpt" hidden><div class="field"><label for="sVar">追加バリエーション（カット数）</label><select id="sVar"><option>0</option><option>1</option><option>2</option><option>3</option><option>5</option><option>10</option></select></div></div>
+<div class="row2">
+<div class="field"><label for="s6">焼増 6切（台紙付）4,000円</label><select id="s6"><option>0</option><option>1</option><option>2</option><option>3</option></select></div>
+<div class="field"><label for="s2l">焼増 キャビネ（2L相当）1,980円</label><select id="s2l"><option>0</option><option>1</option><option>2</option><option>3</option></select></div>
+</div>
+<div class="row2">
+<div class="field"><label for="sL">焼増 手札（L相当）550円</label><select id="sL"><option>0</option><option>1</option><option>2</option><option>4</option><option>6</option></select></div>
+<div class="field"><label for="sData">データ</label><select id="sData"><option value="0">追加なし</option><option value="1100">1コマ 1,100円</option><option value="11000">16コマ 11,000円</option><option value="19800">全データ 19,800円</option></select></div>
+</div>
+<div class="field"><label for="sKimono">貸衣装（3泊3日）</label><select id="sKimono">
+<option value="0-0">なし／当店衣装（スタジオ撮影内）</option>
+<option value="5000-10000">七五三 3歳女の子被布セット 5,000〜10,000円</option>
+<option value="15000-30000">七五三 5歳男の子着物セット 15,000〜30,000円</option>
+<option value="20000-35000">七五三 7歳女の子着物セット 20,000〜35,000円</option>
+<option value="8000-25000">お宮参り 男女赤ちゃん 8,000〜25,000円</option>
+<option value="15000-20000">卒業式 きもの・女袴4点セット 15,000〜20,000円</option>
+<option value="50000-50000">振袖 旧柄5点セット 50,000円</option>
+<option value="80000-80000">振袖 一般36点フルセット 80,000円</option>
+<option value="130000-130000">振袖 高級絞りちりめん36点 130,000円</option>
+</select></div>
+<label class="chk"><input type="checkbox" id="sDress">出張着付け 5,000円</label>
+</div>
+<div class="result" aria-live="polite"><span style="font-size:13px;letter-spacing:.12em">お見積り目安</span><div class="sum" id="simSum">—</div><ul id="simList"></ul><p class="fine">※公式サイトの価格表をもとにした目安です（税表記は公式に記載なし）。修整・合成・ヘアメイク等は別途ご相談。「〜」は最低価格からの目安です。</p></div>
+</div></div></section>
+
+<svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><rect width="1440" height="56" fill="#eaf4fc"/><path d="M0 0H1440V22C1380 22 1360 44 1300 44S1220 18 1160 18 1080 46 1000 46 900 14 820 14 720 40 640 40 540 16 460 16 360 44 280 44 180 20 110 20 40 38 0 34Z" fill="#fafdff"/></svg>
+<section id="gallery" class="bg-pale"><div class="wrap">
+<div class="sec-h reveal"><span class="en">GALLERY</span><h2>スタジオと作例</h2><p>お客様のプライバシーに配慮し、人物が写らない写真を中心に掲載しています。タップで拡大できます。</p></div>
+<div class="gal" id="gal"><button type="button" class="gitem w2" data-i="0" aria-label="スタジオ内観｜背景紙・ストロボ・和風スタジオを拡大"><img src="img/studio.jpg" alt="スタジオ内観｜背景紙・ストロボ・和風スタジオ" loading="lazy" width="600" height="400"><span>スタジオ内観｜背景紙・ストロボ・和風スタジオ</span></button>
+<button type="button" class="gitem w2" data-i="1" aria-label="黄色い屋根の店舗外観｜店正面・脇のスペースが駐車場を拡大"><img src="img/exterior.jpg" alt="黄色い屋根の店舗外観｜店正面・脇のスペースが駐車場" loading="lazy" width="600" height="400"><span>黄色い屋根の店舗外観｜店正面・脇のスペースが駐車場</span></button>
+<button type="button" class="gitem " data-i="2" aria-label="HDR画像作成の作例（公式サイト掲載）を拡大"><img src="img/sky-bay.jpg" alt="HDR画像作成の作例（公式サイト掲載）" loading="lazy" width="600" height="400"><span>HDR画像作成の作例（公式サイト掲載）</span></button>
+<button type="button" class="gitem " data-i="3" aria-label="風景写真の作例（公式サイト掲載）を拡大"><img src="img/landscape-marsh.jpg" alt="風景写真の作例（公式サイト掲載）" loading="lazy" width="600" height="400"><span>風景写真の作例（公式サイト掲載）</span></button>
+<button type="button" class="gitem " data-i="4" aria-label="スタジオ・コラージュ作例｜夕景ジャンプ（シルエット）を拡大"><img src="img/sunset-jump.jpg" alt="スタジオ・コラージュ作例｜夕景ジャンプ（シルエット）" loading="lazy" width="600" height="400"><span>スタジオ・コラージュ作例｜夕景ジャンプ（シルエット）</span></button>
+<button type="button" class="gitem " data-i="5" aria-label="HDR画像作成の作例（公式サイト掲載）を拡大"><img src="img/sky-tower.jpg" alt="HDR画像作成の作例（公式サイト掲載）" loading="lazy" width="600" height="400"><span>HDR画像作成の作例（公式サイト掲載）</span></button>
+<button type="button" class="gitem " data-i="6" aria-label="撮影小道具｜三日月を拡大"><img src="img/prop-moon.jpg" alt="撮影小道具｜三日月" loading="lazy" width="600" height="400"><span>撮影小道具｜三日月</span></button>
+<button type="button" class="gitem " data-i="7" aria-label="撮影小道具｜ミニギターを拡大"><img src="img/prop-guitar-blue.jpg" alt="撮影小道具｜ミニギター" loading="lazy" width="600" height="400"><span>撮影小道具｜ミニギター</span></button>
+<button type="button" class="gitem " data-i="8" aria-label="撮影小道具｜シングルソファーを拡大"><img src="img/prop-sofa-red.jpg" alt="撮影小道具｜シングルソファー" loading="lazy" width="600" height="400"><span>撮影小道具｜シングルソファー</span></button>
+<button type="button" class="gitem " data-i="9" aria-label="撮影小道具｜クラシックチェアを拡大"><img src="img/prop-chair-classic.jpg" alt="撮影小道具｜クラシックチェア" loading="lazy" width="600" height="400"><span>撮影小道具｜クラシックチェア</span></button>
+<button type="button" class="gitem " data-i="10" aria-label="撮影小道具｜恐竜のいすを拡大"><img src="img/prop-dinosaur.jpg" alt="撮影小道具｜恐竜のいす" loading="lazy" width="600" height="400"><span>撮影小道具｜恐竜のいす</span></button>
+<button type="button" class="gitem " data-i="11" aria-label="撮影小道具｜カメラを拡大"><img src="img/prop-camera.jpg" alt="撮影小道具｜カメラ" loading="lazy" width="600" height="400"><span>撮影小道具｜カメラ</span></button>
+<button type="button" class="gitem " data-i="12" aria-label="商品撮影の作例｜白バックを拡大"><img src="img/product-truck.jpg" alt="商品撮影の作例｜白バック" loading="lazy" width="600" height="400"><span>商品撮影の作例｜白バック</span></button>
+<button type="button" class="gitem " data-i="13" aria-label="商品撮影の作例｜カラーバックを拡大"><img src="img/product-silver.jpg" alt="商品撮影の作例｜カラーバック" loading="lazy" width="600" height="400"><span>商品撮影の作例｜カラーバック</span></button>
+<button type="button" class="gitem " data-i="14" aria-label="商品撮影の作例｜小さな雑貨を拡大"><img src="img/product-toy-chick.jpg" alt="商品撮影の作例｜小さな雑貨" loading="lazy" width="600" height="400"><span>商品撮影の作例｜小さな雑貨</span></button>
+<button type="button" class="gitem " data-i="15" aria-label="商品撮影の作例｜ミニチュアを拡大"><img src="img/product-toy-truck.jpg" alt="商品撮影の作例｜ミニチュア" loading="lazy" width="600" height="400"><span>商品撮影の作例｜ミニチュア</span></button></div>
+</div></section>
+<svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><rect width="1440" height="56" fill="#fafdff"/><path d="M0 0H1440V22C1380 22 1360 44 1300 44S1220 18 1160 18 1080 46 1000 46 900 14 820 14 720 40 640 40 540 16 460 16 360 44 280 44 180 20 110 20 40 38 0 34Z" fill="#eaf4fc"/></svg>
+
+<section id="flow"><div class="wrap">
+<div class="sec-h reveal"><span class="en">FLOW</span><h2>撮影の流れ</h2></div>
+<ol class="flow">
+<li class="reveal"><b>ご予約</b><p>お電話・ご来店が理想です。メール・X（旧Twitter）からもお受けします。</p></li>
+<li class="reveal"><b>撮影</b><p>お子様の調子を見ながら、ゆっくりと良い表情を。混み合うことが少なく時間に余裕を持って撮影します。</p></li>
+<li class="reveal"><b>写真選び</b><p>撮影後、パソコンで写真を選択していただきます。</p></li>
+<li class="reveal"><b>修整・プリント</b><p>該当カットを修整・サイズ合わせしてからプリントいたします。</p></li>
+<li class="reveal"><b>お渡し</b><p>ご連絡後にお渡しとなります（約1週間）。</p></li>
+</ol></div></section>
+
+<section id="faq" class="bg-pale"><div class="wrap faq">
+<div class="sec-h reveal"><span class="en">FAQ</span><h2>よくある質問</h2></div>
+<div class="qa"><button type="button" aria-expanded="false">昔ながらの観音開きの台紙に写真3枚だと、おいくらですか？</button><div class="a">ポーズ数にもよりますが、例えばお1人のポーズで3枚だと 6,000＋4,000×2＝14,000円、ご家族が入ると 6,000×2＋4,000＝16,000円になります。</div></div>
+<div class="qa"><button type="button" aria-expanded="false">全データとは何コマですか？</button><div class="a">人によって変わりますが、100〜400コマ位が目安です（撮ったデータ全部です）。</div></div>
+<div class="qa"><button type="button" aria-expanded="false">後日衣装を変えて撮った場合、全データは19,800円×2になりますか？</button><div class="a">今のところは19,800円でやらせていただいています。</div></div>
+<div class="qa"><button type="button" aria-expanded="false">修整はしてもらえますか？</button><div class="a">記念写真で許される程度の修整は全ての写真で行っています。それ以上はご相談ください。6切以上のプリントには修整代はかかりません。</div></div>
+<div class="qa"><button type="button" aria-expanded="false">自分のカメラで撮ってもいいですか？</button><div class="a">撮影中はご遠慮いただきますが、撮影後にポーズを崩さず正面からご自分のカメラで撮影いただけます。ポーズ間（撮影の合間）の撮影は自由です。</div></div>
+<div class="qa"><button type="button" aria-expanded="false">着付けやヘアメイクはお願いできますか？</button><div class="a">専門の方がご予約の時間にお店へ出張いたします（常駐ではないため予約が必要です）。3歳・5歳の着付けは難しくないので、親御さんが着せてあげるのもおすすめです。</div></div>
+<div class="qa"><button type="button" aria-expanded="false">車いすでも来店できますか？駐車場は？</button><div class="a">駐車スペースからスタジオ内までフラットなバリアフリー対応です。駐車は店前・脇のスペースに普通乗用車3台まで（隣の赤いスペースは当店の駐車場ではありません）。</div></div>
+</div></section>
+
+<section id="access"><div class="wrap">
+<div class="sec-h reveal"><span class="en">ACCESS</span><h2>店舗情報・アクセス</h2></div>
+<div class="acc">
+<div class="card reveal"><ul class="info">
+<li><b>店名</b><span>光画屋 空 ～そら～（こうがや そら）</span></li>
+<li><b>住所</b><span>〒340-0814 埼玉県八潮市南川崎334-1</span></li>
+<li><b>電話</b><span><a href="tel:0489548060">048-954-8060</a></span></li>
+<li><b>メール</b><span>yosi_babies@yahoo.co.jp</span></li>
+<li><b>営業時間</b><span>AM9:30〜PM7:00（時間外のご来店は事前にご連絡ください）</span></li>
+<li><b>定休日</b><span>火曜日・金曜日</span></li>
+<li><b>駐車場</b><span>店前スペース 普通乗用車3台</span></li>
+<li><b>お車で</b><span>「新中川橋」（八潮と三郷にかかる橋）が目印。八潮側からは橋の前の信号を左へ、三郷側からは橋を渡った信号を右へ。少し行った左側の黄色い屋根の店です（行き過ぎると右側にセイムスさん）。</span></li>
+<li><b>SNS</b><span>Instagram：photoshop_sora／X：@KougayaS</span></li>
+</ul></div>
+<div class="reveal"><div class="mapimg"><button type="button" class="gitem" data-src="img/map.jpg" data-cap="公式案内地図（新中川橋・草加一松戸線そば）" aria-label="案内地図を拡大"><img src="img/map.jpg" alt="光画屋 空 周辺の案内地図" loading="lazy" width="1600" height="1127"></button></div>
+<div class="mapimg" style="margin-top:12px"><button type="button" class="gitem" data-src="img/exterior.jpg" data-cap="店舗外観・駐車スペースのご案内" aria-label="店舗外観を拡大"><img src="img/exterior.jpg" alt="黄色い屋根の店舗外観と駐車スペース案内" loading="lazy" width="900" height="450"></button></div></div>
+</div></div></section>
+
+<svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><rect width="1440" height="56" fill="#eaf4fc"/><path d="M0 0H1440V22C1380 22 1360 44 1300 44S1220 18 1160 18 1080 46 1000 46 900 14 820 14 720 40 640 40 540 16 460 16 360 44 280 44 180 20 110 20 40 38 0 34Z" fill="#fafdff"/></svg>
+<section id="reserve" class="bg-pale"><div class="wrap fwrap">
+<div class="sec-h reveal"><span class="en">RESERVATION</span><h2>撮影の予約相談・お問い合わせ</h2><p>ご希望日（定休日：火・金）とメニューをお選びください。</p></div>
+<div class="card">
+<p class="demo">※こちらは見本サイトのデモフォームです。入力内容はどこにも送信されません。</p>
+<form id="rForm" novalidate>
+<div class="row2"><div class="field"><label for="fName">お名前</label><input id="fName" autocomplete="name" placeholder="例）八潮 そら"><div class="err" id="eName"></div></div>
+<div class="field"><label for="fTel">電話番号</label><input id="fTel" type="tel" inputmode="tel" placeholder="例）090-0000-0000"><div class="err" id="eTel"></div></div></div>
+<div class="field"><label for="fMenu">撮影メニュー</label><select id="fMenu"><option value="">選択してください</option><option>七五三</option><option>お宮参り・赤ちゃん</option><option>入園入学・卒園卒業</option><option>成人式</option><option>家族写真・記念写真</option><option>証明写真</option><option>宣材・肖像・終活写真</option><option>おもしろ写真・コスプレ</option><option>商品撮影・スタジオレンタル</option><option>時間外撮影（PM7:00以降）</option><option>プリント・その他</option></select><div class="err" id="eMenu"></div></div>
+<div class="row2"><div class="field"><label for="fdate">ご希望日</label><input id="fdate" type="date"><div class="err" id="eDate"></div></div>
+<div class="field"><label for="fTime">ご希望時間</label><select id="fTime"><option value="">選択してください</option><option>9:30〜</option><option>10:30〜</option><option>11:30〜</option><option>13:00〜</option><option>14:00〜</option><option>15:00〜</option><option>16:00〜</option><option>17:00〜</option><option>18:00〜</option><option>19:00以降（時間外・1日1件）</option></select><div class="err" id="eTime"></div></div></div>
+<div class="field"><label for="fMsg">ご相談内容</label><textarea id="fMsg" rows="4" placeholder="例）7歳の七五三。当日は着物の持ち込みを考えています"></textarea></div>
+<button class="btn p" type="submit" style="width:100%">内容を確認して送信（デモ）</button>
+</form>
+<div id="fDone" role="status"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#eaf4fc"/><path d="M17 29l7 7 15-16" fill="none" stroke="#4f9580" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 style="margin:8px 0 4px">ご相談を受け付けました（デモ）</h3><p class="note" id="fDoneTxt"></p><button class="btn s" type="button" id="fBack" style="margin-top:14px">フォームに戻る</button></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><b>光画屋 空 ～そら～</b><p style="margin-top:6px">〒340-0814 埼玉県八潮市南川崎334-1／TEL 048-954-8060<br>営業時間 AM9:30〜PM7:00／定休日 火曜日・金曜日</p><p style="margin-top:12px;opacity:.75;font-size:12px">※本ページは公式サイトの掲載情報をもとに制作したリニューアル見本です。</p></div></footer>
+<nav id="bbar" aria-label="クイックメニュー"><a href="tel:0489548060"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>電話</a><a href="#access"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>アクセス</a><a class="r" href="#reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>予約相談</a></nav>
+<div id="lb" aria-hidden="true" role="dialog" aria-label="写真の拡大表示"><button class="cl" type="button" aria-label="閉じる">×</button><button class="pv" type="button" aria-label="前の写真">‹</button><img id="lbImg" alt=""><p id="lbCap"></p><p id="lbCnt"></p><button class="nx" type="button" aria-label="次の写真">›</button></div>
+
+<script>
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+/* intro */
+var intro=$('#intro'),done=false,tm;
+document.body.classList.add('lock');
+function endIntro(){if(done)return;done=true;clearTimeout(tm);intro.classList.add('gone');document.body.classList.remove('lock');document.removeEventListener('keydown',keyIntro);setTimeout(function(){intro.style.display='none'},600);}
+function keyIntro(e){if(e.key==='Escape'||e.key==='Enter'){e.preventDefault();endIntro();}}
+tm=setTimeout(endIntro,3100);
+$('#skip').addEventListener('click',function(e){e.stopPropagation();endIntro();});
+intro.addEventListener('click',endIntro);
+document.addEventListener('keydown',keyIntro);
+/* nav */
+var nav=$('#gnav'),mb=$('#menuBtn');
+mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);});
+$$('#gnav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');});});
+/* JST status */
+function jst(){var d=new Date();return new Date(d.getTime()+(d.getTimezoneOffset()+540)*60000);}
+var WD=['日','月','火','水','木','金','土'];
+function isClosed(dow){return dow===2||dow===5;}
+function status(){
+ var n=jst(),dow=n.getDay(),m=n.getHours()*60+n.getMinutes(),el=$('#status'),t=$('#statusTxt'),s=$('#statusSub');
+ el.classList.remove('open','closed');
+ var md=(n.getMonth()+1)+'/'+n.getDate()+'（'+WD[dow]+'）';
+ function nextOpen(){for(var i=1;i<8;i++){var x=new Date(n.getTime()+i*864e5);if(!isClosed(x.getDay()))return (x.getMonth()+1)+'/'+x.getDate()+'（'+WD[x.getDay()]+'）9:30〜';}}
+ if(isClosed(dow)){el.classList.add('closed');t.textContent='本日 '+md+' は定休日';s.textContent='次の営業日 '+nextOpen();}
+ else if(m<570){t.textContent='本日 '+md+' 9:30 オープン';s.textContent='営業時間 9:30〜19:00';}
+ else if(m<1140){el.classList.add('open');t.textContent='ただいま営業中';s.textContent=md+' 19:00まで';}
+ else {el.classList.add('closed');t.textContent='本日の営業は終了しました';s.textContent='次の営業日 '+nextOpen();}
+}
+status();setInterval(status,60000);
+/* tabs */
+$$('#menuTabs button').forEach(function(b){b.addEventListener('click',function(){
+ $$('#menuTabs button').forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');
+ $$('#menu .panel').forEach(function(p){p.classList.toggle('on',p.id==='pn-'+b.dataset.t)});});});
+/* simulator */
+var P={kinen:[8000,8000,'記念撮影 1ポーズ'],alldata:[30000,30000,'全データ買取セット'],night:[30000,null,'時間外の記念撮影'],speed:[1100,1100,'スピード証明写真'],mynumber:[1500,null,'マイナンバーカード証明写真'],iddata:[1575,1575,'データ付証明写真'],makeup:[2500,2500,'デジタルメイク証明'],senzai:[3500,3500,'宣材写真（2コマ）'],allcut:[10000,10000,'宣材 全カット販売'],fun:[3500,3500,'おもしろ写真 通常プラン'],fun1:[2000,2000,'おもしろ写真 一発勝負'],cos:[3500,3500,'コスプレ撮影 1SET'],rental:[5000,5000,'スタジオレンタル 2時間'],product:[5000,null,'商品撮影 基本料金']};
+function yen(v){return v.toLocaleString('ja-JP')+'円';}
+function calc(){
+ var k=$('#sPlan').value,p=P[k],lo=0,hi=0,open=false,rows=[];
+ $('#kinenOpt').hidden=(k!=='kinen');$('#prodOpt').hidden=(k!=='product');
+ if(k==='kinen'){var n=+$('#sPose').value,u=$('#sEarly').checked?6000:8000;lo=hi=u*n;rows.push(['記念撮影 '+n+'ポーズ×'+yen(u),u*n]);}
+ else{lo=p[0];hi=p[1]===null?p[0]:p[1];if(p[1]===null)open=true;rows.push([p[2]+(open?'（〜）':''),p[0]]);}
+ if(k==='product'){var v=+$('#sVar').value;if(v){lo+=800*v;hi+=800*v;rows.push(['バリエーション @800円〜×'+v,800*v]);}}
+ [['s6',4000,'焼増 6切（台紙付）'],['s2l',1980,'焼増 キャビネ'],['sL',550,'焼増 手札']].forEach(function(a){var c=+$('#'+a[0]).value;if(c){lo+=a[1]*c;hi+=a[1]*c;rows.push([a[2]+'×'+c,a[1]*c]);}});
+ var d=+$('#sData').value;if(d){lo+=d;hi+=d;rows.push([$('#sData').selectedOptions[0].textContent.split(' ')[0]+' データ',d]);}
+ var km=$('#sKimono').value.split('-').map(Number);if(km[0]){lo+=km[0];hi+=km[1];rows.push(['貸衣装',km[0]===km[1]?km[0]:km[0]+'〜'+km[1]]);}
+ if($('#sDress').checked){lo+=5000;hi+=5000;rows.push(['出張着付け',5000]);}
+ $('#simSum').textContent=open?yen(lo)+'〜':(lo===hi?yen(lo):yen(lo)+'〜'+yen(hi));
+ $('#simList').innerHTML=rows.map(function(r){return '<li><span>'+r[0]+'</span><span>'+(typeof r[1]==='number'?yen(r[1]):r[1].split('〜').map(function(x){return yen(+x)}).join('〜'))+'</span></li>'}).join('');
+}
+$$('#sim select,#sim input').forEach(function(e){e.addEventListener('change',calc);e.addEventListener('input',calc);});calc();
+/* lightbox */
+var items=$$('.gitem'),lb=$('#lb'),li=$('#lbImg'),cur=0;
+function src(i){var e=items[i];return e.dataset.src||$('img',e).getAttribute('src');}
+function cap(i){var e=items[i];return e.dataset.cap||$('span',e).textContent;}
+function show(i){cur=(i+items.length)%items.length;li.src=src(cur);li.alt=cap(cur);$('#lbCap').textContent=cap(cur);$('#lbCnt').textContent=(cur+1)+' / '+items.length;}
+function openLb(i){show(i);lb.classList.add('show');lb.setAttribute('aria-hidden','false');document.body.classList.add('lock');}
+function closeLb(){lb.classList.remove('show');lb.setAttribute('aria-hidden','true');document.body.classList.remove('lock');}
+items.forEach(function(e,i){e.addEventListener('click',function(){openLb(i)});});
+$('#lb .cl').addEventListener('click',closeLb);$('#lb .nx').addEventListener('click',function(e){e.stopPropagation();show(cur+1)});$('#lb .pv').addEventListener('click',function(e){e.stopPropagation();show(cur-1)});
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='Escape')closeLb();else if(e.key==='ArrowRight')show(cur+1);else if(e.key==='ArrowLeft')show(cur-1);});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1));sx=null;});
+/* faq */
+$$('.qa button').forEach(function(b){b.addEventListener('click',function(){var q=b.parentNode,o=q.classList.toggle('open');b.setAttribute('aria-expanded',o);});});
+/* form */
+var fd=$('#fdate');var t0=jst();function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+fd.min=ymd(t0);
+function chkDate(){var v=fd.value,e=$('#eDate');if(!v){e.textContent='ご希望日を選択してください';return false;}var p=v.split('-'),d=new Date(+p[0],p[1]-1,+p[2]);
+ if(v<ymd(t0)){e.textContent='本日以降の日付を選択してください';return false;}
+ if(isClosed(d.getDay())){e.textContent=(d.getMonth()+1)+'/'+d.getDate()+'（'+WD[d.getDay()]+'）は定休日です。別の日をお選びください';return false;}
+ e.textContent='';return true;}
+fd.addEventListener('change',chkDate);
+$('#rForm').addEventListener('submit',function(ev){ev.preventDefault();var ok=true;
+ function req(id,eid,msg){var v=$('#'+id).value.trim();$('#'+eid).textContent=v?'':msg;if(!v)ok=false;return v;}
+ var nm=req('fName','eName','お名前を入力してください');var tel=req('fTel','eTel','電話番号を入力してください');
+ if(tel&&!/^[0-9０-９\-－ ]{10,14}$/.test(tel)){$('#eTel').textContent='電話番号の形式をご確認ください';ok=false;}
+ req('fMenu','eMenu','撮影メニューを選択してください');req('fTime','eTime','ご希望時間を選択してください');
+ if(!chkDate())ok=false;if(!ok)return;
+ $('#fDoneTxt').textContent=nm+' 様／'+$('#fMenu').value+'／'+fd.value.replace(/-/g,'/')+' '+$('#fTime').value+'（デモのため実際には送信されていません）';
+ $('#rForm').style.display='none';$('#fDone').classList.add('show');});
+$('#fBack').addEventListener('click',function(){$('#fDone').classList.remove('show');$('#rForm').style.display='';});
+/* reveal */
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});$$('.reveal').forEach(function(e){io.observe(e)});}else $$('.reveal').forEach(function(e){e.classList.add('in')});
+})();
+</script>
+</body></html>
