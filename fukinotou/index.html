@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>八ヶ岳・原村 ペンション ふきのとう｜1泊朝食付 7,500円〜</title>
+<meta name="description" content="八ヶ岳山麓・標高1200〜1300mの原村 第2ペンション村にある、木造りの小さな宿「ペンション ふきのとう」。開業1981年・客室4室。1泊朝食付 大人7,500円〜。">
+<meta name="theme-color" content="#526482">
+<link rel="icon" href="data:,">
+<style>
+:root{--linen:#fbf8ef;--linen2:#f3ecda;--bud:#e4c85b;--bud2:#f1df97;--slate:#526482;--slate2:#3b4864;--night:#2c3550;--cin:#7b533b;--cin2:#a07457;--moss:#7f9a5a;--leaf:#a9bf7a;--ink:#3a2f28;--line:#e3d9c0;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;background:var(--linen);color:var(--ink);line-height:1.85;font-size:15.5px;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.serif{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+/* ===== intro ===== */
+#intro{position:fixed;inset:0;z-index:200;background:radial-gradient(120% 70% at 50% 18%,#56688a 0%,var(--slate2) 46%,var(--night) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.4vh,22px);padding:24px 20px 76px;transition:opacity .6s ease,visibility .6s;cursor:pointer}
+#intro.out{opacity:0}
+#intro.gone{display:none}
+.stage{width:min(300px,78vw,40vh);aspect-ratio:300/240;flex:none}
+.stage svg{width:100%;height:100%;display:block;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 84%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 84%,transparent 100%)}
+.intro-txt{text-align:center;color:var(--linen);flex:none;max-width:100%}
+.intro-txt .tag{display:inline-block;font-size:clamp(12px,3.4vw,14px);line-height:1.6;letter-spacing:.34em;color:var(--bud2);opacity:0;filter:blur(4px);transition:opacity .7s ease,filter .7s ease}
+.intro-txt h1{font-weight:600;font-size:clamp(28px,8.6vw,44px);letter-spacing:.12em;line-height:1.3;margin-top:6px}
+.intro-txt h1 span{display:block;width:max-content;margin:0 auto;opacity:0;filter:blur(5px);transition:opacity .7s ease,filter .7s ease}
+.intro-txt h1 span.s{font-size:.5em;letter-spacing:.3em;line-height:1.5;margin-bottom:6px;color:var(--linen2)}
+.intro-txt .sub{display:block;width:max-content;max-width:100%;margin:14px auto 0;line-height:1.6;font-size:clamp(11.5px,3.2vw,13px);letter-spacing:.18em;color:#c9d1e3;opacity:0;transition:opacity .7s ease}
+#intro.t1 .tag,#intro.t1 h1 span{opacity:1;filter:none}
+#intro.t1 h1 span:nth-child(2){transition-delay:.12s}
+#intro.t2 .sub{opacity:1}
+#skip{position:absolute;right:16px;bottom:18px;background:rgba(251,248,239,.12);border:1px solid rgba(251,248,239,.45);color:var(--linen);border-radius:99px;padding:8px 18px;font-size:13px;letter-spacing:.12em}
+#skip:focus-visible{outline:2px solid var(--bud)}
+/* svg anim */
+.snow{transform-box:fill-box;transform-origin:center bottom;animation:melt 1.1s .15s ease-in forwards}
+.snow.b{animation-delay:.3s}.snow.c{animation-delay:.45s}
+@keyframes melt{to{transform:scale(.15,.05);opacity:0}}
+.sprout{opacity:0;transform:translateY(42px);animation:rise .8s .55s cubic-bezier(.3,1.5,.5,1) forwards}
+@keyframes rise{0%{opacity:0;transform:translateY(42px)}25%{opacity:1}100%{opacity:1;transform:translateY(0)}}
+.br{transform-box:view-box;transform-origin:150px 178px;transition:transform 1s cubic-bezier(.3,1.3,.5,1)}
+#intro.open .br.l1{transform:rotate(-38deg)}#intro.open .br.r1{transform:rotate(38deg)}
+#intro.open .br.l2{transform:rotate(-20deg)}#intro.open .br.r2{transform:rotate(20deg)}
+.core{transform-box:fill-box;transform-origin:center;transform:scale(.6);transition:transform .9s .2s cubic-bezier(.3,1.6,.5,1)}
+#intro.open .core{transform:scale(1)}
+.star{transform-box:fill-box;transform-origin:center;animation:tw 1.6s ease-in-out infinite;opacity:.2}
+.star:nth-of-type(2n){animation-delay:.4s}.star:nth-of-type(3n){animation-delay:.8s}
+@keyframes tw{50%{opacity:1;transform:scale(1.25)}}
+.glow{opacity:0;transition:opacity 1s}
+#intro.open .glow{opacity:.85}
+.ray{opacity:0;transition:opacity 1.2s .2s}
+#intro.open .ray{opacity:.55}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+/* ===== header ===== */
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,239,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;min-width:0}
+.logo svg{width:30px;height:30px;flex:none}
+.logo b{font-size:17px;letter-spacing:.08em;color:var(--slate2);white-space:nowrap}
+.logo small{display:block;font-size:10.5px;letter-spacing:.2em;color:var(--cin2);line-height:1.2}
+#gnav{display:flex;gap:4px}
+#gnav a{text-decoration:none;font-size:14px;padding:8px 11px;border-radius:99px;color:var(--slate2);white-space:nowrap}
+#gnav a:hover{background:var(--linen2)}
+#gnav a.cta{background:var(--slate);color:#fff}
+#menuBtn{display:none;width:44px;height:44px;border:0;background:var(--linen2);border-radius:50%;position:relative;flex:none}
+#menuBtn i{position:absolute;left:13px;right:13px;height:2px;background:var(--slate2);border-radius:2px;transition:.3s}
+#menuBtn i:nth-child(1){top:16px}#menuBtn i:nth-child(2){top:21px}#menuBtn i:nth-child(3){top:26px}
+body.nav-open #menuBtn i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+body.nav-open #menuBtn i:nth-child(2){opacity:0}
+body.nav-open #menuBtn i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+@media (max-width:900px){
+ #menuBtn{display:block}
+ #gnav{position:fixed;top:60px;left:0;right:0;flex-direction:column;background:var(--linen);padding:10px 20px 22px;border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.3s;box-shadow:0 18px 30px rgba(58,47,40,.12)}
+ body.nav-open #gnav{transform:none;opacity:1;visibility:visible}
+ #gnav a{padding:12px 6px;border-bottom:1px dashed var(--line);border-radius:0}
+ #gnav a.cta{text-align:center;border-radius:99px;margin-top:10px;border:0}
+}
+/* ===== hero ===== */
+.hero{position:relative;padding:34px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--bud2) 0,rgba(241,223,151,0) 70%);opacity:.6}
+.hgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;position:relative}
+.hcopy .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.2em;color:var(--moss);font-weight:600}
+.hcopy .eyebrow::before{content:"";width:22px;height:2px;background:var(--moss)}
+.hcopy h2{font-size:clamp(28px,6.4vw,48px);line-height:1.38;letter-spacing:.06em;color:var(--slate2);margin:12px 0 14px;font-weight:600}
+.hcopy h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--bud2) 62%)}
+.hcopy p.lead{font-size:15.5px;color:var(--cin)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0}
+.facts div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.facts b{display:block;font-size:19px;color:var(--slate2);line-height:1.3}
+.facts span{font-size:11.5px;color:var(--cin2);letter-spacing:.04em;line-height:1.4;display:block}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:99px;text-decoration:none;font-weight:600;letter-spacing:.06em;border:0;font-size:15px}
+.btn.p{background:var(--slate);color:#fff;box-shadow:0 6px 0 var(--slate2)}
+.btn.p:active{transform:translateY(3px);box-shadow:0 3px 0 var(--slate2)}
+.btn.y{background:var(--bud);color:var(--ink);box-shadow:0 6px 0 #c3a540}
+.btn.o{background:#fff;color:var(--slate2);border:1.5px solid var(--slate)}
+.hphoto{position:relative}
+.hphoto .frame{border-radius:58% 42% 46% 54%/52% 46% 54% 48%;overflow:hidden;aspect-ratio:1/0.86;box-shadow:0 20px 40px rgba(82,100,130,.22);border:7px solid #fff}
+.hphoto .frame img{width:100%;height:100%;object-fit:cover}
+.hphoto .alt{position:absolute;left:-10px;bottom:-14px;background:var(--slate);color:#fff;border-radius:16px;padding:10px 14px;font-size:12.5px;line-height:1.5;box-shadow:0 10px 20px rgba(44,53,80,.25)}
+.hphoto .alt b{display:block;font-size:20px;color:var(--bud2);letter-spacing:.04em}
+.hphoto .budmark{position:absolute;right:4px;top:-8px;width:64px;height:64px}
+.season{margin-top:26px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px dashed var(--cin2);border-radius:16px;padding:12px 14px;font-size:14px}
+.season .ic{flex:none;width:38px;height:38px;border-radius:50%;background:var(--slate);color:var(--bud2);display:grid;place-items:center;font-size:18px}
+.season b{color:var(--slate2)}
+@media (max-width:860px){.hgrid{grid-template-columns:1fr;gap:26px}.hphoto{order:-1;max-width:520px;width:100%;margin:0 auto}.facts{grid-template-columns:repeat(2,1fr)}}
+/* ===== section base ===== */
+section.sec{padding:70px 0}
+.sh{text-align:center;margin-bottom:34px}
+.sh .en{font-size:12px;letter-spacing:.36em;color:var(--moss);font-weight:700;text-transform:uppercase}
+.sh h2{font-size:clamp(23px,5.4vw,32px);color:var(--slate2);letter-spacing:.08em;margin-top:4px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px}
+.sh h2 svg{width:26px;height:26px;flex:none}
+.sh p{color:var(--cin);font-size:14.5px;margin-top:8px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+/* news */
+#news{background:var(--linen2);padding:46px 0}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ncard{background:#fff;border-radius:var(--r);padding:18px 18px 16px;border-top:5px solid var(--bud);position:relative}
+.ncard.t{border-top-color:var(--slate)}.ncard.c{border-top-color:var(--cin2)}
+.ncard .d{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--moss)}
+.ncard h3{font-size:16.5px;color:var(--slate2);margin:4px 0 6px;line-height:1.5}
+.ncard p{font-size:14px}
+@media (max-width:860px){.news{grid-template-columns:1fr}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.about .txt p{margin-bottom:12px}
+.pts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pts span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:13px;color:var(--slate2)}
+.pts span.no{color:var(--cin);border-color:#e7cdb9;background:#fbf1ea}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair figure{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 20px rgba(58,47,40,.08)}
+.pair figure:nth-child(2){margin-top:34px}
+.pair img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.pair figcaption{font-size:12.5px;padding:8px 12px;color:var(--cin)}
+.times{margin-top:16px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.times div{background:var(--slate);color:#fff;border-radius:14px;padding:10px 14px}
+.times small{display:block;font-size:11.5px;color:var(--bud2);letter-spacing:.12em}
+.times b{font-size:20px;letter-spacing:.05em}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+/* gallery */
+#gallery{background:linear-gradient(180deg,var(--linen) 0,#eef0f4 100%)}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.tabs button{border:1.5px solid var(--slate);background:#fff;color:var(--slate2);border-radius:99px;padding:8px 16px;font-size:14px;transition:.25s}
+.tabs button.on{background:var(--slate);color:#fff}
+.gtext{text-align:center;max-width:680px;margin:0 auto 20px;font-size:14.5px;color:var(--cin);min-height:3.4em}
+.ggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gitem{border:0;padding:0;background:#fff;border-radius:16px;overflow:hidden;text-align:left;box-shadow:0 8px 18px rgba(44,53,80,.08);animation:pop .5s ease both}
+@keyframes pop{from{opacity:0;transform:scale(.96) translateY(10px)}}
+.gitem .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.gitem img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gitem:hover img{transform:scale(1.05)}
+.gitem .ph::after{content:"＋";position:absolute;right:10px;bottom:10px;width:30px;height:30px;border-radius:50%;background:rgba(251,248,239,.92);color:var(--slate2);display:grid;place-items:center;font-size:16px}
+.gitem span{display:block;padding:9px 12px 11px;font-size:13px;color:var(--ink);line-height:1.5}
+@media (max-width:860px){.ggrid{grid-template-columns:repeat(2,1fr);gap:10px}}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:300;background:rgba(32,38,56,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 12px 20px;touch-action:pan-y}
+#lb.show{display:flex}
+#lb figure{max-width:min(1000px,100%);width:100%;text-align:center}
+#lbImg{max-height:72vh;max-width:100%;margin:0 auto;border-radius:10px;background:#fff;object-fit:contain}
+#lbCap{color:var(--linen);font-size:14px;margin-top:10px;padding:0 40px}
+#lbCnt{color:var(--bud2);font-size:12px;letter-spacing:.2em;margin-top:4px}
+#lb .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px}
+#lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:20px}
+#lb .pv{left:8px}#lb .nx{right:8px}
+/* rates */
+.rgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:start}
+.ptable{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.ptable .hd{background:var(--slate);color:#fff;padding:12px 16px;font-size:14px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ptable .hd b{color:var(--bud2)}
+.prow{display:grid;grid-template-columns:5.2em 1fr auto;gap:10px;align-items:center;padding:11px 16px;border-bottom:1px dashed var(--line)}
+.prow:last-child{border:0}
+.prow .k{font-weight:700;color:var(--slate2);font-size:14.5px}
+.prow .w{font-size:13px;color:var(--cin)}
+.prow .v{font-weight:700;font-size:17px;color:var(--cin);text-align:right;white-space:nowrap}
+.notes{margin-top:14px;font-size:13.5px;background:var(--linen2);border-radius:14px;padding:12px 16px}
+.notes li{margin-left:1.1em;margin-bottom:4px}
+.calc{background:#fff;border-radius:var(--r);padding:20px;border:2px solid var(--bud);position:relative}
+.calc h3{font-size:17px;color:var(--slate2);margin-bottom:4px}
+.calc .cap{font-size:12.5px;color:var(--cin2);margin-bottom:12px}
+.crow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dotted var(--line)}
+.crow label{font-size:14px}
+.crow label small{display:block;font-size:11.5px;color:var(--cin2);line-height:1.3}
+.step{display:flex;align-items:center;gap:6px;flex:none}
+.step button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--slate);background:#fff;color:var(--slate2);font-size:18px;line-height:1}
+.step output{min-width:1.6em;text-align:center;font-weight:700;font-size:17px}
+.solo{display:none;margin-top:10px;background:#f4f6fa;border-radius:12px;padding:10px 12px;font-size:13.5px}
+.solo.show{display:block}
+.solo .seg{display:flex;gap:6px;margin:6px 0}
+.solo .seg button{flex:1;border:1.5px solid var(--slate);background:#fff;border-radius:99px;padding:6px 0;font-size:13.5px;color:var(--slate2)}
+.solo .seg button.on{background:var(--slate);color:#fff}
+.res{margin-top:14px;background:var(--night);color:#fff;border-radius:14px;padding:14px 16px}
+.res .ln{display:flex;justify-content:space-between;font-size:13.5px;gap:8px}
+.res .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(255,255,255,.2);margin-top:8px;padding-top:8px;gap:8px}
+.res .tot b{font-size:26px;color:var(--bud2);letter-spacing:.03em}
+.res small{display:block;font-size:11.5px;color:#c9d1e3;margin-top:6px;line-height:1.6}
+.tax{margin-top:14px;display:flex;gap:12px;align-items:flex-start;background:#fff7d9;border-radius:14px;padding:12px 14px;font-size:13.5px;border:1px solid var(--bud)}
+.tax b{color:var(--cin)}
+@media (max-width:860px){.rgrid{grid-template-columns:1fr}}
+/* stay info */
+#stay{background:var(--linen2)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.icard{background:#fff;border-radius:var(--r);padding:18px}
+.icard h3{font-size:15.5px;color:var(--slate2);display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.icard h3 i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--bud2);display:grid;place-items:center;font-size:14px;flex:none}
+.icard li{font-size:13.8px;margin-left:1.1em;margin-bottom:4px}
+@media (max-width:860px){.info{grid-template-columns:1fr}}
+/* around */
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:18px}
+.chips button{border:0;background:#fff;border-radius:99px;padding:8px 15px;font-size:13.5px;color:var(--cin);box-shadow:inset 0 0 0 1.5px var(--cin2)}
+.chips button.on{background:var(--cin);color:#fff;box-shadow:none}
+.spots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.spot{background:#fff;border-radius:16px;padding:14px 16px;border-left:5px solid var(--leaf);animation:pop .45s ease both}
+.spot[data-k=onsen]{border-left-color:var(--slate)}
+.spot[data-k=food]{border-left-color:var(--bud)}
+.spot h4{font-size:15px;color:var(--slate2);line-height:1.5}
+.spot .tm{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--moss);border-radius:99px;padding:1px 10px;margin:4px 0}
+.spot[data-k=onsen] .tm{background:var(--slate)}
+.spot[data-k=food] .tm{background:var(--cin2)}
+.spot p{font-size:13.3px}
+.seasons{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+.sz{border-radius:var(--r);padding:18px;background:#fff;position:relative;overflow:hidden}
+.sz h3{font-size:16px;color:var(--slate2);margin-bottom:6px}
+.sz.w{background:var(--night);color:#e8ecf4}.sz.w h3{color:var(--bud2)}
+.sz p{font-size:13.8px}
+@media (max-width:860px){.spots{grid-template-columns:1fr}.seasons{grid-template-columns:1fr}}
+/* access */
+.agrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.addr{background:#fff;border-radius:var(--r);padding:20px;border:1px solid var(--line)}
+.addr dl{display:grid;grid-template-columns:5.4em 1fr;gap:8px 12px;font-size:14px}
+.addr dt{font-weight:700;color:var(--slate2)}
+.route{margin-top:14px;display:grid;gap:10px}
+.route div{display:flex;gap:12px;align-items:flex-start;background:var(--linen2);border-radius:14px;padding:12px 14px;font-size:13.8px}
+.route i{font-style:normal;flex:none;width:36px;height:36px;border-radius:50%;background:var(--slate);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+.maps{display:grid;gap:12px}
+.mapbtn{border:0;padding:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 18px rgba(44,53,80,.08);text-align:left}
+.mapbtn img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#fff;padding:6px}
+.mapbtn span{display:block;padding:8px 12px;font-size:13px;color:var(--slate2);border-top:1px solid var(--line)}
+.warn{margin-top:12px;font-size:13.5px;background:#eef0f4;border-radius:12px;padding:10px 14px;color:var(--slate2)}
+@media (max-width:860px){.agrid{grid-template-columns:1fr}}
+/* form */
+#reserve{background:radial-gradient(90% 60% at 50% 0,#56688a 0,var(--slate2) 55%,var(--night) 100%);color:#fff}
+#reserve .sh h2{color:#fff}#reserve .sh p{color:#d6dbe7}#reserve .sh .en{color:var(--bud2)}
+.fwrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:start}
+.direct{display:grid;gap:12px}
+.direct a{display:block;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:16px 18px;text-decoration:none}
+.direct small{display:block;font-size:12px;color:var(--bud2);letter-spacing:.14em}
+.direct b{font-size:21px;letter-spacing:.04em;word-break:break-all}
+.direct p{font-size:12.5px;color:#d6dbe7}
+form#rform{background:var(--linen);color:var(--ink);border-radius:var(--r);padding:22px;position:relative}
+.demo{display:inline-block;font-size:11.5px;background:var(--bud);color:var(--ink);border-radius:99px;padding:2px 10px;font-weight:700;margin-bottom:10px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;font-weight:700;color:var(--slate2)}
+.field label em{font-style:normal;color:#b2452f;font-size:11px;margin-left:4px}
+.field input,.field select,.field textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:11px 12px;font:inherit;font-size:16px;color:var(--ink);line-height:1.4}
+.field input[type=date]{display:block;min-height:46px;text-align:left}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--slate) 50%),linear-gradient(135deg,var(--slate) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--slate)}
+.field .er{display:none;font-size:12px;color:#b2452f}
+.field.bad input,.field.bad select{border-color:#b2452f}
+.field.bad .er{display:block}
+.hint{font-size:12px;color:var(--cin2)}
+#rform .sub{margin-top:16px;width:100%}
+#done{display:none;background:var(--linen);color:var(--ink);border-radius:var(--r);padding:24px;text-align:center}
+#done.show{display:block;animation:pop .5s ease}
+#done h3{color:var(--slate2);font-size:19px;margin:8px 0}
+#doneList{text-align:left;margin:12px auto;max-width:420px;font-size:14px;background:#fff;border-radius:12px;padding:12px 16px;list-style:none}
+#doneList li{border-bottom:1px dashed var(--line);padding:4px 0;word-break:break-all}
+@media (max-width:860px){.fwrap{grid-template-columns:1fr}}
+@media (max-width:420px){.fgrid{grid-template-columns:1fr}}
+/* footer */
+footer{background:var(--night);color:#c9d1e3;padding:36px 0 110px;font-size:13px;text-align:center}
+footer b{color:#fff;font-size:16px;letter-spacing:.1em}
+footer p{margin-top:6px}
+/* bottom bar */
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(251,248,239,.96);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
+#bbar.show{transform:none}
+#bbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:99px;padding:12px 6px;text-decoration:none;font-weight:700;font-size:14.5px}
+#bbar .tel{background:var(--slate);color:#fff}
+#bbar .rs{background:var(--bud);color:var(--ink)}
+@media (max-width:900px){#bbar{display:flex}}
+@media (min-width:901px){footer{padding-bottom:40px}}
+</style>
+<meta property="og:title" content="ペンション ふきのとう" />
+<meta property="og:description" content="八ヶ岳山麓の原村にある、季節の草花に囲まれた木造りの小さなペンションです。" />
+<meta property="og:url" content="https://opaque-arbor-z5tw.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+
+<div id="intro" aria-label="オープニング演出（タップでスキップ）" role="dialog">
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 300 240" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f1df97" stop-opacity=".9"/><stop offset="1" stop-color="#f1df97" stop-opacity="0"/></radialGradient>
+        <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d6247"/><stop offset="1" stop-color="#5e3f2c"/></linearGradient>
+        <radialGradient id="budg" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#f6e7a6"/><stop offset=".6" stop-color="#e4c85b"/><stop offset="1" stop-color="#b9a142"/></radialGradient>
+      </defs>
+      <g class="ray"><path d="M150 150 L120 0 L180 0Z M150 150 L40 10 L80 0Z M150 150 L260 10 L220 0Z" fill="#f1df97" opacity=".18"/></g>
+      <path class="star" d="M40 40l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#f6e7a6"/>
+      <path class="star" d="M250 30l1.6 5 5 1.6-5 1.6-1.6 5-1.6-5-5-1.6 5-1.6z" fill="#fff"/>
+      <path class="star" d="M84 92l1.3 4 4 1.3-4 1.3-1.3 4-1.3-4-4-1.3 4-1.3z" fill="#fff"/>
+      <path class="star" d="M222 86l1.8 5.4 5.4 1.8-5.4 1.8-1.8 5.4-1.8-5.4-5.4-1.8 5.4-1.8z" fill="#f6e7a6"/>
+      <path class="star" d="M150 18l1.2 3.6 3.6 1.2-3.6 1.2-1.2 3.6-1.2-3.6-3.6-1.2 3.6-1.2z" fill="#fff"/>
+      <path class="star" d="M18 120l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" fill="#fff"/>
+      <path class="star" d="M280 128l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" fill="#fff"/>
+      <path d="M0 196 L58 150 L96 176 L150 128 L206 174 L244 150 L300 190 L300 240 L0 240Z" fill="#3e4c6c" opacity=".85"/>
+      <path d="M150 128 L136 140 L144 142 L150 136 L157 143 L165 140Z" fill="#e9edf5" opacity=".7"/>
+      <ellipse class="glow" cx="150" cy="168" rx="70" ry="54" fill="url(#gl)"/>
+      <path d="M0 206 Q150 178 300 206 L300 240 L0 240Z" fill="url(#soil)"/>
+      <g class="sprout">
+        <path class="br l2" d="M150 178 C126 170 118 146 128 124 C140 136 148 156 150 178Z" fill="#8fab62"/>
+        <path class="br r2" d="M150 178 C174 170 182 146 172 124 C160 136 152 156 150 178Z" fill="#8fab62"/>
+        <path class="br l1" d="M150 180 C118 176 104 150 114 124 C132 138 146 158 150 180Z" fill="#a9bf7a"/>
+        <path class="br r1" d="M150 180 C182 176 196 150 186 124 C168 138 154 158 150 180Z" fill="#a9bf7a"/>
+        <g class="core"><circle cx="150" cy="150" r="24" fill="url(#budg)"/>
+          <g fill="#fbf3c9"><circle cx="142" cy="142" r="3"/><circle cx="153" cy="138" r="2.6"/><circle cx="160" cy="147" r="2.8"/><circle cx="146" cy="153" r="2.6"/><circle cx="156" cy="157" r="2.4"/><circle cx="139" cy="160" r="2.2"/></g></g>
+        <path d="M150 180 C126 182 120 166 124 152 C136 160 146 168 150 180Z" fill="#7f9a5a"/>
+        <path d="M150 180 C174 182 180 166 176 152 C164 160 154 168 150 180Z" fill="#7f9a5a"/>
+      </g>
+      <path class="snow" d="M60 212 Q100 186 142 206 Q150 214 60 214Z" fill="#fbf8ef"/>
+      <path class="snow b" d="M150 210 Q196 180 246 208 Q250 214 150 214Z" fill="#fbf8ef"/>
+      <path class="snow c" d="M0 220 Q150 196 300 220 L300 240 L0 240Z" fill="#fbf8ef"/>
+    </svg>
+  </div>
+  <div class="intro-txt">
+    <span class="tag serif">八ヶ岳・原村</span>
+    <h1 class="serif"><span class="s">ペンション</span><span>ふきのとう</span></h1>
+    <span class="sub">標高1200〜1300mの高原に建つ 木造りの小さな宿</span>
+  </div>
+  <button id="skip" type="button">スキップ ▶</button>
+</div>
+
+<header class="top">
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="ペンション ふきのとう トップへ">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C10 33 7 24 10 15c6 4 9 11 10 19z" fill="#a9bf7a"/><path d="M20 34c10-1 13-10 10-19-6 4-9 11-10 19z" fill="#a9bf7a"/><circle cx="20" cy="19" r="8" fill="#e4c85b"/><path d="M20 35c-7 0-9-6-8-10 4 3 7 6 8 10zM20 35c7 0 9-6 8-10-4 3-7 6-8 10z" fill="#7f9a5a"/></svg>
+      <span><small>八ヶ岳・原村</small><b class="serif">ペンション ふきのとう</b></span>
+    </a>
+    <nav id="gnav" aria-label="メインメニュー">
+      <a href="#about">宿のこと</a><a href="#gallery">写真</a><a href="#rates">料金</a><a href="#stay">ご案内</a><a href="#around">周辺</a><a href="#access">アクセス</a><a class="cta" href="#reserve">ご予約・相談</a>
+    </nav>
+    <button id="menuBtn" type="button" aria-label="メニューを開く" aria-controls="gnav"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hgrid">
+    <div class="hcopy">
+      <span class="eyebrow">原村 第2ペンション村</span>
+      <h2 class="serif">庭に季節の草花が咲く<br><em>木造りの小さな宿</em></h2>
+      <p class="lead">八ヶ岳山麓、標高1200m〜1300mに広がるなだらかな高原。少ない人数と組数の受け入れで、静かな時間をお過ごしいただけます。</p>
+      <div class="facts">
+        <div><b>1981</b><span>年 開業</span></div>
+        <div><b>4室</b><span>客室数</span></div>
+        <div><b>10名</b><span>様前後 定員</span></div>
+        <div><b>朝食付</b><span>夕食なし営業</span></div>
+      </div>
+      <div class="btns">
+        <a class="btn p" href="#reserve">ご宿泊の相談をする</a>
+        <a class="btn o" href="#rates">料金を見る</a>
+      </div>
+      <div class="season" id="seasonBox"><span class="ic" aria-hidden="true">✦</span><div id="seasonTxt"></div></div>
+    </div>
+    <div class="hphoto">
+      <div class="frame"><img src="img/house-garden.jpg" alt="ペンション ふきのとうの木造りの建物と、ガーデンテーブルのある庭" width="626" height="354"></div>
+      <svg class="budmark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M20 33C11 32 8 24 11 16c6 4 8 10 9 17z" fill="#a9bf7a"/><path d="M20 33c9-1 12-9 9-17-6 4-8 10-9 17z" fill="#a9bf7a"/><circle cx="20" cy="19" r="7" fill="#e4c85b"/></svg>
+      <div class="alt">大人1泊朝食付<b>7,500円〜</b>2026年4月改定料金</div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="news">
+      <article class="ncard reveal"><span class="d">2026.04 料金改定</span><h3>宿泊料金を改定しました</h3><p>電話やメールなど直接のご予約の場合、大人（中学生以上）1泊朝食付 7,500円より。子供・幼児・乳児料金もございます。</p></article>
+      <article class="ncard t reveal"><span class="d">2026.06〜 長野県宿泊税</span><h3>長野県宿泊税がかかります</h3><p>所定宿泊料金以上の場合のみ。当ペンションでは、大人1泊朝食付を1名様でご利用の場合に200円の宿泊税がかかります。</p></article>
+      <article class="ncard c reveal"><span class="d">ただいまの営業</span><h3>朝食付き（夕食なし）で営業中</h3><p>夕食は徒歩2分の「レストランK」など、周辺の食事処もご案内しています。メールでのご予約・お問い合わせもOKです。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="sh reveal"><span class="en">About</span><h2 class="serif"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C10 33 7 24 10 15c6 4 9 11 10 19z" fill="#a9bf7a"/><path d="M20 34c10-1 13-10 10-19-6 4-9 11-10 19z" fill="#a9bf7a"/><circle cx="20" cy="19" r="8" fill="#e4c85b"/></svg>宿のこと</h2><p>暖かい雰囲気の木造りの小さな宿です</p></div>
+    <div class="about">
+      <div class="txt reveal">
+        <p>八ヶ岳を望む原村ペンションビレッジ（第2ペンション村）で1981年に開業。客室は4室、定員10名様前後の小さな宿です。</p>
+        <p>庭には季節の草花。木の食堂や窓辺に花が咲くテラスなど、手入れの行き届いた庭と山の景色に囲まれて過ごせます。少ない人数と組数の受け入れで営業しておりますので、どうぞご利用ください。</p>
+        <div class="pts"><span>建物内は全面禁煙</span><span>Free WiFi</span><span>カード決済可</span><span>土健保 保養所契約</span><span class="no">ペット同宿はできません</span></div>
+        <div class="times"><div><small>CHECK IN</small><b>15:00〜</b></div><div><small>CHECK OUT</small><b>〜10:00</b></div></div>
+        <p class="hint" style="margin-top:8px">ご到着が午後6時を過ぎそうな場合は、お電話をいただけると助かります。</p>
+      </div>
+      <div class="pair reveal">
+        <figure><img src="img/window-flowers.jpg" alt="窓辺に咲く夏の花とテラス" width="480" height="270" loading="lazy"><figcaption>窓辺に咲く夏の花</figcaption></figure>
+        <figure><img src="img/dining-room.jpg" alt="赤いペンダントライトが下がる木造りの食堂" width="452" height="302" loading="lazy"><figcaption>朝食をお召し上がりいただく木の食堂</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="sh reveal"><span class="en">Gallery</span><h2 class="serif">宿と高原の写真</h2><p>写真をタップすると大きく表示されます（スワイプで切替）</p></div>
+    <div class="tabs" id="gtabs" role="tablist">
+      <button type="button" data-g="all" class="on">すべて</button>
+      <button type="button" data-g="house">宿と庭</button>
+      <button type="button" data-g="dining">朝食の食堂</button>
+      <button type="button" data-g="flower">高原の花と四季</button>
+    </div>
+    <p class="gtext" id="gtext"></p>
+    <div class="ggrid" id="ggrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="rates">
+  <div class="wrap">
+    <div class="sh reveal"><span class="en">Rates</span><h2 class="serif">宿泊料金<span style="font-size:.55em;color:var(--cin2)">2026年4月改定</span></h2><p>電話やメールなど直接のご予約の場合の料金です（1泊朝食付・お一人様当り）</p></div>
+    <div class="rgrid">
+      <div class="reveal">
+        <div class="ptable">
+          <div class="hd"><span>1泊朝食付 お一人様当り</span><b>2026年4月改定</b></div>
+          <div class="prow"><span class="k">大人</span><span class="w">中学生以上</span><span class="v">7,500円</span></div>
+          <div class="prow"><span class="k">子供A</span><span class="w">小学生以上で大人用朝食</span><span class="v">6,500円</span></div>
+          <div class="prow"><span class="k">子供B</span><span class="w">小学生低学年で幼児用朝食</span><span class="v">6,000円</span></div>
+          <div class="prow"><span class="k">幼児A</span><span class="w">未就学児、幼児用朝食</span><span class="v">5,000円</span></div>
+          <div class="prow"><span class="k">幼児B</span><span class="w">3歳以下でベッドなし朝食あり</span><span class="v">2,000円</span></div>
+          <div class="prow"><span class="k">乳児A</span><span class="w">添寝（朝食はパン、牛乳のみ）</span><span class="v">1,000円</span></div>
+          <div class="prow"><span class="k">乳児B</span><span class="w">赤ちゃんで何もいらない</span><span class="v">無料</span></div>
+        </div>
+        <ul class="notes">
+          <li>1泊朝食付で1室を1名様でご利用の場合は、夏季8,500円、冬季9,000円となります。</li>
+          <li>ただし、同じグループやご家族のうちの1名様が1室をご利用の場合は、夏季7,500円、冬季8,000円となります。</li>
+        </ul>
+        <div class="tax"><span aria-hidden="true">🏔</span><div><b>2026年6月より 長野県宿泊税</b><br>所定宿泊料金以上の場合のみかかります。当ペンションの場合、大人1泊朝食付を1名様でご利用の場合に200円の宿泊税がかかります。</div></div>
+      </div>
+      <div class="calc reveal" id="calc">
+        <h3>宿泊料金の目安を計算</h3>
+        <p class="cap">上の公式料金表の金額のみで計算します（宿泊税は大人1名1泊200円で加算）</p>
+        <div id="crows"></div>
+        <div class="crow"><label for="nights">泊数</label><select id="nights" style="border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;font:inherit;background:#fff"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+        <div class="solo" id="solo">
+          <b>1室を1名様でご利用の場合</b>
+          <div class="seg" id="sseason"><button type="button" data-s="summer" class="on">夏季</button><button type="button" data-s="winter">冬季</button></div>
+          <label style="display:flex;gap:8px;align-items:center;font-size:13px"><input type="checkbox" id="sgroup" style="width:18px;height:18px">同じグループ・ご家族のうちの1名様が1室を利用</label>
+        </div>
+        <div class="res" aria-live="polite">
+          <div class="ln"><span>宿泊料金（朝食付）</span><span id="rBase">0円</span></div>
+          <div class="ln"><span>長野県宿泊税（大人分）</span><span id="rTax">0円</span></div>
+          <div class="tot"><span>合計の目安</span><b id="rTot">0円</b></div>
+          <small id="rNote"></small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="stay">
+  <div class="wrap">
+    <div class="sh reveal"><span class="en">Information</span><h2 class="serif">ご滞在のご案内</h2></div>
+    <div class="info">
+      <div class="icard reveal"><h3><i>🛁</i>お風呂・アメニティ</h3><ul><li>浴室には石鹸、ボディソープ、シャンプー（リンスイン）を備えております</li><li>洗面具・バスタオル・パジャマはできるだけご持参ください</li><li>ゆかたのご用意ができます（有料300円）</li><li>洗いタオルは無料（お部屋に用意してあります）。歯ブラシが必要な場合はお申し出ください</li></ul></div>
+      <div class="icard reveal"><h3><i>🌿</i>宿のお約束</h3><ul><li>客室を含めて建物内はすべて禁煙です</li><li>ペット同宿はできません</li><li>野鳥や小動物の保護のため、ペンションビレッジ内およびその周辺は打ち上げ花火は禁止です</li><li>【保養所契約】土健保保養所契約あります</li></ul></div>
+      <div class="icard reveal"><h3><i>❄</i>冬にお越しの方へ</h3><ul><li>冬季に車でお出かけの場合は、スタッドレスタイヤ、チェーンなどの滑り止めのご用意が必要です</li><li>スキー場は車で30分〜1時間の範囲に、富士見高原、富士見パノラマ、白樺湖、車山周辺があります</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="around">
+  <div class="wrap">
+    <div class="sh reveal"><span class="en">Around</span><h2 class="serif">原村周辺の楽しみ</h2><p>当ペンションからの所要時間でご案内します</p></div>
+    <div class="chips" id="chips">
+      <button type="button" data-f="all" class="on">すべて</button>
+      <button type="button" data-f="near">徒歩・車10分以内</button>
+      <button type="button" data-f="spot">遊び所・観光地</button>
+      <button type="button" data-f="onsen">周辺の温泉</button>
+      <button type="button" data-f="food">食事処</button>
+    </div>
+    <div class="spots" id="spots"></div>
+    <div class="seasons">
+      <div class="sz reveal"><h3>🌼 夏の花めぐり</h3><p>2025年初夏に八ヶ岳農場花畑「ヤッツガーデン」がオープン（毎年7月初旬にオープン・冬季休み）。八ヶ岳を背景にした広大な農地に様々な花が咲き誇ります。直売所・牛の放牧地・ヤギさん小屋のある広場とは別の場所になりますのでご注意ください。富士見パノラマリゾートのゴンドラリフト13分で標高1780mの山頂駅へ。入笠湿原の木道を歩き、1〜1時間半程度で入笠山山頂（1955m）へも（山歩き用の靴は必須）。</p></div>
+      <div class="sz w reveal"><h3>✦ 冬の星空</h3><p>原村の冬は静かな自然を楽しむ季節です。特に冬は空気が澄んでいますので、条件が良ければ天の川や数多くの星座が見えます。夏はマウンテンバイク、冬はスキーも楽しめます。富士見高原リゾートの駐車場からは富士山が大きく良く見えます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="access" style="background:var(--linen2)">
+  <div class="wrap">
+    <div class="sh reveal"><span class="en">Access</span><h2 class="serif">交通案内</h2></div>
+    <div class="agrid">
+      <div class="addr reveal">
+        <dl>
+          <dt>住所</dt><dd>〒391-0114<br>長野県諏訪郡原村 第2ペンション村</dd>
+          <dt>電話</dt><dd><a href="tel:0266742416">0266-74-2416</a></dd>
+          <dt>メール</dt><dd style="word-break:break-all"><a href="mailto:pensionfukinotou@nifty.com">pensionfukinotou@nifty.com</a></dd>
+        </dl>
+        <div class="route">
+          <div><i>車</i><p>中央道 諏訪南ICより八ヶ岳を目指して直進、約15分。小淵沢ICからは約20〜25分。</p></div>
+          <div><i>電車</i><p>JR中央本線 茅野駅からタクシー25分、または富士見駅からタクシー20分。「原村第2ペンション『ふきのとう』」とお伝えください。茅野駅発 美濃戸口行バスで30分「八ケ岳中央農業実践大学校前」下車、徒歩20分（バスの運行は時期によって大幅に変わりますのでご注意ください）。</p></div>
+          <div><i>バス</i><p>高速バス：中央自動車道「富士見」または「原」バス停下車、そこからタクシーで15分。</p></div>
+        </div>
+        <p class="warn">冬季に車でお越しの際は、スタッドレスタイヤ・チェーンなど滑り止めのご用意が必要です。</p>
+      </div>
+      <div class="maps reveal">
+        <button class="mapbtn" type="button" data-lb="map" data-i="0"><img src="img/map-area.gif" alt="諏訪南IC・小淵沢ICからペンションふきのとうまでの広域交通案内図" width="648" height="483" loading="lazy"><span>広域の交通案内図（タップで拡大）</span></button>
+        <button class="mapbtn" type="button" data-lb="map" data-i="1"><img src="img/map-village.jpg" alt="第2ペンションビレッジ内の案内図" width="938" height="681" loading="lazy"><span>第2ペンションビレッジ案内図（タップで拡大）</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reserve">
+  <div class="wrap">
+    <div class="sh reveal"><span class="en">Reservation</span><h2 class="serif">ご宿泊ご予約・お問い合わせ</h2><p>お電話のほか、メールでのご予約・お問い合わせもOKです</p></div>
+    <div class="fwrap">
+      <div class="direct reveal">
+        <a href="tel:0266742416"><small>TEL</small><b>0266-74-2416</b><p>お電話でのご予約・お問い合わせ</p></a>
+        <a href="mailto:pensionfukinotou@nifty.com"><small>MAIL</small><b>pensionfukinotou@nifty.com</b><p>メールでのご予約、お問い合わせもOKです</p></a>
+      </div>
+      <div class="reveal">
+        <form id="rform" novalidate>
+          <span class="demo">デモフォーム（実際には送信されません）</span>
+          <div class="fgrid">
+            <div class="field"><label for="fname">お名前<em>必須</em></label><input id="fname" autocomplete="name" placeholder="例）原村 花子"><span class="er">お名前をご入力ください</span></div>
+            <div class="field"><label for="ftel">お電話番号<em>必須</em></label><input id="ftel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）090-0000-0000"><span class="er">お電話番号をご入力ください</span></div>
+            <div class="field full"><label for="fmail">メールアドレス</label><input id="fmail" type="email" autocomplete="email" placeholder="例）name@example.jp"><span class="er">メールアドレスの形式をご確認ください</span></div>
+            <div class="field"><label for="fdate">ご到着日<em>必須</em></label><input id="fdate" type="date"><span class="er">明日以降の日付をお選びください</span><span class="hint" id="dhint">チェックインは午後3時以降です</span></div>
+            <div class="field"><label for="fnights">泊数</label><select id="fnights"><option>1泊</option><option>2泊</option><option>3泊</option><option>4泊以上</option></select></div>
+            <div class="field"><label for="fadult">大人（中学生以上）</label><select id="fadult"><option>1名</option><option selected>2名</option><option>3名</option><option>4名</option><option>5名以上</option></select></div>
+            <div class="field"><label for="fchild">お子様</label><select id="fchild"><option>なし</option><option>1名</option><option>2名</option><option>3名以上</option></select></div>
+            <div class="field full"><label for="ftype">ご用件<em>必須</em></label><select id="ftype"><option value="">選択してください</option><option>ご宿泊の予約希望</option><option>空室の確認</option><option>料金・子供料金のご相談</option><option>その他のお問い合わせ</option></select><span class="er">ご用件をお選びください</span></div>
+            <div class="field full"><label for="fmsg">ご要望・ご質問</label><textarea id="fmsg" placeholder="ご到着予定時刻、お子様の年齢、ゆかた（有料）の希望など"></textarea></div>
+          </div>
+          <button class="btn y sub" type="submit">内容を確認して送信（デモ）</button>
+        </form>
+        <div id="done" role="status">
+          <svg viewBox="0 0 40 40" width="54" height="54" aria-hidden="true" style="margin:0 auto"><path d="M20 34C10 33 7 24 10 15c6 4 9 11 10 19z" fill="#a9bf7a"/><path d="M20 34c10-1 13-10 10-19-6 4-9 11-10 19z" fill="#a9bf7a"/><circle cx="20" cy="19" r="8" fill="#e4c85b"/></svg>
+          <h3 class="serif">送信内容を受け付けました（デモ）</h3>
+          <p style="font-size:13.5px">これは見本サイトのデモ動作です。実際の送信・予約は行われていません。</p>
+          <ul id="doneList"></ul>
+          <button class="btn o" type="button" id="again">入力画面に戻る</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <b class="serif">ペンション ふきのとう</b>
+  <p>〒391-0114 長野県諏訪郡原村 第2ペンション村<br>TEL 0266-74-2416　／　pensionfukinotou@nifty.com</p>
+  <p style="font-size:11.5px;opacity:.7;margin-top:14px">※本ページはリニューアル提案用の見本サイトです。</p>
+</footer>
+
+<div id="bbar"><a class="tel" href="tel:0266742416">📞 電話する</a><a class="rs" href="#reserve">✉ 宿泊相談</a></div>
+
+<div id="lb" aria-hidden="true">
+  <button class="x" type="button" aria-label="閉じる">×</button>
+  <button class="nv pv" type="button" aria-label="前の写真">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption><div id="lbCnt"></div></figure>
+  <button class="nv nx" type="button" aria-label="次の写真">›</button>
+</div>
+
+<script>
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+/* intro */
+var intro=$('#intro'),done=false,timers=[];
+function endIntro(){if(done)return;done=true;timers.forEach(clearTimeout);intro.classList.add('out');setTimeout(function(){intro.classList.add('gone');document.body.classList.remove('lock');},600);}
+timers.push(setTimeout(function(){intro.classList.add('open')},1250));
+timers.push(setTimeout(function(){intro.classList.add('t1')},1500));
+timers.push(setTimeout(function(){intro.classList.add('t2')},1950));
+timers.push(setTimeout(endIntro,3000));
+intro.addEventListener('click',endIntro);
+document.addEventListener('keydown',function(e){if(!done&&(e.key==='Escape'||e.key==='Enter'||e.key===' ')){e.preventDefault();endIntro();}});
+/* nav */
+$('#menuBtn').addEventListener('click',function(){document.body.classList.toggle('nav-open')});
+$$('#gnav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open')})});
+/* season */
+var m=new Date().getMonth()+1,st;
+if(m===12||m<=2)st='<b>冬の原村</b>：空気が澄み、条件が良ければ天の川や数多くの星座が見えます。お車の方はスタッドレスタイヤ・チェーンなどの滑り止めをご用意ください。';
+else if(m<=5)st='<b>春の原村</b>：雪解けの高原に草花が芽吹く季節。庭には季節の草花が咲きます。';
+else if(m<=8)st='<b>夏の原村</b>：毎年7月初旬にヤッツガーデンがオープン。入笠湿原の花々や富士見高原「花の里」も見どころです。';
+else st='<b>秋の原村</b>：徒歩2分のマルヤチ池から紅葉の八ヶ岳を望めます。';
+$('#seasonTxt').innerHTML=st;
+/* gallery */
+var G=[
+ {g:'house',s:'img/house-garden.jpg',c:'木造りの建物とガーデンテーブルのある庭'},
+ {g:'house',s:'img/garden-path.jpg',c:'季節の草花に囲まれた庭の小径'},
+ {g:'house',s:'img/window-flowers.jpg',c:'窓辺に咲く夏の花'},
+ {g:'dining',s:'img/dining-room.jpg',c:'朝食をお召し上がりいただく木の食堂'},
+ {g:'flower',s:'img/farm-field-june.jpg',c:'八ヶ岳を背景に広がる花畑'},
+ {g:'flower',s:'img/yatsu-garden-aug.jpg',c:'色とりどりの花が咲き誇る八ヶ岳農場花畑「ヤッツガーデン」'},
+ {g:'flower',s:'img/autumn-yatsugatake.jpg',c:'徒歩2分、八ヶ岳自然文化園下のマルヤチ池から見る秋の八ヶ岳'}];
+var GT={all:'宿の庭、木の食堂、そして原村の花と四季。小さな宿のまわりに広がる風景です。',house:'庭には季節の草花。暖かい雰囲気の木造りの小さな宿です。',dining:'現在は朝食付き（夕食なし）で営業しています。木のぬくもりのある食堂で朝のひとときを。',flower:'八ヶ岳山麓・標高1200〜1300mの高原。夏の花畑から秋の紅葉まで、四季の景色が楽しめます。'};
+var MAPS=[{s:'img/map-area.gif',c:'広域の交通案内図（諏訪南IC・小淵沢IC方面から）'},{s:'img/map-village.jpg',c:'第2ペンションビレッジ案内図'}];
+var cur=[],idx=0;
+function renderG(k){var list=G.filter(function(x){return k==='all'||x.g===k});$('#gtext').textContent=GT[k];
+ $('#ggrid').innerHTML=list.map(function(x,i){return '<button type="button" class="gitem" style="animation-delay:'+(i*60)+'ms" data-i="'+i+'"><div class="ph"><img src="'+x.s+'" alt="'+x.c+'" loading="lazy"></div><span>'+x.c+'</span></button>'}).join('');
+ $$('#ggrid .gitem').forEach(function(b){b.addEventListener('click',function(){openLb(list,+b.dataset.i)})});}
+$$('#gtabs button').forEach(function(b){b.addEventListener('click',function(){$$('#gtabs button').forEach(function(x){x.classList.toggle('on',x===b)});renderG(b.dataset.g)})});
+renderG('all');
+var lb=$('#lb');
+function showLb(){var x=cur[idx];$('#lbImg').src=x.s;$('#lbImg').alt=x.c;$('#lbCap').textContent=x.c;$('#lbCnt').textContent=(idx+1)+' / '+cur.length;}
+function openLb(list,i){cur=list;idx=i;showLb();lb.classList.add('show');lb.setAttribute('aria-hidden','false');document.body.classList.add('lock');}
+function closeLb(){lb.classList.remove('show');lb.setAttribute('aria-hidden','true');document.body.classList.remove('lock');}
+function mv(d){idx=(idx+d+cur.length)%cur.length;showLb();}
+$('#lb .x').addEventListener('click',closeLb);$('#lb .pv').addEventListener('click',function(e){e.stopPropagation();mv(-1)});$('#lb .nx').addEventListener('click',function(e){e.stopPropagation();mv(1)});
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')mv(1);if(e.key==='ArrowLeft')mv(-1);});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)mv(dx<0?1:-1);sx=null;});
+$$('[data-lb=map]').forEach(function(b){b.addEventListener('click',function(){openLb(MAPS,+b.dataset.i)})});
+/* calc */
+var R=[['adult','大人','中学生以上',7500,2],['ca','子供A','小学生以上・大人用朝食',6500,0],['cb','子供B','小学生低学年・幼児用朝食',6000,0],['ia','幼児A','未就学児・幼児用朝食',5000,0],['ib','幼児B','3歳以下・ベッドなし朝食あり',2000,0],['ba','乳児A','添寝・朝食はパン、牛乳のみ',1000,0],['bb','乳児B','赤ちゃんで何もいらない',0,0]];
+var cnt={};R.forEach(function(r){cnt[r[0]]=r[4]});
+$('#crows').innerHTML=R.map(function(r){return '<div class="crow"><label>'+r[1]+'（'+(r[3]?r[3].toLocaleString()+'円':'無料')+'）<small>'+r[2]+'</small></label><div class="step"><button type="button" data-k="'+r[0]+'" data-d="-1" aria-label="'+r[1]+'を減らす">−</button><output id="o_'+r[0]+'">'+r[4]+'</output><button type="button" data-k="'+r[0]+'" data-d="1" aria-label="'+r[1]+'を増やす">＋</button></div></div>'}).join('');
+var season='summer';
+function yen(n){return n.toLocaleString('ja-JP')+'円'}
+function calc(){var n=+$('#nights').value,base=0,tot=0;R.forEach(function(r){base+=r[3]*cnt[r[0]]});
+ var others=R.reduce(function(a,r){return a+(r[0]==='adult'?0:cnt[r[0]])},0),solo=cnt.adult===1&&others===0;
+ $('#solo').classList.toggle('show',solo);var note='';
+ if(solo){var g=$('#sgroup').checked;base=season==='summer'?(g?7500:8500):(g?8000:9000);note='1室を1名様でご利用：'+(season==='summer'?'夏季':'冬季')+(g?'（グループ・ご家族のうちの1名様）':'')+' 1泊'+yen(base)+'。';}
+ var persons=cnt.adult+others;
+ base*=n;var tax=200*cnt.adult*n;
+ $('#rBase').textContent=yen(base);$('#rTax').textContent=yen(tax);$('#rTot').textContent=yen(base+tax);
+ $('#rNote').textContent=(persons?persons+'名様・'+n+'泊の目安です。':'人数を選択してください。')+note+'宿泊税は公式記載（大人1泊朝食付を1名様でご利用の場合に200円）をもとに大人人数分を加算した目安です。お子様の宿泊税の扱い・夏季／冬季の期間・正式な料金はお問い合わせください。';}
+$$('#crows .step button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k,v=cnt[k]+(+b.dataset.d);v=Math.max(0,Math.min(10,v));cnt[k]=v;$('#o_'+k).textContent=v;calc();})});
+$('#nights').addEventListener('change',calc);$('#sgroup').addEventListener('change',calc);
+$$('#sseason button').forEach(function(b){b.addEventListener('click',function(){season=b.dataset.s;$$('#sseason button').forEach(function(x){x.classList.toggle('on',x===b)});calc();})});
+calc();
+/* spots */
+var S=[
+ ['spot','八ヶ岳自然文化園','徒歩2分','散策路、パターゴルフ、芝生広場、ミニ遊具、レストラン、研修室。山々の景色も良好',1],
+ ['spot','八ヶ岳美術館','徒歩15分','原村出身の彫刻家、清水多嘉示氏の彫刻と絵画、村内縄文遺跡から出土した土器などの展示。様々な企画展も',1],
+ ['spot','八ヶ岳農業大学校','車で6分・徒歩20分','のどかな景色が広がる草原、ヤギさん広場、直売所',1],
+ ['spot','八ヶ岳小さな絵本美術館','車で7分','隣接して喫茶室もあります',1],
+ ['spot','たてしな自由農園','車で5分','お土産、野菜、果物など品物が豊富。軽食レストラン、パン屋さんあり',1],
+ ['spot','茅野市・尖石遺跡','車で15分','八ヶ岳の広々とした景色の中の散策適地。竜神池、三井の森「レストラン竜神亭」、康耀堂美術館も近い',0],
+ ['spot','富士見高原リゾート','車で15分','彫刻の森、花の里、ゴルフ場。富士山が良く見えるスポットもあります',0],
+ ['spot','富士見町・井戸尻遺跡','車で20分','のどかな史跡公園と考古館。7月上旬には蓮の花が咲きます',0],
+ ['spot','富士見パノラマリゾート','車で20分','冬はスキー場、夏はマウンテンバイクコースと入笠山ハイキング。夏もお薦めです',0],
+ ['spot','入笠山（花の百名山）','パノラマからゴンドラ13分','入笠湿原（木道の散策路）、そこから徒歩1時間ほどで山頂へ',0],
+ ['spot','蓼科・霧ヶ峰・白樺湖・車山','車で30〜40分','長野県でも有数の人気観光道路ビーナスライン沿い',0],
+ ['spot','北八ヶ岳ロープウェイ','車で30分','100人乗りのロープウェイ（7分）で標高2237mの山頂駅へ。山頂駅からの散策や北横岳の登山',0],
+ ['spot','諏訪湖','車で30分','遊覧船、間欠泉、温泉、美術館、湖周のサイクリングや散策など',0],
+ ['spot','白駒の池・麦草峠','車で30〜40分','北八ヶ岳の原生林に佇む標高2300mの静かな湖。苔の森の中を徒歩20分',0],
+ ['spot','木曽・奈良井宿','車で1時間','江戸の風情漂う宿場町。保存された建物群が1kmも続きます',0],
+ ['spot','養命酒 養生の森','車で90分','工場見学、庭の散策、カフェ。伊那方面のドライブ途中に',0],
+ ['spot','かんてんぱぱガーデン','車で90分','ミュージアム、カフェ、そば処、レストラン。伊那方面のドライブ途中に',0],
+ ['onsen','もみの湯','車で3〜5分・徒歩20分','原村「もみの湯」。徒歩の帰りは上り坂になります',1],
+ ['onsen','鹿の湯','車で15分','富士見高原スキー場近く',0],
+ ['onsen','望岳の湯','車で15分','茅野市と原村の隣接地',0],
+ ['onsen','縄文の湯','車で15分','茅野市 尖石遺跡近く',0],
+ ['onsen','ゆーとろん','車で15分','パノラマスキー場下',0],
+ ['onsen','スパティオ・延命の湯','車で20分','小淵沢 道の駅',0],
+ ['food','レストランK','徒歩2分','自然文化園内。景色の良いゆったりとしたレストラン。ピザ、パスタ、カレー、スイーツや数種類の地ビールも',1],
+ ['food','アナベル（カフェ＆ランチ）','徒歩5分','第2ペンションビレッジに隣り合った小さなレストラン（ランチのみ）',1],
+ ['food','カーティス・クリーク（洋食）','徒歩5分','第2ペンションビレッジ内のハンバーグ専門レストラン（ランチのみ）',1],
+ ['food','山の幸（和食・蕎麦）','車で10分','山菜（初夏）やキノコ（秋）を使った蕎麦がおいしい。メニューもたくさん',1],
+ ['food','みんなのテンホウ','車で10分','長野県でおなじみの町中華風の中華店。ラーメン・餃子・定食など',1],
+ ['food','レストランペチカ（洋食）','諏訪南ICから約3分','ズームラインを八ヶ岳方面へ、御射山交差点の右側角',0]];
+var KL={spot:'遊び所',onsen:'温泉',food:'食事処'};
+function renderS(f){var l=S.filter(function(s){return f==='all'||(f==='near'?s[4]:s[0]===f)});
+ $('#spots').innerHTML=l.map(function(s,i){return '<div class="spot" data-k="'+s[0]+'" style="animation-delay:'+Math.min(i*35,500)+'ms"><h4>'+s[1]+'</h4><span class="tm">'+KL[s[0]]+'｜'+s[2]+'</span><p>'+s[3]+'</p></div>'}).join('');}
+$$('#chips button').forEach(function(b){b.addEventListener('click',function(){$$('#chips button').forEach(function(x){x.classList.toggle('on',x===b)});renderS(b.dataset.f)})});
+renderS('all');
+/* form */
+var fd=$('#fdate'),t=new Date();t.setDate(t.getDate()+1);function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+fd.min=iso(t);
+function setBad(el,b){el.closest('.field').classList.toggle('bad',b);return !b}
+function chkDate(){var v=fd.value;var ok=!!v&&v>=fd.min;setBad(fd,!ok);if(ok){var d=new Date(v+'T00:00:00'),w='日月火水木金土'[d.getDay()],mm=d.getMonth()+1;$('#dhint').textContent=(mm)+'月'+d.getDate()+'日（'+w+'）着・チェックインは午後3時以降'+((mm===12||mm<=3)?'／冬季は滑り止めのご用意を':'');}return ok;}
+fd.addEventListener('change',chkDate);
+$('#rform').addEventListener('submit',function(e){e.preventDefault();
+ var ok=true;ok=setBad($('#fname'),!$('#fname').value.trim())&&ok;ok=setBad($('#ftel'),!/[0-9０-９]{2,}/.test($('#ftel').value))&&ok;
+ var mv_=$('#fmail').value.trim();ok=setBad($('#fmail'),!!mv_&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mv_))&&ok;ok=chkDate()&&ok;ok=setBad($('#ftype'),!$('#ftype').value)&&ok;
+ if(!ok){var b=$('#rform .field.bad');if(b)b.scrollIntoView({behavior:'smooth',block:'center'});return;}
+ var items=[['お名前',$('#fname').value],['お電話',$('#ftel').value],['メール',mv_||'（未入力）'],['ご到着日',fd.value],['泊数',$('#fnights').value],['人数','大人'+$('#fadult').value+'・お子様'+$('#fchild').value],['ご用件',$('#ftype').value]];
+ var ul=$('#doneList');ul.innerHTML='';items.forEach(function(x){var li=document.createElement('li');li.textContent=x[0]+'：'+x[1];ul.appendChild(li)});
+ $('#rform').style.display='none';$('#done').classList.add('show');$('#done').scrollIntoView({behavior:'smooth',block:'center'});});
+$('#again').addEventListener('click',function(){$('#done').classList.remove('show');$('#rform').style.display='';});
+/* reveal + bbar */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+$$('.reveal').forEach(function(el){io.observe(el)});
+var bb=$('#bbar');addEventListener('scroll',function(){bb.classList.toggle('show',scrollY>420)},{passive:true});
+})();
+</script>
+</body>
+</html>
