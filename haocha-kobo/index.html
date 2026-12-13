@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>好茶工房（ハオチャコウボウ）｜長野・諏訪の中国茶専門店・中国茶教室｜日本茶縁協会</title>
+<meta name="description" content="長野県諏訪市大手・湖明館通りの中国茶専門店・中国茶教室「好茶工房」。一般社団法人日本茶縁協会。厳選中国茶40種類以上、茶器、中国茶教室、花文字。">
+<meta name="theme-color" content="#33211c">
+<link rel="icon" href="data:,">
+<style>
+:root{--red:#8c2d23;--red2:#a7392c;--ivory:#f7f2e8;--ivory2:#efe6d6;--celadon:#6a8982;--cel2:#9fb5ae;--rose:#33211c;--rose2:#4a3029;--brass:#b89352;--ink:#2a1d19;--mute:#6f5f57}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Noto Serif JP",serif;color:var(--ink);background:var(--ivory);line-height:1.85;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.sans{font-family:"Hiragino Sans","Noto Sans CJK JP","Noto Sans JP",sans-serif}
+/* ---------- intro ---------- */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 38%,#4a2e26 0%,#33211c 55%,#22150f 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,2.6vh,26px);padding:20px;transition:opacity .6s ease,visibility .6s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+.stage{width:min(76vw,44vh,370px);aspect-ratio:320/300;flex:none}
+.stage svg{width:100%;height:100%;display:block;overflow:hidden}
+.intro-txt{text-align:center;color:var(--ivory);flex:none;opacity:0;transform:translateY(10px);transition:opacity .8s ease,transform .8s ease}
+#intro.t2 .intro-txt{opacity:1;transform:none}
+.intro-txt .tag{display:inline-block;font-size:12px;letter-spacing:.3em;color:var(--brass);padding-left:.3em}
+.intro-txt h1{font-size:clamp(34px,9vw,52px);letter-spacing:.18em;font-weight:600;line-height:1.3;margin:6px 0 4px;padding-left:.18em}
+.intro-txt h1 span{display:inline-block}
+.intro-txt .sub{display:inline-block;font-size:clamp(12px,3.4vw,15px);letter-spacing:.14em;color:#e9dcc6}
+#skip{flex:none;background:transparent;border:1px solid rgba(184,147,82,.7);color:#e9dcc6;font-size:12px;letter-spacing:.2em;padding:8px 20px;border-radius:2px;cursor:pointer;font-family:inherit}
+#skip:hover{background:rgba(184,147,82,.18)}
+.frame-line{fill:none;stroke:var(--brass);stroke-width:1.4;stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.2s .1s ease forwards}
+.lat{fill:none;stroke:var(--brass);stroke-width:.9;opacity:0;animation:fadein .6s .7s forwards}
+.cup,.saucer{opacity:0;animation:fadein .5s .2s forwards}
+.lid{transform-box:view-box;transform-origin:160px 176px;opacity:0;animation:fadein .4s .25s forwards,lidopen .9s .7s cubic-bezier(.5,0,.2,1) forwards}
+.steam{fill:none;stroke:#efe2c8;stroke-width:2;stroke-linecap:round;stroke-dasharray:240;stroke-dashoffset:240;opacity:0}
+#intro.t1 .steam{animation:steam 1.6s ease forwards}
+#intro.t1 .steam.s2{animation-delay:.18s}#intro.t1 .steam.s3{animation-delay:.34s}
+.ring{fill:none;stroke-width:2.2;opacity:0;transform-box:view-box;transform-origin:160px 112px;transform:scale(.25)}
+#intro.t1 .ring{animation:ring 1.5s ease-out forwards}
+.ring.r2{animation-delay:.12s!important}.ring.r3{animation-delay:.24s!important}.ring.r4{animation-delay:.36s!important}.ring.r5{animation-delay:.48s!important}.ring.r6{animation-delay:.6s!important}
+.dot{opacity:0}#intro.t1 .dot{animation:fadein .5s .5s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+@keyframes lidopen{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(46px,-40px) rotate(24deg)}}
+@keyframes steam{0%{opacity:0;stroke-dashoffset:240;transform:translateY(8px)}30%{opacity:.95}100%{opacity:.75;stroke-dashoffset:0;transform:translateY(0)}}
+@keyframes ring{0%{opacity:0;transform:scale(.25)}35%{opacity:.9}100%{opacity:.45;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:40;background:rgba(51,33,28,.96);color:var(--ivory);border-bottom:1px solid rgba(184,147,82,.45)}
+.hwrap{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.seal{width:38px;height:38px;flex:none;background:var(--red);color:#f7e9cf;display:grid;place-items:center;font-size:15px;line-height:1.05;clip-path:polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%);text-align:center;letter-spacing:0}
+.logo b{display:block;font-size:17px;letter-spacing:.16em;font-weight:600}
+.logo small{display:block;font-size:10px;color:var(--brass);letter-spacing:.14em;line-height:1.3}
+#gnav ul{list-style:none;display:flex;gap:22px}
+#gnav a{text-decoration:none;font-size:13px;letter-spacing:.12em;color:#eadfcb}
+#gnav a:hover{color:var(--brass)}
+#menuBtn{display:none;background:none;border:1px solid rgba(184,147,82,.6);color:var(--ivory);width:42px;height:42px;cursor:pointer;flex:none}
+#menuBtn i{display:block;width:18px;height:1.5px;background:currentColor;margin:4px auto;transition:.3s}
+@media (max-width:900px){
+ #menuBtn{display:block}
+ #gnav{position:fixed;inset:59px 0 auto 0;background:#2b1b16;max-height:0;overflow:hidden;transition:max-height .4s ease;border-bottom:1px solid rgba(184,147,82,.4)}
+ body.nav-open #gnav{max-height:520px}
+ #gnav ul{flex-direction:column;gap:0;padding:6px 20px 14px}
+ #gnav li a{display:block;padding:12px 4px;border-bottom:1px dashed rgba(184,147,82,.3);font-size:14px}
+ body.nav-open #menuBtn i:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+ body.nav-open #menuBtn i:nth-child(2){opacity:0}
+ body.nav-open #menuBtn i:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+}
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(180deg,#33211c 0%,#3d2720 70%,#33211c 100%);color:var(--ivory);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(184,147,82,.06) 0 1px,transparent 1px 22px),repeating-linear-gradient(-45deg,rgba(184,147,82,.06) 0 1px,transparent 1px 22px);pointer-events:none}
+.hwrap2{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:56px 24px 64px;position:relative}
+.hero-copy .kicker{font-size:12px;letter-spacing:.32em;color:var(--brass)}
+.hero-copy h2{font-size:clamp(28px,4.4vw,48px);line-height:1.5;letter-spacing:.1em;font-weight:600;margin:14px 0 18px}
+.hero-copy h2 em{font-style:normal;color:#e7b9a3}
+.hero-copy p{color:#e4d7c2;font-size:15px;max-width:30em}
+.today{margin-top:24px;display:inline-flex;align-items:flex-start;gap:12px;flex-wrap:nowrap!important;border:1px solid rgba(184,147,82,.55);padding:10px 16px;background:rgba(0,0,0,.18);font-size:14px;flex-wrap:wrap}
+.today .lamp{margin-top:8px;width:10px;height:10px;border-radius:50%;background:#8fb7a7;box-shadow:0 0 0 4px rgba(143,183,167,.18);flex:none}
+.today.closed .lamp{background:#c46a5b;box-shadow:0 0 0 4px rgba(196,106,91,.2)}
+.hero-cta{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;text-decoration:none;font-size:14px;letter-spacing:.12em;border:1px solid var(--brass);cursor:pointer;font-family:inherit;transition:.25s}
+.btn.red{background:var(--red);color:#fbefdc;border-color:var(--red)}
+.btn.red:hover{background:var(--red2)}
+.btn.line{color:#f1e6d3;background:transparent}
+.btn.line:hover{background:rgba(184,147,82,.18)}
+.oct{clip-path:polygon(29.3% 0,70.7% 0,100% 29.3%,100% 70.7%,70.7% 100%,29.3% 100%,0 70.7%,0 29.3%)}
+.hero-visual{position:relative;justify-self:center;width:min(440px,100%)}
+.octwin{position:relative;aspect-ratio:1;background:var(--brass);padding:3px}
+.octwin .in{width:100%;height:100%;background:#22150f;padding:10px}
+.octwin img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.hero-visual .cap{position:absolute;right:-6px;bottom:8%;background:var(--red);color:#fbefdc;font-size:12px;letter-spacing:.14em;padding:10px 8px;writing-mode:vertical-rl;line-height:1.4}
+.hero-visual .mini{position:absolute;left:-14px;top:6%;width:30%;aspect-ratio:1;background:var(--brass);padding:2px;border-radius:50%}
+.hero-visual .mini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+@media (max-width:820px){.hwrap2{grid-template-columns:1fr;padding:26px 20px 46px;gap:22px}.hero-visual{width:min(250px,64%);order:-1}.hero-copy h2{margin:10px 0 12px}.hero-visual .cap{right:-4px}.hero-visual .mini{left:-6px}}
+/* ---------- sections ---------- */
+section{padding:78px 20px}
+.wrap{max-width:1120px;margin:0 auto}
+.sh{display:flex;align-items:flex-end;gap:14px;margin-bottom:30px;flex-wrap:wrap}
+.sh .no{width:46px;height:46px;flex:none;border:1px solid var(--brass);display:grid;place-items:center;color:var(--red);font-size:18px}
+.sh h3{font-size:clamp(22px,3.2vw,30px);letter-spacing:.14em;font-weight:600;line-height:1.4}
+.sh .py{font-size:11px;letter-spacing:.3em;color:var(--celadon);display:block}
+.lead{color:var(--mute);margin:-12px 0 26px;font-size:14.5px}
+.lattice{height:14px;background:repeating-linear-gradient(90deg,transparent 0 10px,rgba(140,45,35,.55) 10px 11px,transparent 11px 22px),linear-gradient(var(--ivory2),var(--ivory2));border-top:1px solid rgba(184,147,82,.6);border-bottom:1px solid rgba(184,147,82,.6)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+/* news */
+#news{background:var(--ivory)}
+.newsgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.salecard{background:#fffaf1;border:1px solid rgba(184,147,82,.7);position:relative;padding:28px 26px 24px}
+.salecard:before{content:"";position:absolute;inset:6px;border:1px solid rgba(140,45,35,.25);pointer-events:none}
+.salecard .badge{display:inline-block;background:var(--red);color:#fbefdc;font-size:12px;letter-spacing:.16em;padding:4px 12px}
+.salecard h4{font-size:24px;letter-spacing:.1em;margin:12px 0 6px;color:var(--red)}
+.salecard .off{font-size:48px;color:var(--red);line-height:1;font-weight:700;letter-spacing:.02em}
+.salecard .off small{font-size:16px;margin-left:4px}
+.salecard dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0;font-size:14px}
+.salecard dt{color:var(--celadon);white-space:nowrap}
+.prog{height:8px;background:var(--ivory2);position:relative;margin-top:6px}
+.prog i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,var(--red),#c0624f);width:0;transition:width 1.2s ease}
+#saleTxt{font-size:13px;color:var(--mute);margin-top:6px}
+.galapon{margin-top:14px;padding:12px 14px;background:rgba(106,137,130,.1);font-size:13.5px;border-left:3px solid var(--celadon)}
+.nlist{list-style:none;border-top:1px solid rgba(184,147,82,.6)}
+.nlist li{border-bottom:1px solid rgba(184,147,82,.35)}
+.nlist button{all:unset;display:block;width:100%;padding:14px 4px;cursor:pointer;box-sizing:border-box}
+.nlist time{font-size:12px;color:var(--celadon);letter-spacing:.1em;display:block}
+.nlist b{font-weight:600;font-size:15px}
+.nlist .body{max-height:0;overflow:hidden;transition:max-height .45s ease;font-size:13.5px;color:var(--mute)}
+.nlist li.open .body{max-height:520px}
+.nlist .body p{padding:0 4px 14px}
+@media (max-width:820px){.newsgrid{grid-template-columns:1fr}}
+/* calendar */
+#calendar{background:var(--rose);color:var(--ivory)}
+#calendar .sh h3{color:var(--ivory)}#calendar .sh .no{color:#e7b9a3}
+#calendar .lead{color:#d9cbb4}
+.calwrap{display:grid;grid-template-columns:1fr 320px;gap:30px;align-items:start}
+.cal{background:#2a1a15;border:1px solid rgba(184,147,82,.55);padding:16px}
+.calhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.calhead b{font-size:18px;letter-spacing:.14em}
+.calhead button{background:none;border:1px solid rgba(184,147,82,.6);color:var(--ivory);width:34px;height:34px;cursor:pointer;font-size:14px}
+.calhead button:disabled{opacity:.3;cursor:default}
+.dow,.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.dow span{text-align:center;font-size:11px;color:var(--brass);padding:4px 0}
+.days button{all:unset;box-sizing:border-box;aspect-ratio:1/1;min-width:0;border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:14px;cursor:pointer;position:relative;background:rgba(255,255,255,.03);line-height:1.2}
+.days button small{font-size:9px;letter-spacing:0;color:#cdbca2;white-space:nowrap}
+.days .open{background:rgba(106,137,130,.28);border-color:rgba(159,181,174,.4)}
+.days .part{background:rgba(184,147,82,.22);border-color:rgba(184,147,82,.5)}
+.days .off{background:rgba(140,45,35,.45);border-color:rgba(167,57,44,.6);color:#f3d2c9}
+.days .unk{color:#7d6a5f}
+.days .sale:after{content:"";position:absolute;left:18%;right:18%;bottom:3px;height:2px;background:#e7b9a3}
+.days .today{outline:2px solid #f7f2e8;outline-offset:-2px}
+.days .sel{box-shadow:inset 0 0 0 2px var(--brass)}
+.days .blank{visibility:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:12px;font-size:12px;color:#d9cbb4}
+.legend i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:5px}
+.dayinfo{background:var(--ivory);color:var(--ink);padding:22px;border-top:4px solid var(--red)}
+.dayinfo h4{font-size:15px;letter-spacing:.1em;color:var(--red)}
+#dayTxt{font-size:22px;font-weight:600;margin:8px 0 4px;line-height:1.5}
+#dayNote{font-size:13px;color:var(--mute)}
+.next{margin-top:16px;padding-top:14px;border-top:1px dashed rgba(184,147,82,.6);font-size:14px}
+.basic{margin-top:16px;font-size:13px;color:var(--mute)}
+@media (max-width:860px){.calwrap{grid-template-columns:1fr}}
+/* tabs */
+#menu{background:var(--ivory)}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--brass);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{all:unset;flex:1 0 auto;text-align:center;padding:14px 16px;cursor:pointer;font-size:15px;letter-spacing:.12em;color:var(--mute);position:relative;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--red);font-weight:600}
+.tabs button[aria-selected=true]:after{content:"";position:absolute;left:20%;right:20%;bottom:-1px;height:3px;background:var(--red)}
+.panel{display:none;padding-top:28px;animation:pan .5s ease}
+.panel.on{display:block}
+@keyframes pan{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chips button{all:unset;cursor:pointer;padding:7px 14px;border:1px solid rgba(106,137,130,.6);font-size:13px;letter-spacing:.08em;color:var(--celadon);background:#fff}
+.chips button.on{background:var(--celadon);color:#fff;border-color:var(--celadon)}
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tcard{background:#fffaf2;border:1px solid rgba(184,147,82,.5);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.tcard:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(51,33,28,.12)}
+.tcard .ph{all:unset;cursor:zoom-in;display:block;aspect-ratio:4/5;overflow:hidden;position:relative;background:#e9dfcc}
+.tcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s,opacity .5s}
+.tcard .ph img.alt{position:absolute;inset:0;opacity:0}
+.tcard:hover .ph img.alt{opacity:1}
+.tcard .ph .z{position:absolute;right:8px;bottom:8px;background:rgba(51,33,28,.75);color:#f7f2e8;font-size:11px;padding:2px 8px;letter-spacing:.1em}
+.tcard .tx{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tcard .cat{font-size:11px;color:var(--celadon);letter-spacing:.12em}
+.tcard h5{font-size:16px;letter-spacing:.06em;line-height:1.45}
+.tcard p{font-size:12.5px;color:var(--mute);line-height:1.7}
+.tcard .pr{margin-top:auto;font-size:13.5px;color:var(--red);font-weight:600;line-height:1.6}
+.tcard .mb{font-size:11px;color:var(--mute)}
+.note{font-size:12.5px;color:var(--mute);margin-top:18px}
+@media (max-width:1000px){.tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tcard .tx{padding:10px 10px 12px}.tcard h5{font-size:14.5px}.tcard p{display:none}}
+.ware{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.wphotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.wphotos button{all:unset;cursor:zoom-in;aspect-ratio:1;overflow:hidden;display:block;background:#e9dfcc}
+.wphotos button.w2{grid-column:span 2;aspect-ratio:auto}
+.wphotos img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.wphotos button:hover img{transform:scale(1.05)}
+.ware ul{list-style:none;margin-top:12px}
+.ware li{padding:10px 0 10px 22px;border-bottom:1px dashed rgba(184,147,82,.5);position:relative;font-size:14.5px}
+.ware li:before{content:"";position:absolute;left:2px;top:19px;width:9px;height:9px;background:var(--red);clip-path:polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%)}
+@media (max-width:820px){.ware{grid-template-columns:1fr}}
+.courses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.course{background:#fff;border:1px solid rgba(184,147,82,.55);padding:22px 20px;position:relative}
+.course .lv{font-size:11px;letter-spacing:.2em;color:var(--celadon)}
+.course h5{font-size:18px;color:var(--red);letter-spacing:.08em;margin:6px 0 8px}
+.course p{font-size:13.5px;color:var(--mute)}
+.course .fee{margin-top:12px;font-size:14px;font-weight:600}
+.steps{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.steps span{font-size:11.5px;border:1px solid var(--celadon);color:var(--celadon);padding:2px 8px}
+.feetab{width:100%;border-collapse:collapse;margin-top:22px;font-size:13.5px;background:#fff}
+.feetab th,.feetab td{border:1px solid rgba(184,147,82,.5);padding:9px 10px;text-align:left;vertical-align:top}
+.feetab th{background:var(--ivory2);font-weight:600;white-space:nowrap}
+.scroll-x{overflow-x:auto}
+.extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.extra div{background:rgba(106,137,130,.09);padding:16px 18px;font-size:13.5px}
+.extra b{display:block;color:var(--celadon);margin-bottom:4px;letter-spacing:.08em}
+@media (max-width:860px){.courses,.extra{grid-template-columns:1fr}}
+.hana{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
+.hana .ph{all:unset;cursor:zoom-in;display:block;border:1px solid var(--brass);padding:6px;background:#fff}
+@media (max-width:820px){.hana{grid-template-columns:1fr}.hana .ph{max-width:320px}}
+/* six */
+#six{background:linear-gradient(180deg,var(--ivory2),var(--ivory))}
+.sixwrap{display:grid;grid-template-columns:420px 1fr;gap:40px;align-items:center}
+.hexa{position:relative;width:min(380px,82vw);aspect-ratio:1;margin:0 auto}
+.hexa button{all:unset;position:absolute;width:30%;aspect-ratio:1;display:grid;place-items:center;cursor:pointer;color:#fff;font-size:22px;letter-spacing:0;transition:transform .3s,box-shadow .3s;clip-path:polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%)}
+.hexa button small{display:block;font-size:10px;letter-spacing:.06em;margin-top:-10px}
+.hexa button.on{transform:scale(1.12)}
+.hexa .core{position:absolute;inset:34%;border:1px solid var(--brass);display:grid;place-items:center;text-align:center;font-size:13px;color:var(--rose);line-height:1.5;border-radius:50%;background:#fffaf1}
+.sixinfo{background:#fffaf1;border:1px solid rgba(184,147,82,.6);padding:26px}
+#sixName{font-size:24px;letter-spacing:.12em;color:var(--red)}
+#sixKind{font-size:13px;color:var(--celadon);letter-spacing:.12em}
+#sixDesc{margin:10px 0 14px;font-size:14.5px}
+@media (max-width:860px){.sixwrap{grid-template-columns:1fr}}
+/* story */
+#story{background:var(--ivory)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.story blockquote{font-size:clamp(18px,2.4vw,24px);line-height:1.9;letter-spacing:.08em;color:var(--rose);border-left:3px solid var(--red);padding-left:18px;margin-bottom:20px}
+.story p{font-size:14.5px;margin-bottom:12px}
+.tl{list-style:none;border-left:1px solid var(--brass);padding-left:20px}
+.tl li{position:relative;padding:0 0 18px}
+.tl li:before{content:"";position:absolute;left:-26px;top:7px;width:11px;height:11px;background:var(--ivory);border:1px solid var(--red);transform:rotate(45deg)}
+.tl b{color:var(--red);letter-spacing:.08em;display:block}
+.tl span{font-size:14px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.pillars div{border-top:2px solid var(--celadon);padding-top:10px;font-size:13.5px}
+.pillars b{display:block;color:var(--celadon);margin-bottom:2px}
+@media (max-width:860px){.story,.pillars{grid-template-columns:1fr}}
+/* order */
+#order{background:#fbf7ef}
+.ordergrid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.box{background:#fff;border:1px solid rgba(184,147,82,.55);padding:22px}
+.box h4{font-size:16px;color:var(--red);letter-spacing:.1em;margin-bottom:10px}
+.ship{width:100%;border-collapse:collapse;font-size:13.5px}
+.ship td{padding:7px 4px;border-bottom:1px dotted rgba(184,147,82,.6)}
+.ship td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.ship tr.hl td{color:var(--red)}
+.sel-area{width:100%;margin:6px 0 10px;padding:9px;border:1px solid rgba(106,137,130,.6);font-family:inherit;font-size:14px;background:#fff}
+#shipOut{font-size:15px;padding:10px 12px;background:rgba(106,137,130,.1);border-left:3px solid var(--celadon)}
+.ptbar{display:flex;gap:3px;margin:8px 0}
+.ptbar i{flex:1;height:10px;background:var(--ivory2)}
+.ptbar i.on{background:var(--celadon)}
+.ptbar i.over{background:var(--red)}
+.ptctl{display:flex;gap:8px;flex-wrap:wrap}
+.ptctl button{all:unset;cursor:pointer;border:1px solid rgba(106,137,130,.6);padding:6px 10px;font-size:12.5px;background:#fff}
+#ptTxt{font-size:13.5px;margin-top:8px}
+.ordergrid ul{padding-left:1.2em;font-size:14px}
+.ordergrid li{margin:4px 0}
+@media (max-width:820px){.ordergrid{grid-template-columns:1fr}}
+/* access */
+#access{background:var(--rose);color:var(--ivory)}
+#access .sh h3{color:var(--ivory)}#access .sh .no{color:#e7b9a3}
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.acc dl{display:grid;grid-template-columns:96px 1fr;gap:10px 14px;font-size:14.5px}
+.acc dt{color:var(--brass);letter-spacing:.1em}
+.acc .ph{all:unset;box-sizing:border-box;width:100%;cursor:zoom-in;display:block;background:#fff;padding:8px;border:1px solid var(--brass)}
+.acc .ph2{all:unset;cursor:zoom-in;display:block;width:100%;margin-top:14px}
+.acc .ph2 img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.acc small{display:block;font-size:12px;color:#d9cbb4;margin-top:6px}
+.acc .btns{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+@media (max-width:820px){.acc{grid-template-columns:1fr}.acc dl{grid-template-columns:78px 1fr}}
+/* form */
+#contact{background:var(--ivory)}
+.formwrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:start}
+.formside p{font-size:14px;margin-bottom:12px}
+.formside .tel{font-size:26px;color:var(--red);letter-spacing:.06em;text-decoration:none;display:block;font-weight:600}
+form#rform{background:#fff;border:1px solid rgba(184,147,82,.6);padding:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;letter-spacing:.06em}
+.field label em{font-style:normal;color:#fff;background:var(--red);font-size:10px;padding:1px 6px;margin-left:6px}
+.field input,.field select,.field textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1px solid rgba(106,137,130,.6);background:#fcfaf5;padding:11px 12px;font-size:16px;font-family:inherit;color:var(--ink);border-radius:0}
+.field input[type=date]{display:block;min-height:46px;line-height:1.3;text-align:left}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--celadon) 50%),linear-gradient(135deg,var(--celadon) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:32px}
+.field textarea{min-height:110px;resize:vertical}
+.field .err{display:none;font-size:12px;color:var(--red)}
+.field.bad .err{display:block}
+.field.bad input,.field.bad select{border-color:var(--red);background:#fff5f2}
+#dhint{font-size:12px;color:var(--celadon);min-height:1em}
+.submit{grid-column:1/-1;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.submit small{font-size:12px;color:var(--mute)}
+#done{display:none;grid-column:1/-1;background:#f3efe4;border:1px solid var(--celadon);padding:18px}
+#done.show{display:block;animation:pan .5s ease}
+#done h5{font-size:16px;color:var(--celadon);margin-bottom:6px}
+#doneList{list-style:none;font-size:13.5px}
+#doneList li{padding:3px 0;border-bottom:1px dotted rgba(106,137,130,.4)}
+@media (max-width:820px){.formwrap{grid-template-columns:1fr}form#rform{grid-template-columns:1fr;padding:18px}}
+/* footer */
+footer{background:#22150f;color:#d9cbb4;padding:40px 20px 110px;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:var(--ivory);font-size:16px;letter-spacing:.14em}
+footer .tm{font-size:11px;color:#9d8b7d;margin-top:14px}
+footer .demo{font-size:11px;color:#9d8b7d}
+/* bottom bar */
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;grid-template-columns:repeat(3,minmax(0,1fr));background:#2b1b16;border-top:1px solid var(--brass);transform:translateY(100%);transition:transform .35s ease;padding-bottom:env(safe-area-inset-bottom)}
+#bbar.show{transform:none}
+#bbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:9px 4px;color:#f1e6d3;text-decoration:none;font-size:12px;letter-spacing:.06em;border-right:1px solid rgba(184,147,82,.3);min-width:0}
+#bbar a:last-child{border-right:0}
+#bbar a.r{background:var(--red)}
+#bbar svg{width:18px;height:18px}
+@media (max-width:900px){#bbar{display:grid}}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:120;background:rgba(25,15,11,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 12px 70px}
+#lb.show{display:flex}
+#lbImg{max-width:min(94vw,1100px);max-height:calc(100vh - 150px);object-fit:contain;border:1px solid rgba(184,147,82,.5);background:#111;transition:opacity .25s}
+#lbCap{color:#efe4d0;font-size:13.5px;margin-top:12px;text-align:center;max-width:90vw}
+#lbCnt{color:var(--brass);font-size:12px;letter-spacing:.14em;margin-top:4px}
+#lb button{position:absolute;background:rgba(51,33,28,.7);border:1px solid rgba(184,147,82,.6);color:#f7f2e8;width:44px;height:44px;cursor:pointer;font-size:18px;font-family:inherit}
+#lb .cl{top:10px;right:10px}
+#lb .pv{left:10px;top:50%;margin-top:-22px}
+#lb .nx{right:10px;top:50%;margin-top:-22px}
+</style>
+<meta property="og:title" content="好茶工房" />
+<meta property="og:description" content="長野県諏訪市の中国茶専門店および中国茶教室。厳選された中国茶の販売、茶器の取り扱い、中国茶教室の運営、伝統工芸「花文字」の制作を行っています。" />
+<meta property="og:url" content="https://rosy-bloom-xzp4.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+<div id="intro" role="dialog" aria-label="オープニング">
+ <div class="stage" aria-hidden="true">
+  <svg viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg">
+   <polygon class="frame-line" points="102,12 218,12 298,92 298,208 218,288 102,288 22,208 22,92"/>
+   <polygon class="frame-line" points="105,21 215,21 289,95 289,205 215,279 105,279 31,205 31,95" style="opacity:.55"/>
+   <path class="lat" d="M58,64 l14,14 M66,56 l14,14 M50,72 l14,14 M262,64 l-14,14 M254,56 l-14,14 M270,72 l-14,14 M58,236 l14,-14 M66,244 l14,-14 M50,228 l14,-14 M262,236 l-14,-14 M254,244 l-14,-14 M270,228 l-14,-14"/>
+   <g>
+    <circle class="ring r1" cx="160" cy="112" r="30" stroke="#8fae7a"/>
+    <circle class="ring r2" cx="160" cy="112" r="42" stroke="#e8dfc9"/>
+    <circle class="ring r3" cx="160" cy="112" r="54" stroke="#d8b64f"/>
+    <circle class="ring r4" cx="160" cy="112" r="66" stroke="#6fa39a"/>
+    <circle class="ring r5" cx="160" cy="112" r="78" stroke="#c0574a"/>
+    <circle class="ring r6" cx="160" cy="112" r="88" stroke="#8a6a55"/>
+   </g>
+   <g class="dot"><circle cx="160" cy="26" r="3" fill="#d8b64f"/><circle cx="84" cy="68" r="2.4" fill="#8fae7a"/><circle cx="236" cy="68" r="2.4" fill="#c0574a"/><circle cx="76" cy="150" r="2" fill="#6fa39a"/><circle cx="244" cy="150" r="2" fill="#e8dfc9"/></g>
+   <path class="steam s1" d="M160,170 C150,152 170,140 160,122 C152,106 136,108 138,94 C140,82 156,84 154,95"/>
+   <path class="steam s2" d="M182,172 C176,158 192,150 186,134 C182,122 194,114 200,120 C205,126 198,133 193,129"/>
+   <path class="steam s3" d="M138,172 C132,158 146,150 140,136 C136,126 124,120 118,126 C113,132 120,139 125,135"/>
+   <ellipse class="saucer" cx="160" cy="238" rx="80" ry="14" fill="#6a8982" stroke="#b89352" stroke-width="1.2"/>
+   <ellipse class="saucer" cx="160" cy="235" rx="58" ry="8" fill="#5a776f"/>
+   <g class="cup">
+    <path d="M106,178 Q110,232 160,234 Q210,232 214,178 Z" fill="#f2e9d8" stroke="#b89352" stroke-width="1.2"/>
+    <path d="M112,198 Q160,214 208,198" fill="none" stroke="#8c2d23" stroke-width="1.6"/>
+    <path d="M118,212 Q160,224 202,212" fill="none" stroke="#6a8982" stroke-width="1"/>
+    <ellipse cx="160" cy="178" rx="54" ry="9" fill="#c3893f" stroke="#b89352" stroke-width="1.2"/>
+   </g>
+   <g class="lid">
+    <path d="M100,178 Q160,134 220,178 Q160,186 100,178 Z" fill="#efe4cf" stroke="#b89352" stroke-width="1.2"/>
+    <path d="M118,168 Q160,150 202,168" fill="none" stroke="#8c2d23" stroke-width="1.4"/>
+    <rect x="152" y="146" width="16" height="7" rx="2" fill="#efe4cf" stroke="#b89352" stroke-width="1.1"/>
+    <ellipse cx="160" cy="146" rx="11" ry="4" fill="#efe4cf" stroke="#b89352" stroke-width="1.1"/>
+   </g>
+  </svg>
+ </div>
+ <div class="intro-txt">
+  <span class="tag">一般社団法人 日本茶縁協会</span>
+  <h1><span>好</span><span>茶</span><span>工</span><span>房</span></h1>
+  <span class="sub">長野・諏訪 中国茶専門店・教室</span>
+ </div>
+ <button id="skip" type="button">SKIP ／ スキップ</button>
+</div>
+
+<header class="top">
+ <div class="hwrap">
+  <a class="logo" href="#top"><span class="seal">好<br>茶</span><span><b>好茶工房</b><small>ハオチャコウボウ ／ 日本茶縁協会</small></span></a>
+  <nav id="gnav" aria-label="メニュー"><ul>
+   <li><a href="#news">お知らせ</a></li><li><a href="#calendar">営業日</a></li><li><a href="#menu">茶・茶器・教室</a></li><li><a href="#six">六大茶類</a></li><li><a href="#story">茶縁のはなし</a></li><li><a href="#order">お取り寄せ</a></li><li><a href="#access">アクセス</a></li><li><a href="#contact">ご相談</a></li>
+  </ul></nav>
+  <button id="menuBtn" type="button" aria-label="メニューを開く"><i></i><i></i><i></i></button>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="hwrap2">
+  <div class="hero-copy">
+   <span class="kicker">CHINESE TEA SALON · SUWA NAGANO</span>
+   <h2>たった一杯のお茶が、<br><em>縁</em>をつなげる。</h2>
+   <p>中国現地の茶農家から直接買い付けるなど、品質にこだわった厳選中国茶を常時40種類以上。諏訪市大手・湖明館通りの中国茶専門店と、日本茶縁協会の中国茶教室です。</p>
+   <div class="today" id="status"><span class="lamp"></span><span id="statusTxt">本日の営業状況を確認しています…</span></div>
+   <div class="hero-cta"><a class="btn red" href="#news">歳末感謝セールを見る</a><a class="btn line" href="#contact" data-preset="中国茶教室（基本コース）のご相談">教室のご相談</a></div>
+  </div>
+  <div class="hero-visual">
+   <div class="octwin oct"><div class="in oct"><img src="img/hero-bloom-jasmine.jpg" alt="湯の中で花が咲く手工芸茶「茉莉花好月圓」"></div></div>
+   <div class="mini"><img src="img/gaiwan-lemon-tea.jpg" alt="蓋碗と茶杯"></div>
+   <span class="cap">茉莉花好月圓</span>
+  </div>
+ </div>
+</div>
+<div class="lattice"></div>
+
+<section id="news">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">一</span><div><span class="py">XĪNWÉN · NEWS</span><h3>2026年12月のお知らせ</h3></div></div>
+  <div class="newsgrid">
+   <div class="salecard reveal">
+    <span class="badge">年に一度の大セール</span>
+    <h4>歳末感謝セール</h4>
+    <div class="off">20<small>%off</small></div>
+    <p style="font-size:14px;margin-top:8px">お茶だけでなく、茶器や茶道具も20％off！今年も残りわずか、一年のご愛顧に感謝を込めて。</p>
+    <dl>
+     <dt>期間</dt><dd>2026年12月12日(土)〜26日(土)</dd>
+     <dt>お休み</dt><dd>14日(月)・15日(火)・21日(月)・24日(木)</dd>
+     <dt>内容</dt><dd>全品20％off<br><small>※特価品、受託品など一部除外品がございます。</small></dd>
+     <dt>お問合せ</dt><dd>好茶工房ショップ（0266-78-6535）</dd>
+    </dl>
+    <div class="prog" aria-hidden="true"><i id="saleBar"></i></div>
+    <div id="saleTxt"></div>
+    <div class="galapon"><b>恒例のダブルチャンス！</b> 期間中は湖明館通り商業協同組合主催の年末ガラポン抽選券を、1,000円お買い上げ毎に1枚進呈（無くなり次第終了）。<br>ガラポン抽選会：12月26日(土)10時〜13時／蔦稲荷神社境内（湖明館通り内）</div>
+   </div>
+   <div class="reveal">
+    <ul class="nlist" id="nlist">
+     <li class="open"><button type="button"><time>2026.12.09</time><b>歳末感謝セールのお知らせ</b></button><div class="body"><p>12月12日(土)〜26日(土)、全品20％off（特価品・受託品など一部除外）。期間中は年末ガラポン抽選券も進呈しています。</p></div></li>
+     <li><button type="button"><time>2026.11.27</time><b>12月の店舗営業及び年末年始休業につきまして</b></button><div class="body"><p>営業時間 10時〜18時。4日(金)・11日(金)は14時オープン、6日・13日・20日(日)は14時クローズ、26日(土)は17時クローズ（ガラポン抽選会の受付当番のため10時〜11時位まで一時閉店）。休業日：1日・2日・7日・8日・14日・15日・21日・24日。年末年始休業：12月27日(日)〜1月5日(火)。</p></div></li>
+     <li><button type="button"><time>2026.10.30</time><b>11月の店舗営業につきまして</b></button><div class="body"><p>11月の店舗休業日・営業時間のご案内（掲載終了月）。</p></div></li>
+     <li><button type="button"><time>2026.09.29</time><b>10月の店舗営業につきまして</b></button><div class="body"><p>10月の店舗休業日・営業時間のご案内（掲載終了月）。</p></div></li>
+     <li><button type="button"><time>2026.09.09</time><b>2026年度『おもてなし茶芸茶会』開催のお知らせ</b></button><div class="body"><p>【日本の心「おもてなし」×中国茶芸】お食事と音楽と茶芸をミックスしたお茶会。11月29日(日)ライフプラザ マリオ（岡谷市）にて開催されました。</p></div></li>
+    </ul>
+    <p class="note">オンラインショップでは、4,000円以上のご購入で280円割引クーポンを配信中です。12月の休業日はお問い合わせ・受注確認・発送業務もお休みとなります。</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="calendar">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">二</span><div><span class="py">YÍNGYÈ RÌ · CALENDAR</span><h3>店舗営業日カレンダー</h3></div></div>
+  <p class="lead reveal">日付をタップすると、その日の営業時間が表示されます。臨時休業・時間変更はお知らせ欄で毎月ご案内しています。</p>
+  <div class="calwrap">
+   <div class="cal reveal">
+    <div class="calhead"><button type="button" id="calPrev" aria-label="前の月">‹</button><b id="calTitle">2026年12月</b><button type="button" id="calNext" aria-label="次の月">›</button></div>
+    <div class="dow"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div>
+    <div class="days" id="days"></div>
+    <div class="legend"><span><i style="background:rgba(106,137,130,.6)"></i>営業 10:00〜18:00</span><span><i style="background:rgba(184,147,82,.6)"></i>時間変更あり</span><span><i style="background:rgba(140,45,35,.8)"></i>休業日</span><span><i style="background:#e7b9a3;height:3px"></i>セール期間</span></div>
+   </div>
+   <div class="dayinfo reveal">
+    <h4 id="dayLabel">本日</h4>
+    <div id="dayTxt">—</div>
+    <div id="dayNote"></div>
+    <div class="next" id="nextOpen"></div>
+    <div class="basic">通常営業 10:00〜18:00／定休日 毎週月曜（その他曜日不定休あり）・お盆・年末年始</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">三</span><div><span class="py">CHÁ · CHÁJÙ · KÈTÁNG</span><h3>茶葉・茶器・教室</h3></div></div>
+  <div class="tabs" role="tablist" id="tabs">
+   <button role="tab" type="button" data-t="tea" aria-selected="true">中国茶（茶葉）</button>
+   <button role="tab" type="button" data-t="ware" aria-selected="false">茶器・店頭</button>
+   <button role="tab" type="button" data-t="school" aria-selected="false">教室・資格</button>
+   <button role="tab" type="button" data-t="hana" aria-selected="false">花文字</button>
+  </div>
+  <div class="panel on" id="p-tea" role="tabpanel">
+   <div class="chips" id="teaChips">
+    <button type="button" class="on" data-c="all">すべて</button><button type="button" data-c="blue">青茶（烏龍茶）</button><button type="button" data-c="red">紅茶</button><button type="button" data-c="dark">黒茶</button><button type="button" data-c="white">白茶</button><button type="button" data-c="flower">花茶・工芸茶</button><button type="button" data-c="fruit">水果茶</button>
+   </div>
+   <div class="tgrid" id="teaGrid">
+<article class="tcard" data-c="blue"><button class="ph" type="button" data-full="img/tea-dahongpao.jpg" data-cap="武夷岩茶 大紅袍（青茶・閩北烏龍茶（岩茶））"><img src="img/tea-dahongpao.jpg" alt="武夷岩茶 大紅袍" loading="lazy"><img class="alt" src="img/leaf-dahongpao.jpg" alt="武夷岩茶 大紅袍の茶葉" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">青茶・閩北烏龍茶（岩茶）</span><h5>武夷岩茶 大紅袍</h5><p>世界遺産・武夷山の岩茶。4大岩茶の中でも最高峰とされ、現地では「茶王」と呼ばれる別格のお茶。</p><span class="pr">50g ¥4,000 ／ 20g ¥2,000</span><span class="mb">メール便 50g：4P／20g：3P</span></div></article>
+<article class="tcard" data-c="blue"><button class="ph" type="button" data-full="img/tea-rougui.jpg" data-cap="武夷岩茶 肉桂（青茶・閩北烏龍茶（岩茶））"><img src="img/tea-rougui.jpg" alt="武夷岩茶 肉桂" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">青茶・閩北烏龍茶（岩茶）</span><h5>武夷岩茶 肉桂</h5><p>茶名人・翁健昌氏の逸品。キンモクセイとミルクのような香り、「岩韻」と呼ばれる深い味わい。</p><span class="pr">50g ¥4,000 ／ 20g ¥2,000</span><span class="mb">メール便 50g：4P／20g：3P</span></div></article>
+<article class="tcard" data-c="blue"><button class="ph" type="button" data-full="img/tea-baiduixiang.jpg" data-cap="武夷岩茶 百瑞香（青茶・閩北烏龍茶（岩茶））"><img src="img/tea-baiduixiang.jpg" alt="武夷岩茶 百瑞香" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">青茶・閩北烏龍茶（岩茶）</span><h5>武夷岩茶 百瑞香</h5><p>白い衣を着た少女の伝説から名付けられた希少品種。香木のような優雅な香りと、長く残るまろやかな甘味。</p><span class="pr">50g ¥4,600 ／ 20g ¥2,300</span><span class="mb">メール便 50g：4P／20g：3P</span></div></article>
+<article class="tcard" data-c="blue"><button class="ph" type="button" data-full="img/tea-tohobijin.jpg" data-cap="東方美人（青茶・台湾烏龍茶）"><img src="img/tea-tohobijin.jpg" alt="東方美人" loading="lazy"><img class="alt" src="img/leaf-tohobijin.jpg" alt="東方美人の茶葉" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">青茶・台湾烏龍茶</span><h5>東方美人</h5><p>発酵度70％。ユスリカが葉をかむことで生まれる、蜜のように甘くかぐわしい香り。</p><span class="pr">50g ¥2,800 ／ 20g ¥1,400</span><span class="mb">メール便 50g：4P／20g：3P</span></div></article>
+<article class="tcard" data-c="blue"><button class="ph" type="button" data-full="img/tea-yelaixiang.jpg" data-cap="鳳凰単欉 夜来香（青茶・広東烏龍茶）"><img src="img/tea-yelaixiang.jpg" alt="鳳凰単欉 夜来香" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">青茶・広東烏龍茶</span><h5>鳳凰単欉 夜来香</h5><p>鳳凰山でしか採れない貴重なお茶。十大花蜜香型茶に数えられる伝統的名欉のひとつ。</p><span class="pr">50g ¥3,400 ／ 20g ¥1,700</span><span class="mb">メール便 50g：4P／20g：2P</span></div></article>
+<article class="tcard" data-c="blue"><button class="ph" type="button" data-full="img/tea-tanbei.jpg" data-cap="炭焙鉄観音（青茶・閩南烏龍茶）"><img src="img/tea-tanbei.jpg" alt="炭焙鉄観音" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">青茶・閩南烏龍茶</span><h5>炭焙鉄観音</h5><p>安渓鉄観音を年月をかけて繰り返し炭焙煎。甘く香ばしい香りと深いコク。</p><span class="pr">50g ¥2,600</span><span class="mb">メール便 50g：3P</span></div></article>
+<article class="tcard" data-c="red"><button class="ph" type="button" data-full="img/tea-keemun.jpg" data-cap="祁門紅茶（紅茶）"><img src="img/tea-keemun.jpg" alt="祁門紅茶" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">紅茶</span><h5>祁門紅茶</h5><p>世界三大紅茶のひとつ・キーマン。蘭の花のような華やかな香りに、微かなスモーキーさ。</p><span class="pr">50g ¥2,800 ／ 20g ¥1,400</span><span class="mb">メール便 50g：2P／20g：1P</span></div></article>
+<article class="tcard" data-c="red"><button class="ph" type="button" data-full="img/tea-lapsang.jpg" data-cap="正山小種（紅茶）"><img src="img/tea-lapsang.jpg" alt="正山小種" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">紅茶</span><h5>正山小種</h5><p>世界の紅茶の始まり「ラプサンスーチョン」。松の木で燻した独特の香りと、龍眼のような果実味。</p><span class="pr">50g ¥2,800 ／ 20g ¥1,400</span><span class="mb">メール便 50g：2P／20g：1P</span></div></article>
+<article class="tcard" data-c="red"><button class="ph" type="button" data-full="img/tea-jiuqu.jpg" data-cap="九曲紅梅（紅茶）"><img src="img/tea-jiuqu.jpg" alt="九曲紅梅" loading="lazy"><img class="alt" src="img/leaf-jiuqu.jpg" alt="九曲紅梅の茶葉" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">紅茶</span><h5>九曲紅梅</h5><p>浙江省唯一の紅茶。梅の花のような香りの中に、ミルクココアを思わせる香り。</p><span class="pr">50g ¥2,800 ／ 20g ¥1,400</span><span class="mb">メール便 50g：2P／20g：1P</span></div></article>
+<article class="tcard" data-c="red"><button class="ph" type="button" data-full="img/tea-fenghuang-black.jpg" data-cap="鳳凰単欉紅茶（紅茶）"><img src="img/tea-fenghuang-black.jpg" alt="鳳凰単欉紅茶" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">紅茶</span><h5>鳳凰単欉紅茶</h5><p>鳳凰山の茶葉を紅茶に仕上げた一品。ドライフルーツのような甘い香りと爽やかな酸味。</p><span class="pr">50g ¥3,000 ／ 20g ¥1,500</span><span class="mb">メール便 50g：4P／20g：2P</span></div></article>
+<article class="tcard" data-c="red"><button class="ph" type="button" data-full="img/tea-rose.jpg" data-cap="玫瑰紅茶（フレーバー紅茶）"><img src="img/tea-rose.jpg" alt="玫瑰紅茶" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">フレーバー紅茶</span><h5>玫瑰紅茶</h5><p>広東省英徳市の銘茶「英徳紅茶」に玫瑰（メイグイ花）を混ぜ込んだ、華やかなバラの香り。</p><span class="pr">50g ¥1,000 ／ 20g ¥500</span><span class="mb">メール便 50g：2P／20g：1P</span></div></article>
+<article class="tcard" data-c="red"><button class="ph" type="button" data-full="img/tea-lemon.jpg" data-cap="檸檬紅茶（紅茶）"><img src="img/tea-lemon.jpg" alt="檸檬紅茶" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">紅茶</span><h5>檸檬紅茶</h5><p>広東省の上質なミニレモンの中に、紅茶をひとつひとつ手作業で詰めました。</p><span class="pr">2個入り ¥1,000</span><span class="mb">メール便対象外</span></div></article>
+<article class="tcard" data-c="dark"><button class="ph" type="button" data-full="img/tea-dayi7572.jpg" data-cap="大益7572 普洱七子餅茶（黒茶）"><img src="img/tea-dayi7572.jpg" alt="大益7572 普洱七子餅茶" loading="lazy"><img class="alt" src="img/leaf-dayi7572.jpg" alt="大益7572 普洱七子餅茶の茶葉" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">黒茶</span><h5>大益7572 普洱七子餅茶</h5><p>孟海茶廠の定番・大益7572番（2002年産）。2002年普洱茶国際コンクール金賞受賞。</p><span class="pr">360g ¥9,300</span></div></article>
+<article class="tcard" data-c="dark"><button class="ph" type="button" data-full="img/tea-bamboo-puer.jpg" data-cap="竹普洱古樹磚茶（黒茶）"><img src="img/tea-bamboo-puer.jpg" alt="竹普洱古樹磚茶" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">黒茶</span><h5>竹普洱古樹磚茶</h5><p>雲南古樹の茶葉の熟茶を竹皮で包んだ磚茶（2011年産）。ほのかに竹が香り飲みやすい。</p><span class="pr">100g ¥4,000</span></div></article>
+<article class="tcard" data-c="dark"><button class="ph" type="button" data-full="img/tea-xiaoqinggan.jpg" data-cap="陳皮普洱 小青柑（黒茶）"><img src="img/tea-xiaoqinggan.jpg" alt="陳皮普洱 小青柑" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">黒茶</span><h5>陳皮普洱 小青柑</h5><p>広東省の上質な陳皮の中に、プーアル熟茶をひとつひとつ手作業で詰めました。</p><span class="pr">2個入り ¥1,000</span><span class="mb">メール便対象外</span></div></article>
+<article class="tcard" data-c="white"><button class="ph" type="button" data-full="img/tea-moonlight.jpg" data-cap="有機月光白散茶（白茶）"><img src="img/tea-moonlight.jpg" alt="有機月光白散茶" loading="lazy"><img class="alt" src="img/leaf-moonlight.jpg" alt="有機月光白散茶の茶葉" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">白茶</span><h5>有機月光白散茶</h5><p>JAS認定有機栽培茶（2015年産）。月の光で萎凋させることから名付けられた白茶。</p><span class="pr">20g ¥2,000</span><span class="mb">メール便 20g：4P</span></div></article>
+<article class="tcard" data-c="flower"><button class="ph" type="button" data-full="img/tea-jasmine-pearl.jpg" data-cap="極品茉莉龍珠花茶（花茶）"><img src="img/tea-jasmine-pearl.jpg" alt="極品茉莉龍珠花茶" loading="lazy"><img class="alt" src="img/leaf-jasmine-pearl.jpg" alt="極品茉莉龍珠花茶の茶葉" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">花茶</span><h5>極品茉莉龍珠花茶</h5><p>上質な緑茶の新芽にジャスミンの香りを数日かけて閉じ込めた、手揉みのジャスミン茶。</p><span class="pr">50g ¥2,000 ／ 20g ¥1,000</span><span class="mb">メール便 50g：2P／20g：1P</span></div></article>
+<article class="tcard" data-c="flower"><button class="ph" type="button" data-full="img/hero-bloom-jasmine.jpg" data-cap="茉莉花好月圓（手工芸花茶）"><img src="img/hero-bloom-jasmine.jpg" alt="茉莉花好月圓" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">手工芸花茶</span><h5>茉莉花好月圓</h5><p>湯の中で花が咲く手工芸茶。「花美しく、月まどか」という縁起の良い名。ユリの花が鮮やか。</p><span class="pr">2個入り ¥500</span><span class="mb">メール便対象外</span></div></article>
+<article class="tcard" data-c="flower"><button class="ph" type="button" data-full="img/bloom-dielianhua.jpg" data-cap="蝶恋花（手工芸花茶）"><img src="img/bloom-dielianhua.jpg" alt="蝶恋花" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">手工芸花茶</span><h5>蝶恋花</h5><p>赤い千日紅の上にのるジャスミン。お花に恋をした蝶々のように湯の中を漂います。</p><span class="pr">2個入り ¥500</span><span class="mb">メール便対象外</span></div></article>
+<article class="tcard" data-c="fruit"><button class="ph" type="button" data-full="img/tea-fruit.jpg" data-cap="水果茶（水果茶）"><img src="img/tea-fruit.jpg" alt="水果茶" loading="lazy"><span class="z">拡大</span></button><div class="tx"><span class="cat">水果茶</span><h5>水果茶</h5><p>ドライフルーツのブレンドティー。茶葉不使用のノンカフェインで、飲んだ後は丸ごと食べられます。</p><span class="pr">5包入り ¥1,000</span><span class="mb">メール便 2P</span></div></article>
+   </div>
+   <p class="note">価格は税込（2026年12月13日時点の公式オンラインショップ掲載より抜粋・在庫あり商品）。写真をタップすると拡大します。PCでは写真に触れると茶葉の写真に切り替わる商品もあります。</p>
+  </div>
+  <div class="panel" id="p-ware" role="tabpanel">
+   <div class="ware">
+    <div class="wphotos">
+     <button type="button" class="w2" data-full="img/shop-collage.jpg" data-cap="店内の茶器・茶葉・花文字"><img src="img/shop-collage.jpg" alt="店内の茶器と茶葉" loading="lazy"></button>
+     <button type="button" data-full="img/storefront.jpg" data-cap="中国茶専門店 好茶工房 外観"><img src="img/storefront.jpg" alt="店舗外観" loading="lazy"></button>
+     <button type="button" data-full="img/gaiwan-lemon-tea.jpg" data-cap="蓋碗で淹れた一杯"><img src="img/gaiwan-lemon-tea.jpg" alt="蓋碗" loading="lazy"></button>
+     <button type="button" data-full="img/cups-table.jpg" data-cap="茶杯の並ぶ茶席"><img src="img/cups-table.jpg" alt="茶杯" loading="lazy"></button>
+     <button type="button" data-full="img/glass-tea.jpg" data-cap="ガラスの茶器で楽しむ中国茶"><img src="img/glass-tea.jpg" alt="ガラスの茶器" loading="lazy"></button>
+     <button type="button" class="w2" data-full="img/shop-interior.jpg" data-cap="茶葉・茶器が並ぶ店内"><img src="img/shop-interior.jpg" alt="店内" loading="lazy"></button>
+    </div>
+    <div>
+     <h4 style="font-size:20px;color:var(--red);letter-spacing:.1em">本格茶器から、毎日の茶器まで</h4>
+     <p style="font-size:14.5px;margin-top:8px">中国現地で買い付けてきた本格的な茶器・茶道具、誰でも手軽に扱える日常的な茶器、中国茶に合うドライフルーツなども豊富に取り扱っています。茶器は店頭で実物を手に取ってお選びください。</p>
+     <ul>
+      <li>日本茶縁協会認定評茶師が常駐。気になるお茶を試飲できます</li>
+      <li>お土産でいただいた中国茶の淹れ方もご説明します</li>
+      <li>唎酒師の資格を持つ店主が、お茶（お酒）とお料理のマリアージュをご提案</li>
+      <li>歳末感謝セール期間中は茶器・茶道具も20％off（一部除外品あり）</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+  <div class="panel" id="p-school" role="tabpanel">
+   <div class="courses">
+    <div class="course"><span class="lv">BASIC</span><h5>基本コース</h5><p>月に一度、お茶会形式のグループレッスン（2時間半）。季節に合わせて毎回5種類前後のお茶とお茶請けの相性を体験。緑茶・白茶・黄茶・青茶・紅茶・黒茶・手工芸茶・花茶・水果茶まで一通り体験できます。途中入会OK。</p><div class="fee">月1回 3,300円＋α（講師料・材料費込）</div></div>
+    <div class="course"><span class="lv">CERTIFICATE</span><h5>おもてなし茶藝師コース</h5><p>お茶を広めたい、教室を開きたい、もっと美しく淹れたい方に。基本コース受講1年以上もしくはやる気のある方が対象（2時間）。</p><div class="steps"><span>初級：1年</span><span>中級：3年</span><span>高級：教室運営</span></div><div class="fee">月2回 6,100円（基本コース1日＋資格認定コース1日）</div></div>
+    <div class="course"><span class="lv">PLANNER</span><h5>中国茶プランナー養成講座</h5><p>季節や料理に合わせてお茶をセレクトするノウハウを学ぶ講座。各2.5時間×12コマ。4日間集中コースと、毎月1コマずつ受講するコースがあります。</p><div class="fee">月1回 7,700円（基本コースと同時受講は5,500円）</div></div>
+   </div>
+   <div class="scroll-x"><table class="feetab">
+    <tr><th>会員</th><td>一般会員：入会金 1,100円／年会費 1,320円<br>特別会員（資格認定者）：入会金 15,400円（認定料込）／年会費 6,600円</td></tr>
+    <tr><th>基本コース地域別</th><td>諏訪・松本・伊那 3,300円／長野 3,850円／東京 4,400円（単発会員は＋1,100円）</td></tr>
+    <tr><th>キャンセル</th><td>諏訪・松本・伊那は7日前までのご連絡でキャンセル料なし（6日前以降1,100円）。各クラス間で振替受講も可能です。</td></tr>
+    <tr><th>オンライン</th><td>基本を学べるオンラインレッスンもご用意しています。</td></tr>
+   </table></div>
+   <div class="extra">
+    <div><b>出張講座・企業講習会</b>基本料22,000円（講師1名・10名まで材料費込、約2時間）。11名以上は講師数により変わります。諏訪6市町村内は交通費無料。</div>
+    <div><b>学校での茶育教育</b>小・中・高校や調理師製菓師専門学校で、お茶の講義と実践指導を行っています。ご予算に応じてご相談ください。</div>
+    <div><b>イベントでのおもてなし茶芸</b>展示会・発表会・イベントなどで、ご来場のお客様へお茶（茶藝）をふるまいます。</div>
+   </div>
+   <p class="note">特典：メルマガ配信、茶葉・お茶菓子の会員割引購入、イベントの割引優待など。「茶縁®」「中国茶プランナー®」は一般社団法人日本茶縁協会の登録商標です。</p>
+  </div>
+  <div class="panel" id="p-hana" role="tabpanel">
+   <div class="hana">
+    <button type="button" class="ph" data-full="img/hanamoji-sample.jpg" data-cap="花文字の作品サンプル"><img src="img/hanamoji-sample.jpg" alt="花文字のサンプル" loading="lazy"></button>
+    <div>
+     <h4 style="font-size:20px;color:var(--red);letter-spacing:.1em">中国の伝統工芸「花文字」</h4>
+     <p style="font-size:14.5px;margin:8px 0 14px">動物や花などを、小さなスポンジの刷毛のようなもので一筆で書いていく中国の伝統工芸。上海在住、代々画家の家系に生まれた孫才喜先生に書いていただけます。ご出産・ご結婚の記念やお祝いに、世界でたった一つの贈り物を。</p>
+     <table class="feetab">
+      <tr><th>正方形（1〜3文字）</th><td>1文字で 3,000円</td></tr>
+      <tr><th>長方形（2〜6文字）</th><td>2文字で 4,500円</td></tr>
+      <tr><th>オプション</th><td>1文字追加ごと＋1,500円／干支1体追加ごと＋600円<br>正方形用額縁（20×20cm）＋2,300円／長方形用額縁（20×53cm）＋3,200円<br>お急ぎ便（最短10日）＋1,500円</td></tr>
+     </table>
+     <p class="note">料金は税別・海外手配基本手数料込み。上記以上の文字数、特注額装なども承ります。</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+<div class="lattice"></div>
+
+<section id="six">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">四</span><div><span class="py">LIÙ DÀ CHÁLÈI</span><h3>六色で知る、中国茶</h3></div></div>
+  <p class="lead reveal">中国茶はツバキ科カメリアシネンシスから作られ、発酵の違いにより「緑・白・黄・青・紅・黒」の6色に分類されます。色をタップしてみてください。</p>
+  <div class="sixwrap">
+   <div class="hexa reveal" id="hexa">
+    <button type="button" data-k="0" style="left:35%;top:0;background:#6f9461">緑<small>りょく</small></button>
+    <button type="button" data-k="1" style="left:68%;top:17%;background:#b9ad90">白<small>はく</small></button>
+    <button type="button" data-k="2" style="left:68%;top:53%;background:#c8a33c">黄<small>おう</small></button>
+    <button type="button" data-k="3" style="left:35%;top:70%;background:#6a8982">青<small>せい</small></button>
+    <button type="button" data-k="4" style="left:2%;top:53%;background:#8c2d23">紅<small>こう</small></button>
+    <button type="button" data-k="5" style="left:2%;top:17%;background:#4a3029">黒<small>こく</small></button>
+    <div class="core">六大茶類<br><small>＋茶外茶</small></div>
+   </div>
+   <div class="sixinfo reveal">
+    <div id="sixKind">不発酵茶</div>
+    <div id="sixName">緑茶</div>
+    <p id="sixDesc"></p>
+    <button type="button" class="btn red" id="sixGo">この分類のお茶を見る</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="story">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">五</span><div><span class="py">CHÁYUÁN · OUR STORY</span><h3>茶縁のはなし</h3></div></div>
+  <div class="story">
+   <div class="reveal">
+    <blockquote>香りが、五感に働きかけ、<br>生きる力が目覚めていく。</blockquote>
+    <p>1998年、上海で初めて飲んだ鉄観音茶の色と香りに驚いたことが始まりでした。海外での生活と子育ての中で心を癒してくれたのは、中国茶の世界。上海「茶園小築」（現在の奉茶）で工夫茶による中国茶を学び、帰国後に教室を開きました。</p>
+    <p>大切なのは、今飲みたいお茶を飲むこと。美味しいと思うお茶にいくつ出逢えるか――それが健康への近道だと、理事長・林圭子は伝え続けています。</p>
+    <div class="pillars">
+     <div><b>お茶は万能の予防薬</b>心と体を整える、最も身近なアイテム。</div>
+     <div><b>中国茶は茶瞑想</b>五感をフルに使い、自分と向き合う時間。</div>
+     <div><b>茶縁</b>お茶の時間が会話を弾ませ、縁をつなぐ。</div>
+    </div>
+   </div>
+   <ol class="tl reveal">
+    <li><b>2002年3月</b><span>上海から帰国。中国茶の魅力を伝えたい一心で教室を開く</span></li>
+    <li><b>2003年</b><span>長野県諏訪市にて「中国茶教室 好茶工房（ハオチャコウボウ）」を開設</span></li>
+    <li><b>2013年4月</b><span>茶葉や茶器が購入できるお店を、との声に応え諏訪市に中国茶専門店をオープン</span></li>
+    <li><b>2016年4月</b><span>「一般社団法人 日本茶縁（ちゃえん）協会」を設立。茶会・出張講座・企業講習・茶育などで茶の普及に努める</span></li>
+    <li><b>2026年</b><span>おもてなし茶芸茶会、商店街のスタンプラリーやガラポン抽選会など、地域とともに茶縁を広げています</span></li>
+   </ol>
+  </div>
+ </div>
+</section>
+<div class="lattice"></div>
+
+<section id="order">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">六</span><div><span class="py">YÓUJÌ · SHIPPING</span><h3>お取り寄せのご案内</h3></div></div>
+  <p class="lead reveal">公式オンラインショップでのお取り寄せの送料・お支払い方法です。茶葉選びに迷ったら、下のご相談フォームからお気軽にどうぞ。</p>
+  <div class="ordergrid">
+   <div class="box reveal">
+    <h4>送料をしらべる（ヤマト宅急便）</h4>
+    <label for="area" class="sans" style="font-size:13px">お届け先の地域</label>
+    <select id="area" class="sel-area">
+     <option value="1570">北海道</option><option value="1180">東北</option><option value="1100" selected>関東</option><option value="1100">信越（新潟・長野）</option><option value="1100">北陸</option><option value="1100">東海</option><option value="1180">近畿</option><option value="1290">中国</option><option value="1300">四国</option><option value="1570">九州</option><option value="2160">沖縄</option>
+    </select>
+    <div id="shipOut"></div>
+    <table class="ship" style="margin-top:12px">
+     <tr class="hl"><td>¥11,000以上のご注文</td><td>国内送料無料</td></tr>
+     <tr><td>日本郵便 追跡可能メール便（日時指定不可・容量8P以内）</td><td>全国一律 ¥280</td></tr>
+    </table>
+   </div>
+   <div class="box reveal">
+    <h4>メール便「容量ポイント」早わかり</h4>
+    <p style="font-size:13.5px">茶葉には容量（P）があり、合計8P以内なら一個口の送料で発送できます。</p>
+    <div class="ptbar" id="ptBar"></div>
+    <div class="ptctl"><button type="button" data-p="1">＋1P</button><button type="button" data-p="2">＋2P</button><button type="button" data-p="3">＋3P</button><button type="button" data-p="4">＋4P</button><button type="button" data-p="0">リセット</button></div>
+    <div id="ptTxt"></div>
+    <p class="note" style="margin-top:8px">例）1P商品×4個＋2P商品×2個＝8P → 一個口／1P×5個＋2P×2個＝9P → 二個口</p>
+   </div>
+   <div class="box reveal">
+    <h4>お支払い方法</h4>
+    <ul><li>クレジットカード決済</li><li>PAY ID あと払い（コンビニ・口座振替）</li><li>銀行振込決済</li><li>PayPay決済</li></ul>
+   </div>
+   <div class="box reveal">
+    <h4>発送について</h4>
+    <ul><li>代金のお支払い確定後、5営業日以内に発送（後払いは注文確定後5営業日以内）</li><li>宅急便の配送日時指定には対応していません</li><li>メール便は郵便受けへの投函となります</li><li>商品に欠陥がある場合を除き、返品はお受けしていません</li></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="access">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">七</span><div><span class="py">JIĀOTŌNG · ACCESS</span><h3>店舗・アクセス</h3></div></div>
+  <div class="acc">
+   <div class="reveal">
+    <dl>
+     <dt>店名</dt><dd>中国茶専門店 好茶工房（ハオチャコウボウ）</dd>
+     <dt>住所</dt><dd>〒392-0026 長野県諏訪市大手1-15-3（湖明館通り）</dd>
+     <dt>TEL/FAX</dt><dd>0266-78-6535</dd>
+     <dt>営業時間</dt><dd>10:00〜18:00</dd>
+     <dt>定休日</dt><dd>毎週月曜（その他曜日不定休あり）、お盆、年末年始</dd>
+     <dt>道案内</dt><dd>湖明館通り沿い、並木通りとの交差点の近くです（上諏訪駅方面からの道順は地図をご覧ください）。</dd>
+     <dt>駐車場</dt><dd>中国料理紅蘭隣りの駐車場に4台停められます。</dd>
+    </dl>
+    <div class="btns"><a class="btn red" href="tel:0266786535">電話をかける</a><a class="btn line" href="#calendar">営業日を確認</a></div>
+   </div>
+   <div class="reveal">
+    <button type="button" class="ph" data-full="img/parking-map.png" data-cap="好茶工房周辺地図（駐車場）"><img src="img/parking-map.png" alt="好茶工房周辺の地図と駐車場" loading="lazy"></button>
+    <small>地図をタップすると拡大します。</small>
+    <button type="button" class="ph2" data-full="img/storefront.jpg" data-cap="湖明館通りの店舗外観"><img src="img/storefront.jpg" alt="店舗外観" loading="lazy"></button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="sh reveal"><span class="no">八</span><div><span class="py">ZĪXÚN · CONTACT</span><h3>中国茶教室・お取り寄せのご相談</h3></div></div>
+  <div class="formwrap">
+   <div class="formside reveal">
+    <p>教室の見学・お試し、茶葉や茶器のお取り寄せ、花文字、出張講座のご相談をこちらから。</p>
+    <a class="tel" href="tel:0266786535">0266-78-6535</a>
+    <p style="font-size:12.5px;color:var(--mute)">TEL/FAX共通。休業日はお問い合わせ対応もお休みとなります。メールは info@haocha-kobo.com</p>
+    <p style="font-size:12.5px;color:var(--mute)">※このフォームは見本サイトのデモです。送信しても実際には届きません。</p>
+   </div>
+   <form id="rform" class="reveal" novalidate>
+    <div class="field full"><label for="ftype">ご相談内容<em>必須</em></label><select id="ftype" required><option value="">選択してください</option><option>中国茶教室（基本コース）のご相談</option><option>茶藝師・中国茶プランナー講座のご相談</option><option>茶葉・茶器のお取り寄せのご相談</option><option>花文字のご相談</option><option>出張講座・企業講習会のご相談</option><option>その他のお問い合わせ</option></select><span class="err">ご相談内容を選択してください</span></div>
+    <div class="field"><label for="fname">お名前<em>必須</em></label><input id="fname" type="text" autocomplete="name" required><span class="err">お名前を入力してください</span></div>
+    <div class="field"><label for="ftel">お電話番号</label><input id="ftel" type="tel" autocomplete="tel" inputmode="tel"><span class="err">電話番号の形式をご確認ください</span></div>
+    <div class="field full"><label for="fmail">メールアドレス<em>必須</em></label><input id="fmail" type="email" autocomplete="email" required><span class="err">メールアドレスを正しく入力してください</span></div>
+    <div class="field"><label for="fvenue">ご希望の会場</label><select id="fvenue"><option value="">選択してください</option><option>諏訪</option><option>松本</option><option>伊那</option><option>長野</option><option>東京</option><option>店頭（諏訪市大手）</option><option>その他</option></select></div>
+    <div class="field"><label for="fdate">ご希望日</label><input id="fdate" type="date"><span class="err">明日以降の日付を選択してください</span><span id="dhint"></span></div>
+    <div class="field full"><label for="fmsg">ご質問・ご要望</label><textarea id="fmsg" placeholder="例）初めてですが基本コースを見学したいです／岩茶を贈り物にしたいです"></textarea></div>
+    <div class="submit"><button type="submit" class="btn red">内容を確認して送信（デモ）</button><small>送信ボタンを押すと、ページ内に受付内容が表示されます。</small></div>
+    <div id="done" role="status"><h5>ご相談を受け付けました（デモ表示）</h5><ul id="doneList"></ul><p style="font-size:12.5px;margin-top:8px;color:var(--mute)">実際のサイトでは、内容を確認のうえ好茶工房よりご連絡します。</p></div>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><b>好茶工房</b><br>一般社団法人 日本茶縁協会<br>〒392-0026 長野県諏訪市大手1-15-3<br>TEL/FAX 0266-78-6535</div>
+  <div class="demo">※本ページはリニューアル提案用の見本サイトです。<br>掲載情報は2026年12月13日時点の公式情報をもとにしています。</div>
+ </div>
+ <div class="wrap"><p class="tm">「茶縁®」および「中国茶プランナー®」は一般社団法人日本茶縁協会の登録商標です。</p></div>
+</footer>
+
+<nav id="bbar" aria-label="クイックメニュー">
+ <a href="tel:0266786535"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>電話</a>
+ <a href="#contact" data-preset="中国茶教室（基本コース）のご相談"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16v10H4zM8 20h8M12 16v4"/></svg>教室相談</a>
+ <a href="#contact" class="r" data-preset="茶葉・茶器のお取り寄せのご相談"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5M7 19a2 2 0 1 0 0-.1M18 19a2 2 0 1 0 0-.1"/></svg>お取り寄せ相談</a>
+</nav>
+
+<div id="lb" role="dialog" aria-label="写真の拡大表示">
+ <button type="button" class="cl" aria-label="閉じる">✕</button>
+ <button type="button" class="pv" aria-label="前の写真">‹</button>
+ <img id="lbImg" alt="">
+ <div id="lbCap"></div><div id="lbCnt"></div>
+ <button type="button" class="nx" aria-label="次の写真">›</button>
+</div>
+
+<script>
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var body=document.body,intro=$('#intro'),done=false,timers=[];
+function endIntro(){if(done)return;done=true;timers.forEach(clearTimeout);intro.classList.add('t1','t2','gone');body.classList.remove('lock');setTimeout(function(){intro.style.display='none'},700);startReveal();}
+timers.push(setTimeout(function(){intro.classList.add('t1')},900));
+timers.push(setTimeout(function(){intro.classList.add('t2')},1500));
+timers.push(setTimeout(endIntro,3200));
+intro.addEventListener('click',endIntro);
+$('#skip').addEventListener('click',function(e){e.stopPropagation();endIntro()});
+document.addEventListener('keydown',function(e){if(!done&&(e.key==='Escape'||e.key==='Enter')){e.preventDefault();endIntro();}});
+/* reveal */
+function startReveal(){var els=$$('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+ var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)});}
+/* nav */
+$('#menuBtn').addEventListener('click',function(){body.classList.toggle('nav-open')});
+$$('#gnav a').forEach(function(a){a.addEventListener('click',function(){body.classList.remove('nav-open')})});
+/* JST date */
+function jstNow(){var d=new Date();var p={};new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d).forEach(function(x){p[x.type]=x.value});return {y:+p.year,m:+p.month,d:+p.day,min:(+p.hour%24)*60+(+p.minute)};}
+var W='日月火水木金土';
+function dow(y,m,d){return new Date(Date.UTC(y,m-1,d)).getUTCDay()}
+var OFF=[1,2,7,8,14,15,21,24],SALE=[12,26];
+function info(y,m,d){
+ if(y===2026&&m===12){
+  if(d>=27)return {t:'off',l:'年末年始休業',n:'12月27日(日)〜1月5日(火)は年末年始休業です。'};
+  if(OFF.indexOf(d)>=0)return {t:'off',l:'休業日',n:'店舗休業日です。お問い合わせ・受注確認・発送業務もお休みです。'};
+  if(d===4||d===11)return {t:'part',l:'14:00〜18:00',o:840,c:1080,n:'この日は14時オープンです。',s:'14時開店'};
+  if(d===6||d===13||d===20)return {t:'part',l:'10:00〜14:00',o:600,c:840,n:'この日は14時クローズです。',s:'14時閉店'};
+  if(d===26)return {t:'part',l:'10:00〜17:00',o:600,c:1020,n:'17時クローズ。商店街ガラポン抽選会の受付当番のため、10時〜11時位まで一時閉店します。',s:'17時閉店'};
+  return {t:'open',l:'10:00〜18:00',o:600,c:1080,n:'通常営業です。'};
+ }
+ if(y===2027&&m===1&&d<=5)return {t:'off',l:'年末年始休業',n:'12月27日(日)〜1月5日(火)は年末年始休業です。'};
+ return {t:'unk',l:'未発表',n:'営業日・営業時間はお知らせ欄で毎月ご案内します（通常10:00〜18:00・月曜定休）。'};
+}
+function fmt(y,m,d){return m+'月'+d+'日('+W[dow(y,m,d)]+')'}
+var now=jstNow();
+function nextOpen(y,m,d,minNow){
+ for(var i=0;i<60;i++){var dt=new Date(Date.UTC(y,m-1,d+i));var yy=dt.getUTCFullYear(),mm=dt.getUTCMonth()+1,dd=dt.getUTCDate();var f=info(yy,mm,dd);
+  if(f.t==='unk')return null;
+  if((f.t==='open'||f.t==='part')&&(i>0||minNow<f.c))return {y:yy,m:mm,d:dd,f:f};}
+ return null;
+}
+/* status */
+(function(){var f=info(now.y,now.m,now.d),st=$('#status'),tx=$('#statusTxt'),label='本日 '+fmt(now.y,now.m,now.d)+'：';
+ if(f.t==='off'){st.classList.add('closed');tx.textContent=label+f.l}
+ else if(f.t==='unk'){tx.textContent=label+'営業時間はお知らせ欄でご確認ください'}
+ else if(now.min<f.o){tx.textContent=label+Math.floor(f.o/60)+':00 オープン（'+f.l+'）'}
+ else if(now.min>=f.c){st.classList.add('closed');tx.textContent=label+'本日の営業は終了しました（'+f.l+'）'}
+ else{tx.textContent=label+'営業中（'+f.l+'）'}
+})();
+/* sale */
+(function(){var y=now.y,m=now.m,d=now.d,bar=$('#saleBar'),t=$('#saleTxt');var total=15,msg;
+ if(y===2026&&m===12&&d>=12&&d<=26){var left=26-d;bar.style.width=Math.round((d-11)/total*100)+'%';msg='開催中！ 残り'+(left===0?'本日まで':left+'日（26日まで）');}
+ else if(y<2026||(y===2026&&(m<12||d<12))){bar.style.width='0%';msg='12月12日(土)スタート';}
+ else{bar.style.width='100%';msg='本年のセールは終了しました。ご来店ありがとうございました。';}
+ t.textContent=msg;})();
+/* calendar */
+var months=[[2026,12],[2027,1]],mi=(now.y===2027&&now.m===1)?1:0,selD=null;
+function renderCal(){var y=months[mi][0],m=months[mi][1];$('#calTitle').textContent=y+'年'+m+'月';$('#calPrev').disabled=mi===0;$('#calNext').disabled=mi===months.length-1;
+ var g=$('#days');g.innerHTML='';var first=dow(y,m,1),n=new Date(Date.UTC(y,m,0)).getUTCDate();
+ for(var i=0;i<first;i++){var b=document.createElement('button');b.className='blank';b.tabIndex=-1;b.type='button';g.appendChild(b)}
+ for(var d=1;d<=n;d++){var f=info(y,m,d),b=document.createElement('button');b.type='button';b.className=f.t+((y===2026&&m===12&&d>=SALE[0]&&d<=SALE[1]&&f.t!=='off')?' sale':'')+((y===now.y&&m===now.m&&d===now.d)?' today':'');
+  b.innerHTML=d+'<small>'+(f.t==='off'?'休':f.t==='part'?f.s:f.t==='open'?'営業':'')+'</small>';b.dataset.d=d;b.setAttribute('aria-label',fmt(y,m,d)+' '+f.l);
+  b.addEventListener('click',function(){$$('#days .sel').forEach(function(x){x.classList.remove('sel')});this.classList.add('sel');showDay(y,m,+this.dataset.d,false)});g.appendChild(b)}
+}
+function showDay(y,m,d,isToday){var f=info(y,m,d);$('#dayLabel').textContent=(isToday?'本日 ':'')+fmt(y,m,d);$('#dayTxt').textContent=(f.t==='off'?'休業日':f.t==='unk'?'未発表':'営業 '+f.l)+(f.t==='off'&&f.l==='年末年始休業'?'（年末年始）':'');
+ $('#dayNote').textContent=f.n+((y===2026&&m===12&&d>=12&&d<=26&&f.t!=='off')?' 歳末感謝セール開催日（全品20％off・一部除外品あり）。':'');
+ var nx=nextOpen(y,m,d,isToday?now.min:-1);$('#nextOpen').textContent=nx?('次の営業日：'+fmt(nx.y,nx.m,nx.d)+' '+nx.f.l):'次の営業日：1月6日以降の営業日はお知らせ欄での発表をお待ちください。';}
+$('#calPrev').addEventListener('click',function(){if(mi>0){mi--;renderCal()}});
+$('#calNext').addEventListener('click',function(){if(mi<months.length-1){mi++;renderCal()}});
+renderCal();showDay(now.y,now.m,now.d,true);
+/* news accordion */
+$$('#nlist button').forEach(function(b){b.addEventListener('click',function(){var li=b.parentNode;var o=li.classList.contains('open');$$('#nlist li').forEach(function(x){x.classList.remove('open')});if(!o)li.classList.add('open')})});
+/* tabs */
+function setTab(t){$$('#tabs button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t?'true':'false')});$$('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)})}
+$$('#tabs button').forEach(function(b){b.addEventListener('click',function(){setTab(b.dataset.t)})});
+function setChip(c){$$('#teaChips button').forEach(function(b){b.classList.toggle('on',b.dataset.c===c)});$$('#teaGrid .tcard').forEach(function(k){k.style.display=(c==='all'||k.dataset.c===c)?'':'none'})}
+$$('#teaChips button').forEach(function(b){b.addEventListener('click',function(){setChip(b.dataset.c)})});
+/* six */
+var SIX=[['緑茶','不発酵茶','発酵させずに作るお茶。基本コースでは季節に合わせて一通りの中国茶を体験できます。茶葉は店頭でご相談ください。',null],
+ ['白茶','弱発酵茶','「一年茶、三年薬、七年宝」と呼ばれ、経年による変化も楽しめるお茶。','white'],
+ ['黄茶','弱後発酵茶','製造工程の違いで生まれる、6色のひとつ。教室で味わいを体験できます。',null],
+ ['青茶','半発酵茶（烏龍茶）','閩南・閩北（岩茶）・広東・台湾の烏龍茶。好茶工房のラインナップの中心です。','blue'],
+ ['紅茶','完全発酵茶','世界三大紅茶の祁門紅茶や、紅茶の始まりとされる正山小種など。','red'],
+ ['黒茶','後発酵茶','プーアル茶など。年月が経つほど発酵が進み、より美味しくなっていきます。','dark']];
+var sixC=null;
+function setSix(k){var s=SIX[k];$$('#hexa button').forEach(function(b){b.classList.toggle('on',+b.dataset.k===k)});$('#sixName').textContent=s[0];$('#sixKind').textContent=s[1];$('#sixDesc').textContent=s[2];sixC=s[3];var g=$('#sixGo');g.textContent=s[3]?'この分類のお茶を見る':'教室で体験する（ご相談）';}
+$$('#hexa button').forEach(function(b){b.addEventListener('click',function(){setSix(+b.dataset.k)})});
+$('#sixGo').addEventListener('click',function(){if(sixC){setTab('tea');setChip(sixC);$('#menu').scrollIntoView({behavior:'smooth'})}else{preset('中国茶教室（基本コース）のご相談');$('#contact').scrollIntoView({behavior:'smooth'})}});
+setSix(3);
+/* shipping */
+function ship(){var v=+$('#area').value,n=$('#area').selectedOptions[0].textContent;$('#shipOut').textContent=n+'へのヤマト宅急便：¥'+v.toLocaleString('ja-JP')+'（¥11,000以上のご注文で送料無料）'}
+$('#area').addEventListener('change',ship);ship();
+var pts=0;function pt(){var bar=$('#ptBar');bar.innerHTML='';for(var i=0;i<8;i++){var x=document.createElement('i');if(i<Math.min(pts,8))x.className='on';if(pts>8&&i<pts-8)x.className='over';bar.appendChild(x)}
+ var k=Math.max(1,Math.ceil(pts/8));$('#ptTxt').textContent=pts===0?'ボタンで容量を足してみてください。':'合計 '+pts+'P → メール便 '+k+'個口（全国一律¥280×'+k+'）';}
+$$('.ptctl button').forEach(function(b){b.addEventListener('click',function(){var p=+b.dataset.p;pts=p===0?0:Math.min(pts+p,16);pt()})});pt();
+/* lightbox */
+var lb=$('#lb'),li=$('#lbImg'),list=[],idx=0;
+function vis(e){return !!(e.offsetWidth||e.offsetHeight||e.getClientRects().length)}
+function show(i){idx=(i+list.length)%list.length;var e=list[idx];li.style.opacity=0;li.onload=function(){li.style.opacity=1};li.src=e.dataset.full;li.alt=e.dataset.cap||'';$('#lbCap').textContent=e.dataset.cap||'';$('#lbCnt').textContent=(idx+1)+' / '+list.length;}
+document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-full]');if(!t)return;list=$$('[data-full]').filter(vis);show(list.indexOf(t));lb.classList.add('show');body.classList.add('lock')});
+function closeLb(){lb.classList.remove('show');body.classList.remove('lock')}
+$('#lb .cl').addEventListener('click',closeLb);$('#lb .nx').addEventListener('click',function(e){e.stopPropagation();show(idx+1)});$('#lb .pv').addEventListener('click',function(e){e.stopPropagation();show(idx-1)});
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(idx+(dx<0?1:-1));sx=null});
+/* bottom bar */
+var bb=$('#bbar');function onS(){bb.classList.toggle('show',window.scrollY>500)}window.addEventListener('scroll',onS,{passive:true});onS();
+/* form */
+function preset(v){var s=$('#ftype');for(var i=0;i<s.options.length;i++)if(s.options[i].text===v)s.selectedIndex=i}
+$$('[data-preset]').forEach(function(a){a.addEventListener('click',function(){preset(a.dataset.preset)})});
+var fd=$('#fdate');var tm=new Date(Date.UTC(now.y,now.m-1,now.d+1));var tmin=tm.toISOString().slice(0,10);fd.min=tmin;
+function chkDate(){var f=fd.closest('.field'),h=$('#dhint');if(!fd.value){f.classList.remove('bad');h.textContent='';return true}
+ if(fd.value<tmin){f.classList.add('bad');h.textContent='';return false}f.classList.remove('bad');var p=fd.value.split('-').map(Number),x=info(p[0],p[1],p[2]);
+ h.textContent=fmt(p[0],p[1],p[2])+'：'+(x.t==='off'?'店舗は'+x.l+'です（教室日程はご相談ください）':x.t==='unk'?'店舗の営業は未発表です':'店舗営業 '+x.l);return true}
+fd.addEventListener('change',chkDate);fd.addEventListener('input',chkDate);
+$('#rform').addEventListener('submit',function(e){e.preventDefault();var ok=true;
+ [['#ftype',function(v){return !!v}],['#fname',function(v){return v.trim().length>0}],['#fmail',function(v){return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)}],['#ftel',function(v){return !v||/^[0-9０-９\-－+() ]{9,}$/.test(v)}]].forEach(function(r){var el=$(r[0]),good=r[1](el.value);el.closest('.field').classList.toggle('bad',!good);if(!good)ok=false});
+ if(!chkDate())ok=false;
+ if(!ok){var b=$('#rform .field.bad');if(b)b.scrollIntoView({behavior:'smooth',block:'center'});return}
+ var L=$('#doneList');L.innerHTML='';[['ご相談内容','#ftype'],['お名前','#fname'],['お電話番号','#ftel'],['メール','#fmail'],['ご希望の会場','#fvenue'],['ご希望日','#fdate'],['ご要望','#fmsg']].forEach(function(r){var v=$(r[1]).value;if(!v)return;var li=document.createElement('li');li.textContent=r[0]+'：'+v;L.appendChild(li)});
+ $('#done').classList.add('show');$('#done').scrollIntoView({behavior:'smooth',block:'center'});});
+})();
+</script>
+</body>
+</html>
