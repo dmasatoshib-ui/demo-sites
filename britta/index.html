@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>フラワーショップ ブリッタ｜札幌・月寒東の花屋＆Cafe（リニューアル見本）</title>
+<meta name="description" content="札幌市豊平区月寒東の花屋 フラワーショップ ブリッタ。ナチュラルからモダンな花束・アレンジメント、ブライダルブーケ、お供え花、フラワーレッスン、花を眺めながらのCafe＆ランチ。">
+<meta name="theme-color" content="#232c38">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%279%27 y=%273%27 width=%2714%27 height=%2726%27 rx=%277%27 fill=%27%23b5302a%27/%3E%3Ccircle cx=%2719%27 cy=%2717%27 r=%271.6%27 fill=%27%23e2c46a%27/%3E%3C/svg%3E">
+<style>
+:root{
+  --siding:#232c38; --siding2:#1b222c; --door:#b5302a; --door2:#8f221d; --linen:#f6f2ea; --paper:#fbf9f4;
+  --sage:#8ea68a; --leaf:#46643f; --moss:#2f4a2c; --mimosa:#e8bf3a; --ink:#2a2d30; --mute:#6c6f70; --line:#e2dcd0;
+  --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","Noto Serif CJK JP",serif;
+  --sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif;
+  --latin:"Didot","Bodoni 72","Playfair Display",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.85;font-size:15px;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== INTRO : 赤いドアが開く ===== */
+#intro{position:fixed;inset:0;z-index:100;background:var(--siding2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3.2vh,30px);padding:64px 20px 28px;cursor:pointer;transition:opacity .55s ease,visibility .55s}
+#intro.out{opacity:0}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none;display:none}
+#skip{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;background:transparent;border:1px solid rgba(246,242,234,.45);color:var(--linen);border-radius:999px;padding:6px 16px;font-size:12px;letter-spacing:.12em;cursor:pointer}
+.stage{position:relative;flex:0 0 auto;width:min(82vw,340px);height:min(52vh,420px);border-radius:14px;overflow:hidden;
+  background:repeating-linear-gradient(90deg,#283341 0 21px,#1e2732 21px 23px);box-shadow:inset 0 -40px 60px rgba(0,0,0,.35);opacity:0;animation:fadeIn .45s ease .05s forwards}
+.stage .roof{position:absolute;left:-10%;right:-10%;top:-2px;height:9%;background:#161c24;clip-path:polygon(0 0,100% 0,100% 40%,50% 100%,0 40%);opacity:.9}
+.stage .win{position:absolute;top:13%;width:17%;height:15%;background:linear-gradient(160deg,#9fb6c6,#55697a);border:4px solid #efe9df;border-radius:2px}
+.stage .win.l{left:17%}.stage .win.r{right:17%}
+.stage .win::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#efe9df}
+.stage .lamp{position:absolute;top:31%;left:50%;width:12px;height:16px;margin-left:-6px;background:#d9c58a;border-radius:3px 3px 6px 6px;box-shadow:0 0 0 0 rgba(255,214,120,0);animation:lamp 1s ease .3s forwards}
+.stage .frame{position:absolute;left:50%;bottom:7%;width:44%;height:52%;transform:translateX(-50%);border:7px solid #efe9df;border-bottom:0;perspective:700px;background:#f4d9a6;overflow:visible}
+.stage .doorway{position:absolute;inset:0;overflow:hidden;background:#f3d79e}
+.stage .doorway img{width:100%;height:100%;object-fit:cover;filter:brightness(.55) saturate(.8);transform:scale(1.02);animation:inside 1.9s ease .7s forwards}
+.stage .doorway::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 60%,rgba(255,236,190,.0),rgba(255,214,140,.55));mix-blend-mode:screen;opacity:0;animation:fadeIn 1s ease 1s forwards}
+.stage .door{position:absolute;inset:0;background:linear-gradient(90deg,var(--door2),var(--door) 18%,var(--door) 82%,#a12823);transform-origin:0 50%;transform:rotateY(0);animation:open 1.25s cubic-bezier(.6,.05,.3,1) .55s forwards;backface-visibility:visible;box-shadow:inset 0 0 0 2px rgba(0,0,0,.15)}
+.stage .door::before{content:"";position:absolute;left:14%;right:14%;top:8%;height:36%;border:2px solid rgba(0,0,0,.18);box-shadow:inset 0 0 0 4px rgba(255,255,255,.06);background:linear-gradient(160deg,rgba(210,232,240,.55),rgba(120,150,170,.35))}
+.stage .door::after{content:"";position:absolute;left:14%;right:14%;top:50%;height:40%;border:2px solid rgba(0,0,0,.18)}
+.stage .knob{position:absolute;right:11%;top:52%;width:9px;height:9px;border-radius:50%;background:#e2c46a;box-shadow:0 1px 2px rgba(0,0,0,.4)}
+.stage .step{position:absolute;left:50%;bottom:4.2%;width:56%;height:3%;transform:translateX(-50%);background:#8b8f93;border-radius:2px}
+.stage .ground{position:absolute;left:0;right:0;bottom:0;height:4.4%;background:#5d6166}
+.stage .pot{position:absolute;bottom:7%;width:12%;height:11%;background:#efe9df;border-radius:2px 2px 8px 8px}
+.stage .pot.l{left:9%}.stage .pot.r{right:9%}
+.stage .pot i{position:absolute;left:50%;bottom:85%;width:150%;height:120%;transform:translateX(-50%);background:radial-gradient(circle at 30% 60%,#6e9a5e 0 28%,transparent 29%),radial-gradient(circle at 70% 55%,#58844b 0 30%,transparent 31%),radial-gradient(circle at 50% 30%,#7fa86d 0 30%,transparent 31%)}
+.stage .pot.r i{background:radial-gradient(circle at 30% 60%,#6e9a5e 0 28%,transparent 29%),radial-gradient(circle at 72% 52%,#e2a2b4 0 18%,transparent 19%),radial-gradient(circle at 50% 30%,#7fa86d 0 30%,transparent 31%)}
+.stage .pt{position:absolute;left:50%;bottom:22%;width:12px;height:16px;margin-left:-6px;border-radius:70% 0 70% 0;opacity:0;animation:fly 1.7s cubic-bezier(.2,.7,.3,1) forwards}
+.stage .glow{position:absolute;left:50%;bottom:7%;width:44%;height:52%;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 70%,rgba(255,220,150,.55),transparent 70%);opacity:0;animation:fadeIn .9s ease 1.05s forwards;pointer-events:none;filter:blur(8px)}
+.intro-txt{flex:0 0 auto;text-align:center;color:var(--linen);max-width:92vw}
+.intro-txt .yr{display:block;font-family:var(--latin);font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#d7cdbb;opacity:0;animation:up .6s ease .25s forwards}
+.intro-txt h1{margin:6px 0 4px;font-family:var(--latin);font-style:italic;font-weight:400;font-size:clamp(40px,11vw,58px);line-height:1.05;letter-spacing:.04em;opacity:0;animation:up .7s ease .55s forwards}
+.intro-txt h1 small{display:block;font-family:var(--serif);font-style:normal;font-size:13px;letter-spacing:.3em;margin-top:8px;color:#e9e2d4}
+.intro-txt .sub{display:inline-block;margin-top:6px;font-family:var(--serif);font-size:15px;letter-spacing:.14em;color:#fff;opacity:0;animation:up .6s ease 1.25s forwards}
+.intro-txt .sub b{color:#ff8a7a;font-weight:600}
+@keyframes fadeIn{to{opacity:1}}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes lamp{to{background:#ffe7a6;box-shadow:0 0 18px 8px rgba(255,214,120,.55)}}
+@keyframes open{to{transform:rotateY(-108deg)}}
+@keyframes inside{to{filter:brightness(1.05) saturate(1.1);transform:scale(1.16)}}
+@keyframes fly{0%{opacity:0;transform:translate(0,0) rotate(0) scale(.6)}15%{opacity:1}100%{opacity:.95;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1)}}
+
+/* ===== HEADER ===== */
+header.site{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.site.solid{background:rgba(251,249,244,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .mk{width:22px;height:30px;border-radius:11px 11px 2px 2px;background:var(--door);position:relative;flex:0 0 auto}
+.logo .mk::after{content:"";position:absolute;right:4px;top:15px;width:4px;height:4px;border-radius:50%;background:#e2c46a}
+.logo b{font-family:var(--latin);font-style:italic;font-weight:400;font-size:26px;letter-spacing:.04em;line-height:1}
+.logo small{display:block;font-size:10px;letter-spacing:.16em;color:var(--mute);line-height:1.2;margin-top:3px}
+#gnav ul{list-style:none;margin:0;padding:0;display:flex;gap:26px}
+#gnav a{text-decoration:none;font-size:13px;letter-spacing:.12em;position:relative;padding:4px 0}
+#gnav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--door);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+#gnav a:hover::after{transform:scaleX(1)}
+#gnav .tel{border:1px solid var(--ink);border-radius:999px;padding:6px 14px}
+#menuBtn{display:none;width:44px;height:44px;border:0;background:transparent;position:relative;cursor:pointer}
+#menuBtn span{position:absolute;left:11px;right:11px;height:1.5px;background:var(--ink);transition:transform .3s,opacity .3s}
+#menuBtn span:nth-child(1){top:16px}#menuBtn span:nth-child(2){top:22px}#menuBtn span:nth-child(3){top:28px}
+body.nav-open #menuBtn span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+body.nav-open #menuBtn span:nth-child(2){opacity:0}
+body.nav-open #menuBtn span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== HERO ===== */
+.hero{padding:92px 0 56px;background:linear-gradient(180deg,var(--linen),var(--paper));position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .kicker{font-family:var(--latin);font-style:italic;color:var(--door);font-size:15px;letter-spacing:.08em}
+.hero h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,4.2vw,44px);line-height:1.5;margin:8px 0 18px;letter-spacing:.06em}
+.hero h2 em{font-style:normal;color:var(--door);background:linear-gradient(transparent 70%,rgba(232,191,58,.35) 0)}
+.hero p.lead{margin:0 0 22px;color:#43474a}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;padding:0;list-style:none}
+.chips li{font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;letter-spacing:.04em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;font-size:14px;letter-spacing:.1em;border:1px solid var(--ink);transition:transform .2s,background .2s,color .2s;cursor:pointer;background:transparent}
+.btn.red{background:var(--door);border-color:var(--door);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.archpic{position:relative;border-radius:999px 999px 18px 18px;overflow:hidden;aspect-ratio:3/3.7;box-shadow:0 30px 60px -30px rgba(35,44,56,.55);border:8px solid #fff}
+.archpic img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+body.ready .archpic img{transform:scale(1)}
+.hero .tag{position:absolute;right:-6px;bottom:28px;background:var(--siding);color:var(--linen);font-size:12px;letter-spacing:.14em;padding:10px 16px;border-radius:10px 0 0 10px}
+.hero .leafdeco{position:absolute;right:-60px;top:70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(142,166,138,.25),transparent 70%);pointer-events:none}
+
+/* ===== SECTIONS ===== */
+section{padding:88px 0;position:relative}
+.sec-h{display:flex;align-items:flex-end;gap:18px;margin-bottom:34px;flex-wrap:wrap}
+.plate{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:62px;height:78px;border-radius:31px 31px 6px 6px;background:var(--siding);color:var(--linen);flex:0 0 auto}
+.plate b{font-family:var(--latin);font-size:22px;font-weight:400;line-height:1}
+.plate small{font-size:9px;letter-spacing:.2em;margin-top:4px}
+.sec-h h2{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(22px,3vw,30px);letter-spacing:.1em;line-height:1.4}
+.sec-h h2 span{display:block;font-family:var(--latin);font-style:italic;font-size:14px;color:var(--leaf);letter-spacing:.1em;font-weight:400}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* about */
+#about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.about-grid .pic{border-radius:18px;overflow:hidden;aspect-ratio:900/405}
+.about-grid .pic img{width:100%;height:100%;object-fit:cover}
+.quote{font-family:var(--serif);font-size:clamp(17px,2vw,20px);line-height:2.1;letter-spacing:.06em;margin:0 0 18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.facts div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center}
+.facts b{display:block;font-family:var(--serif);font-size:17px;color:var(--door);font-weight:600}
+.facts span{font-size:12px;color:var(--mute)}
+.strip{margin-top:52px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.strip .track{display:flex;gap:12px;width:max-content;animation:marq 42s linear infinite}
+.strip img{height:112px;width:auto;border-radius:10px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* flowers */
+#flowers{background:var(--siding);color:var(--linen)}
+#flowers .sec-h h2 span{color:#b9cdb4}
+#flowers .plate{background:var(--door)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;border:1px solid rgba(246,242,234,.35);background:transparent;color:var(--linen);border-radius:999px;padding:9px 18px;font-size:13px;letter-spacing:.08em;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.tabs button[aria-selected="true"]{background:var(--linen);color:var(--siding);border-color:var(--linen)}
+.panel{display:none}
+.panel.on{display:block;animation:pin .5s ease}
+@keyframes pin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.panel .desc{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:start;margin-bottom:20px}
+.panel h3{margin:0 0 6px;font-family:var(--serif);font-weight:500;font-size:20px;letter-spacing:.1em}
+.panel p{margin:0;color:#d9d4ca;font-size:14px}
+.price{background:rgba(246,242,234,.08);border:1px solid rgba(246,242,234,.22);border-radius:12px;padding:12px 16px;font-size:13px;min-width:220px}
+.price dl{margin:0;display:grid;grid-template-columns:auto auto;gap:2px 14px}
+.price dt{color:#cfc8bb}.price dd{margin:0;text-align:right;font-weight:600}
+.price small{display:block;margin-top:6px;color:#b9b2a5;font-size:11px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gal button{border:0;padding:0;background:#11161d;border-radius:12px;overflow:hidden;cursor:zoom-in;aspect-ratio:1/1;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gal button:hover img{transform:scale(1.06)}
+.gal button::after{content:"";position:absolute;inset:0;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.note{margin-top:18px;font-size:12.5px;color:#bfb9ad}
+
+/* cafe */
+#cafe{background:var(--linen)}
+.cafe-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.menu{background:#fff;border-radius:18px;padding:28px 26px;border:1px solid var(--line);position:relative}
+.menu h3{margin:0 0 4px;font-family:var(--serif);font-weight:500;letter-spacing:.12em}
+.menu .time{font-size:13px;color:var(--leaf);margin-bottom:14px}
+.menu ul{list-style:none;margin:0;padding:0}
+.menu li{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.menu li span{flex:1;min-width:0}
+.menu li span small{display:block;font-size:12px;color:var(--mute)}
+.menu li b{font-family:var(--serif);font-weight:600;white-space:nowrap}
+.cafe-pics{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}
+.cafe-pics button{border:0;padding:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#ddd}
+.cafe-pics img{width:100%;height:100%;object-fit:cover}
+.cafe-pics .tall{grid-row:span 2;aspect-ratio:554/739}
+.garden{margin-top:22px;background:var(--moss);color:var(--linen);border-radius:16px;padding:18px 20px;font-size:14px}
+.garden b{color:var(--mimosa);font-weight:600}
+
+/* lesson & delivery */
+#lesson{background:var(--paper)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 22px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(35,44,56,.45)}
+.card h3{margin:0 0 8px;font-family:var(--serif);font-weight:500;font-size:18px;letter-spacing:.08em;display:flex;align-items:center;gap:10px}
+.card h3 i{width:30px;height:30px;border-radius:50%;background:var(--linen);display:inline-grid;place-items:center;font-style:normal;font-size:15px;flex:0 0 auto}
+.card p,.card li{font-size:14px;color:#4a4e51}
+.card ul{margin:0;padding-left:1.1em}
+.card .big{font-family:var(--serif);font-size:22px;color:var(--door);font-weight:600}
+
+/* info */
+#info{background:var(--siding2);color:var(--linen)}
+#info .sec-h h2 span{color:#b9cdb4}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{padding:13px 4px;border-bottom:1px solid rgba(246,242,234,.15);text-align:left;vertical-align:top}
+.tbl th{width:7.5em;color:#cfc8bb;font-weight:500;letter-spacing:.06em}
+.tbl a{color:#fff}
+.alert{margin-top:16px;border-left:3px solid var(--door);background:rgba(181,48,42,.12);padding:12px 14px;font-size:13px;border-radius:0 10px 10px 0}
+.bus{list-style:none;margin:0;padding:0;counter-reset:b}
+.bus li{position:relative;padding:12px 0 12px 40px;border-bottom:1px solid rgba(246,242,234,.12);font-size:13.5px}
+.bus li::before{counter-increment:b;content:counter(b);position:absolute;left:0;top:13px;width:26px;height:26px;border-radius:50%;background:var(--sage);color:var(--siding2);display:grid;place-items:center;font-size:12px;font-weight:700}
+.bus small{display:block;color:#bdb6a9}
+.maplink{margin-top:18px}
+.maplink .btn{border-color:var(--linen);color:var(--linen)}
+
+/* form */
+#contact{background:var(--linen)}
+.form-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.form-wrap aside p{font-size:14px;color:#4a4e51}
+.mail{display:inline-block;margin-top:6px;font-family:var(--latin);font-size:17px;word-break:break-all}
+form#rform{background:#fff;border-radius:20px;padding:28px 24px;border:1px solid var(--line);min-width:0}
+.field{margin-bottom:16px;min-width:0}
+.field label,.field .lb{display:block;font-size:13px;letter-spacing:.06em;margin-bottom:6px;font-weight:600}
+.field .req{color:var(--door);font-size:11px;margin-left:6px}
+.field input,.field select,.field textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1px solid #d6cfc2;border-radius:10px;padding:12px 14px;font:inherit;font-size:16px;background:#fdfcf9;color:var(--ink);min-height:48px}
+.field input[type="date"]{line-height:1.3;text-align:left}
+.field input[type="date"]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,#777 50%),linear-gradient(135deg,#777 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(181,48,42,.35);border-color:var(--door)}
+.field.bad input,.field.bad select{border-color:var(--door);background:#fff6f5}
+.field .err{display:none;color:var(--door);font-size:12px;margin-top:4px}
+.field.bad .err{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{margin:0;font-weight:400;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:inline-block;border:1px solid #d6cfc2;border-radius:999px;padding:8px 14px;font-size:13px;background:#fdfcf9;transition:.2s}
+.seg input:checked+span{background:var(--siding);color:#fff;border-color:var(--siding)}
+.seg input:focus-visible+span{outline:2px solid var(--door)}
+.demo{font-size:12px;color:var(--mute);margin:10px 0 0}
+#done{display:none;background:#fff;border-radius:20px;padding:30px 24px;border:1px solid var(--line);text-align:center}
+#done.show{display:block;animation:pin .5s ease}
+#done .ok{width:64px;height:80px;margin:0 auto 14px;border-radius:32px 32px 6px 6px;background:var(--door);position:relative}
+#done .ok::after{content:"";position:absolute;left:22px;top:30px;width:18px;height:10px;border-left:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(-45deg)}
+#doneList{list-style:none;padding:0;margin:16px 0;text-align:left;font-size:14px;border-top:1px solid var(--line)}
+#doneList li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+#doneList b{width:7em;flex:0 0 auto;color:var(--mute);font-weight:500}
+#doneList span{min-width:0;word-break:break-all}
+
+footer{background:var(--siding2);color:#bdb6a9;padding:40px 0 110px;font-size:12.5px;text-align:center}
+footer .logo{justify-content:center;color:var(--linen);margin-bottom:10px}
+footer .logo small{color:#bdb6a9}
+footer a{color:#e7e0d3}
+
+/* bottom bar */
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,249,244,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 -1px 0 var(--line);transform:translateY(110%);transition:transform .35s ease}
+#bbar.show{transform:none}
+#bbar a{flex:1;min-height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-size:14px;letter-spacing:.06em}
+#bbar .t{border:1px solid var(--ink)}
+#bbar .c{background:var(--door);color:#fff}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:120;background:rgba(18,22,28,.92);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;padding:56px 12px 80px}
+#lb.show{opacity:1;visibility:visible}
+#lb figure{margin:0;max-width:min(92vw,720px);text-align:center}
+#lb img{max-height:70vh;width:auto;margin:0 auto;border-radius:10px;transform:scale(.96);transition:transform .35s ease}
+#lb.show img{transform:none}
+#lb p{color:#e7e0d3;font-size:13px;margin:12px 0 0}
+#lb button{position:absolute;background:rgba(246,242,234,.12);border:1px solid rgba(246,242,234,.3);color:#fff;width:46px;height:46px;border-radius:50%;cursor:pointer;font-size:20px;line-height:1}
+#lb .x{top:12px;right:12px}
+#lb .pv{left:12px;top:50%;margin-top:-23px}
+#lb .nx{right:12px;top:50%;margin-top:-23px}
+
+@media (max-width:900px){
+  .hero .grid,.about-grid,.cafe-grid,.info-grid,.form-wrap{grid-template-columns:1fr;gap:32px}
+  .cards{grid-template-columns:1fr}
+  #menuBtn{display:block}
+  #gnav{position:fixed;inset:62px 0 auto 0;background:rgba(251,249,244,.98);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.3s;box-shadow:0 20px 30px -20px rgba(0,0,0,.25)}
+  body.nav-open #gnav{transform:none;opacity:1;visibility:visible}
+  #gnav ul{flex-direction:column;gap:0;padding:8px 20px 20px}
+  #gnav li a{display:block;padding:14px 4px;border-bottom:1px solid var(--line)}
+  #gnav .tel{border:0;border-radius:0}
+  #bbar{display:flex}
+  section{padding:68px 0}
+  .hero{padding:78px 0 44px}
+  .archpic{aspect-ratio:16/11;border-radius:180px 180px 16px 16px;border-width:6px}
+  .hero .grid>div:last-child{order:-1}
+  .hero .tag{bottom:16px}
+  .panel .desc{grid-template-columns:1fr}
+  .price{min-width:0}
+}
+@media (max-width:480px){
+  body{font-size:14.5px}
+  .wrap{width:calc(100% - 32px)}
+  .gal{grid-template-columns:repeat(3,1fr);gap:6px}
+  .gal button{border-radius:8px}
+  .facts{gap:8px}.facts div{padding:12px 6px}.facts b{font-size:15px}
+  .row2{grid-template-columns:1fr}
+  .hero .kicker{font-size:13px}
+  .hero h2{font-size:24px;margin:6px 0 12px}
+  .hero p.lead{font-size:14px;margin-bottom:16px}
+  .chips{margin-bottom:18px}
+  .strip img{height:92px}
+  .tbl th{width:6em}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+</style>
+<meta property="og:title" content="Flower Shop Britta" />
+<meta property="og:description" content="札幌市豊平区月寒東にある花屋とカフェの複合店舗。ナチュラルな花束やアレンジメントの販売、フラワーレッスン、ランチやカフェメニューを提供しています。" />
+<meta property="og:url" content="https://unfold-rafter-mxw5.here.now/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" /></head>
+<body class="lock">
+
+<div id="intro" role="dialog" aria-label="オープニング">
+  <button id="skip" type="button">SKIP</button>
+  <div class="stage" aria-hidden="true">
+    <div class="roof"></div>
+    <div class="win l"></div><div class="win r"></div>
+    <div class="lamp"></div>
+    <div class="pot l"><i></i></div><div class="pot r"><i></i></div>
+    <div class="frame">
+      <div class="doorway"><img src="img/shop-flowers.jpg" alt=""></div>
+      <div class="door"><span class="knob"></span></div>
+    </div>
+    <div class="glow"></div>
+    <div class="step"></div><div class="ground"></div>
+    <div id="petals"></div>
+  </div>
+  <div class="intro-txt">
+    <span class="yr">Flower Shop &amp; Cafe</span>
+    <h1>Britta<small>フラワーショップ ブリッタ</small></h1>
+    <span class="sub">ぜひ、<b>赤いドア</b>を開けてください</span>
+  </div>
+</div>
+
+<header class="site" id="hdr">
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="フラワーショップ ブリッタ トップへ"><span class="mk"></span><span><b>Britta</b><small>フラワーショップ ブリッタ</small></span></a>
+    <nav id="gnav" aria-label="メニュー">
+      <ul>
+        <li><a href="#about">ブリッタについて</a></li>
+        <li><a href="#flowers">お花</a></li>
+        <li><a href="#cafe">Cafe・ランチ</a></li>
+        <li><a href="#lesson">レッスン・配達</a></li>
+        <li><a href="#info">店舗情報</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+        <li><a class="tel" href="tel:0118531187">011-853-1187</a></li>
+      </ul>
+    </nav>
+    <button id="menuBtn" type="button" aria-label="メニューを開く" aria-controls="gnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+    <div class="wrap grid">
+    <div class="hero-txt reveal">
+      <div class="kicker">Flower Shop &amp; Cafe — Sapporo, Tsukisamu</div>
+      <h2>赤いドアの向こうに、<br><em>めずらしい小花</em>と<br>ひと休みのCafe。</h2>
+      <p class="lead">札幌・月寒東の花屋ブリッタ。ナチュラルからモダンなもの、めずらしい小花や実の物まで、Brittaが大好きな花をいろいろ揃えています。お花を眺めながらのんびりできるCafeも。</p>
+      <ul class="chips">
+        <li>営業 10:30〜18:00</li><li>木・日・祝 休み</li><li>札幌市内配達 880円（税込）</li>
+      </ul>
+      <div class="btns"><a class="btn red" href="#contact">ご予約・お問い合わせ</a><a class="btn" href="#flowers">お花を見る</a></div>
+    </div>
+    <div class="reveal" style="position:relative">
+      <div class="archpic"><img src="img/shop-front.jpg" alt="赤いドアが目印のフラワーショップ ブリッタの外観" fetchpriority="high"></div>
+      <span class="tag">赤いドアが目印です</span>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="plate"><b>01</b><small>ABOUT</small></span><h2><span>Welcome to Britta</span>ようこそ花屋ブリッタへ</h2></div>
+    <div class="about-grid">
+      <div class="pic reveal"><img src="img/garden.jpg" alt="ブリッタの庭の寄せ植え" loading="lazy"></div>
+      <div class="reveal">
+        <p class="quote">生活の中で、花をたくさん遊んでほしいと願い、素敵な花屋を持ちたいと思いました。<br>その気持ちが、花だけではなく、Cake作り・料理・雑貨・庭…と拡がって。</p>
+        <p>Brittaが大好きな花は、ナチュラルからモダンなもの。めずらしい小花、実の物など、いろいろ揃えています。可愛らしく、大人っぽく、黄色・オレンジ系など、ご予算・ご希望に合わせてお作りします。</p>
+        <div class="facts">
+          <div><b>2002〜</b><span>2022年に20周年</span></div>
+          <div><b>花 × Cafe</b><span>お花を眺めてのんびり</span></div>
+          <div><b>Open Garden</b><span>GW頃〜雪が降る頃</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="strip" aria-label="ブリッタのお花スナップ"><div class="track" id="track"></div></div>
+</section>
+
+<section id="flowers">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="plate"><b>02</b><small>FLOWERS</small></span><h2><span>Bouquet &amp; Arrangement</span>ブリッタのお花</h2></div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="panels"></div>
+    <p class="note">※お花はその季節に合った良いものを使っているため、写真と全く同じ物は難しいことがございます。形や色合いなどの参考にご覧ください。写真をタップすると大きく表示されます。</p>
+  </div>
+</section>
+
+<section id="cafe">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="plate"><b>03</b><small>CAFE</small></span><h2><span>Cafe &amp; Lunch</span>ブリッタはCafeでもあります</h2></div>
+    <div class="cafe-grid">
+      <div class="reveal">
+        <p>Brittaはお花屋さんなのだけれど…お花を眺めながらのんびりしたい〜という方にオススメのCafeでもあるのです。暖かくなったらオープンカフェにもなります。</p>
+        <div class="menu">
+          <h3>Britta ランチ</h3>
+          <div class="time">ランチ 11:30〜14:00 ／ カフェ 11:00〜17:00</div>
+          <ul>
+            <li><span>アフタヌーンプレート</span><b>1,430円</b></li>
+            <li><span>ホットサンドプレート</span><b>1,430円</b></li>
+            <li><span>Britta膳<small>ケーキ・コーヒー付き／2日前までにご予約ください</small></span><b>1,650円</b></li>
+            <li><span>ケーキプレート<small>コーヒー付き</small></span><b>1,000円</b></li>
+          </ul>
+          <p class="demo">価格はすべて税込です。</p>
+        </div>
+        <div class="garden"><b>OPEN GARDEN</b>　オープンガーデンは、ゴールデンウィーク頃〜雪が降る頃まで。営業日はいつでもご覧いただけます（ご家族在宅の場合はクローズする場合もあります）。</div>
+      </div>
+      <div class="cafe-pics reveal">
+        <button class="tall" data-lb="img/lunch-zen.jpg" data-cap="Britta膳"><img src="img/lunch-zen.jpg" alt="Britta膳" loading="lazy"></button>
+        <button style="aspect-ratio:250/186" data-lb="img/cake-plate.jpg" data-cap="カフェのプレート"><img src="img/cake-plate.jpg" alt="カフェのプレート" loading="lazy"></button>
+        <button style="aspect-ratio:3/4" data-lb="img/shop-flowers.jpg" data-cap="店内のお花"><img src="img/shop-flowers.jpg" alt="店内に並ぶ季節のお花" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lesson">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="plate"><b>04</b><small>LESSON</small></span><h2><span>Lesson &amp; Delivery</span>レッスン・配達・発送</h2></div>
+    <div class="cards">
+      <div class="card reveal">
+        <h3><i>✿</i>フラワーレッスン</h3>
+        <p>個人、グループでのフラワーレッスンをお受けしております。テーマに合わせて花を選ぶスタイルです。日にちをご相談して決定しております。まずはお気軽にご相談ください。</p>
+        <ul><li>お申し込み・ご質問はお電話（011-853-1187）で</li><li>前日・当日の欠席はレッスン代全額ご負担</li><li>一部のレッスンは花材のみのお渡しも可能です（早めにご連絡を）</li></ul>
+      </div>
+      <div class="card reveal">
+        <h3><i>➜</i>札幌市内の配達</h3>
+        <p class="big">880円<small style="font-size:13px;color:var(--mute)">（税込）</small></p>
+        <p>札幌市内配達の料金です。配達はお店がお休みの日でも、その都度お問い合わせください。できるだけ対応いたします。</p>
+      </div>
+      <div class="card reveal">
+        <h3><i>✉</i>地方発送</h3>
+        <p class="big">1,210円〜<small style="font-size:13px;color:var(--mute)">（発送・梱包・税込）</small></p>
+        <p>市内・道内への発送料金です。ヤマト運輸にて発送します。道外の発送料金はお問い合わせください。地方発送はご注文時にご確認くださいませ。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <div class="sec-h reveal"><span class="plate" style="background:var(--door)"><b>05</b><small>SHOP</small></span><h2><span>Shop Information</span>店舗情報・アクセス</h2></div>
+    <div class="info-grid">
+      <div class="reveal">
+        <table class="tbl">
+          <tr><th>店名</th><td>フラワーショップ ブリッタ（Britta）</td></tr>
+          <tr><th>営業時間</th><td>10:30〜18:00<br><small>16時ごろから配達でクローズする時があります。時間調整しますのでご連絡ください。</small></td></tr>
+          <tr><th>休業日</th><td>木曜・日曜・祝日<br><small>お届けの予約は承りますのでご相談ください。</small></td></tr>
+          <tr><th>Cafe</th><td>11:00〜17:00（ランチ 11:30〜14:00）</td></tr>
+          <tr><th>所在地</th><td>札幌市豊平区月寒東3条19丁目1-17</td></tr>
+          <tr><th>電話・FAX</th><td><a href="tel:0118531187">011-853-1187</a></td></tr>
+          <tr><th>携帯電話</th><td><a href="tel:09052245922">090-5224-5922</a></td></tr>
+          <tr><th>メール</th><td><a href="mailto:britta1187@gmail.com">britta1187@gmail.com</a></td></tr>
+        </table>
+        <div class="alert">2025年6月より、木曜日・日曜日・祝日をお休みとしております。</div>
+      </div>
+      <div class="reveal">
+        <h3 style="font-family:var(--serif);font-weight:500;letter-spacing:.1em;margin:0 0 6px">バスをご利用の場合</h3>
+        <ol class="bus">
+          <li>中央バス 地下鉄福住駅より<small>福住・平岡線［福51］・緑ヶ丘団地線［福99］→ 月寒東3条18丁目 下車</small></li>
+          <li>中央バス 地下鉄月寒中央駅前（体育館）より<small>北野中央線［月64］→ 月寒東3条18丁目 下車</small></li>
+          <li>中央バス 地下鉄月寒中央駅前（国道）より<small>北野中央線［64］→ 月寒東3条18丁目 下車</small></li>
+          <li>中央バス 地下鉄南郷18丁目駅より<small>真駒内線［真105］→ 東月寒まちづくりセンター 下車</small></li>
+        </ol>
+        <div class="maplink"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%AD%E5%B9%8C%E5%B8%82%E8%B1%8A%E5%B9%B3%E5%8C%BA%E6%9C%88%E5%AF%92%E6%9D%B13%E6%9D%A119%E4%B8%81%E7%9B%AE1-17" target="_blank" rel="noopener">Googleマップで開く</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap form-wrap">
+    <aside class="reveal">
+      <div class="sec-h"><span class="plate"><b>06</b><small>CONTACT</small></span><h2><span>Reservation &amp; Contact</span>ご予約・お問い合わせ</h2></div>
+      <p>花束・アレンジメント・お供え花・ブライダルブーケのご注文、レッスンやBritta膳のご予約など、お気軽にご相談ください。ご予算・ご希望に合わせて素敵にお作りします。</p>
+      <p>お急ぎの場合は営業時間内に直接お電話をお願いいたします。<br><a class="btn red" style="margin-top:8px" href="tel:0118531187">011-853-1187 に電話する</a></p>
+      <p>当店からのメールは下記アドレスからお送りします。<br><a class="mail" href="mailto:britta1187@gmail.com">britta1187@gmail.com</a></p>
+    </aside>
+    <div class="reveal">
+      <form id="rform" novalidate>
+        <div class="field"><span class="lb">ご用件<span class="req">必須</span></span>
+          <div class="seg" id="fuse">
+            <label><input type="radio" name="use" value="花束・アレンジメント"><span>花束・アレンジ</span></label>
+            <label><input type="radio" name="use" value="お供え花"><span>お供え花</span></label>
+            <label><input type="radio" name="use" value="ブライダルブーケ"><span>ブライダル</span></label>
+            <label><input type="radio" name="use" value="スタンド花"><span>スタンド花</span></label>
+            <label><input type="radio" name="use" value="フラワーレッスン"><span>レッスン</span></label>
+            <label><input type="radio" name="use" value="Britta膳・カフェ"><span>Britta膳・カフェ</span></label>
+            <label><input type="radio" name="use" value="その他"><span>その他</span></label>
+          </div><div class="err">ご用件を選んでください</div></div>
+        <div class="row2">
+          <div class="field"><label for="fname">お名前<span class="req">必須</span></label><input id="fname" type="text" autocomplete="name" placeholder="例）札幌 花子"><div class="err">お名前を入力してください</div></div>
+          <div class="field"><label for="ftel">お電話番号<span class="req">必須</span></label><input id="ftel" type="tel" autocomplete="tel" inputmode="tel" placeholder="例）090-0000-0000"><div class="err">お電話番号を入力してください</div></div>
+        </div>
+        <div class="field"><label for="femail">メールアドレス</label><input id="femail" type="email" autocomplete="email" placeholder="例）hana@example.com"></div>
+        <div class="row2">
+          <div class="field"><label for="fdate">ご希望日<span class="req">必須</span></label><input id="fdate" type="date"><div class="err">ご希望日を選んでください</div></div>
+          <div class="field"><label for="frecv">お受け取り方法</label><select id="frecv"><option>店頭でお受け取り</option><option>札幌市内配達（880円・税込）</option><option>地方発送（1,210円〜）</option><option>ご来店（レッスン・カフェ）</option></select></div>
+        </div>
+        <div class="field"><label for="fbudget">ご予算・イメージ</label><input id="fbudget" type="text" placeholder="例）5,000円くらい、黄色・オレンジ系で可愛らしく"></div>
+        <div class="field"><label for="fmsg">ご要望・ご質問</label><textarea id="fmsg" placeholder="用途やお届け先、お名札の有無など"></textarea></div>
+        <button class="btn red" type="submit" style="width:100%">内容を確認して送信（デモ）</button>
+        <p class="demo">※こちらは見本サイトのデモフォームです。送信しても実際には送られません。</p>
+      </form>
+      <div id="done" aria-live="polite">
+        <div class="ok"></div>
+        <h3 style="font-family:var(--serif);font-weight:500;letter-spacing:.1em;margin:0">お問い合わせを受け付けました（デモ）</h3>
+        <p style="font-size:13px;color:var(--mute);margin:6px 0 0">ご注文はまだ確定ではございません。折り返しお店からご連絡します。</p>
+        <ul id="doneList"></ul>
+        <button class="btn" type="button" id="again">入力画面に戻る</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo"><span class="mk"></span><span><b>Britta</b><small>フラワーショップ ブリッタ</small></span></div>
+  <p>札幌市豊平区月寒東3条19丁目1-17　TEL・FAX 011-853-1187<br>10:30〜18:00（木・日・祝 休み）</p>
+  <p><a href="https://www.facebook.com/%E6%9C%AD%E5%B9%8C-%E8%8A%B1%E5%B1%8B-Flower-shop-Britta-433246496860964/" target="_blank" rel="noopener">Facebook</a></p>
+  <p>© フラワーショップ ブリッタ</p>
+</footer>
+
+<div id="bbar"><a class="t" href="tel:0118531187">☎ 電話する</a><a class="c" href="#contact">ご予約・お問い合わせ</a></div>
+
+<div id="lb" aria-hidden="true" role="dialog" aria-label="写真の拡大表示">
+  <button class="x" type="button" aria-label="閉じる">×</button>
+  <button class="pv" type="button" aria-label="前の写真">‹</button>
+  <figure><img alt=""><p></p></figure>
+  <button class="nx" type="button" aria-label="次の写真">›</button>
+</div>
+
+<script>
+(function(){
+  var R=function(p,n){var a=[];for(var i=1;i<=n;i++)a.push('img/'+p+(i<10?'0':'')+i+'.jpg');return a;};
+  var CATS=[
+    {k:'bouquet',t:'花束',h:'花束',p:'可愛らしくとか、大人っぽくとか、黄色・オレンジ系など、ご予算・ご希望に合わせてお作りします。お花は、その季節に合った良いものを使っています。',imgs:R('bouquet-',9)},
+    {k:'arrange',t:'アレンジメント',h:'アレンジメントフラワー',p:'ナチュラルからモダンなものまで。めずらしい小花や実の物も取り入れて、ご予算に合わせて素敵にお作りします。',imgs:R('arrange-',17)},
+    {k:'preserved',t:'プリザーブド',h:'プリザーブド＆アーティフィシャル',p:'ご予算に合わせてお作りいたします。陶器の素敵な器にデザインすることも、プリザーブド＆アーティフィシャルフラワーでのブライダルブーケ製作も承ります。要予約（スタンドは付きません）。',imgs:R('preserved-',7)},
+    {k:'bridal',t:'ブライダルブーケ',h:'ブライダルブーケ',p:'お好みの色合いや、ご予算に合わせて、愛あるお花を素敵にお作りします。ラウンドブーケ、専用のブーケホルダーを使ったキャスケードブーケ、花束の様なナチュラルブーケなど。ご注文の際は事前にご連絡をお願いいたします。',imgs:['img/bridal-round-1.jpg','img/bridal-round-2.jpg','img/bridal-round-3.jpg','img/bridal-cascade-1.jpg','img/bridal-cascade-2.jpg','img/bridal-cascade-3.jpg','img/bridal-natural-1.jpg','img/bridal-natural-2.jpg','img/bridal-natural-3.jpg'],caps:['ラウンドブーケ','ラウンドブーケ','ラウンドブーケ','キャスケードブーケ','キャスケードブーケ','キャスケードブーケ','ナチュラルブーケ','ナチュラルブーケ','ナチュラルブーケ']},
+    {k:'osonae',t:'お供え花',h:'お供え花（花束・アレンジ）',p:'お供え用の花束とアレンジメント。色あいもご希望に合わせてお作りいたします。',imgs:['img/osonae-bouquet-1.jpg','img/osonae-bouquet-2.jpg'].concat(R('osonae-arrange-',16))},
+    {k:'stand',t:'スタンド花',h:'お供えスタンド・御祝いスタンド',p:'葬儀用のスタンド花もオーダー可能です。色あいもご希望に合わせてお作りいたします。開店祝い用の御祝いスタンド花も扱っております。',imgs:['img/stand-1.jpg','img/stand-2.jpg','img/stand-3.jpg'],price:'<dl><dt>1段タイプ</dt><dd>18,000円〜</dd><dt>2段タイプ</dt><dd>22,000円〜</dd><dt>持ち込み料</dt><dd>600円（税込）</dd><dt>お札代</dt><dd>1,100円（税込）</dd></dl><small>スタンドの価格は税抜表示です</small>'}
+  ];
+  var tabs=document.getElementById('tabs'),panels=document.getElementById('panels');
+  CATS.forEach(function(c,i){
+    var b=document.createElement('button');b.type='button';b.role='tab';b.textContent=c.t;b.setAttribute('aria-selected',i===0?'true':'false');b.dataset.k=c.k;tabs.appendChild(b);
+    var d=document.createElement('div');d.className='panel'+(i===0?' on':'');d.id='p-'+c.k;d.setAttribute('role','tabpanel');
+    var h='<div class="desc"><div><h3>'+c.h+'</h3><p>'+c.p+'</p></div>'+(c.price?'<div class="price">'+c.price+'</div>':'')+'</div><div class="gal">';
+    c.imgs.forEach(function(s,j){var cap=(c.caps?c.caps[j]:c.h);h+='<button type="button" data-lb="'+s+'" data-cap="'+cap+'"><img src="'+s+'" alt="'+cap+'" loading="lazy"></button>';});
+    d.innerHTML=h+'</div>';panels.appendChild(d);
+  });
+  tabs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+    [].forEach.call(tabs.children,function(x){x.setAttribute('aria-selected',x===b?'true':'false');});
+    [].forEach.call(panels.children,function(p){p.classList.toggle('on',p.id==='p-'+b.dataset.k);});
+    b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});});
+  // snapshot strip
+  var tr=document.getElementById('track'),sn=R('snap-',10),hh='';
+  for(var k=0;k<2;k++)sn.forEach(function(s){hh+='<img src="'+s+'" alt="" loading="lazy" width="107" height="111">';});tr.innerHTML=hh;
+
+  // intro
+  var intro=document.getElementById('intro'),done=false;
+  var pe=document.getElementById('petals'),cols=['#e2435a','#f29bb0','#ffd25a','#fff4e6','#7fa86d','#c86fb0','#ff9a5a','#5f8f52'];
+  for(var i=0;i<18;i++){var s=document.createElement('span');s.className='pt';var a=(-170+i*(160/17))*Math.PI/180;var dist=120+(i%4)*40;
+    s.style.setProperty('--x',Math.round(Math.cos(a)*dist)+'px');s.style.setProperty('--y',Math.round(Math.sin(a)*dist*1.1-30)+'px');s.style.setProperty('--r',(i*47%360)+'deg');
+    s.style.background=cols[i%cols.length];s.style.animationDelay=(1.05+(i%6)*0.07)+'s';pe.appendChild(s);}
+  function finish(){if(done)return;done=true;intro.classList.add('out');document.body.classList.remove('lock');document.body.classList.add('ready');
+    setTimeout(function(){intro.classList.add('gone');},560);}
+  var T=setTimeout(finish,2800);
+  intro.addEventListener('click',function(){clearTimeout(T);finish();});
+  document.addEventListener('keydown',function(e){if(!done&&(e.key==='Escape'||e.key==='Enter')){clearTimeout(T);finish();}});
+
+  // header & bottom bar
+  var hdr=document.getElementById('hdr'),bbar=document.getElementById('bbar');
+  function onS(){var y=window.scrollY;hdr.classList.toggle('solid',y>20);bbar.classList.toggle('show',y>window.innerHeight*0.6);}
+  window.addEventListener('scroll',onS,{passive:true});onS();
+  // nav
+  document.getElementById('menuBtn').addEventListener('click',function(){document.body.classList.toggle('nav-open');});
+  [].forEach.call(document.querySelectorAll('#gnav a'),function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');});});
+  // reveal
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'}):null;
+  [].forEach.call(document.querySelectorAll('.reveal'),function(el){io?io.observe(el):el.classList.add('in');});
+
+  // lightbox
+  var lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p'),list=[],idx=0;
+  function show(){li.src=list[idx].getAttribute('data-lb');li.alt=list[idx].getAttribute('data-cap');lp.textContent=list[idx].getAttribute('data-cap')+'　'+(idx+1)+' / '+list.length;}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-lb]');if(!b)return;
+    var scope=b.closest('.gal,.cafe-pics');list=[].slice.call(scope.querySelectorAll('[data-lb]'));idx=list.indexOf(b);show();lb.classList.add('show');lb.setAttribute('aria-hidden','false');});
+  function close(){lb.classList.remove('show');lb.setAttribute('aria-hidden','true');}
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  lb.querySelector('.pv').addEventListener('click',function(){idx=(idx-1+list.length)%list.length;show();});
+  lb.querySelector('.nx').addEventListener('click',function(){idx=(idx+1)%list.length;show();});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')lb.querySelector('.nx').click();if(e.key==='ArrowLeft')lb.querySelector('.pv').click();});
+  var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+  lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)lb.querySelector(dx<0?'.nx':'.pv').click();sx=null;});
+
+  // form demo
+  var f=document.getElementById('rform'),dn=document.getElementById('done'),dl=document.getElementById('doneList');
+  var fd=document.getElementById('fdate');var t=new Date();fd.min=t.toISOString().slice(0,10);
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  f.addEventListener('submit',function(e){e.preventDefault();var ok=true;
+    function chk(el,cond){var fl=el.closest('.field');fl.classList.toggle('bad',!cond);if(!cond)ok=false;}
+    var use=f.querySelector('input[name=use]:checked');
+    chk(document.getElementById('fuse'),!!use);chk(document.getElementById('fname'),document.getElementById('fname').value.trim()!=='');
+    chk(document.getElementById('ftel'),document.getElementById('ftel').value.trim()!=='');chk(fd,fd.value!=='');
+    if(!ok){var first=f.querySelector('.field.bad');first&&first.scrollIntoView({block:'center',behavior:'smooth'});return;}
+    var rows=[['ご用件',use.value],['お名前',document.getElementById('fname').value],['お電話',document.getElementById('ftel').value],['メール',document.getElementById('femail').value||'—'],['ご希望日',fd.value.replace(/-/g,'/')],['お受け取り',document.getElementById('frecv').value],['ご予算・イメージ',document.getElementById('fbudget').value||'—'],['ご要望',document.getElementById('fmsg').value||'—']];
+    dl.innerHTML=rows.map(function(r){return '<li><b>'+r[0]+'</b><span>'+esc(r[1])+'</span></li>';}).join('');
+    f.style.display='none';dn.classList.add('show');dn.scrollIntoView({block:'start',behavior:'smooth'});});
+  document.getElementById('again').addEventListener('click',function(){dn.classList.remove('show');f.style.display='';f.reset();});
+})();
+</script>
+</body>
+</html>
