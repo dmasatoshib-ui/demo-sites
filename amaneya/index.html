@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>甘音屋（あまねや）｜姫路の和菓子 ― 耳を澄ませば、和菓子の音。</title>
+<meta name="description" content="姫路市広畑区蒲田の和菓子屋・甘音屋（あまねや）。球体最中「笑美玉」、いちご大福「小春」、雨の日限定「あん傘団子」、本店土日限定和洋菓子「WA YOU」など。姫路市内ほか6つの店舗・カフェのご案内。">
+<meta name="theme-color" content="#221d1b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@500;700;900&family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23221d1b%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2212%22 fill=%22%23e5788f%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm')}catch(e){}</script>
+<meta property="og:title" content="Amaneya Himeji Japanese Confectionery" />
+<meta property="og:description" content="A traditional Japanese confectionery shop based in Himeji, offering signature items like the spherical monaka Emidama and seasonal wagashi." />
+<meta property="og:url" content="https://cosmic-thistle-4v33.here.now/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://here.now/og/cosmic-thistle-4v33.jpg" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta name="twitter:image" content="https://here.now/og/cosmic-thistle-4v33.jpg" />
+<meta name="twitter:card" content="summary_large_image" /></head>
+<body class="is-intro">
+
+<!-- 最初の演出：十二の笑美玉が落ちて「音」の波紋が広がる -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__stage">
+    <div class="ring" id="ring">
+      <span class="ring__dot" style="--a:0deg;--c:#e5788f;--d:0.000s"><i></i></span>
+      <span class="ring__dot" style="--a:30deg;--c:#7fa65a;--d:0.075s"><i></i></span>
+      <span class="ring__dot" style="--a:60deg;--c:#f0d566;--d:0.150s"><i></i></span>
+      <span class="ring__dot" style="--a:90deg;--c:#8fcde0;--d:0.225s"><i></i></span>
+      <span class="ring__dot" style="--a:120deg;--c:#e99a4b;--d:0.300s"><i></i></span>
+      <span class="ring__dot" style="--a:150deg;--c:#c9e07a;--d:0.375s"><i></i></span>
+      <span class="ring__dot" style="--a:180deg;--c:#9b8fd0;--d:0.450s"><i></i></span>
+      <span class="ring__dot" style="--a:210deg;--c:#c25a64;--d:0.525s"><i></i></span>
+      <span class="ring__dot" style="--a:240deg;--c:#d8b27c;--d:0.600s"><i></i></span>
+      <span class="ring__dot" style="--a:270deg;--c:#a8794f;--d:0.675s"><i></i></span>
+      <span class="ring__dot" style="--a:300deg;--c:#f2c4cf;--d:0.750s"><i></i></span>
+      <span class="ring__dot" style="--a:330deg;--c:#6aa7a0;--d:0.825s"><i></i></span>
+      <span class="ring__wave" style="--w:0s"></span><span class="ring__wave" style="--w:.22s"></span><span class="ring__wave" style="--w:.44s"></span>
+      <span class="ring__kanji" id="introKanji">音</span>
+    </div>
+    <p class="intro__name" id="introName">甘音屋<small>あまねや</small></p>
+    <p class="intro__line" id="introLine">和菓子が奏でる、甘い音。</p>
+  </div>
+  <button type="button" class="intro__skip" id="skip" aria-label="最初の演出をスキップ">スキップ<span aria-hidden="true">›</span></button>
+</div>
+
+<header class="hd" id="hd">
+  <a href="#top" class="hd__brand" aria-label="甘音屋 トップへ"><span class="hd__mark" aria-hidden="true">音</span><span class="hd__name">甘音屋</span><span class="hd__kana">あまねや</span></a>
+  <nav class="hd__nav" aria-label="主要メニュー">
+    <a href="#news">お知らせ</a><a href="#kokoro">甘音のこころ</a><a href="#emidama">笑美玉</a><a href="#limited">季節と限定</a><a href="#sweets">お菓子一覧</a><a href="#shops">店舗</a><a href="#order">お取り寄せ</a><a href="#company">会社案内</a>
+  </nav>
+  <a class="hd__tel" href="tel:0792391220"><span>本店</span>079-239-1220</a>
+  <button type="button" class="hd__burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="スマートフォン用メニュー">
+    <a href="#news"><b>一</b>お知らせ</a><a href="#kokoro"><b>二</b>甘音のこころ</a><a href="#emidama"><b>三</b>笑美玉</a><a href="#limited"><b>四</b>季節と限定</a><a href="#sweets"><b>五</b>お菓子一覧</a><a href="#shops"><b>六</b>店舗のご案内</a><a href="#order"><b>七</b>ご注文・お取り寄せ</a><a href="#company"><b>八</b>会社案内</a>
+  </nav>
+  <a class="drawer__tel" href="tel:0792391220">本店に電話する　079-239-1220</a>
+</div>
+
+<main id="top">
+<section class="hero" aria-label="甘音屋のご紹介">
+  <div class="hero__inner">
+    <div class="hero__orb rv">
+      <div class="orb"><img src="img/hero-emidama.jpg" alt="色とりどりの球体最中「笑美玉」を円く並べた写真" width="1116" height="500"></div>
+      <svg class="orb__ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/></svg>
+      <span class="orb__sat" style="--a:15deg;--c:#e5788f"></span><span class="orb__sat" style="--a:75deg;--c:#7fa65a"></span><span class="orb__sat" style="--a:135deg;--c:#f0d566"></span><span class="orb__sat" style="--a:195deg;--c:#8fcde0"></span><span class="orb__sat" style="--a:255deg;--c:#e99a4b"></span><span class="orb__sat" style="--a:315deg;--c:#c9e07a"></span>
+    </div>
+    <div class="hero__text rv">
+      <p class="hero__eyebrow">姫路・広畑区蒲田の和菓子屋　2009年開店</p>
+      <h1 class="hero__ttl"><span>耳を澄ませば、</span><span>和菓子の音。</span></h1>
+      <p class="hero__lead">和菓子をお召し上がり頂く時、そっと目を閉じて耳を澄ましてみてください。「蒸す音」「焼く音」「練る音」など和菓子が奏でる「甘い音」の響きを感じて頂けます。</p>
+      <div class="hero__btns"><a class="btn btn--light" href="#sweets">お菓子を見る</a><a class="btn btn--ghost" href="#shops">店舗を探す</a></div>
+      <ul class="hero__facts">
+        <li><b>2009</b><span>年3月 本店開店</span></li>
+        <li><b>6</b><span>つの店舗・カフェ</span></li>
+        <li><b>12</b><span>色の球体最中</span></li>
+      </ul>
+    </div>
+  </div>
+  <a href="#news" class="hero__scroll" aria-label="お知らせへ進む"><span></span></a>
+</section>
+
+<!-- 一の音 お知らせ -->
+<section class="sec sec--sugar" id="news">
+  <div class="wrap">
+    <div class="sh rv"><span class="sh__no" style="--c:#e5788f">一の音</span><h2>お知らせ</h2><p class="sh__sub">公式サイト掲載の最新情報（2026年12月6日時点）</p></div>
+    <div class="notice rv">
+      <article class="notice__card">
+        <p class="notice__tag">店舗の営業</p>
+        <h3>年末年始の営業について</h3>
+        <p>本店、駅北店両店ともに</p>
+        <dl class="notice__dl"><dt>年末</dt><dd>31日まで休みなし通常営業</dd><dt>年始</dt><dd>4日（10:00～17:00）</dd></dl>
+        <p class="notice__note">尚、12/28、29日、1/4、5日の土日限定和洋菓子「WA YOU」はお休みと致します。</p>
+      </article>
+      <article class="notice__card">
+        <p class="notice__tag">通信販売</p>
+        <h3>年末年始の発送休業について</h3>
+        <dl class="notice__dl"><dt>休業期間</dt><dd>2026年12月27日（日）〜<br class="sp">2027年1月5日（火）</dd><dt>再開</dt><dd>1月6日（水）より順次対応</dd></dl>
+        <p class="notice__note">天候不良（大雪・台風等）や交通状況の影響により、一部地域で配送に遅れが生じる場合がございます。寒波による配送遅延が見込まれており、冬季の指定日発送はご指定の日時にお届けできない場合もございます。</p>
+      </article>
+    </div>
+    <ul class="news rv">
+      <li><time datetime="2026-12-06">2026.12.6</time><span class="news__cat">最新情報</span><p>あん傘団子について12/6（日）<small>雨予報のため、雨天限定・本店限定の「あん傘団子」を販売。</small></p></li>
+      <li><time datetime="2026-12-05">2026.12.5</time><span class="news__cat">最新情報</span><p>土日限定和洋菓子「WA YOU」12/5・6<small>クリスマス限定シュトーレン「PUCHTUCH」。本店限定・数量限定（お一人様2本まで）。</small></p></li>
+      <li><time datetime="2026-12-03">2026.12.3</time><span class="news__cat">最新情報</span><p>あん傘団子の販売について12/3<small>雨予報のため「あん傘団子」を販売。</small></p></li>
+      <li><time datetime="2026-11-28">2026.11.28</time><span class="news__cat">最新情報</span><p>土日限定和洋菓子「WA YOU」11/28・29<small>「KASASAGI」La France。本店限定・数量限定（お一人様3個まで）。</small></p></li>
+      <li><time datetime="2026-11-15">2026.11.15</time><span class="news__cat">お知らせ</span><p>11/16（月）本店のみ臨時休業<small>店内工事のため。駅北店、ゆめのさきは通常通り営業。</small></p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 二の音 甘音のこころ -->
+<section class="sec" id="kokoro">
+  <div class="wrap">
+    <div class="sh rv"><span class="sh__no" style="--c:#7fa65a">二の音</span><h2>甘音のこころ</h2><p class="sh__sub">蒸す音、焼く音、練る音</p></div>
+    <div class="kokoro">
+      <figure class="kokoro__ph rv"><img src="img/hands.jpg" alt="職人の手で和菓子を包む手元" width="500" height="453" loading="lazy"></figure>
+      <div class="kokoro__txt rv">
+        <p class="kokoro__q">「素材本来の力を引き出し、<br>和の志をもって」</p>
+        <p>「和菓子」とは「和の志を持って作った菓子」が和菓子であると思っています。私達が生活している生活、文化、慣習の中から生まれ、創造される菓子こそが「和菓子」ではないでしょうか。</p>
+        <p>素材本来の力を最大限に引き出してあげることこそが職人の役割だと考えます。皆様のお心に響く和菓子を作り続けて参りたいと考えております。</p>
+        <p class="kokoro__sign">店主　森 雅史<small>百貨店に在籍中に島根県菓子技術専門学校に通学。退職後、大阪の和菓子店にて修行を積み、2009年3月に甘音屋 開店。</small></p>
+      </div>
+    </div>
+    <ul class="sounds">
+      <li class="sound rv" style="--c:#8fcde0"><button type="button" class="sound__ph" data-lb="img/kachidoki.jpg" data-group="sound" data-title="勝どき餅" data-cap="米の食感を残した柔らかいお餅で、あっさりとしたこしあんを包みました。"><img src="img/kachidoki.jpg" alt="勝どき餅" width="640" height="540" loading="lazy"></button><p class="sound__k">蒸す音</p><p class="sound__t">米の食感を残した柔らかなお餅。<br>「勝どき餅」</p></li>
+      <li class="sound rv" style="--c:#e99a4b"><button type="button" class="sound__ph" data-lb="img/yakioto2.jpg" data-group="sound" data-title="和三盆糖使用三笠 焼音" data-cap="三笠の生地は昔ながらの伝統的な製法でふんわりと焼き上げました。"><img src="img/yakioto2.jpg" alt="三笠 焼音" width="640" height="540" loading="lazy"></button><p class="sound__k">焼く音</p><p class="sound__t">昔ながらの製法でふんわり焼く三笠。<br>「焼音」</p></li>
+      <li class="sound rv" style="--c:#a8794f"><button type="button" class="sound__ph" data-lb="img/mukunari.jpg" data-group="sound" data-title="純栗羊羹 むくなり" data-cap="熊本県産の栗をふんだんに使用し、栗本来の旨みや風味を封じ込めたこだわりの羊羹です。"><img src="img/mukunari.jpg" alt="純栗羊羹 むくなり" width="640" height="540" loading="lazy"></button><p class="sound__k">練る音</p><p class="sound__t">栗の旨みを封じ込めた羊羹。<br>「むくなり」</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 三の音 笑美玉 -->
+<section class="sec sec--dark" id="emidama">
+  <div class="wrap">
+    <div class="sh sh--light rv"><span class="sh__no" style="--c:#f0d566">三の音</span><h2>球体最中 笑美玉</h2><p class="sh__sub">えみだま</p></div>
+    <div class="emi">
+      <div class="emi__gal rv">
+        <button type="button" class="emi__main" data-lb="img/emidama-ring.jpg" data-group="emi" data-title="球体最中 笑美玉" data-cap="色とりどりの愛らしい球体の最中。"><img src="img/emidama-ring.jpg" alt="十二色の笑美玉" width="640" height="540" loading="lazy"></button>
+        <button type="button" data-lb="img/emidama-box.jpg" data-group="emi" data-title="笑美玉とパッケージ" data-cap="プレス加工で仕上げたパッケージは、シンプルさの中にも独特の存在感があります。"><img src="img/emidama-box.jpg" alt="笑美玉とパッケージ" width="640" height="540" loading="lazy"></button>
+        <button type="button" data-lb="img/emidama-pack.jpg" data-group="emi" data-title="個包装の笑美玉" data-cap="パッケージデザインは予告なく変更となる場合があります。"><img src="img/emidama-pack.jpg" alt="個包装の笑美玉" width="640" height="540" loading="lazy"></button>
+      </div>
+      <div class="emi__txt rv">
+        <p class="emi__lead">色とりどりの愛らしい球体の最中。<br>フレーバーは和にとらわれない<br class="pc">新しい素材を取り入れています。</p>
+        <div class="emi__sets" role="group" aria-label="詰め合わせを選ぶ">
+          <button type="button" class="emi__set is-on" data-set="all" aria-pressed="true">12個入り</button>
+          <button type="button" class="emi__set" data-set="ureshi" aria-pressed="false">うれし<small>6個入り</small></button>
+          <button type="button" class="emi__set" data-set="tanoshi" aria-pressed="false">たのし<small>6個入り</small></button>
+        </div>
+        <ul class="flavors" id="flavors">
+          <li data-s="tanoshi" style="--c:#e5788f">フランボワーズ</li><li data-s="tanoshi" style="--c:#7fa65a">抹茶</li><li data-s="tanoshi" style="--c:#f0d566">レモン</li><li data-s="tanoshi" style="--c:#8fcde0">ラムネ</li><li data-s="tanoshi" style="--c:#8a4e4e">小豆</li><li data-s="ureshi" style="--c:#d8b27c">ピーナッツ</li><li data-s="ureshi" style="--c:#ec9a45">オレンジ</li><li data-s="ureshi" style="--c:#e3cf4e">柚子</li><li data-s="ureshi" style="--c:#b5d86a">青りんご</li><li data-s="ureshi" style="--c:#dcd59a">ラ・フランス</li><li data-s="tanoshi" style="--c:#8f86c9">ブルーベリー</li><li data-s="ureshi" style="--c:#c9485a">チェリー</li>
+        </ul>
+        <p class="emi__note">※色はイメージです。季節によってフレーバーが変更になる場合がございます。</p>
+        <dl class="price">
+          <div><dt>1箱 6個入り</dt><dd>1,512<small>円（税込）</small></dd></div>
+          <div><dt>1箱 12個入り</dt><dd>2,733<small>円（税込）</small></dd></div>
+        </dl>
+        <p class="emi__note">ネット販売可。お一人でも多くのお客様にご購入いただくため、1日につき各20セットまでの購入制限がございます。クール便配送商品とは同梱できません。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 四の音 季節と限定 -->
+<section class="sec sec--sugar" id="limited">
+  <div class="wrap">
+    <div class="sh rv"><span class="sh__no" style="--c:#9b8fd0">四の音</span><h2>季節と限定のお菓子</h2><p class="sh__sub">雨の日、週末、冬の楽しみ</p></div>
+    <div class="lim">
+      <article class="lim__card lim__card--rain rv">
+        <button type="button" class="lim__ph" data-lb="img/kasa-dango.jpg" data-group="lim" data-title="あん傘団子" data-cap="もちもちのお団子に傘のようにこしあんを盛り付けました。雨天限定、本店限定商品です。"><img src="img/kasa-dango.jpg" alt="あん傘団子" width="1400" height="1050" loading="lazy"><span class="rain" aria-hidden="true"></span></button>
+        <div class="lim__body"><p class="lim__tag">雨天限定・本店限定</p><h3>あん傘団子</h3><p>もちもちのお団子に、傘のようにこしあんを盛り付けました。雨予報の日に本店で販売します。販売日は公式サイトの最新情報でお知らせしています。</p></div>
+      </article>
+      <article class="lim__card rv">
+        <button type="button" class="lim__ph" data-lb="img/stollen3.jpg" data-group="lim" data-title="シュトーレン「Pucktuch」" data-cap="クリスマス限定。プックトゥーフはドイツ語で「おくるみ」の意味。和菓子屋が作ったシュトーレンです。"><img src="img/stollen3.jpg" alt="リボンをかけたシュトーレン" width="1050" height="1400" loading="lazy"></button>
+        <div class="lim__body"><p class="lim__tag">クリスマス限定</p><h3>シュトーレン「Pucktuch」</h3><p>プックトゥーフはドイツ語で「おくるみ」の意味。キリスト誕生の際に白いおくるみに纏われたキリストを模して作られたと言われています。和菓子屋が作ったシュトーレンです。</p><p class="lim__price">3,132<small>円（税込）・ネット販売可</small></p></div>
+      </article>
+      <article class="lim__card rv">
+        <button type="button" class="lim__ph" data-lb="img/kasasagi.jpg" data-group="lim" data-title="WA YOU「KASASAGI」" data-cap="本店の土日限定で季節に合わせた和洋菓子を販売しております。"><img src="img/kasasagi.jpg" alt="KASASAGI" width="1050" height="1400" loading="lazy"></button>
+        <div class="lim__body"><p class="lim__tag">本店 土日限定</p><h3>和洋菓子「WA YOU」</h3><p>本店の土日限定で、季節に合わせた和洋菓子を販売しています（店頭販売のみ）。</p>
+          <ul class="lim__log"><li><b>12/5・6</b>クリスマス限定シュトーレン「PUCHTUCH」</li><li><b>11/28・29</b>「KASASAGI」La France</li><li><b>11/21〜23</b>「KASASAGI」アップル</li></ul></div>
+      </article>
+      <article class="lim__card rv">
+        <button type="button" class="lim__ph" data-lb="img/koharu.jpg" data-group="lim" data-title="いちご大福 小春" data-cap="当店の冬季商品の人気NO1商品です。さがほのかを黄味あんで包み、その上からマシュマロ生地で包んだいちご大福です。"><img src="img/koharu.jpg" alt="いちご大福 小春" width="640" height="540" loading="lazy"></button>
+        <div class="lim__body"><p class="lim__tag">冬季の人気No.1</p><h3>いちご大福 小春</h3><p>さがほのかを黄味あんで包み、その上からマシュマロ生地で包みました。クール便でお届けします。</p><p class="lim__price">4個入り 1,815<small>円（税込）〜</small></p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 五の音 お菓子一覧 -->
+<section class="sec" id="sweets">
+  <div class="wrap">
+    <div class="sh rv"><span class="sh__no" style="--c:#c25a64">五の音</span><h2>お菓子一覧</h2><p class="sh__sub">写真をタップすると大きく表示します</p></div>
+    <div class="tabs rv" role="tablist" aria-label="お菓子の種類">
+      <button type="button" class="tab" role="tab" id="t-osusume" data-tab="osusume" aria-selected="true" aria-controls="p-osusume">おすすめ</button>
+      <button type="button" class="tab" role="tab" id="t-ippin" data-tab="ippin" aria-selected="false" aria-controls="p-ippin" tabindex="-1">一品</button>
+      <button type="button" class="tab" role="tab" id="t-tsume" data-tab="tsume" aria-selected="false" aria-controls="p-tsume" tabindex="-1">詰め合わせ</button>
+      <button type="button" class="tab" role="tab" id="t-senhime" data-tab="senhime" aria-selected="false" aria-controls="p-senhime" tabindex="-1">千姫ゆかり</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-osusume" aria-labelledby="t-osusume">
+      <ul class="items">
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/emidama-box.jpg" data-group="osusume" data-title="笑美玉" data-cap="色とりどりの愛らしい球体の最中。フレーバーは和にとらわれない新しい素材を取り入れています。"><img src="img/emidama-box.jpg" alt="笑美玉" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">球体最中</p><h3 class="item__name">笑美玉<small>えみだま</small></h3><p class="item__desc">色とりどりの愛らしい球体の最中。フレーバーは和にとらわれない新しい素材を取り入れています。</p><p class="item__price"><span>6個入り 1,512円</span><span>12個入り 2,733円</span></p><p class="item__sale">ネット販売可・クール対応商品同梱不可</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/stollen.jpg" data-group="osusume" data-title="Pucktuch" data-cap="クリスマス限定。和菓子屋が作ったシュトーレンです。"><img src="img/stollen.jpg" alt="Pucktuch" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">シュトーレン</p><h3 class="item__name">Pucktuch<small>プックトゥーフ</small></h3><p class="item__desc">クリスマス限定。和菓子屋が作ったシュトーレンです。</p><p class="item__price"><span>3,132円</span></p><p class="item__sale">ネット販売可</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/koharu2.jpg" data-group="osusume" data-title="小春" data-cap="当店の冬季商品の人気NO1商品。さがほのかを黄味あんとマシュマロ生地で包みました。"><img src="img/koharu2.jpg" alt="小春" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">いちご大福</p><h3 class="item__name">小春<small>こはる</small></h3><p class="item__desc">当店の冬季商品の人気NO1商品。さがほのかを黄味あんとマシュマロ生地で包みました。</p><p class="item__price"><span>4個入り 1,815円</span><span>6個入り 2,722円</span><span>10個入り 4,536円</span></p><p class="item__sale">ネット販売可（クール対応）</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/mikan.jpg" data-group="osusume" data-title="味感" data-cap="みかんが丸ごと一つ入りました。甘さの中に酸味もしっかりつまった季節限定の商品です。"><img src="img/mikan.jpg" alt="味感" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">みかん大福</p><h3 class="item__name">味感<small>みかん</small></h3><p class="item__desc">みかんが丸ごと一つ入りました。甘さの中に酸味もしっかりつまった季節限定の商品です。</p><p class="item__price"><span>4個入り 1,772円</span><span>6個入り 2,657円</span><span>10個入り 4,428円</span></p><p class="item__sale">ネット販売可（クール対応）</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/seseragi.jpg" data-group="osusume" data-title="せせらぎ" data-cap="もちっとした団子に特製たれをかけました。冷やして召し上がる新しいスタイルのみたらし団子です。"><img src="img/seseragi.jpg" alt="せせらぎ" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">冷しみたらし</p><h3 class="item__name">せせらぎ</h3><p class="item__desc">もちっとした団子に特製たれをかけました。冷やして召し上がる新しいスタイルのみたらし団子です。</p><p class="item__price"><span>2箱入り 864円</span><span>3箱入り 1,296円</span></p><p class="item__sale">ネット販売可（クール対応）</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/mukunari2.jpg" data-group="osusume" data-title="むくなり" data-cap="熊本県産の栗をふんだんに使用し、栗本来の旨みや風味を封じ込めたこだわりの羊羹です。"><img src="img/mukunari2.jpg" alt="むくなり" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">純栗羊羹</p><h3 class="item__name">むくなり</h3><p class="item__desc">熊本県産の栗をふんだんに使用し、栗本来の旨みや風味を封じ込めたこだわりの羊羹です。</p><p class="item__price"><span>2本入り 3,122円</span><span>3本入り 4,634円</span></p><p class="item__sale">ネット販売可</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/kari-set.jpg" data-group="osusume" data-title="果里" data-cap="波照間産黒糖を使用した黒糖味と、メープルの香り漂うメープル味。愛らしいかご入りです。"><img src="img/kari-set.jpg" alt="果里" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">果里詰め合わせ</p><h3 class="item__name">果里<small>かり</small></h3><p class="item__desc">波照間産黒糖を使用した黒糖味と、メープルの香り漂うメープル味。愛らしいかご入りです。</p><p class="item__price"><span>1箱 1,869円</span></p><p class="item__sale">ネット販売可</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/wayou2.jpg" data-group="osusume" data-title="WA YOU" data-cap="本店の土日限定で、季節に合わせた和洋菓子を販売しております。"><img src="img/wayou2.jpg" alt="WA YOU" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">本店土日限定和洋菓子</p><h3 class="item__name">WA YOU</h3><p class="item__desc">本店の土日限定で、季節に合わせた和洋菓子を販売しております。</p><p class="item__price"><span>内容は週ごとに変わります</span></p><p class="item__sale">店頭販売のみ</p></div></li>
+      </ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p-ippin" aria-labelledby="t-ippin" hidden>
+      <ul class="items">
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/kachidoki2.jpg" data-group="ippin" data-title="勝どき餅" data-cap="米の食感を残した柔らかいお餅で、あっさりとしたこしあんを包みました。"><img src="img/kachidoki2.jpg" alt="勝どき餅" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">北海道産小豆使用</p><h3 class="item__name">勝どき餅<small>かちどきもち</small></h3><p class="item__desc">米の食感を残した柔らかいお餅で、あっさりとしたこしあんを包みました。</p><p class="item__price"><span>6個入り 832円</span></p><p class="item__sale">店頭販売のみ（賞味期限 当日）</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/hibiki.jpg" data-group="ippin" data-title="響" data-cap="香ばしい最中種（皮）とあっさりとしたあん、やわらか餅を挟みました。"><img src="img/hibiki.jpg" alt="響" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">北海道産大納言使用</p><h3 class="item__name">響<small>ひびき</small></h3><p class="item__desc">香ばしい最中種（皮）とあっさりとしたあん、やわらか餅を挟みました。</p><p class="item__price"><span>1個 270円</span></p><p class="item__sale">店頭販売・電話注文のみ</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/kari-kokuto.jpg" data-group="ippin" data-title="果里（黒糖）" data-cap="熟練の職人が丁寧に炊き上げた蜜を香ばしい生地に絡めた、ねじりの大ぶりなかりんとう。"><img src="img/kari-kokuto.jpg" alt="果里（黒糖）" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">波照間産黒糖使用</p><h3 class="item__name">果里（黒糖）</h3><p class="item__desc">熟練の職人が丁寧に炊き上げた蜜を香ばしい生地に絡めた、ねじりの大ぶりなかりんとう。</p><p class="item__price"><span>1本 152円</span></p><p class="item__sale">店頭販売・電話注文のみ</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/kari-set2.jpg" data-group="ippin" data-title="果里（メープル）" data-cap="ふんわりと広がるメープルの香り。深みある甘みと香ばしい生地の共演です。"><img src="img/kari-set2.jpg" alt="果里（メープル）" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">特製メープル蜜使用</p><h3 class="item__name">果里（メープル）</h3><p class="item__desc">ふんわりと広がるメープルの香り。深みある甘みと香ばしい生地の共演です。</p><p class="item__price"><span>1個 152円</span></p><p class="item__sale">店頭販売・電話注文のみ</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/yakioto.jpg" data-group="ippin" data-title="焼音" data-cap="北海道産の大納言を使用してしっかりと粒を残したあんと栗を挟みました。"><img src="img/yakioto.jpg" alt="焼音" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">和三盆糖使用三笠</p><h3 class="item__name">焼音<small>やきおと</small></h3><p class="item__desc">北海道産の大納言を使用してしっかりと粒を残したあんと栗を挟みました。</p><p class="item__price"><span>1個 302円</span></p><p class="item__sale">店頭販売・電話注文のみ</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/kodama2.jpg" data-group="ippin" data-title="こだま" data-cap="丹波黒をじっくりと炊き上げた黒豆甘納豆。ほんのりやさしい甘さと豊かな豆の香り。"><img src="img/kodama2.jpg" alt="こだま" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">黒豆甘納豆</p><h3 class="item__name">こだま</h3><p class="item__desc">丹波黒をじっくりと炊き上げた黒豆甘納豆。ほんのりやさしい甘さと豊かな豆の香り。</p><p class="item__price"><span>1袋（21g） 162円</span></p><p class="item__sale">店頭販売・電話注文のみ</p></div></li>
+        <li class="item rv"><div class="item__ph item__ph--none" aria-hidden="true"><span>玉兎</span></div><div class="item__body"><p class="item__sub">北海道産小豆使用</p><h3 class="item__name">玉兎<small>ぎょくと</small></h3><p class="item__desc">小豆をしっかり煮詰め、寒天で上品に仕上げました。柔らかい寒天の食感が特徴です。</p><p class="item__price"><span>1個 195円</span></p><p class="item__sale">店頭販売・電話注文のみ</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/korori.jpg" data-group="ippin" data-title="一粒ころり" data-cap="渋皮栗がまるごと1個入った贅沢な一品。特製黄味あんとしっとりしたパイ生地。"><img src="img/korori.jpg" alt="一粒ころり" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">渋皮栗パイ</p><h3 class="item__name">一粒ころり<small>ひとつぶころり</small></h3><p class="item__desc">渋皮栗がまるごと1個入った贅沢な一品。特製黄味あんとしっとりしたパイ生地。</p><p class="item__price"><span>1個 389円</span></p><p class="item__sale">店頭販売・電話注文のみ</p></div></li>
+      </ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p-tsume" aria-labelledby="t-tsume" hidden>
+      <ul class="items">
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/otsukai.jpg" data-group="tsume" data-title="おつかい菓子詰め合わせ" data-cap="焼音2個、一粒ころり2個、こだま1個、果里（黒糖・メープル各1個）、玉兎1個入り。"><img src="img/otsukai.jpg" alt="おつかい菓子詰め合わせ" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">詰め合わせ</p><h3 class="item__name">おつかい菓子詰め合わせ</h3><p class="item__desc">焼音2個、一粒ころり2個、こだま1個、果里（黒糖・メープル各1個）、玉兎1個入り。</p><p class="item__price"><span>2,451円</span></p><p class="item__sale">ネット販売可</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/yakioto-box.jpg" data-group="tsume" data-title="焼音 詰め合わせ" data-cap="ふんわりとした生地とたっぷりのあんこが特徴の三笠です。"><img src="img/yakioto-box.jpg" alt="焼音 詰め合わせ" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">三笠</p><h3 class="item__name">焼音 詰め合わせ</h3><p class="item__desc">ふんわりとした生地とたっぷりのあんこが特徴の三笠です。</p><p class="item__price"><span>5個入り 1,782円</span><span>10個入り 3,413円</span></p><p class="item__sale">ネット販売可</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/kodama.jpg" data-group="tsume" data-title="こだま 5個入り" data-cap="丹波黒をじっくりと炊き上げた黒豆甘納豆です。"><img src="img/kodama.jpg" alt="こだま 5個入り" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">黒豆甘納豆</p><h3 class="item__name">こだま 5個入り</h3><p class="item__desc">丹波黒をじっくりと炊き上げた黒豆甘納豆です。</p><p class="item__price"><span>1,232円</span></p><p class="item__sale">ネット販売可</p></div></li>
+      </ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p-senhime" aria-labelledby="t-senhime" hidden>
+      <p class="panel__lead">和菓子から姫路の歴史を伝えるコラボレーション商品。千姫様の菩提寺である寿亀山天樹院「弘経寺」（茨城県常総市）とのご縁から生まれました。</p>
+      <ul class="items">
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/suzuri.jpg" data-group="senhime" data-title="硯音" data-cap="千姫ゆかりの品、紫龍石硯をモチーフにした最中。茨城県産ピーナッツペーストと常総市産ほうじ茶を使用しています。"><img src="img/suzuri.jpg" alt="硯音" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">コラボレーション最中</p><h3 class="item__name">硯音</h3><p class="item__desc">千姫ゆかりの品、紫龍石硯をモチーフにした最中。茨城県産ピーナッツペーストと常総市産ほうじ茶を使用しています。</p><p class="item__price"><span>4個入り 1,598円</span></p><p class="item__sale">ネット販売可</p></div></li>
+        <li class="item rv"><button type="button" class="item__ph" data-lb="img/senju.jpg" data-group="senhime" data-title="千樹" data-cap="姫路産の卵「夢美人」を使用し、弘経寺より拝領したヒノキと触れ合い仕上げています。"><img src="img/senju.jpg" alt="千樹" width="640" height="540" loading="lazy"></button><div class="item__body"><p class="item__sub">バームクーヘン</p><h3 class="item__name">千樹<small>せんじゅ</small></h3><p class="item__desc">姫路産の卵「夢美人」を使用し、弘経寺より拝領したヒノキと触れ合い仕上げています。</p><p class="item__price"><span>プレーン 1,836円</span><span>抹茶 1,944円</span></p><p class="item__sale">ネット販売可</p></div></li>
+      </ul>
+    </div>
+    <p class="items__note">価格はすべて税込です。「店頭販売のみ」「店頭販売・電話注文のみ」の商品は通信販売の対象外です。</p>
+  </div>
+</section>
+
+<!-- 六の音 店舗 -->
+<section class="sec sec--sugar" id="shops">
+  <div class="wrap">
+    <div class="sh rv"><span class="sh__no" style="--c:#6aa7a0">六の音</span><h2>店舗のご案内</h2><p class="sh__sub">姫路市内と淡路島に、6つの店舗・カフェ</p></div>
+    <div class="stabs rv" role="tablist" aria-label="店舗を選ぶ">
+      <button type="button" class="stab" role="tab" id="s-honten" data-shop="honten" aria-selected="true" aria-controls="sp-honten">本店</button><button type="button" class="stab" role="tab" id="s-ekikita" data-shop="ekikita" aria-selected="false" aria-controls="sp-ekikita" tabindex="-1">姫路駅北店</button><button type="button" class="stab" role="tab" id="s-sousha" data-shop="sousha" aria-selected="false" aria-controls="sp-sousha" tabindex="-1">総社店</button><button type="button" class="stab" role="tab" id="s-nagura" data-shop="nagura" aria-selected="false" aria-controls="sp-nagura" tabindex="-1">名倉邸</button><button type="button" class="stab" role="tab" id="s-awaji" data-shop="awaji" aria-selected="false" aria-controls="sp-awaji" tabindex="-1">淡路島店</button><button type="button" class="stab" role="tab" id="s-sugi" data-shop="sugi" aria-selected="false" aria-controls="sp-sugi" tabindex="-1">杉之内</button>
+    </div>
+    <div class="spanel" role="tabpanel" id="sp-honten" aria-labelledby="s-honten">
+      <div class="spanel__ph"><button type="button" data-lb="img/shop-honten.jpg" data-group="shop-honten" data-title="本店" data-cap="店舗の外観"><img src="img/shop-honten.jpg" alt="本店の外観" width="500" height="305" loading="lazy"></button><button type="button" data-lb="img/honten-case.jpg" data-group="shop-honten" data-title="本店" data-cap="店内・店舗の様子"><img src="img/honten-case.jpg" alt="本店の様子" width="500" height="305" loading="lazy"></button></div>
+      <div class="spanel__body"><h3 class="spanel__name">本店</h3><p class="spanel__note">あん傘団子・土日限定和洋菓子「WA YOU」は本店限定です。</p><dl class="spanel__dl"><div><dt>住所</dt><dd>〒671-1102<br>姫路市広畑区蒲田5丁目200</dd></div><div><dt>電話</dt><dd><a href="tel:0792391220">079-239-1220</a></dd></div><div><dt>FAX</dt><dd>079-280-1360</dd></div><div><dt>営業時間</dt><dd>10:00〜17:00</dd></div><div><dt>店休日</dt><dd>火曜日（不定休）</dd></div><div><dt>お車</dt><dd>駐車場4台あり</dd></div><div><dt>交通</dt><dd>姫新線「播磨新宮行」乗車、「播磨高岡駅」下車<br>西今宿バス停「姫路駅北口行」乗車、高畑バス停下車 徒歩4分</dd></div></dl></div>
+    </div>
+    <div class="spanel" role="tabpanel" id="sp-ekikita" aria-labelledby="s-ekikita" hidden>
+      <div class="spanel__ph"><button type="button" data-lb="img/shop-ekikita.jpg" data-group="shop-ekikita" data-title="姫路駅北店" data-cap="店舗の外観"><img src="img/shop-ekikita.jpg" alt="姫路駅北店の外観" width="500" height="305" loading="lazy"></button><button type="button" data-lb="img/shop-ekikita2.jpg" data-group="shop-ekikita" data-title="姫路駅北店" data-cap="店内・店舗の様子"><img src="img/shop-ekikita2.jpg" alt="姫路駅北店の様子" width="500" height="305" loading="lazy"></button></div>
+      <div class="spanel__body"><h3 class="spanel__name">姫路駅北店</h3><dl class="spanel__dl"><div><dt>住所</dt><dd>〒670-0902<br>姫路市白銀町37</dd></div><div><dt>電話</dt><dd><a href="tel:0792840130">079-284-0130</a></dd></div><div><dt>営業時間</dt><dd>平日 9:00〜17:00<br>土日祝日 10:00〜17:00</dd></div><div><dt>店休日</dt><dd>火曜日（不定休）</dd></div><div><dt>お車</dt><dd>駐車場がありません。お近くのコインパーキングをご利用ください。</dd></div><div><dt>交通</dt><dd>姫路駅中央口を出て、大手前通り山陽百貨店側の道を姫路城方面へ。福永眼科を左へ曲がり、10mほど先です。</dd></div></dl></div>
+    </div>
+    <div class="spanel" role="tabpanel" id="sp-sousha" aria-labelledby="s-sousha" hidden>
+      <div class="spanel__ph"><button type="button" data-lb="img/shop-sousha.jpg" data-group="shop-sousha" data-title="アマネヤ総社店" data-cap="店舗の外観"><img src="img/shop-sousha.jpg" alt="アマネヤ総社店の外観" width="500" height="305" loading="lazy"></button><button type="button" data-lb="img/shop-sousha2.jpg" data-group="shop-sousha" data-title="アマネヤ総社店" data-cap="店内・店舗の様子"><img src="img/shop-sousha2.jpg" alt="アマネヤ総社店の様子" width="500" height="305" loading="lazy"></button></div>
+      <div class="spanel__body"><h3 class="spanel__name">アマネヤ総社店</h3><dl class="spanel__dl"><div><dt>住所</dt><dd>〒670-0015<br>姫路市総社本町168</dd></div><div><dt>電話</dt><dd><a href="tel:0792448822">079-244-8822</a></dd></div><div><dt>営業時間</dt><dd>土日祝日 10:00〜17:00</dd></div><div><dt>定休日</dt><dd>火曜日</dd></div><div><dt>お車</dt><dd>駐車場が無く、近隣に路駐は一切出来ません。お近くの有料駐車場をご利用ください。</dd></div></dl></div>
+    </div>
+    <div class="spanel" role="tabpanel" id="sp-nagura" aria-labelledby="s-nagura" hidden>
+      <div class="spanel__ph"><button type="button" data-lb="img/shop-nagura.jpg" data-group="shop-nagura" data-title="ゆめのさき 名倉邸" data-cap="店舗の外観"><img src="img/shop-nagura.jpg" alt="ゆめのさき 名倉邸の外観" width="500" height="305" loading="lazy"></button><button type="button" data-lb="img/shop-nagura2.jpg" data-group="shop-nagura" data-title="ゆめのさき 名倉邸" data-cap="店内・店舗の様子"><img src="img/shop-nagura2.jpg" alt="ゆめのさき 名倉邸の様子" width="500" height="305" loading="lazy"></button></div>
+      <div class="spanel__body"><h3 class="spanel__name">ゆめのさき 名倉邸</h3><dl class="spanel__dl"><div><dt>住所</dt><dd>〒671-2114<br>兵庫県姫路市夢前町糸田100-1</dd></div><div><dt>電話</dt><dd><a href="tel:0792287506">079-228-7506</a></dd></div><div><dt>営業時間</dt><dd>物販 10:00〜17:00<br>カフェ 12:00〜17:00（L.O.16:30）</dd></div><div><dt>定休日</dt><dd>火曜日</dd></div></dl></div>
+    </div>
+    <div class="spanel" role="tabpanel" id="sp-awaji" aria-labelledby="s-awaji" hidden>
+      <div class="spanel__ph"><button type="button" data-lb="img/shop-awaji.jpg" data-group="shop-awaji" data-title="amaneya casual ワステップ淡路島店" data-cap="店舗の外観"><img src="img/shop-awaji.jpg" alt="amaneya casual ワステップ淡路島店の外観" width="500" height="305" loading="lazy"></button><button type="button" data-lb="img/shop-awaji2.jpg" data-group="shop-awaji" data-title="amaneya casual ワステップ淡路島店" data-cap="店内・店舗の様子"><img src="img/shop-awaji2.jpg" alt="amaneya casual ワステップ淡路島店の様子" width="500" height="305" loading="lazy"></button></div>
+      <div class="spanel__body"><h3 class="spanel__name">amaneya casual ワステップ淡路島店</h3><dl class="spanel__dl"><div><dt>住所</dt><dd>〒656-2302<br>兵庫県淡路市大磯7-2</dd></div><div><dt>電話</dt><dd><a href="tel:08049791608">080-4979-1608</a></dd></div><div><dt>営業時間</dt><dd>平日 9:00〜18:00<br>土日祝日 10:00〜19:00</dd></div><div><dt>定休日</dt><dd>火曜日</dd></div><div><dt>お車</dt><dd>淡路ICから東へ車で7分。無料駐車場37台</dd></div></dl></div>
+    </div>
+    <div class="spanel" role="tabpanel" id="sp-sugi" aria-labelledby="s-sugi" hidden>
+      <div class="spanel__ph"><button type="button" data-lb="img/shop-sugi.jpg" data-group="shop-sugi" data-title="amaneya casual suginouchi café／旧清瀬一郎邸" data-cap="店舗の外観"><img src="img/shop-sugi.jpg" alt="amaneya casual suginouchi café／旧清瀬一郎邸の外観" width="500" height="305" loading="lazy"></button><button type="button" data-lb="img/shop-sugi3.jpg" data-group="shop-sugi" data-title="amaneya casual suginouchi café／旧清瀬一郎邸" data-cap="店内・店舗の様子"><img src="img/shop-sugi3.jpg" alt="amaneya casual suginouchi café／旧清瀬一郎邸の様子" width="500" height="305" loading="lazy"></button></div>
+      <div class="spanel__body"><h3 class="spanel__name">amaneya casual suginouchi café／旧清瀬一郎邸</h3><p class="spanel__note">2026年の営業は9月末までとなります。</p><dl class="spanel__dl"><div><dt>住所</dt><dd>〒671-2111<br>姫路市夢前町杉之内260</dd></div><div><dt>電話</dt><dd><a href="tel:0792806602">079-280-6602</a></dd></div><div><dt>営業時間</dt><dd>12:00〜17:00（16:30LO）</dd></div><div><dt>定休日</dt><dd>火曜日</dd></div><div><dt>駐車場</dt><dd>10台</dd></div></dl></div>
+    </div>
+    <p class="shops__note">※営業時間・店休日は公式サイト内でも表記が異なる箇所があります。ご来店前にお電話でご確認ください。</p>
+  </div>
+</section>
+
+<!-- 七の音 ご注文 -->
+<section class="sec" id="order">
+  <div class="wrap">
+    <div class="sh rv"><span class="sh__no" style="--c:#c9e07a">七の音</span><h2>ご注文・お取り寄せ</h2><p class="sh__sub">インターネット、お電話、FAXで承ります</p></div>
+    <ol class="ways rv">
+      <li><b>インターネット</b><p>お菓子を選んでカートへ。受注確認メールは通常2営業日以内にお送りします。</p></li>
+      <li><b>お電話</b><p><a href="tel:0792391220" class="ways__tel">079-239-1220</a>（本店）</p></li>
+      <li><b>FAX</b><p><span class="ways__tel">079-280-1360</span><br>ご注文用紙にご記入のうえ送信ください。折り返しご連絡いたします。</p></li>
+    </ol>
+    <div class="order">
+      <div class="order__info rv">
+        <h3>お支払い</h3>
+        <p>代金引換（手数料：1万円未満300円／1万円以上3万円未満400円／3万円以上10万円未満600円）、クレジットカード（VISA・Master・JCB・AMEX、ご注文本人名義のみ）、銀行振込（振込手数料はお客様負担）。</p>
+        <h3>お届け</h3>
+        <p>ご注文後2〜7日ほどでお届けいたします。配送は日本国内に限ります（離島等一部地域を除く）。要冷蔵の商品はクール便でお届けします。</p>
+        <h3>返品・交換</h3>
+        <p>商品がお申し込みの品と違っていた場合、破損品や不良品が届いた場合は、7日間以内にご連絡ください。返送料当店負担で交換いたします。</p>
+      </div>
+      <div class="order__fee rv">
+        <h3>送料（税込）</h3>
+        <div class="fee" role="group" aria-label="箱のサイズ">
+          <button type="button" class="fee__btn is-on" data-size="0" aria-pressed="true">60</button><button type="button" class="fee__btn" data-size="1" aria-pressed="false">80</button><button type="button" class="fee__btn" data-size="2" aria-pressed="false">100</button><button type="button" class="fee__btn" data-size="3" aria-pressed="false">120</button><button type="button" class="fee__btn" data-size="4" aria-pressed="false">140</button><button type="button" class="fee__btn" data-size="5" aria-pressed="false">160</button>
+        </div>
+        <table class="fee__tbl"><caption class="vh">地域別送料</caption><tbody id="feeBody"></tbody></table>
+        <p class="fee__note">サイズ表示：<b id="feeSize">60</b>サイズ。注文商品数により追加送料が発生する場合は、注文確認メールでご連絡します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 八の音 会社案内 -->
+<section class="sec sec--dark" id="company">
+  <div class="wrap">
+    <div class="sh sh--light rv"><span class="sh__no" style="--c:#d8b27c">八の音</span><h2>会社案内と取り組み</h2><p class="sh__sub">和菓子から、地域へ</p></div>
+    <div class="co">
+      <dl class="co__tbl rv">
+        <div><dt>社名</dt><dd>株式会社 甘音屋</dd></div>
+        <div><dt>創業</dt><dd>2008年12月16日（開店／2009年3月12日）</dd></div>
+        <div><dt>代表者</dt><dd>森 雅史</dd></div>
+        <div><dt>本社</dt><dd>〒671-1102<br>姫路市広畑区蒲田5丁目200</dd></div>
+        <div><dt>電話</dt><dd><a href="tel:0792391220">079-239-1220</a>（受付 9:00〜18:00）</dd></div>
+        <div><dt>FAX</dt><dd>079-280-1360</dd></div>
+        <div><dt>事業</dt><dd>和菓子の製造・販売</dd></div>
+      </dl>
+      <ul class="co__acts rv">
+        <li><b>古民家再生事業</b><p>姫路市広畑区蒲田の古民家を学生とともに再生する「蒲田古民家再生プロジェクト 卓笑」。</p></li>
+        <li><b>お買い物支援事業</b><p>病院・高齢者施設を限定し、和菓子の訪問販売を行っています。</p></li>
+        <li><b>プロデュース事業</b><p>独立開業から開店、店舗運営、商品開発までをお手伝いします。</p></li>
+        <li><b>海外事業</b><p>NYを中心に「和菓子」を普及させる活動を行っています。</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="ft__ring" aria-hidden="true"><i style="--c:#e5788f"></i><i style="--c:#7fa65a"></i><i style="--c:#f0d566"></i><i style="--c:#8fcde0"></i><i style="--c:#e99a4b"></i><i style="--c:#c9e07a"></i><i style="--c:#9b8fd0"></i><i style="--c:#c25a64"></i><i style="--c:#d8b27c"></i><i style="--c:#a8794f"></i><i style="--c:#f2c4cf"></i><i style="--c:#6aa7a0"></i></div>
+  <p class="ft__name">甘音屋<small>あまねや</small></p>
+  <p class="ft__addr">本店　〒671-1102 姫路市広畑区蒲田5丁目200<br>TEL <a href="tel:0792391220">079-239-1220</a>　FAX 079-280-1360</p>
+  <p class="ft__demo">このページはリニューアルのご提案用見本です。掲載内容は公式サイトの情報（2026年12月時点）をもとにしています。</p>
+  <p class="ft__copy">© 甘音屋</p>
+</footer>
+
+<nav class="fab" id="fab" aria-label="すぐに使うメニュー">
+  <a href="tel:0792391220"><span class="fab__i" aria-hidden="true">☎</span>本店に電話</a>
+  <a href="#sweets"><span class="fab__i" aria-hidden="true">●</span>お菓子</a>
+  <a href="#shops"><span class="fab__i" aria-hidden="true">⌂</span>店舗</a>
+</nav>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb__bg" data-close></div>
+  <figure class="lb__fig">
+    <img id="lbImg" src="img/emidama-ring.jpg" alt="">
+    <figcaption><b id="lbTitle"></b><span id="lbCap"></span></figcaption>
+  </figure>
+  <button type="button" class="lb__btn lb__prev" id="lbPrev" aria-label="前の写真">‹</button>
+  <button type="button" class="lb__btn lb__next" id="lbNext" aria-label="次の写真">›</button>
+  <button type="button" class="lb__close" id="lbClose" aria-label="閉じる">×</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
