@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>青山 中村園茶舗｜東京青山通り・創業明治15年の日本茶専門店（リニューアル見本）</title>
+<meta name="description" content="創業明治15年、南青山の日本茶専門店「青山 中村園茶舗」。四代目店主が厳選した静岡茶を中心に、自家製ほうじ茶、深蒸し茶、抹茶、ギフト、焼海苔をお届けします。">
+<meta name="theme-color" content="#faf9f4">
+<link rel="icon" href="data:,">
+<style>
+:root{--wa:#faf9f4;--jade:#b8c98a;--moegi:#4e7030;--amber:#7d5333;--ink:#27301f;--sub:#5d6553;--line:#e1e5d2;--mist:#f1f4e6;--gold:#d9c98c;
+--min:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","Noto Serif CJK JP",serif;--go:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wa);color:var(--ink);font-family:var(--go);font-size:15px;line-height:1.85;letter-spacing:.03em;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{width:min(1120px,100%);margin:0 auto;padding:0 20px}
+h2,h3,.min{font-family:var(--min);font-weight:600}
+/* ===== intro ===== */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(120% 80% at 50% 38%,#ffffff 0%,var(--wa) 55%,#eef1e2 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.2vh,22px);padding:72px 20px 40px;transition:opacity .5s ease,visibility .5s;cursor:pointer}
+#intro.out{opacity:0}
+#intro.gone{display:none}
+#skip{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;border:1px solid #c9cfb6;background:rgba(255,255,255,.8);border-radius:999px;padding:6px 16px;font-size:12px;letter-spacing:.12em;color:var(--sub)}
+.intro-txt{display:flex;flex-direction:column;align-items:center;text-align:center}
+.intro-txt .tag{font-family:var(--min);font-size:clamp(11px,3.2vw,13px);letter-spacing:.32em;color:var(--amber);opacity:0;transition:opacity .7s ease}
+.intro-txt h1{margin:0;font-family:var(--min);font-weight:600;font-size:clamp(26px,8.4vw,40px);letter-spacing:.16em;line-height:1.35;color:var(--ink);display:flex;gap:.5em;align-items:baseline}
+.intro-txt h1 span{display:inline-block;opacity:0;filter:blur(6px);transform:scale(.94);transition:all .9s cubic-bezier(.2,.7,.2,1)}
+.intro-txt h1 span:nth-child(2){transition-delay:.18s}
+.intro-txt .sub{margin-top:10px;font-size:clamp(11px,3vw,13px);letter-spacing:.4em;color:var(--moegi);opacity:0;transition:opacity .8s .35s}
+#intro.poured .tag,#intro.poured .sub{opacity:1;transform:none}
+#intro.poured h1 span{opacity:1;filter:none;transform:none}
+.stage{width:min(76vw,44vh,340px);aspect-ratio:1/1;flex:none;position:relative}
+.stage svg{width:100%;height:100%;display:block;overflow:hidden}
+.kyusu{transform-origin:214px 92px;transform-box:view-box;transition:transform .55s cubic-bezier(.4,.1,.3,1)}
+#intro.tilt .kyusu{transform:rotate(-30deg) translate(-6px,4px)}
+.stream{stroke-dasharray:140;stroke-dashoffset:140;transition:stroke-dashoffset .6s ease-in}
+#intro.pour .stream{stroke-dashoffset:0}
+#intro.poured .stream{opacity:0;transition:opacity .5s .7s}
+.liquid{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(.02);transition:transform 1.1s .25s cubic-bezier(.3,.6,.3,1)}
+#intro.pour .liquid{transform:none}
+.steam path{opacity:0;stroke-dasharray:70;stroke-dashoffset:70}
+#intro.poured .steam path{animation:steam 1.6s ease-out forwards}
+#intro.poured .steam path:nth-child(2){animation-delay:.18s}
+#intro.poured .steam path:nth-child(3){animation-delay:.34s}
+@keyframes steam{0%{opacity:0;stroke-dashoffset:70;transform:translateY(8px)}40%{opacity:.75}100%{opacity:.35;stroke-dashoffset:0;transform:translateY(-6px)}}
+.leaf{transform-box:fill-box;transform-origin:center;transform:scale(0) rotate(-40deg);opacity:0;transition:all .8s cubic-bezier(.2,.8,.2,1.2)}
+#intro.poured .leaf{transform:none;opacity:1}
+#intro.poured .leaf:nth-of-type(2){transition-delay:.1s}#intro.poured .leaf:nth-of-type(3){transition-delay:.2s}#intro.poured .leaf:nth-of-type(4){transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){#intro *{transition-duration:.01s!important;animation-duration:.01s!important}}
+/* ===== header ===== */
+header.site{position:sticky;top:0;z-index:40;background:rgba(250,249,244,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{height:38px;width:auto;mix-blend-mode:multiply}
+.brand small{font-size:10px;letter-spacing:.14em;color:var(--sub);white-space:nowrap}
+#gnav{display:flex;gap:22px;font-size:13px;letter-spacing:.12em}
+#gnav a{text-decoration:none;position:relative;padding:4px 0}
+#gnav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--moegi);transition:width .3s}
+#gnav a:hover::after{width:100%}
+#menuBtn{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:#fff;position:relative}
+#menuBtn i{position:absolute;left:13px;right:13px;height:1.5px;background:var(--ink);transition:.3s}
+#menuBtn i:nth-child(1){top:17px}#menuBtn i:nth-child(2){top:25px}
+body.nav-open #menuBtn i:nth-child(1){top:21px;transform:rotate(45deg)}body.nav-open #menuBtn i:nth-child(2){top:21px;transform:rotate(-45deg)}
+@media (max-width:860px){
+ #menuBtn{display:block}
+ #gnav{position:fixed;top:62px;left:0;right:0;flex-direction:column;gap:0;background:var(--wa);border-bottom:1px solid var(--line);padding:6px 20px 16px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:.3s}
+ #gnav a{padding:12px 4px;border-bottom:1px dashed var(--line);font-size:14px}
+ body.nav-open #gnav{transform:none;opacity:1;visibility:visible}
+}
+/* ===== hero ===== */
+.hero{position:relative;padding:36px 0 44px;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(184,201,138,.35),rgba(184,201,138,0) 70%)}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative}
+.kicker{font-family:var(--min);color:var(--amber);font-size:13px;letter-spacing:.28em;margin:0 0 10px}
+.hero h2{font-size:clamp(28px,4.6vw,50px);line-height:1.45;margin:0 0 14px;letter-spacing:.1em}
+.hero h2 em{font-style:normal;color:var(--moegi)}
+.lead{color:var(--sub);margin:0 0 20px;font-size:14.5px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;text-decoration:none;font-size:14px;letter-spacing:.1em;border:1px solid var(--moegi);transition:.25s}
+.btn.fill{background:var(--moegi);color:#fff}
+.btn.fill:hover{background:#3e5a26}
+.btn.line{background:#fff;color:var(--moegi)}
+.btn.line:hover{background:var(--mist)}
+.status{display:flex;align-items:center;gap:10px;margin:0 0 18px;padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:13px}
+.status b{display:inline-flex;align-items:center;gap:6px;font-weight:600;white-space:nowrap}
+.status b::before{content:"";width:8px;height:8px;border-radius:50%;background:#b9b9b0}
+.status.open b{color:var(--moegi)}.status.open b::before{background:#6c9a3c;box-shadow:0 0 0 4px rgba(108,154,60,.18)}
+.status.closed b{color:var(--amber)}.status.closed b::before{background:var(--amber)}
+.leaves{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.leaves figure{margin:0;text-align:center}
+.leaves .disc{aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid #fff;box-shadow:0 10px 30px rgba(78,112,48,.16);transition:transform .5s}
+.leaves .disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+.leaves figure:nth-child(2) .disc{transform:translateY(-18px)}
+.leaves figure:hover .disc{transform:translateY(-6px) rotate(-3deg)}
+.leaves figcaption{font-family:var(--min);font-size:13px;margin-top:8px;letter-spacing:.14em}
+.leaves figcaption small{display:block;font-family:var(--go);font-size:10.5px;color:var(--sub);letter-spacing:.06em}
+@media (max-width:860px){.hgrid{grid-template-columns:1fr;gap:22px}.hero{padding:22px 0 34px}.leaves{gap:10px}.leaves figure:nth-child(2) .disc{transform:translateY(-8px)}}
+/* ===== section ===== */
+section{padding:72px 0;position:relative}
+.sh{display:flex;align-items:flex-end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.sh .no{font-family:var(--min);color:var(--jade);font-size:44px;line-height:1;letter-spacing:0}
+.sh h2{margin:0;font-size:clamp(22px,3.2vw,30px);letter-spacing:.14em;line-height:1.4}
+.sh p{margin:0;color:var(--sub);font-size:13px;flex-basis:100%}
+.alt{background:linear-gradient(180deg,#f3f6ea,var(--wa))}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+/* news */
+.news{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+.ncard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;position:relative;overflow:hidden}
+.ncard.main{border-color:#d8cdbf;background:linear-gradient(160deg,#fff 60%,#f7efe6)}
+.ncard .date{display:inline-block;font-size:12px;letter-spacing:.12em;padding:2px 12px;border-radius:999px;background:var(--amber);color:#fff;margin-bottom:10px}
+.ncard .date.g{background:var(--moegi)}
+.ncard h3{margin:0 0 8px;font-size:19px;letter-spacing:.08em;line-height:1.5}
+.ncard p{margin:0;font-size:14px;color:var(--sub)}
+.ncard ul{margin:10px 0 0;padding:0;list-style:none;font-size:13.5px}
+.ncard li{padding:6px 0 6px 18px;border-top:1px dashed var(--line);position:relative}
+.ncard li::before{content:"";position:absolute;left:2px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--jade)}
+.limit{display:flex;align-items:center;gap:12px;margin-top:12px;padding:10px 12px;border-radius:12px;background:var(--mist)}
+.limit .cups{display:flex;gap:4px;flex:none}
+.limit .cups span{width:22px;height:22px;border-radius:0 0 9px 9px;border:2px solid var(--moegi);border-top-width:3px;background:linear-gradient(0deg,var(--jade) 60%,transparent 60%)}
+.limit .cups span.x{border-color:#c9c9bf;background:none;border-style:dashed}
+.limit small{font-size:12.5px;line-height:1.6}
+@media (max-width:860px){.news{grid-template-columns:1fr}}
+/* products */
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -20px 22px;padding:0 20px}
+.tscroll::-webkit-scrollbar{display:none}
+.tabs{display:flex;gap:8px;width:max-content}
+.tabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:13px;letter-spacing:.08em;white-space:nowrap;transition:.25s}
+.tabs button.on{background:var(--moegi);border-color:var(--moegi);color:#fff}
+.tabs button .c{font-size:11px;opacity:.7;margin-left:4px}
+#cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s;animation:rise .5s both}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(39,48,31,.08)}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.card .ph{position:relative;aspect-ratio:1/1;background:var(--mist);border:0;padding:0;display:block;width:100%;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card .ph:hover img{transform:scale(1.06)}
+.card .ph .zoom{position:absolute;right:10px;bottom:10px;background:rgba(255,255,255,.9);border-radius:999px;font-size:11px;padding:3px 10px;letter-spacing:.08em}
+.card .ph.contain img{object-fit:contain;padding:10px}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .tags{display:flex;flex-wrap:wrap;gap:5px}
+.tg{font-size:10.5px;padding:1px 8px;border-radius:999px;border:1px solid var(--jade);color:var(--moegi);letter-spacing:.04em}
+.tg.so{background:var(--amber);border-color:var(--amber);color:#fff}
+.tg.lim{border-color:var(--amber);color:var(--amber)}
+.card h3{margin:0;font-size:15px;line-height:1.55;letter-spacing:.04em}
+.card .pr{font-family:var(--min);font-size:19px;color:var(--ink)}
+.card .pr small{font-family:var(--go);font-size:11px;color:var(--sub);margin-left:2px}
+.card .ds{margin:0;font-size:12.5px;color:var(--sub);line-height:1.7}
+.card .stk{font-size:11.5px;color:var(--moegi);margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
+.card .stk.no{color:var(--amber)}
+.taste{display:grid;grid-template-columns:auto 1fr auto;gap:3px 8px;align-items:center;font-size:10.5px;color:var(--sub);background:var(--mist);border-radius:10px;padding:8px 10px}
+.taste .dots{display:flex;justify-content:space-between}
+.taste .dots i{width:9px;height:9px;border-radius:50%;border:1px solid #b8c98a;background:#fff;transition:background .3s .1s,transform .3s}
+.taste .dots i.on{background:var(--moegi);border-color:var(--moegi);transform:scale(1.35)}
+.taste .r{text-align:right}
+@media (max-width:640px){
+ #cgrid{grid-template-columns:1fr;gap:12px}
+ .card{flex-direction:row}
+ .card .ph{width:112px;flex:none;aspect-ratio:auto;align-self:stretch;min-height:120px}
+ .card .ph .zoom{font-size:9.5px;right:6px;bottom:6px;padding:1px 6px}
+ .card .body{padding:12px 12px 12px;gap:4px;min-width:0}
+ .card h3{font-size:13.5px}.card .pr{font-size:16.5px}
+ .card .ds{font-size:11.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .taste{font-size:9.5px;padding:6px 8px;gap:2px 6px}.taste .dots i{width:7px;height:7px}
+ .card .stk{font-size:10.5px}
+}
+/* scene */
+.scene{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;font-size:13.5px;text-align:left;transition:.25s}
+.chips button.on{border-color:var(--amber);background:#fbf4ec;color:var(--amber)}
+.answer{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:center;min-height:170px}
+.answer .cup{width:110px;height:110px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,var(--c,#b8c98a) 0 46%,#fff 47% 58%,#e7eadb 59% 61%,transparent 62%);transition:--c .5s}
+.answer h3{margin:0 0 4px;font-size:20px;letter-spacing:.1em}
+.answer p{margin:0;font-size:13.5px;color:var(--sub)}
+.answer .src{font-size:11px;margin-top:8px;color:#8a907e}
+.band{border-radius:18px;overflow:hidden;margin-top:18px;position:relative}
+.band img{width:100%;aspect-ratio:620/200;object-fit:cover}
+.band figcaption{font-size:11px;color:var(--sub);padding:6px 2px}
+@media (max-width:860px){.scene{grid-template-columns:1fr}.answer{grid-template-columns:84px 1fr;padding:18px}.answer .cup{width:84px;height:84px}}
+/* guide */
+.gbox{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.gtabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.gtabs button{border:0;background:none;padding:14px 6px;font-size:13.5px;letter-spacing:.06em;position:relative;color:var(--sub)}
+.gtabs button.on{color:var(--ink);font-weight:600}
+.gtabs button.on::after{content:"";position:absolute;left:18%;right:18%;bottom:-1px;height:3px;border-radius:3px;background:var(--moegi)}
+.gpanel{display:none;padding:24px}
+.gpanel.on{display:block;animation:rise .4s both}
+.gpanel h3{margin:0 0 10px;font-size:17px;letter-spacing:.08em}
+.gpanel p,.gpanel li{font-size:14px}
+.gpanel ul{padding-left:1.2em;margin:8px 0}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 14px}
+.kv div{background:var(--mist);border-radius:14px;padding:12px 14px}
+.kv b{display:block;font-family:var(--min);font-size:18px;color:var(--moegi);line-height:1.4}
+.kv span{font-size:12px;color:var(--sub)}
+.calc{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0;padding:12px 14px;border:1px dashed var(--jade);border-radius:14px}
+.calc label{font-size:13px}
+.calc input{width:140px;max-width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit}
+#amtRes{font-size:13.5px;font-weight:600;color:var(--moegi)}
+#amtRes.nf{color:var(--amber)}
+.timer{max-width:452px;width:100%;margin:8px 0;border-radius:8px}
+.steps{list-style:none;padding:0!important;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.steps li{counter-increment:s;background:var(--mist);border-radius:14px;padding:12px 14px 12px;font-size:13px!important}
+.steps li::before{content:counter(s,cjk-ideographic);display:block;font-family:var(--min);color:var(--amber);font-size:20px}
+.steps li b{display:block;font-size:14px}
+@media (max-width:860px){.gtabs{grid-template-columns:repeat(2,1fr)}.kv{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.gpanel{padding:18px}}
+#faq{margin-top:26px}
+#faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+#faq summary{list-style:none;padding:14px 46px 14px 18px;font-size:14.5px;cursor:pointer;position:relative;font-weight:600}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary::before{content:"問";font-family:var(--min);color:var(--moegi);margin-right:8px}
+#faq summary::after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border-right:1.5px solid var(--sub);border-bottom:1.5px solid var(--sub);transform:translateY(-70%) rotate(45deg);transition:.3s}
+#faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+#faq details p{margin:0;padding:0 18px 16px;font-size:13.5px;color:var(--sub)}
+/* store */
+.store{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.info{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px}
+.info dl{margin:0;display:grid;grid-template-columns:5.5em 1fr;gap:10px 14px;font-size:14px}
+.info dt{color:var(--moegi);font-family:var(--min);font-weight:600}
+.info dd{margin:0}
+.info dd small{color:var(--sub);display:block;font-size:12px}
+.mapbtn{border:1px solid var(--line);background:#fff;border-radius:22px;padding:14px;width:100%;text-align:left}
+.mapbtn img{width:100%;border-radius:12px}
+.mapbtn span{display:block;font-size:12px;color:var(--sub);margin-top:8px}
+.handle{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px 22px;display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.handle img{width:96px;height:96px;object-fit:cover;border-radius:50%}
+.handle h3{margin:0 0 6px;font-size:16px;letter-spacing:.08em}
+.handle p{margin:0;font-size:13px;color:var(--sub)}
+@media (max-width:860px){.store{grid-template-columns:1fr}.info dl{grid-template-columns:4.8em 1fr}.handle{grid-template-columns:72px 1fr}.handle img{width:72px;height:72px}}
+/* form */
+.fbox{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;max-width:760px;margin:0 auto}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;font-weight:600;letter-spacing:.06em}
+.field label .rq{font-size:10px;background:var(--amber);color:#fff;border-radius:4px;padding:1px 6px;margin-left:6px;font-weight:400}
+.field input,.field select,.field textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1px solid #d6dbc6;border-radius:12px;background:#fdfdfa;padding:11px 12px;font-size:16px;font-family:inherit;color:var(--ink);line-height:1.4}
+.field input[type="date"]{display:block;min-height:46px;text-align:left}
+.field input[type="date"]::-webkit-date-and-time-value{text-align:left}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--sub) 50%),linear-gradient(135deg,var(--sub) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+.field textarea{min-height:110px;resize:vertical}
+.field .hint{font-size:11.5px;color:var(--sub)}
+.field .err{display:none;font-size:11.5px;color:#a2412a}
+.field.bad input,.field.bad select{border-color:#c0634a;background:#fff7f4}
+.field.bad .err{display:block}
+.fnote{font-size:11.5px;color:var(--sub);margin:14px 0}
+.submit{width:100%;min-height:52px;border:0;border-radius:999px;background:var(--moegi);color:#fff;font-size:15px;letter-spacing:.2em}
+#done{display:none;text-align:center;padding:10px 0}
+#done.show{display:block;animation:rise .5s both}
+#done .ok{width:72px;height:72px;margin:0 auto 10px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--moegi);font-size:30px}
+#doneList{list-style:none;padding:0;margin:16px auto;max-width:460px;text-align:left;font-size:13.5px}
+#doneList li{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line)}
+#doneList li b{min-width:6.5em;color:var(--moegi);font-weight:600}
+@media (max-width:640px){.fgrid{grid-template-columns:1fr}.fbox{padding:20px 16px}}
+/* footer */
+footer{background:var(--ink);color:#e7ead9;padding:44px 0 50px;font-size:13px}
+@media (max-width:860px){footer{padding-bottom:110px}}
+.info dd a[href^=mailto]{word-break:break-all}
+footer .fg{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer h2{margin:0 0 6px;font-size:20px;letter-spacing:.16em;color:#fff}
+footer a{color:#e7ead9}
+footer .demo{margin-top:22px;font-size:11px;color:#a8ae98;border-top:1px solid #3c4733;padding-top:14px}
+/* bottom bar */
+#bbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:1fr 1.25fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(250,249,244,.96);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
+#bbar.show{transform:none}
+#bbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:14px;text-decoration:none;font-size:14px;letter-spacing:.06em}
+#bbar .t{border:1px solid var(--moegi);color:var(--moegi);background:#fff}
+#bbar .c{background:var(--moegi);color:#fff}
+@media (max-width:860px){#bbar{display:grid}}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(28,33,22,.92);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:.3s}
+#lb.show{opacity:1;visibility:visible}
+#lb figure{margin:0;max-width:min(92vw,720px);text-align:center}
+#lbImg{max-width:100%;max-height:72vh;margin:0 auto;border-radius:10px;background:#fff;transition:opacity .2s}
+#lb figcaption{color:#eef1e2;font-size:13px;margin-top:10px}
+#lbCnt{display:block;font-size:12px;color:#b8c98a;margin-top:2px;letter-spacing:.2em}
+#lb .x,#lb .pv,#lb .nx{position:absolute;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08);color:#fff;border-radius:50%;width:46px;height:46px;font-size:18px}
+#lb .x{top:14px;right:14px}
+#lb .pv{left:12px;top:50%;transform:translateY(-50%)}
+#lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+@media (max-width:640px){#lb .pv,#lb .nx{top:auto;bottom:22px;transform:none}#lb .pv{left:calc(50% - 60px)}#lb .nx{right:calc(50% - 60px)}}
+</style>
+<meta property="og:title" content="青山 中村園茶舗" />
+<meta property="og:description" content="創業明治15年、南青山の日本茶専門店。厳選された静岡茶や自家製ほうじ茶、抹茶、ギフト用茶葉をお届けします。" />
+<meta property="og:url" content="https://ember-garnet-r9vm.here.now/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://here.now/og/ember-garnet-r9vm.jpg" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta name="twitter:image" content="https://here.now/og/ember-garnet-r9vm.jpg" />
+<meta name="twitter:card" content="summary_large_image" /></head>
+<body class="lock">
+<div id="intro" role="dialog" aria-label="オープニング">
+  <button id="skip" type="button">SKIP ›</button>
+  <div class="intro-txt intro-top"><span class="tag">東京青山通り ・ 創業明治十五年</span></div>
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 300 300">
+      <defs>
+        <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4dca2"/><stop offset=".55" stop-color="#b8c98a"/><stop offset="1" stop-color="#93ad5c"/></linearGradient>
+        <linearGradient id="pot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a6a45"/><stop offset="1" stop-color="#6a4429"/></linearGradient>
+        <linearGradient id="por" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef0e6"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#e6e9dc"/></linearGradient>
+        <clipPath id="cupIn"><path d="M98 192 L202 192 L192 256 Q150 270 108 256 Z"/></clipPath>
+      </defs>
+      <circle cx="150" cy="150" r="138" fill="none" stroke="#e1e5d2" stroke-width="1"/>
+      <g class="kyusu">
+        <path d="M240 86 L286 70" stroke="#6a4429" stroke-width="9" stroke-linecap="round"/>
+        <ellipse cx="214" cy="96" rx="46" ry="34" fill="url(#pot)"/>
+        <path d="M176 88 Q160 92 150 106 L146 112 Q156 112 168 104 Q176 100 182 100 Z" fill="#7d5333"/>
+        <ellipse cx="214" cy="66" rx="26" ry="6" fill="#6a4429"/>
+        <circle cx="214" cy="58" r="5" fill="#5b3a22"/>
+        <path d="M184 100 Q214 112 244 100" stroke="#b08661" stroke-width="1.2" fill="none" opacity=".6"/>
+      </g>
+      <path class="stream" d="M150 120 Q144 150 148 196" stroke="url(#tea)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+      <g class="steam" stroke="#c9d3ad" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M128 184 q-8 -12 0 -24 q8 -12 0 -24"/>
+        <path d="M150 182 q-8 -12 0 -24 q8 -12 0 -24"/>
+        <path d="M172 184 q-8 -12 0 -24 q8 -12 0 -24"/>
+      </g>
+      <path d="M96 190 L204 190 L193 258 Q150 274 107 258 Z" fill="url(#por)" stroke="#d8dccb" stroke-width="1.2"/>
+      <g clip-path="url(#cupIn)"><rect class="liquid" x="90" y="198" width="120" height="80" fill="url(#tea)" opacity=".92"/></g>
+      <ellipse cx="150" cy="191" rx="54" ry="6" fill="none" stroke="#d8dccb" stroke-width="1.4"/>
+      <path d="M118 262 Q150 272 182 262 L180 268 Q150 278 120 268 Z" fill="#e3e6d7"/>
+      <g fill="#4e7030">
+        <path class="leaf" d="M70 268 q14 -16 30 -6 q-14 14 -30 6z"/>
+        <path class="leaf" d="M200 264 q16 -12 30 0 q-16 12 -30 0z" fill="#6c8f43"/>
+        <path class="leaf" d="M86 282 q10 -10 22 -2 q-10 10 -22 2z" fill="#7d9a52"/>
+        <path class="leaf" d="M190 282 q12 -8 22 2 q-12 8 -22 -2z"/>
+      </g>
+    </svg>
+  </div>
+  <div class="intro-txt">
+    <h1><span>青山</span><span>中村園茶舗</span></h1>
+    <span class="sub">日本茶専門店</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="青山 中村園茶舗 トップへ"><img src="img/logo.gif" alt="青山 中村園" width="244" height="79"><small>日本茶専門店</small></a>
+    <nav id="gnav" aria-label="メインメニュー">
+      <a href="#news">お知らせ</a><a href="#tea">お茶を選ぶ</a><a href="#scene">飲み方</a><a href="#guide">ご注文・送料</a><a href="#store">店舗案内</a><a href="#contact">ご相談</a>
+    </nav>
+    <button id="menuBtn" type="button" aria-label="メニュー"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-top:28px">
+  <div class="wrap hgrid">
+    <div>
+      <p class="kicker">東京青山通り。創業明治15年</p>
+      <h2>一煎に、<br><em>代々の目利き</em>を。</h2>
+      <p class="lead">静岡茶をメインに、四代目店主が厳選した茶葉をお届けします。数少ない自家製ほうじ茶と、専門店ならではの店主独自のブレンド。香りと味のバランスの取れたお茶を、適正価格で。</p>
+      <div class="status" id="today"><b>確認中</b><span>月曜〜金曜 9:30〜18:00（土・日・祝 定休）</span></div>
+      <div class="btns"><a class="btn fill" href="#tea">お茶を選ぶ</a><a class="btn line" href="#contact">お取り寄せ・ギフト相談</a></div>
+    </div>
+    <div class="leaves">
+      <figure><div class="disc"><img src="img/p-75617140-1.jpg" alt="静岡煎茶 松の緑の茶葉" width="397" height="397"></div><figcaption>煎茶<small>静岡茶・独自ブレンド</small></figcaption></figure>
+      <figure><div class="disc"><img src="img/p-75617153-1.jpg" alt="自家製ほうじ茶の茶葉" width="397" height="397"></div><figcaption>ほうじ茶<small>自家製</small></figcaption></figure>
+      <figure><div class="disc"><img src="img/p-75617155-1.jpg" alt="玄米茶の茶葉" width="397" height="397"></div><figcaption>玄米茶<small>当店で手づくり</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="alt">
+  <div class="wrap">
+    <div class="sh reveal"><span class="no">壱</span><h2>茶舗だより</h2><p>2026年12月のお知らせと、入荷状況のご案内です。</p></div>
+    <div class="news">
+      <article class="ncard main reveal">
+        <span class="date">2026.12.08</span>
+        <h3>新海苔の入荷は12月中旬になります</h3>
+        <p>現在ご注文をいただいた焼海苔は、新海苔が入荷次第の発送となります。ご注文確認のメールでも同様の内容をお知らせいたします。</p>
+        <ul><li>対象：焼海苔（全型10枚）／焼海苔ギフト 3帖入・5帖入</li><li>熊本県有明産。旨みが強く薄手で歯切れがよく、手巻きに最適です。</li></ul>
+      </article>
+      <article class="ncard reveal">
+        <span class="date g">抹茶のご案内</span>
+        <h3>抹茶は入荷制限中です</h3>
+        <p>現在抹茶の入荷制限があるため、一度にご購入いただける数を2個までとさせていただいております。</p>
+        <div class="limit"><div class="cups" aria-hidden="true"><span></span><span></span><span class="x"></span></div><small>【抹茶】風雅 30g缶入：<b>現在 SOLD OUT</b>（2026年12月13日時点の掲載状況）。原料の高騰により2025年6月出荷分から価格が改定されています。</small></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tea">
+  <div class="wrap">
+    <div class="sh reveal"><span class="no">弐</span><h2>お茶を選ぶ</h2><p>価格はすべて税込です。茶葉の写真をタップすると拡大・スワイプでご覧いただけます。味わいの目安は店舗掲載のチャートをもとにしています。</p></div>
+    <div class="tscroll"><div class="tabs" id="ctabs" role="tablist"></div></div>
+    <div id="cgrid"></div>
+  </div>
+</section>
+
+<section id="scene" class="alt">
+  <div class="wrap">
+    <div class="sh reveal"><span class="no">参</span><h2>こんなときは、この一杯</h2><p>店主の「お茶のイロハと豆知識」から、TPOに合わせたお茶の飲み方をご紹介します。</p></div>
+    <div class="scene">
+      <div class="reveal">
+        <div class="chips" id="chips"></div>
+        <figure class="band"><img src="img/band.jpg" alt="湯呑みに注がれた煎茶と茶葉" width="620" height="200"><figcaption>白磁の湯呑みに映える、澄んだ水色。</figcaption></figure>
+      </div>
+      <div class="answer reveal" id="answer" aria-live="polite"><div class="cup" id="ansCup"></div><div><h3 id="ansT"></h3><p id="ansP"></p><p class="src">出典：青山中村園「お茶のイロハと豆知識」TPOに合わせた飲み方</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sh reveal"><span class="no">肆</span><h2>ご注文・送料・お支払い</h2><p>ヤマト運輸でお届けします。日本国外からのご注文・国外への発送は承っておりません。</p></div>
+    <div class="gbox reveal">
+      <div class="gtabs" id="gtabs" role="tablist">
+        <button class="on" data-g="ship" type="button">送料・配送</button><button data-g="pay" type="button">お支払い</button><button data-g="flow" type="button">ご注文の流れ</button><button data-g="care" type="button">返品・保存</button>
+      </div>
+      <div class="gpanel on" data-g="ship">
+        <div class="kv"><div><b>5,400円以上で無料</b><span>一ヶ所に送る商品代金の合計</span></div><div><b>〜1,606円（税込）</b><span>送料は地方によって異なります</span></div><div><b>クール便 +216円</b><span>クール便を使用する商品のみ</span></div></div>
+        <div class="calc"><label for="amt">商品代金（一ヶ所あたり）</label><input id="amt" type="number" inputmode="numeric" min="0" step="1" placeholder="例：3348"><span id="amtRes">金額を入れると送料無料かを判定します</span></div>
+        <ul><li>クレジット：注文確認後、7日以内に発送いたします。</li><li>銀行振込：入金確認後、7日以内に発送いたします。</li><li>配達日指定（ご注文日より7日目以降）・時間帯指定を無料で承ります。最短でのお届けをご希望の場合は配送日を指定しないでください。</li></ul>
+        <img class="timer" src="img/timer.gif" alt="お届け時間帯：午前中／12〜14時／14〜16時／16〜18時／18〜20時／20〜21時" width="452" height="94">
+      </div>
+      <div class="gpanel" data-g="pay">
+        <h3>お支払い方法</h3>
+        <ul><li>クレジット決済</li><li>銀行振込（みずほ銀行）・前払い</li><li>ゆうちょ銀行振込／郵便振替・前払い</li></ul>
+        <p>郵便振替・銀行振込の手数料はお客様のご負担となります。お支払い期限は、当店からの確認メール送信後7日以内です。ご注文後7日間ご入金がない場合は、ご注文を自動的にキャンセルとさせていただきます。</p>
+      </div>
+      <div class="gpanel" data-g="flow">
+        <ol class="steps"><li><b>お茶を選ぶ</b>オンラインショップのほか、お電話・FAXでもご注文を承ります。</li><li><b>のし・ご要望</b>ギフトののし紙のご指定は、購入時に備考欄へご記入ください。</li><li><b>お支払い</b>クレジット、または前払いの銀行振込・郵便振替。</li><li><b>発送</b>7日以内にヤマト運輸で発送。日時指定も無料です。</li></ol>
+        <p style="margin-top:12px">TEL <a href="tel:0334014188">03-3401-4188</a>／FAX 03-3401-4336（24時間受付）</p>
+      </div>
+      <div class="gpanel" data-g="care">
+        <h3>返品・交換について</h3>
+        <p>商品の破損やご注文内容と異なった場合は至急対応いたしますので、商品到着後すみやかに当店までご連絡ください。お客様都合による返品の送料はお客様のご負担、不良品に該当する場合は当店負担となります。</p>
+        <ul><li>食品は、原則として返品・交換をお受けできません。</li><li>一度ご使用になられた商品の返品・交換はお受けできません。</li></ul>
+        <h3 style="margin-top:16px">お茶の賞味期限</h3>
+        <p>内側がアルミ製の袋に茶葉を入れてお届けしています。茶袋の商品を冷暗所で保存した場合で「3ヶ月」としています。</p>
+      </div>
+    </div>
+    <div id="faq">
+      <details class="reveal"><summary>送料が無料になるのはいくらからですか？</summary><p>一ヶ所に送る商品代金が5,400円以上のお買い物で送料無料となります。ギフトを複数のお届け先へ送る場合は、お届け先ごとの合計でご確認ください。</p></details>
+      <details class="reveal"><summary>のし紙をつけられますか？</summary><p>お茶(2本入・3本入)ギフト、焼海苔(3帖入・5帖入)はのし紙のご指定を承ります。購入時に備考欄等にご記入ください。</p></details>
+      <details class="reveal"><summary>配達日の指定はできますか？</summary><p>ヤマト運輸の配達日指定（ご注文日より7日目以降）・時間帯指定（午前中〜20〜21時）を無料で承ります。</p></details>
+      <details class="reveal"><summary>抹茶はいつ買えますか？</summary><p>現在抹茶の入荷制限があり、一度に購入できる数を2個までとしています。在庫状況はお電話（03-3401-4188）でもお問い合わせいただけます。</p></details>
+      <details class="reveal"><summary>冷茶にできるお茶はありますか？</summary><p>当店の煎茶はすべて冷茶に対応できます。フィルターインボトルには、サンプルとして静岡煎茶（矢岳緑）30gをおつけしています。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="store" class="alt">
+  <div class="wrap">
+    <div class="sh reveal"><span class="no">伍</span><h2>南青山の店舗案内</h2><p>青山通りから墓地通りへ。青山典範様の裏、福田ビル3階です。</p></div>
+    <div class="store">
+      <div class="reveal">
+        <div class="info">
+          <dl>
+            <dt>店名</dt><dd>青山 中村園茶舗<small>有限会社中村園茶舗</small></dd>
+            <dt>住所</dt><dd>〒107-0062 東京都港区南青山2-18-2-302<small>福田ビル3F</small></dd>
+            <dt>営業時間</dt><dd>月曜〜金曜 9:30〜18:00</dd>
+            <dt>定休日</dt><dd>土曜・日曜・祝日</dd>
+            <dt>電話</dt><dd><a href="tel:0334014188">03-3401-4188</a></dd>
+            <dt>FAX</dt><dd>03-3401-4336<small>24時間受付</small></dd>
+            <dt>E-mail</dt><dd><a href="mailto:aoyama-nakamuraenn@nifty.com">aoyama-nakamuraenn@nifty.com</a></dd>
+            <dt>アクセス</dt><dd>東京メトロ銀座線「外苑前」駅より<small>青山通りから墓地通り、青山典範様の裏</small></dd>
+          </dl>
+        </div>
+        <div class="handle">
+          <img src="img/cha.jpg" alt="器に盛られた煎茶の茶葉" width="200" height="210">
+          <div><h3>店頭で扱うお茶とお菓子</h3><p>煎茶・農薬不使用茶・玉露・抹茶・ほうじ茶・玄米茶・くき茶・芽茶・粉茶など。抹茶／ほうじ茶／きなこ／ゴマ／大納言小豆のモナカアイス、進物用煎茶詰合せ、海苔、茶器茶道具類、各種ティーパック、昆布茶類もございます。</p></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <button class="mapbtn" type="button" id="mapBtn"><img src="img/map.jpg" alt="店舗案内図：外苑前駅から青山通り、青山典範の裏手の福田ビル3F" width="346" height="219"><span>案内図（店舗掲載の移転のご案内より）をタップで拡大</span></button>
+        <div class="handle"><div style="font-family:var(--min);font-size:34px;color:var(--jade);text-align:center">冷茶</div><div><h3>秩父宮ラグビー場でも</h3><p>【静岡煎茶】矢岳緑・【ほうじ茶】100g 600円は、秩父宮ラグビー場の青山外苑前商店街のブースで冷茶として販売している商品と同様です。</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sh reveal" style="justify-content:center;text-align:center"><span class="no">陸</span><h2>お取り寄せ・ギフトのご相談</h2><p>こちらはリニューアル見本のデモフォームです。送信してもどこにも送られず、ページ内に確認内容が表示されます。</p></div>
+    <div class="fbox reveal">
+      <form id="rform" novalidate>
+        <div class="fgrid">
+          <div class="field"><label for="fname">お名前<span class="rq">必須</span></label><input id="fname" autocomplete="name" placeholder="例：青山 花子"><span class="err">お名前をご入力ください</span></div>
+          <div class="field"><label for="ftel">お電話番号<span class="rq">必須</span></label><input id="ftel" type="tel" autocomplete="tel" inputmode="tel" placeholder="例：090-0000-0000"><span class="err">お電話番号をご入力ください</span></div>
+          <div class="field full"><label for="fmail">メールアドレス</label><input id="fmail" type="email" autocomplete="email" placeholder="例：name@example.jp"></div>
+          <div class="field"><label for="ftype">ご相談内容<span class="rq">必須</span></label><select id="ftype"><option value="">選択してください</option><option>お茶のお取り寄せ</option><option>ギフト・のし紙のご相談</option><option>抹茶の入荷について</option><option>焼海苔（新海苔）について</option><option>その他のお問い合わせ</option></select><span class="err">ご相談内容をお選びください</span></div>
+          <div class="field"><label for="fitem">気になる商品</label><select id="fitem"><option value="">未定・相談したい</option></select></div>
+          <div class="field"><label for="fdate">お届け希望日</label><input id="fdate" type="date"><span class="hint" id="dhint">配達日指定はご注文日より7日目以降が目安です</span><span class="err">ご注文日より7日目以降の日付をお選びください</span></div>
+          <div class="field"><label for="ftime">時間帯</label><select id="ftime"><option value="">指定なし</option><option>午前中</option><option>12〜14時</option><option>14〜16時</option><option>16〜18時</option><option>18〜20時</option><option>20〜21時</option></select></div>
+          <div class="field full"><label for="fmsg">ご要望・のし書きなど</label><textarea id="fmsg" placeholder="例：お茶(3本入)ギフトに「御歳暮」ののし紙を希望"></textarea></div>
+        </div>
+        <p class="fnote">※デモのため、入力内容は送信・保存されません。実際のご注文・ご相談はお電話 03-3401-4188（月〜金 9:30〜18:00）またはFAX 03-3401-4336 へ。</p>
+        <button class="submit" type="submit">内容を確認して送信（デモ）</button>
+      </form>
+      <div id="done" aria-live="polite"><div class="ok">✓</div><h3 class="min" style="margin:0;font-size:20px;letter-spacing:.1em">ご相談を受け付けました（デモ）</h3><p style="font-size:13px;color:var(--sub);margin:6px 0 0">実際には送信されていません。以下の内容で承りました。</p><ul id="doneList"></ul><button class="btn line" type="button" id="again">もう一度入力する</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><h2>青山 中村園茶舗</h2><p style="margin:0">有限会社中村園茶舗<br>〒107-0062 東京都港区南青山2-18-2-302<br>TEL <a href="tel:0334014188">03-3401-4188</a>／FAX 03-3401-4336<br>月曜〜金曜 9:30〜18:00（土・日・祝 定休）</p></div>
+      <div><p style="margin:0"><a href="#news">お知らせ</a>　<a href="#tea">お茶を選ぶ</a>　<a href="#guide">ご注文・送料</a>　<a href="#store">店舗案内</a>　<a href="#contact">ご相談</a></p></div>
+    </div>
+    <p class="demo">このページはホームページリニューアルの見本（デモ）です。掲載情報・写真は2026年12月13日時点の店舗公開情報にもとづきます。</p>
+  </div>
+</footer>
+
+<div id="bbar"><a class="t" href="tel:0334014188">☎ 電話する</a><a class="c" href="#contact">お取り寄せ相談</a></div>
+
+<div id="lb" aria-hidden="true"><button class="x" type="button" aria-label="閉じる">✕</button><button class="pv" type="button" aria-label="前へ">‹</button><figure><img id="lbImg" alt=""><figcaption><span id="lbCap"></span><span id="lbCnt"></span></figcaption></figure><button class="nx" type="button" aria-label="次へ">›</button></div>
+
+<script>
+const ITEMS=[{"id": "75617139", "cat": "sencha", "name": "【静岡煎茶】特選中村園 100g", "price": 2160, "desc": "静岡茶 滋味、香りを考慮した独自のブレンド。さっぱりした味わいと香りのお茶。暑い時には冷茶にも。", "tags": ["新茶(2025年)"], "gal": ["img/p-75617139.jpg", "img/p-75617139-1.jpg"], "card": "img/p-75617139-1.jpg", "taste": [1, 1, 2], "lab": ["濃緑", "黄緑"]}, {"id": "75617140", "cat": "sencha", "name": "【静岡煎茶】松の緑 100g", "price": 1620, "desc": "静岡茶 滋味、香りを考慮した独自のブレンド。さっぱりした味わいと香りのお茶。暑い時には冷茶にも。", "tags": ["売れ筋", "新茶(2025年)"], "gal": ["img/p-75617140.jpg", "img/p-75617140-1.jpg"], "card": "img/p-75617140-1.jpg", "taste": [2, 2, 3], "lab": ["濃緑", "黄緑"]}, {"id": "75617142", "cat": "sencha", "name": "【静岡煎茶】矢岳緑 100g", "price": 1080, "desc": "独自ブレンドの静岡茶。秩父宮ラグビー場の青山外苑前商店街のブースで冷茶として販売している商品と同様です。", "tags": ["売れ筋", "新茶(2025年)"], "gal": ["img/p-75617142.jpg", "img/p-75617142-1.jpg"], "card": "img/p-75617142-1.jpg", "taste": [3, 3, 3], "lab": ["濃緑", "黄緑"]}, {"id": "75617143", "cat": "sencha", "name": "【静岡煎茶】清風 100g", "price": 864, "desc": "静岡茶 滋味、香りを考慮した独自のブレンド。さっぱりした味わいと香りのお茶。", "tags": [], "gal": ["img/p-75617143.jpg", "img/p-75617143-1.jpg"], "card": "img/p-75617143-1.jpg", "taste": [4, 3, 4], "lab": ["濃緑", "黄緑"]}, {"id": "75617144", "cat": "sencha", "name": "【静岡煎茶】駒の足影 200g", "price": 864, "desc": "静岡茶 滋味、香りを考慮した独自のブレンド。たっぷり200g入り。", "tags": [], "gal": ["img/p-75617144.jpg", "img/p-75617144-1.jpg"], "card": "img/p-75617144-1.jpg", "taste": [5, 4, 5], "lab": ["濃緑", "黄緑"]}, {"id": "105739961", "cat": "fuka", "name": "特蒸し 100g 700円", "price": 756, "desc": "味も香りも濃厚な掛川茶。暑い時には冷茶として。", "tags": [], "gal": ["img/p-105739961.jpg", "img/p-105739961-1.jpg"], "card": "img/p-105739961-1.jpg", "taste": [4, 4, 5], "lab": ["濃緑", "黄緑"]}, {"id": "110420798", "cat": "fuka", "name": "【掛川茶】特蒸し 100g 1000円", "price": 1080, "desc": "滋味、香りともに強いお茶。ブレンドしていません。", "tags": [], "gal": ["img/p-110420798.jpg", "img/p-110420798-1.jpg"], "card": "img/p-110420798-1.jpg", "taste": [3, 3, 5], "lab": ["濃緑", "黄緑"]}, {"id": "159980408", "cat": "fuka", "name": "【掛川茶】特蒸し 100g 1500円", "price": 1620, "desc": "滋味、香りともに強いお茶。ブレンドしていません。", "tags": [], "gal": ["img/p-159980408.jpg", "img/p-159980408-1.jpg"], "card": "img/p-159980408-1.jpg", "taste": [3, 3, 5], "lab": ["濃緑", "黄緑"]}, {"id": "193567550", "cat": "matcha", "name": "【抹茶】風雅 30g缶入", "price": 2160, "desc": "宇治抹茶。まろやかな味わいと水色が特徴。上級品ほど緑が濃くなります。原料の高騰により2025年6月出荷分から価格改定。", "tags": ["SOLD OUT", "入荷制限 お一人2個まで"], "gal": ["img/p-193567550.jpg"], "card": "img/p-193567550.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "75617151", "cat": "hoji", "name": "【ほうじ茶】 100g 800円", "price": 864, "desc": "香りが強いほうじ茶。上級品ほど滋味、香りともにマイルドに。", "tags": [], "gal": ["img/p-75617151.jpg", "img/p-75617151-1.jpg"], "card": "img/p-75617151-1.jpg", "taste": [4, 3, 3], "lab": ["薄", "濃"]}, {"id": "75617153", "cat": "hoji", "name": "【ほうじ茶】 100g 600円【ラグビー場でも販売】", "price": 648, "desc": "冷茶としても。秩父宮ラグビー場の青山外苑前商店街のブースで販売している商品と同様です。", "tags": ["売れ筋"], "gal": ["img/p-75617153.jpg", "img/p-75617153-1.jpg"], "card": "img/p-75617153-1.jpg", "taste": [3, 4, 5], "lab": ["薄", "濃"]}, {"id": "75617155", "cat": "hoji", "name": "【玄米茶】 100g", "price": 540, "desc": "強火焙煎の玄米を使用、香ばしい香りが特徴。当店で作られています。", "tags": [], "gal": ["img/p-75617155.jpg", "img/p-75617155-1.jpg"], "card": "img/p-75617155-1.jpg", "taste": [3, 4, 3], "lab": ["濃緑", "黄緑"]}, {"id": "123777171", "cat": "mugi", "name": "六条種麦茶", "price": 594, "desc": "冷水でも煮出しでもご利用いただけます。内容量 10g×52袋。", "tags": [], "gal": ["img/p-123777171.gif"], "card": "img/p-123777171.gif", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "123777573", "cat": "mugi", "name": "煮出し専用麦茶", "price": 389, "desc": "「麦茶はやっぱり煮出しが一番」という方のために、つぶ麦茶をそのままメッシュパックに。内容量 30g×10袋。", "tags": [], "gal": ["img/p-123777573.jpg"], "card": "img/p-123777573.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "88836338", "cat": "gift", "name": "お茶(2本入)ギフト", "price": 3348, "desc": "中村園特選ブレンド 100g×2本のギフト。のし紙のご指定は購入時に備考欄へ。", "tags": ["のし対応"], "gal": ["img/p-88836338.jpg"], "card": "img/p-88836338.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "88996311", "cat": "gift", "name": "お茶(3本入)ギフト", "price": 4968, "desc": "中村園特選ブレンド 100g×3本のギフト。のし紙のご指定は購入時に備考欄へ。", "tags": ["のし対応"], "gal": ["img/p-88996311.jpg", "img/p-88996311-1.jpg"], "card": "img/p-88996311.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "151690048", "cat": "gift", "name": "焼海苔(3帖入)", "price": 2376, "desc": "熊本県有明産。旨みが強く薄手で歯切れがよく手巻きに最適。3帖入り。", "tags": ["のし対応", "新海苔は12月中旬入荷"], "gal": ["img/p-151690048.jpg", "img/p-151690048-1.jpg"], "card": "img/p-151690048.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "151690077", "cat": "gift", "name": "焼海苔(5帖入)", "price": 3888, "desc": "熊本県有明産。旨みが強く薄手で歯切れがよく手巻きに最適。5帖入り。", "tags": ["のし対応", "新海苔は12月中旬入荷"], "gal": ["img/p-151690077.jpg", "img/p-151690077-1.jpg"], "card": "img/p-151690077.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "150860576", "cat": "gift", "name": "【焼き海苔】700 円【Baked nori】", "price": 756, "desc": "熊本県有明産。旨みが強く薄手で歯切れがよく手巻きに最適。全型10枚。", "tags": ["売れ筋", "新海苔は12月中旬入荷"], "gal": ["img/p-150860576.jpg"], "card": "img/p-150860576.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "88122466", "cat": "other", "name": "深むし煎茶 3g×6P", "price": 540, "desc": "厳選した静岡茶のティーバッグ。滋味・香り・水色ともに良好。", "tags": ["ティーバッグ"], "gal": ["img/p-88122466.jpg", "img/p-88122466-1.jpg", "img/p-88122466-2.jpg"], "card": "img/p-88122466.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "88122348", "cat": "other", "name": "【粉末茶】緑茶", "price": 864, "desc": "静岡産。粉茶独特の滋味の深さ。緑茶ハイにもおすすめで、飲食店やBARでもご利用いただいています。", "tags": [], "gal": ["img/p-88122348.jpg", "img/p-88122348-1.jpg", "img/p-88122348-2.jpg", "img/p-88122348-3.jpg"], "card": "img/p-88122348-1.jpg", "taste": [4, 3, 4], "lab": ["濃緑", "黄緑"]}, {"id": "94275653", "cat": "other", "name": "桜茶 80g", "price": 1404, "desc": "桜の花びらの塩漬け。お湯の中で花が美しく咲き開き、お祝い事に用いられます。", "tags": [], "gal": ["img/p-94275653.jpg", "img/p-94275653-1.jpg"], "card": "img/p-94275653.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "88850402", "cat": "other", "name": "フィルターインボトル(グリーン)", "price": 2200, "desc": "茶葉と水を入れるだけで冷茶が楽しめる茶こし内蔵ボトル。実用容量750ml。サンプルで静岡煎茶(矢岳緑)30g付き。", "tags": ["売れ筋"], "gal": ["img/p-88850402.jpg", "img/p-88850402-1.jpg", "img/p-88850402-2.jpg", "img/p-88850402-3.jpg"], "card": "img/p-88850402.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "169327676", "cat": "other", "name": "フィルターインボトル(ブラック)", "price": 2200, "desc": "茶こしフィルター内蔵の水出し茶ボトル。実用容量750ml。サンプルで静岡煎茶(矢岳緑)30g付き。", "tags": ["売れ筋"], "gal": ["img/p-169327676.png", "img/p-169327676-1.png"], "card": "img/p-169327676.png", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "94060890", "cat": "other", "name": "万古焼みすずのごはん鍋(３合炊)", "price": 4400, "desc": "手間いらずで約30分。レンジ・オーブン使用可、空焚き可、おひつにも。※IHコンロ不可。英語の手作り説明書付き。", "tags": [], "gal": ["img/p-94060890.jpg", "img/p-94060890-1.jpg"], "card": "img/p-94060890.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}, {"id": "90773453", "cat": "other", "name": "コンディショナーボトル お茶の葉桐【茶カテキン入り】", "price": 1980, "desc": "茶カテキンと29種の植物エキス配合、グリーンティーの香り。内容量250g。", "tags": [], "gal": ["img/p-90773453.jpg"], "card": "img/p-90773453.jpg", "taste": null, "lab": ["濃緑", "黄緑"]}];
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+/* intro */
+(function(){const el=$('#intro');let done=false;const T=[];
+ const end=()=>{if(done)return;done=true;T.forEach(clearTimeout);el.classList.add('poured','out');setTimeout(()=>{el.classList.add('gone');document.body.classList.remove('lock');},500);};
+ T.push(setTimeout(()=>el.classList.add('tilt'),250));
+ T.push(setTimeout(()=>el.classList.add('pour'),700));
+ T.push(setTimeout(()=>el.classList.add('poured'),1700));
+ T.push(setTimeout(end,2900));
+ el.addEventListener('click',end);
+ document.addEventListener('keydown',e=>{if(!done&&(e.key==='Escape'||e.key==='Enter')){e.preventDefault();end();}});
+})();
+/* nav */
+$('#menuBtn').addEventListener('click',()=>document.body.classList.toggle('nav-open'));
+$$('#gnav a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('nav-open')));
+/* today status (Asia/Tokyo) */
+(function(){const HOL=['2027-01-01','2027-01-11','2027-02-11','2027-02-23','2027-03-22','2027-04-29','2027-05-03','2027-05-04','2027-05-05'];
+ const p=new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',weekday:'short',hour12:false}).formatToParts(new Date());
+ const g=t=>p.find(x=>x.type===t).value;const ymd=g('year')+'-'+g('month')+'-'+g('day');const wd=g('weekday');const m=+g('hour')*60+ +g('minute');
+ const el=$('#today');let s,c;
+ if(wd==='土'||wd==='日'||HOL.includes(ymd)){s='本日は定休日';c='closed';}
+ else if(m>=570&&m<1080){s='ただいま営業中';c='open';}
+ else if(m<570){s='本日 9:30 開店';c='closed';}
+ else{s='本日の営業は終了';c='closed';}
+ el.classList.add(c);el.querySelector('b').textContent=s;
+ el.querySelector('span').textContent=(+g('month'))+'月'+(+g('day'))+'日（'+wd+'）｜月〜金 9:30〜18:00・土日祝 定休';})();
+/* products */
+const CATS=[['all','すべて'],['sencha','煎茶'],['fuka','深蒸し'],['matcha','抹茶'],['hoji','ほうじ茶・玄米茶'],['mugi','麦茶'],['gift','ギフト・海苔'],['other','桜茶・その他']];
+const yen=n=>n.toLocaleString('ja-JP');
+const tabs=$('#ctabs');
+CATS.forEach(([k,l],i)=>{const n=k==='all'?ITEMS.length:ITEMS.filter(x=>x.cat===k).length;const b=document.createElement('button');b.type='button';b.dataset.c=k;b.innerHTML=l+'<span class="c">'+n+'</span>';if(i===0)b.classList.add('on');b.onclick=()=>{$$('#ctabs button').forEach(x=>x.classList.toggle('on',x===b));render(k);};tabs.appendChild(b);});
+function tasteHTML(it){if(!it.taste)return'';const rows=[[it.lab[0],it.lab[1]],['まろやか','しぶみ'],['さわやか','香ばしい']];return '<div class="taste" aria-label="味わいの目安">'+rows.map((r,i)=>'<span>'+r[0]+'</span><span class="dots">'+[1,2,3,4,5,6].map(v=>'<i class="'+(v===it.taste[i]?'on':'')+'"></i>').join('')+'</span><span class="r">'+r[1]+'</span>').join('')+'</div>';}
+function render(k){const g=$('#cgrid');g.innerHTML='';ITEMS.filter(x=>k==='all'||x.cat===k).forEach((it,i)=>{const so=it.tags.includes('SOLD OUT');const c=document.createElement('article');c.className='card';c.dataset.cat=it.cat;c.style.animationDelay=(i*40)+'ms';
+ const contain=!it.taste&&!['94060890','94275653'].includes(it.id);
+ c.innerHTML='<button class="ph'+(contain?' contain':'')+'" type="button" data-id="'+it.id+'" aria-label="'+it.name+'の写真を拡大"><img src="'+it.card+'" alt="'+it.name+'" loading="lazy"><span class="zoom">写真 '+it.gal.length+'枚</span></button><div class="body"><div class="tags">'+it.tags.map(t=>'<span class="tg'+(t==='SOLD OUT'?' so':/制限|入荷/.test(t)?' lim':'')+'">'+t+'</span>').join('')+'</div><h3>'+it.name+'</h3><div class="pr">'+yen(it.price)+'円<small>（税込）</small></div><p class="ds">'+it.desc+'</p>'+tasteHTML(it)+'<div class="stk'+(so?' no':'')+'">'+(so?'在庫：SOLD OUT（入荷制限中）':'在庫：オンラインショップにて販売中')+'</div></div>';
+ g.appendChild(c);});
+ $$('#cgrid .ph').forEach(b=>b.onclick=()=>{const it=ITEMS.find(x=>x.id===b.dataset.id);openLB(it.gal.map(s=>({src:s,cap:it.name})),0);});}
+render('all');
+const fi=$('#fitem');ITEMS.forEach(it=>{const o=document.createElement('option');o.textContent=it.name;fi.appendChild(o);});
+/* scene */
+const SC=[['仕事の合間','上煎茶','頭脳の働きを活発にさせるカフェインが豊富です。','#b8c98a'],['力仕事やスポーツの前','上煎茶','筋肉刺激を促すカフェインが豊富。始める20〜30分前に飲み、その最中も20〜30分ごとにコップ1杯飲むとより効果的です。','#a9c070'],['眠気や酔いを覚ましたい時','上煎茶','高い温度で入れたお茶の方がカフェイン濃度が高まります。ただし、その分お茶の渋みは強まります。','#9db35e'],['脂っこい食事の後','ほうじ茶','口中のべとつき感が消え、さっぱりします。','#a7784f'],['食後','中・上級煎茶','カテキンの働きにより、虫歯の増殖を抑え、食中毒の予防にも効果があります。','#c2cf94'],['空腹時','番茶やほうじ茶','濃いお茶は胃を刺激します。','#b88f62'],['就寝前','番茶やほうじ茶','カフェインの少ない物を選ぶことが肝心です。','#9b6c45'],['お年寄りや幼児には','番茶やほうじ茶','カフェインはお年寄りや幼児には刺激が強いため、避けるようにしましょう。','#c29b70']];
+const ch=$('#chips');SC.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.textContent=s[0];b.onclick=()=>pick(i);ch.appendChild(b);});
+function pick(i){const s=SC[i];$$('#chips button').forEach((b,j)=>b.classList.toggle('on',i===j));$('#ansT').textContent=s[0]+' → '+s[1];$('#ansP').textContent=s[2];$('#ansCup').style.setProperty('--c',s[3]);}
+pick(0);
+/* guide tabs */
+$$('#gtabs button').forEach(b=>b.onclick=()=>{$$('#gtabs button').forEach(x=>x.classList.toggle('on',x===b));$$('.gpanel').forEach(p=>p.classList.toggle('on',p.dataset.g===b.dataset.g));});
+$('#amt').addEventListener('input',e=>{const v=parseInt(e.target.value,10),r=$('#amtRes');if(!(v>=0)){r.textContent='金額を入れると送料無料かを判定します';r.className='';return;}
+ if(v>=5400){r.textContent='送料無料の対象です';r.className='';}else{r.textContent='あと'+yen(5400-v)+'円で送料無料（送料は地方により〜1,606円）';r.className='nf';}});
+/* lightbox */
+let LB=[],LI=0;const lb=$('#lb');
+function showLB(){const x=LB[LI];const im=$('#lbImg');im.style.opacity=0;im.onload=()=>im.style.opacity=1;im.src=x.src;im.alt=x.cap;$('#lbCap').textContent=x.cap;$('#lbCnt').textContent=(LI+1)+' / '+LB.length;$('#lb .pv').style.display=$('#lb .nx').style.display=LB.length>1?'':'none';}
+function openLB(list,i){LB=list;LI=i;showLB();lb.classList.add('show');lb.setAttribute('aria-hidden','false');}
+function closeLB(){lb.classList.remove('show');lb.setAttribute('aria-hidden','true');}
+const step=d=>{LI=(LI+d+LB.length)%LB.length;showLB();};
+$('#lb .x').onclick=closeLB;$('#lb .pv').onclick=e=>{e.stopPropagation();step(-1)};$('#lb .nx').onclick=e=>{e.stopPropagation();step(1)};
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB();});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('show'))return;if(e.key==='Escape')closeLB();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
+let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(tx==null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)step(dx<0?1:-1);tx=null;});
+$('#mapBtn').onclick=()=>openLB([{src:'img/map.jpg',cap:'店舗案内図（外苑前駅・青山通り・青山典範の裏 福田ビル3F）'}],0);
+/* form */
+const pad=n=>String(n).padStart(2,'0');
+function tokyoToday(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());return new Date(p+'T00:00:00');}
+const minD=new Date(tokyoToday().getTime()+6*864e5);const fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+$('#fdate').min=fmt(minD);
+$('#fdate').addEventListener('change',e=>{const v=e.target.value,h=$('#dhint');if(!v){h.textContent='配達日指定はご注文日より7日目以降が目安です';return;}const d=new Date(v+'T00:00:00');const f=e.target.closest('.field');if(d<minD){f.classList.add('bad');h.textContent='';}else{f.classList.remove('bad');h.textContent=(d.getMonth()+1)+'月'+d.getDate()+'日（'+'日月火水木金土'[d.getDay()]+'）のお届けを希望（ヤマト運輸）';}});
+$('#rform').addEventListener('submit',e=>{e.preventDefault();let ok=true;[['fname',v=>v.trim()],['ftel',v=>/[0-9０-９]{2,}/.test(v)],['ftype',v=>v]].forEach(([id,fn])=>{const el=$('#'+id),f=el.closest('.field');const g=!!fn(el.value);f.classList.toggle('bad',!g);if(!g)ok=false;});
+ const dv=$('#fdate').value;if(dv&&new Date(dv+'T00:00:00')<minD){$('#fdate').closest('.field').classList.add('bad');ok=false;}
+ if(!ok){const b=$('#rform .field.bad');b&&b.scrollIntoView({behavior:'smooth',block:'center'});return;}
+ const rows=[['お名前',$('#fname').value],['お電話',$('#ftel').value],['メール',$('#fmail').value||'—'],['ご相談内容',$('#ftype').value],['気になる商品',$('#fitem').value||'未定'],['お届け希望日',dv||'指定なし'],['時間帯',$('#ftime').value||'指定なし'],['ご要望',$('#fmsg').value||'—']];
+ const ul=$('#doneList');ul.innerHTML='';rows.forEach(([k,v])=>{const li=document.createElement('li');const b=document.createElement('b');b.textContent=k;const s=document.createElement('span');s.textContent=v;li.append(b,s);ul.appendChild(li);});
+ $('#rform').style.display='none';$('#done').classList.add('show');$('#done').scrollIntoView({behavior:'smooth',block:'center'});});
+$('#again').onclick=()=>{$('#done').classList.remove('show');$('#rform').style.display='';};
+/* reveal & bbar */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}}),{threshold:.12});$$('.reveal').forEach(el=>io.observe(el));
+const bb=$('#bbar');addEventListener('scroll',()=>bb.classList.toggle('show',scrollY>480),{passive:true});
+</script>
+</body>
+</html>
