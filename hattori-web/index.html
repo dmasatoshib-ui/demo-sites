@@ -206,7 +206,7 @@ section.sec{padding:78px 0}
 .price-main .lbl{color:var(--muted);font-weight:700;font-size:14px}
 .price-main .big{font-family:var(--round);font-size:52px;line-height:1.15;color:var(--ink)}
 .price-main .big span{font-size:24px}
-.price-main .big small{font-size:15px;color:var(--muted);font-family:var(--sans);font-weight:500;margin-left:6px}
+.price-main .big small{display:inline-block;font-size:15px;color:var(--muted);font-family:var(--sans);font-weight:500;margin-left:6px;white-space:nowrap;line-height:1.4;vertical-align:middle}
 .incl{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
 .incl li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
 .incl li::before{content:"";flex:none;width:20px;height:20px;margin-top:4px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 6.8' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
@@ -298,6 +298,7 @@ body.modal-lock{overflow:hidden}
   .steps{grid-template-columns:repeat(2,1fr)}
   .price-extra{grid-template-columns:1fr}
   .about-grid{grid-template-columns:1fr}
+  .price-main .big small{display:block;margin:8px 0 0}
 }
 @media (max-width:900px){
   .hero{padding:36px 0 20px}
@@ -402,7 +403,7 @@ body.modal-lock{overflow:hidden}
       </div>
       <div class="hero-cta">
         <a class="btn btn-line btn-lg js-line-cta" href="#contact"><span class="line-ic" aria-hidden="true">LINE</span>公式LINEで無料見本を相談する</a>
-        <p class="hero-note">今サイトがある方はURLを送るだけ。まだない方も、お店の名前や業種だけで大丈夫です。見本を見て、気に入った場合だけご依頼ください。</p>
+        <p class="hero-note">見本を見て、気に入った場合だけご依頼ください。</p>
       </div>
     </div>
 
